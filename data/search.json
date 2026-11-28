@@ -1,5 +1,291 @@
 [
   {
+    "id": "2026-11-28_sales_give-permission-to-say-no",
+    "number": 221,
+    "patch_number": 46,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "closing",
+      "discovery",
+      "pitching"
+    ],
+    "created_at": "2026-11-28T15:33:38.798135+00:00",
+    "file": "cards/2026/2026-11-28_auto_03.json",
+    "en": {
+      "title": "Give prospects permission to say 'No' in the first 2 minutes",
+      "hook": "Desperate salespeople push hard for a 'Yes.' Elite closers invite a 'No' immediately.",
+      "key_phrase": "If we get to the end and this doesn't feel right, just tell me 'no'. Deal?"
+    },
+    "ar": {
+      "title": "ادي للعميل رخصة يقولك 'لأ' في أول دقيقتين",
+      "hook": "البياع المبتدئ بيجري ورا الـ 'آه'، بس المحترف بيريّح العميل ويخليه يقول 'لأ' براحته من الأول.",
+      "key_phrase": "لو وصلنا للآخر وحسيت إن الموضوع مش مناسبك، قولي لأ على طول ومن غير إحراج، اتفقنا؟"
+    }
+  },
+  {
+    "id": "2026-11-28_leadership_delegate-intent-not-steps",
+    "number": 220,
+    "patch_number": 46,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "delegation",
+      "empowerment",
+      "management"
+    ],
+    "created_at": "2026-11-28T15:33:38.798135+00:00",
+    "file": "cards/2026/2026-11-28_auto_03.json",
+    "en": {
+      "title": "Delegate the end state instead of a rigid checklist",
+      "hook": "If your team messages you for every tiny decision, you didn't delegate authority—you delegated chores.",
+      "key_phrase": "Here is the exact outcome and budget cap. You decide how to get there—as long as it ships by Thursday."
+    },
+    "ar": {
+      "title": "سلّم الهدف والحدود بدل ما ترص خطوات بالمسطرة",
+      "hook": "لو التيم بتاعك بيبعتلك يسألك في كل تفصيلة صغيرة، يبقى إنت فوضت مهام روتينية.. مفوضتش مسؤولية حقيقية.",
+      "key_phrase": "ده الهدف النهائي ودي حدود ميزانيتك. اختار الطريقة اللي تريحك طالما النتيجة هتتحقق يوم الخميس."
+    }
+  },
+  {
+    "id": "2026-11-28_decision_making_pre-mortem-kill-the-plan",
+    "number": 219,
+    "patch_number": 46,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "risk-management",
+      "strategy",
+      "alignment"
+    ],
+    "created_at": "2026-11-28T15:33:38.798135+00:00",
+    "file": "cards/2026/2026-11-28_auto_03.json",
+    "en": {
+      "title": "Run a 10-minute 'pre-mortem' before signing off on any plan",
+      "hook": "People rarely share doubts before a launch. Then when it fails, everyone says: 'I knew that would happen.'",
+      "key_phrase": "Fast-forward six months: this launch flopped completely. What killed it?"
+    },
+    "ar": {
+      "title": "اعمل ميتينج 'وفاة المشروع مقدمًا' قبل ما تبدأ",
+      "hook": "الفرق في الشغل مبتتكلمش عن المصايب غير بعد ما المشروع يلبس في الحيط، وساعتها الكل يقول 'كنت عارف!'",
+      "key_phrase": "تخيلوا إننا بعد 6 شهور والقرار ده لبسنا في الحيط، إيه اللي موّته؟"
+    }
+  },
+  {
+    "id": "2026-11-28_communication_label-emotional-tension",
+    "number": 218,
+    "patch_number": 46,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "active-listening",
+      "conflict",
+      "empathy"
+    ],
+    "created_at": "2026-11-28T15:33:38.798135+00:00",
+    "file": "cards/2026/2026-11-28_auto_03.json",
+    "en": {
+      "title": "Name the frustration before offering a single solution",
+      "hook": "Telling a stressed colleague 'calm down, here is how to fix it' works like pouring fuel on a campfire.",
+      "key_phrase": "It sounds like you feel completely blindsided by this schedule change."
+    },
+    "ar": {
+      "title": "سمّي المشاعر والخنقة قبل ما تفكر في أي حل",
+      "hook": "لما تقول لزميلك المتعصب 'اهدا بس والحل كذا'، كأنك بتكب بنزين على نار قايدة.",
+      "key_phrase": "شكلك حاسس إنك اتدبست في التغيير ده من غير ما حد يعملك حساب."
+    }
+  },
+  {
+    "id": "2026-11-28_career_promotion-pilot-project",
+    "number": 217,
+    "patch_number": 46,
+    "topic": "career",
+    "level": "intermediate",
+    "tags": [
+      "promotions",
+      "negotiation",
+      "one-on-one"
+    ],
+    "created_at": "2026-11-28T15:33:38.798135+00:00",
+    "file": "cards/2026/2026-11-28_auto_03.json",
+    "en": {
+      "title": "Propose a 60-day trial instead of asking for a promotion",
+      "hook": "Asking directly for a raise puts your boss on the spot. Proposing a 'trial run' makes it an easy yes.",
+      "key_phrase": "Can we test this role for 60 days? If I hit these two targets, we make the title and raise official."
+    },
+    "ar": {
+      "title": "اطلب فترة تجربة شهرين بدل ما تطلب ترقية على طول",
+      "hook": "طلب الترقية المفاجئ بيخوف مديرك، لكن طلب 'فترة تجربة' بيبقى قرار سهل جداً يوافق عليه.",
+      "key_phrase": "ممكن نجرب الموضوع ده لشهرين؟ لو حققت النتايج دي، نثبت المسمى والزيادة بعدها."
+    }
+  },
+  {
+    "id": "2026-11-28_productivity_task-bookmark",
+    "number": 216,
+    "patch_number": 45,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "focus",
+      "habits"
+    ],
+    "created_at": "2026-11-28T15:23:09.069081+00:00",
+    "file": "cards/2026/2026-11-28_auto_02.json",
+    "en": {
+      "title": "Leave a micro-step note before walking away",
+      "hook": "Returning to a complex project after an interruption often costs 20 minutes just figuring out where you left off.",
+      "key_phrase": "Next: open file auth.ts and paste the token function into line 14."
+    },
+    "ar": {
+      "title": "سيب علامة عشان تبدأ بكرة في ثانية",
+      "hook": "لما بتقفل شغلك وترجعله تاني، بتضيع أول نص ساعة بس بتفتكر إنت كنت واقف فين وعاوز تعمل إيه!",
+      "key_phrase": "أول خطوة بكرة: افتح فايل العقود وانسخ الفقرة التانية في صفحة 4."
+    }
+  },
+  {
+    "id": "2026-11-28_pricing_scope-trimming",
+    "number": 215,
+    "patch_number": 45,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "freelancing",
+      "scope"
+    ],
+    "created_at": "2026-11-28T15:23:09.069081+00:00",
+    "file": "cards/2026/2026-11-28_auto_02.json",
+    "en": {
+      "title": "When they ask to pay less, cut scope instead of price",
+      "hook": "The fastest trap in client work is discounting your rate, leaving you doing 100% of the work for 70% of the money.",
+      "key_phrase": "We can definitely fit that $3,000 budget by removing the third revision cycle."
+    },
+    "ar": {
+      "title": "قلل الشغل، ماتقللش السعر",
+      "hook": "أسهل فخ بتقع فيه إنك تنزل سعرك عشان تلحق الديل، فتلاقي نفسك بتعمل نفس المجهود بالظبط بس بربع التمن!",
+      "key_phrase": "نقدر نوصل لميزانيتك دي لو شلنا مرحلة التعديلات التالتة."
+    }
+  },
+  {
+    "id": "2026-11-28_persuasion_accusation-audit",
+    "number": 214,
+    "patch_number": 45,
+    "topic": "persuasion",
+    "level": "advanced",
+    "tags": [
+      "persuasion",
+      "communication",
+      "objections"
+    ],
+    "created_at": "2026-11-28T15:23:09.069081+00:00",
+    "file": "cards/2026/2026-11-28_auto_02.json",
+    "en": {
+      "title": "Diffuse resistance by listing their doubts first",
+      "hook": "You dread the client thinking you're too expensive or inexperienced. The secret? Say it out loud before they can.",
+      "key_phrase": "You probably think this timeline is unrealistic and our agency is too small for it."
+    },
+    "ar": {
+      "title": "احرق شكوكهم قبل ما ينطقوها",
+      "hook": "خايف العميل يحسك غالي أو خبرتك قليلة؟ السر إنك ترمي القنبلة دي بنفسك في أول القعدة قبل ما هو يقولها.",
+      "key_phrase": "أكيد أول ما شوفت العرض قولت إن السعر مبالغ فيه وإن التيم صغير على المشروع."
+    }
+  },
+  {
+    "id": "2026-11-28_negotiation_if-then-trade",
+    "number": 213,
+    "patch_number": 45,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "pricing",
+      "concessions"
+    ],
+    "created_at": "2026-11-28T15:23:09.069081+00:00",
+    "file": "cards/2026/2026-11-28_auto_02.json",
+    "en": {
+      "title": "Never give a concession without taking one back",
+      "hook": "Giving a free discount doesn't make you look generous; it proves your initial price was inflated.",
+      "key_phrase": "We can do that price, if we extend the delivery deadline by two weeks."
+    },
+    "ar": {
+      "title": "اوعى تقدم تنازل ببلاش",
+      "hook": "لما بتوافق تنزل في السعر من غير شروط، العميل مش بيشوفك جدع، بيفهم إنك كنت مزود عليه من الأول!",
+      "key_phrase": "ممكن ننزل بالسعر، بس لو مددنا معاد التسليم أسبوعين."
+    }
+  },
+  {
+    "id": "2026-11-28_negotiation_feelfelfound",
+    "number": 212,
+    "patch_number": 45,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "objection",
+      "empathy"
+    ],
+    "created_at": "2026-11-28T15:23:09.069081+00:00",
+    "file": "cards/2026/2026-11-28_auto_02.json",
+    "en": {
+      "title": "Turn price objections with Feel‑Feel‑Found",
+      "hook": "When a buyer says “Your price is too high,” I hear a sigh, then I flip it.",
+      "key_phrase": "I understand how you feel. Many clients felt the same until they found that..."
+    },
+    "ar": {
+      "title": "حوّل اعتراض السعر بعبارة Feel‑Feel‑Found",
+      "hook": "لما العميل يقول \"السعر غالي\" بحس بالهمس وبقلب الموقف على طول.",
+      "key_phrase": "أنا فاهم إحساسك. كتير من العملاء حسوا بنفس الشعور لحد ما اكتشفوا إن..."
+    }
+  },
+  {
+    "id": "2026-11-28_negotiation_mirror_label",
+    "number": 211,
+    "patch_number": 44,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "mirroring",
+      "labeling"
+    ],
+    "created_at": "2026-11-28T15:07:44.712935+00:00",
+    "file": "cards/2026/2026-11-28_auto_01.json",
+    "en": {
+      "title": "Use the “mirror‑then‑label” to defuse tension",
+      "hook": "When the other side gets aggressive, I repeat their last words and label the feeling – they calm down instantly.",
+      "key_phrase": "It sounds like you’re"
+    },
+    "ar": {
+      "title": "استخدم “المرآة‑ثم‑التسمية” لتخفيف التوتر",
+      "hook": "لما الطرف التاني يبقى عدواني، أكرر آخر كلمة ويقول اسم المشاعر – بيهدوا فورًا.",
+      "key_phrase": "يظهر إنك قلقان"
+    }
+  },
+  {
+    "id": "2026-11-28_meetings_agenda_preview",
+    "number": 210,
+    "patch_number": 44,
+    "topic": "meetings",
+    "level": "beginner",
+    "tags": [
+      "agenda",
+      "focus"
+    ],
+    "created_at": "2026-11-28T15:07:44.712935+00:00",
+    "file": "cards/2026/2026-11-28_auto_01.json",
+    "en": {
+      "title": "Start meetings with a 1‑minute agenda preview",
+      "hook": "Ever sat through a meeting that drifted after 5 minutes? I used a 60‑second agenda and it snapped back.",
+      "key_phrase": "Our three goals are..."
+    },
+    "ar": {
+      "title": "ابدأ الاجتماع بنظرة سريعة على الأجندة",
+      "hook": "قعدت في اجتماع بيفوت وبيضيع بعد خمس دقايق، لحد ما جربت أبدأ بدقيقة واحدة توضح الأهداف.",
+      "key_phrase": "تلات أهدافنا هي..."
+    }
+  },
+  {
     "id": "2026-11-27_sales_labeling-hesitation",
     "number": 209,
     "patch_number": 43,

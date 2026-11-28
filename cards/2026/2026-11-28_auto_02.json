@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-11-28_auto_02",
+  "created_at": "2026-11-28T15:23:09.069081+00:00",
+  "source": "groq:openai/gpt-oss-120b",
+  "cards": [
+    {
+      "id": "2026-11-28_negotiation_feelfelfound",
+      "created_at": "2026-11-28T15:23:09.069081+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "objection",
+        "empathy"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Turn price objections with Feel‑Feel‑Found",
+        "hook": "When a buyer says “Your price is too high,” I hear a sigh, then I flip it.",
+        "action": "Say: \"I understand how you feel. Many clients felt the same until they found that our solution saved them $10k in the first year.\"",
+        "key_phrase": "I understand how you feel. Many clients felt the same until they found that...",
+        "when": "When a prospect objects to price or terms",
+        "why": "Validates their emotion, builds rapport, then introduces proof that changes perception.",
+        "example": "Prospect: \"I can’t justify $8,000.\" You: \"I understand how you feel. Many clients felt the same until they found that the system paid for itself within six months, saving them over $10,000.\"",
+        "mistake": "Jumping straight to a discount without showing empathy."
+      },
+      "ar": {
+        "title": "حوّل اعتراض السعر بعبارة Feel‑Feel‑Found",
+        "hook": "لما العميل يقول \"السعر غالي\" بحس بالهمس وبقلب الموقف على طول.",
+        "action": "قول: \"أنا فاهم إحساسك. كتير من العملاء حسوا بنفس الشعور لحد ما اكتشفوا إن الحل بيوفر لهم 10 آلاف في السنة الأولى.\"",
+        "key_phrase": "أنا فاهم إحساسك. كتير من العملاء حسوا بنفس الشعور لحد ما اكتشفوا إن...",
+        "when": "لما العميل يعترض على السعر أو الشروط",
+        "why": "بيوثق مشاعره، بيقوي العلاقة، وبعدين بيقدّم دليل يغيّر رأيه.",
+        "example": "عميل: \"مش قادر أوافق على 8000 جنيه.\" أنت: \"أنا فاهم إحساسك. كتير من العملاء حسوا نفس الكلام لحد ما اكتشفوا إن النظام بيغطي تكلفته في نص سنة وبيوفر أكتر من 10 آلاف جنيه.\"",
+        "mistake": "إنك تنزل السعر مباشرة من غير ما تتفهم مشاعر العميل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Prospect says, “I can’t afford this.” What’s the best reply?",
+          "options": [
+            "Lower the price immediately",
+            "Use the Feel‑Feel‑Found pattern",
+            "Tell them it’s their problem",
+            "Offer a free trial instead"
+          ],
+          "explanation": "Using Feel‑Feel‑Found (option 1) validates the objection and then provides a proof point, which is more persuasive than a quick discount or dismissal."
+        },
+        "ar": {
+          "question": "العميل قال: \"مش قادر أشتري ده.\" إيه أحسن رد؟",
+          "options": [
+            "أنزل السعر فوراً",
+            "استخدم نمط Feel‑Feel‑Found",
+            "أقوله إن المشكلة مش لك",
+            "أعرض تجربة مجانية بدلاً من كده"
+          ],
+          "explanation": "استخدام نمط Feel‑Feel‑Found (الخيار 1) بيأكد على مشاعر العميل وبعدين بيدي دليل مقنع، أحسن من إنك تنزل السعر بسرعة أو تتجاهل الاعتراض."
+        }
+      }
+    },
+    {
+      "id": "2026-11-28_negotiation_if-then-trade",
+      "created_at": "2026-11-28T15:23:09.069081+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "pricing",
+        "concessions"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Never give a concession without taking one back",
+        "hook": "Giving a free discount doesn't make you look generous; it proves your initial price was inflated.",
+        "action": "Whenever the counterpart asks for a discount or an extra perk, agree only with a condition. Pair every 'yes' with an immediate 'if you'.",
+        "key_phrase": "We can do that price, if we extend the delivery deadline by two weeks.",
+        "when": "When a client pushes for a fee reduction right before closing the deal.",
+        "why": "Unconditional concessions signal your price was arbitrary; attaching a cost protects value and tests if their demand is real.",
+        "example": "Client: 'Can you shave 10% off the total fee?' You: 'We can hit that budget if we remove the weekly in-person meetings and stick to monthly video calls.'",
+        "mistake": "Saying 'Sure, just this once' hoping they appreciate the favor and sign faster."
+      },
+      "ar": {
+        "title": "اوعى تقدم تنازل ببلاش",
+        "hook": "لما بتوافق تنزل في السعر من غير شروط، العميل مش بيشوفك جدع، بيفهم إنك كنت مزود عليه من الأول!",
+        "action": "أول ما الطرف التاني يطلب خصم أو ميزة زيادة، اربط موافقتك بطلب فوري وملموس. كل 'ماشي' لازم ييجي وراها 'بس لو...'.",
+        "key_phrase": "ممكن ننزل بالسعر، بس لو مددنا معاد التسليم أسبوعين.",
+        "when": "لما العميل أو الطرف التاني يضغط عليك عشان ياخد ميزة أو خصم في مرحلة قفل الاتفاق.",
+        "why": "أي تنازل ببلاش بيشجع اللي قدامك يطلب أكتر، لكن لما التنازل يكون بتمن، قيمتك بتفضل محفوظة.",
+        "example": "العميل: 'ماتقدرش تشيل 10% من المبلغ الإجمالي؟' إنت: 'تمام، نقدر نوصل للميزانية دي لو لغينا الزيارات الأسبوعية واكتفينا باجتماع أونلاين شهري.'",
+        "mistake": "توافق على طول وتقول 'عشان خاطرك بس'، فتخليه يطمع ويطلب تنازلات زيادة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A prospect asks for a 15% discount right before signing. What is the most effective response?",
+          "options": [
+            "Refuse immediately to demonstrate that your work has uncompromising value.",
+            "Agree to the lower rate, provided they reduce the project scope or extend the delivery timeline.",
+            "Offer half of the requested discount immediately to meet them halfway.",
+            "Accept the discount but verbally ask them to refer new clients to make up for it."
+          ],
+          "explanation": "Tying every price concession to a reciprocal concession (like reducing scope or adding time) prevents devaluing your work and stops endless bargaining."
+        },
+        "ar": {
+          "question": "العميل طلب خصم 15% قبل ما يمضي العقد على طول. إيه أحسن رد تعمله؟",
+          "options": [
+            "ترفض فوراً وبشدة عشان تبين إن شغلك مفيش فيه فصال.",
+            "توافق على السعر الأقل، بس بشرط يقللوا نطاق الشغل أو يمدوا ميعاد التسليم.",
+            "تديله نص الخصم المطلوب عشان تتقابلوا في النص.",
+            "توافق على الخصم كله بشرط يوعدك بالكلام إنه يجيبلك عملا تانيين."
+          ],
+          "explanation": "ربط أي تنازل في السعر بتنازل مقابل من العميل (زي تقليل الشغل أو مد الوقت) بيحافظ على هيبة سعرك وبيمنع الفصال المتكرر."
+        }
+      }
+    },
+    {
+      "id": "2026-11-28_persuasion_accusation-audit",
+      "created_at": "2026-11-28T15:23:09.069081+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "communication",
+        "objections"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Diffuse resistance by listing their doubts first",
+        "hook": "You dread the client thinking you're too expensive or inexperienced. The secret? Say it out loud before they can.",
+        "action": "Brainstorm every harsh criticism the other side might think about your proposal, and list those exact worries upfront before making your pitch.",
+        "key_phrase": "You probably think this timeline is unrealistic and our agency is too small for it.",
+        "when": "Entering a difficult meeting, pitching an unconventional idea, or breaking bad news.",
+        "why": "Unspoken objections build emotional tension; calling them out proactively strips them of their power and signals extreme confidence.",
+        "example": "Before showing our deck: 'You probably think our fee is steep and we're overpromising on turnaround. Let me address both head-on.'",
+        "mistake": "Ignoring obvious flaws and hoping the other person simply won't notice them."
+      },
+      "ar": {
+        "title": "احرق شكوكهم قبل ما ينطقوها",
+        "hook": "خايف العميل يحسك غالي أو خبرتك قليلة؟ السر إنك ترمي القنبلة دي بنفسك في أول القعدة قبل ما هو يقولها.",
+        "action": "جمّع كل الأفكار السلبية والشكوك اللي ممكن تدور في بال اللي قدامك، وانطقها إنت بصوت عالي وبكل صراحة قبل ما تعرض فكرتك.",
+        "key_phrase": "أكيد أول ما شوفت العرض قولت إن السعر مبالغ فيه وإن التيم صغير على المشروع.",
+        "when": "وأنت داخل اجتماع صعب، بتعرض فكرة جريئة، أو بتبلغ عميل بحاجة مش هتعجبه.",
+        "why": "لما تعترف بمخاوفهم بنفسك، بتسحب قوتها وبتخليهم يرتاحوا إنك فاهم اللي في دماغهم ومش بتداري حاجة.",
+        "example": "'قبل ما نبدأ العرض: غالباً شايف إن تيمنا صغير على مشروع بالحجم ده وخايف نتأخر. خليني أقولك ليه صغر حجمنا ده بالذات ميزتك الأكبر.'",
+        "mistake": "تتجاهل نقط ضعفك الواضحة وتفضل مرعوب طول الاجتماع لحد ما هما يزنقوك بيها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You are pitching an expensive service to a budget-conscious client. How should you open?",
+          "options": [
+            "Overwhelm them with case studies to prove your ROI before mentioning fees.",
+            "Wait until they complain about the price, then defend your rates using industry benchmarks.",
+            "Acknowledge right away that the proposal might look surprisingly expensive at first glance.",
+            "Hide the pricing sheet until the very last slide so they focus purely on value."
+          ],
+          "explanation": "Acknowledging the obvious objection upfront ('Accusation Audit') disarms their defensive posture and shows you aren't trying to trick them."
+        },
+        "ar": {
+          "question": "رايح تعرض خدمة سعرها غالي على عميل بيهتم بالمصاريف جداً. تبدأ كلامك إزاي؟",
+          "options": [
+            "تغرقه بأرقام وقصص نجاح من أول ثانية عشان تثبت إنك تستاهل الفلوس.",
+            "تستنى لما هو يشتكي من السعر، وبعدين تدافع وتبرر بالأسعار بتاعة السوق.",
+            "تعترف في البداية بصراحة إن الرقم ممكن يبان صادم أو عالي في أول نظرة.",
+            "تخبي شريحة الأسعار لآخر دقيقة في العرض عشان يركز في القيمة الأول."
+          ],
+          "explanation": "لما تفرغ الاعتراض الأكبر من طاقته في الأول، العميل بيهدى ويبطل يفكر في الدفاع ويركز في الحل اللي بتقدمه."
+        }
+      }
+    },
+    {
+      "id": "2026-11-28_pricing_scope-trimming",
+      "created_at": "2026-11-28T15:23:09.069081+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "freelancing",
+        "scope"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "When they ask to pay less, cut scope instead of price",
+        "hook": "The fastest trap in client work is discounting your rate, leaving you doing 100% of the work for 70% of the money.",
+        "action": "Keep your unit rate strictly unchanged. When a client cannot meet your proposal total, remove deliverables to bring the total to their budget.",
+        "key_phrase": "We can definitely fit that $3,000 budget by removing the third revision cycle.",
+        "when": "A prospect loves your proposal but genuinely cannot afford the total package price.",
+        "why": "Lowering price for the same work suggests your rates were inflated. Trimming deliverables confirms your pricing is tied to actual labor.",
+        "example": "Client: 'We love this, but our hard limit is $4,000, not $6,000.' You: 'Understood. We can hit $4,000 if we design the mobile app now and save the web portal for phase two.'",
+        "mistake": "Slashing the bottom line on the spot without taking off a single piece of work."
+      },
+      "ar": {
+        "title": "قلل الشغل، ماتقللش السعر",
+        "hook": "أسهل فخ بتقع فيه إنك تنزل سعرك عشان تلحق الديل، فتلاقي نفسك بتعمل نفس المجهود بالظبط بس بربع التمن!",
+        "action": "خلي قيمة ساعتك أو خدمتك ثابتة. لما العميل يقول ميزانيته متسمحش، شيل بنود ومخرجات من العرض عشان توصله للرقم اللي معاه.",
+        "key_phrase": "نقدر نوصل لميزانيتك دي لو شلنا مرحلة التعديلات التالتة.",
+        "when": "لما العميل يعجبه الشغل جداً بس تكون ميزانيته المتاحة أقل من العرض بتاعك.",
+        "why": "لما بتنزل سعرك لنفس الشغل بتبان كأنك كنت بتنفخ السعر، لكن لما تشيل بنود قصاد الفلوس، بتبان محترف وسعرك محسوب بدقة.",
+        "example": "العميل: 'العرض هايل بس أقصى ميزانية عندنا 10 آلاف مش 15.' إنت: 'تمام جداً، نقدر نظبطها على 10 آلاف لو ركزنا على تصميم واجهة التطبيق وأجلنا الداشبورد للشهر الجاي.'",
+        "mistake": "ترخص سعرك فوراً لنفس المخرجات عشان ترضي العميل وميضيعش منك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A prospect says: 'We want you, but our budget is $2,000 below your quote.' What is your best move?",
+          "options": [
+            "Adjust the proposal deliverables down to match their target budget.",
+            "Accept their lower budget immediately to win the account and secure the relationship.",
+            "Refuse outright and advise them to contact you when they have more funding.",
+            "Keep the deliverables the same but demand immediate upfront payment for the discount."
+          ],
+          "explanation": "Trimming scope protects your profit margin and pricing integrity while still letting the client hire you within their means."
+        },
+        "ar": {
+          "question": "العميل قالك: 'عاوزين نشتغل معاك بس ميزانيتنا أقل بـ 5000 عن عرضك'. تعمل إيه؟",
+          "options": [
+            "تعدل مخرجات العرض وتشيل منها بنود عشان تناسب الميزانية اللي معاهم.",
+            "توافق على السعر القليل فوراً عشان تكسب العميل وميفركش منك.",
+            "ترفض بشكل قاطع وتقولهم كلموني لما ميزانيتكم تكبر.",
+            "تسيب كل حاجة زي ما هي وتطلب المبلغ كله كاش مقدماً قصاد الخصم."
+          ],
+          "explanation": "تقليل نطاق الشغل بيحمي هامش ربحك وهيبة سعرك، وفي نفس الوقت بيفتح للعميل سكة يشتغل معاك بالمبلغ اللي معاه."
+        }
+      }
+    },
+    {
+      "id": "2026-11-28_productivity_task-bookmark",
+      "created_at": "2026-11-28T15:23:09.069081+00:00",
+      "topic": "productivity",
+      "tags": [
+        "productivity",
+        "focus",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Leave a micro-step note before walking away",
+        "hook": "Returning to a complex project after an interruption often costs 20 minutes just figuring out where you left off.",
+        "action": "Whenever you pause a task, do not stop cleanly. Write a note describing the exact, mindless 60-second action you will take the moment you return.",
+        "key_phrase": "Next: open file auth.ts and paste the token function into line 14.",
+        "when": "Wrapping up your workday or stepping away from deep work for a lunch break.",
+        "why": "The human brain experiences friction facing vague blank slates, but effortlessly executes a hyper-specific, half-started step.",
+        "example": "Before shutting your laptop, stick a note to the screen: 'Step 1: Write first bullet of slide 4 on budget.' Tomorrow morning you start typing in 10 seconds flat.",
+        "mistake": "Closing down only after neatly finishing a section, leaving tomorrow with an intimidating blank screen."
+      },
+      "ar": {
+        "title": "سيب علامة عشان تبدأ بكرة في ثانية",
+        "hook": "لما بتقفل شغلك وترجعله تاني، بتضيع أول نص ساعة بس بتفتكر إنت كنت واقف فين وعاوز تعمل إيه!",
+        "action": "لما توقف شغل، متقفلوش وهو منتهي على سنجة عشرة. اكتب نوتة فيها حركة واحدة عبيطة تاخد 60 ثانية هتعملها أول ما تفتح.",
+        "key_phrase": "أول خطوة بكرة: افتح فايل العقود وانسخ الفقرة التانية في صفحة 4.",
+        "when": "وأنت بتفصل عشان تاكل، أو بتقفل يومك وعاوز تضمن بداية سريعة وسلسة لتاني يوم.",
+        "why": "المخ بيقاوم جداً يبدأ صفحة بيضا من الصفر، لكنه بيدخل في المود بسرعة لما يلاقي خطوة ميكروسكوبية واضحة قدامه.",
+        "example": "قبل ما تقفل اللاب، اكتب ستيكي نوت: 'أول ما تفتح: اكتب عنوان السلايد التالتة'. بكرة الصبح هتبدأ كتابة في أول عشر ثواني.",
+        "mistake": "تقفل وأنت مخلص الجزء للآخر تماماً، فتصحي بكرة قدام شاشة بيضاء مفيهاش أي سكة تسحبك للشغل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "What is the best way to end your workday to avoid procrastination the following morning?",
+          "options": [
+            "Organize all files into desktop folders so the workstation looks pristine.",
+            "Work until the milestone is 100% finished so you start with a clean slate.",
+            "Write a high-level 10-point roadmap of everything due by Friday.",
+            "Leave a sticky note with the exact, tiny 60-second first action for tomorrow."
+          ],
+          "explanation": "Leaving an ultra-specific, low-effort micro-step eliminates starting friction and gets you into flow immediately the next day."
+        },
+        "ar": {
+          "question": "إيه أحسن حاجة تعملها قبل ما تقفل يومك عشان تتفادى التسويف وتكسيل البداية تاني يوم؟",
+          "options": [
+            "ترتب الفايلات على سطح المكتب وتلم كل حاجة عشان تبدأ على نضافة.",
+            "تفضل شغال لحد ما تقفل الجزء 100% عشان تبدأ بكرة صفحة بيضا تماماً.",
+            "تكتب خطة عامة من 10 نقط كبيرة للمشاريع اللي لازم تخلص في الأسبوع.",
+            "تسيب ستيكي نوت فيها أول خطوة ميكروسكوبية محددة تاخد دقيقة واحدة بس."
+          ],
+          "explanation": "تحديد أول حركة صغيرة جداً بيقضي على رهبة البداية وبيسحب مخك في مود الشغل في ثواني من غير مقاومة."
+        }
+      }
+    }
+  ]
+}

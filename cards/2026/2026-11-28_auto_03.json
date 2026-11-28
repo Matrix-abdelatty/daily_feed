@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-11-28_auto_03",
+  "created_at": "2026-11-28T15:33:38.798135+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-11-28_sales_give-permission-to-say-no",
+      "created_at": "2026-11-28T15:33:38.798135+00:00",
+      "topic": "sales",
+      "tags": [
+        "closing",
+        "discovery",
+        "pitching"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Give prospects permission to say 'No' in the first 2 minutes",
+        "hook": "Desperate salespeople push hard for a 'Yes.' Elite closers invite a 'No' immediately.",
+        "action": "At the start of your call, tell the client it is completely fine if this isn't a fit. Ask them to give you a clear 'no' instead of ghosting.",
+        "key_phrase": "If we get to the end and this doesn't feel right, just tell me 'no'. Deal?",
+        "when": "The opening two minutes of any sales or discovery meeting.",
+        "why": "Lowering defensive barriers disarms sales pressure. When prospects feel safe to reject you, they open up about real budgets and pain points.",
+        "example": "Before we dive in: if by the end you feel our solution isn't a match, please feel 100% comfortable saying 'no'—no hard feelings. Fair enough?",
+        "mistake": "Trapping the client with high pressure until they give you a polite 'let me think about it' and disappear forever."
+      },
+      "ar": {
+        "title": "ادي للعميل رخصة يقولك 'لأ' في أول دقيقتين",
+        "hook": "البياع المبتدئ بيجري ورا الـ 'آه'، بس المحترف بيريّح العميل ويخليه يقول 'لأ' براحته من الأول.",
+        "action": "في أول المكالمة أو القعدة، قول للعميل بصراحة إن لو العرض مش مناسب ليه، يقولك 'لأ' ومفيش أي زعل، أحسن ما يختفي بعدين.",
+        "key_phrase": "لو وصلنا للآخر وحسيت إن الموضوع مش مناسبك، قولي لأ على طول ومن غير إحراج، اتفقنا؟",
+        "when": "في أول دقيقتين من أي ميتينج مبيعات أو مكالمة تعارف.",
+        "why": "لما بتشيل الضغط النفسي، العميل بيبطل يدخل في مود الدفاع ويبدأ يفضفض بمشاكله الحقيقية وميزانيته من غير لف ودوران.",
+        "example": "قبل ما نبدأ، خلينا نتفق اتفاق سريع: لو لقينا الخدمة مش أنسب حاجة ليك، قولي 'لأ' بصراحة ومش هزعل خالص، قشطة؟",
+        "mistake": "إنك تزنق العميل في زاوية فيديك كلمة 'هفكر وأرد عليك' ويختفي للأبد."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You are starting a discovery call with a guarded, skeptical prospect. What is your best opening move?",
+          "options": [
+            "Pitch your product awards immediately to prove company credibility.",
+            "Tell them it is completely fine to say 'no' if the offer isn't a match.",
+            "Ask if they have the budget approved to buy today.",
+            "Promise to keep the call under five minutes so you do not waste their time."
+          ],
+          "explanation": "Giving explicit permission to say 'no' removes sales resistance immediately, encouraging the prospect to share honest information rather than defensive excuses."
+        },
+        "ar": {
+          "question": "داخل ميتينج مع عميل باين عليه الحذر والشك في كلامك. أحسن حاجة تبدأ بيها إيه؟",
+          "options": [
+            "ترص له الجوائز والشركات الكبيرة اللي بتتعامل معاها عشان تثبت شطارتك.",
+            "تديله الأمان وتقوله لو العرض مش مناسبك قولي 'لأ' بصراحة ومن غير إحراج.",
+            "تسأله فوراً لو معاه ميزانية جاهزة يشتري بيها النهاردة.",
+            "توعده إن المكالمة مش هتاخد أكتر من خمس دقايق عشان ميحسش بملل."
+          ],
+          "explanation": "إعطاء العميل رخصة واضحة إنه يقول 'لأ' بيكسر حاجز الدفاع النفسي، وبيخليه يتكلم بصدق عن مشاكله الحقيقية بدل ما يهرب منك بأعذار ديبلوماسية."
+        }
+      }
+    },
+    {
+      "id": "2026-11-28_career_promotion-pilot-project",
+      "created_at": "2026-11-28T15:33:38.798135+00:00",
+      "topic": "career",
+      "tags": [
+        "promotions",
+        "negotiation",
+        "one-on-one"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Propose a 60-day trial instead of asking for a promotion",
+        "hook": "Asking directly for a raise puts your boss on the spot. Proposing a 'trial run' makes it an easy yes.",
+        "action": "Offer to take on higher-level duties for 60 days on trial. Establish two tangible success metrics upfront, then formalize the title and compensation once met.",
+        "key_phrase": "Can we test this role for 60 days? If I hit these two targets, we make the title and raise official.",
+        "when": "During a 1-on-1 performance review when aiming for your next career step.",
+        "why": "Managers fear promoting someone who might falter under new scope. A pilot project de-risks their decision while giving you undeniable proof.",
+        "example": "I want to step into the Lead role. Let me manage Q3 delivery and mentor the new hires for 60 days. If sprint velocity holds, can we finalize the title and compensation in October?",
+        "mistake": "Demanding a salary bump and new title before creating evidence that you can already perform at that level."
+      },
+      "ar": {
+        "title": "اطلب فترة تجربة شهرين بدل ما تطلب ترقية على طول",
+        "hook": "طلب الترقية المفاجئ بيخوف مديرك، لكن طلب 'فترة تجربة' بيبقى قرار سهل جداً يوافق عليه.",
+        "action": "اطلب من مديرك تستلم مهام المنصب الأكبر لمدة 60 يوم كتجربة عملية، وحددوا سوا رقمين أو هدفين، ولو حققتهم تثبت الترقية والزيادة.",
+        "key_phrase": "ممكن نجرب الموضوع ده لشهرين؟ لو حققت النتايج دي، نثبت المسمى والزيادة بعدها.",
+        "when": "في قعدة الـ 1-on-1 مع مديرك لما تكون عايز تطلع للمستوى اللي بعده.",
+        "why": "المدير بيخاف يرقي حد وميطلعش قد الشغل الجديد. التجربة بتشيل المخاطرة عنه وبتديك فرصة تثبت نفسك بالأرقام.",
+        "example": "أنا حابب أمسك دور تيم ليدر. إيه رأيك أدير تسليمات الربع الجاي لشهرين كتجربة؟ لو حافظنا على معدل الإنجاز، نقعد نعدل المسمى والمرتب.",
+        "mistake": "إنك تطلب ترقية وزيادة فورية من غير ما تكون أصلًا أثبتت عمليًا إنك جاهز للمسؤولية الجديدة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You want a promotion to Senior Manager, but your director seems hesitant about your readiness. What is the smartest approach?",
+          "options": [
+            "Remind them that other companies are offering higher pay for your current role.",
+            "Work overtime secretly and hope they notice your extra effort at the end of the year.",
+            "Offer to run the next major project on trial with agreed metrics before finalizing the title.",
+            "Ask HR to step in and review your tenure against company promotion policies."
+          ],
+          "explanation": "Proposing a low-risk trial run removes fear for the manager and builds indisputable data proving you already execute at the senior tier."
+        },
+        "ar": {
+          "question": "عايز تترقى لمدير أول، بس مديرك متردد وشايف إنك لسه محتاج وقت. إيه أذكى تصرف؟",
+          "options": [
+            "تفكرّه إن الشركات المنافسة بتدفع أكتر لنفس دورك الحالي.",
+            "تشتغل ساعات زيادة في السر وتستنى يمكن ياخد باله آخر السنة.",
+            "تعرض عليه تمسك المشروع الكبير الجاي كفترة تجربة بأهداف واضحة قبل تعديل المسمى.",
+            "تروح تشتكي لـ HR عشان يراجعوا سنين خدمتك بالنسبة للترقيات."
+          ],
+          "explanation": "اقتراح فترة تجربة عملية بيشيل القلق من عند المدير، وبيديك فرصة تصنع أرقام وإثباتات حقيقية تخلي الترقية تحصيل حاصل."
+        }
+      }
+    },
+    {
+      "id": "2026-11-28_communication_label-emotional-tension",
+      "created_at": "2026-11-28T15:33:38.798135+00:00",
+      "topic": "communication",
+      "tags": [
+        "active-listening",
+        "conflict",
+        "empathy"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Name the frustration before offering a single solution",
+        "hook": "Telling a stressed colleague 'calm down, here is how to fix it' works like pouring fuel on a campfire.",
+        "action": "Do not jump into problem-solving. First, label their emotional reality using neutral words like 'It sounds like...', then pause and stay completely quiet.",
+        "key_phrase": "It sounds like you feel completely blindsided by this schedule change.",
+        "when": "When an upset coworker or client comes to you visibly agitated and venting.",
+        "why": "Human brains cannot engage logic while emotional alarm bells ring. Labeling feelings soothes the threat response and restores rational thinking.",
+        "example": "Colleague: 'Product delayed the launch again! This is ridiculous!' You: 'It sounds like you're exhausted from fixing errors nobody warned you about.' Colleague: 'Exactly! Okay, let's look at what we can ship today.'",
+        "mistake": "Rushing into logic, advising them to relax, or explaining why the problem isn't actually that bad."
+      },
+      "ar": {
+        "title": "سمّي المشاعر والخنقة قبل ما تفكر في أي حل",
+        "hook": "لما تقول لزميلك المتعصب 'اهدا بس والحل كذا'، كأنك بتكب بنزين على نار قايدة.",
+        "action": "متدخلش بالحلول فوراً. سمّي إحساسه بجملة محايدة زي 'شكلك حاسس بـ...' واسكت ثواني لحد ما تلاقيه بدأ ياخد نفسه.",
+        "key_phrase": "شكلك حاسس إنك اتدبست في التغيير ده من غير ما حد يعملك حساب.",
+        "when": "لما زميلك أو عميل يجيلك وهو بيغلي ومتضايق من موقف حصل.",
+        "why": "العقل مبيعرفش يفكر بمنطقية وطاقة الغضب مسيطرة عليه. أول ما تحسسه إنك فاهم غضبه، بيهدى ويبدأ يفكر معاك في حلول.",
+        "example": "زميلك: 'الماركتنج غيروا الميعاد تاني! إيه التهريج ده؟' إنت: 'شكلك محبط من إنك بتعيد شغل ومحدش نبهك من الأول.' زميلك: 'بالظبط! بص، خلينا نشوف إيه اللي نقدر نخلصه النهاردة.'",
+        "mistake": "إنك تستعجل وتقدم حلول منطقية أو تقوله 'الموضوع مش مستاهل كل العصبية دي'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A team member storms into your office furious about another department's missed deadline. What should you say first?",
+          "options": [
+            "It sounds like you feel let down because this delay ruins all the planning you did.",
+            "Take a deep breath and let's build an Excel sheet to recover the lost time.",
+            "Getting mad won't make them work faster, so let's remain professional.",
+            "I will escalate this immediately to their director so they get penalized."
+          ],
+          "explanation": "Labeling their frustration first de-escalates the emotional intensity. Jumping straight to tools, lecturing them to calm down, or escalating prematurely keeps tension high."
+        },
+        "ar": {
+          "question": "زميلك في التيم دخل عليك متعصب جداً عشان قسم تاني اتأخر في تسليم ملفات مهمة. أول رد تقوله إيه؟",
+          "options": [
+            "شكلك مضغوط ومحبط عشان التأخير ده بوّظ كل ترتيباتك ومجهودك.",
+            "خد نفس عميق ويلا نفتح إكسيل ونشوف هنعوض الوقت ده إزاي.",
+            "العصبية مش هتحل المشكلة، لازم نفضل محترفين ونتعامل بهدوء.",
+            "سيبلي الموضوع وأنا هروح اشتكي مديرهم عشان ياخدوا جزا."
+          ],
+          "explanation": "تسمية الإحباط بتفرّغ شحنة الغضب فوراً. البدء بحلول عملية أو توجيه نصايح زي 'اهدا' بيعصب اللي قدامك أكتر لأنه بيحس إنك مش مقدر موقفه."
+        }
+      }
+    },
+    {
+      "id": "2026-11-28_decision_making_pre-mortem-kill-the-plan",
+      "created_at": "2026-11-28T15:33:38.798135+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "risk-management",
+        "strategy",
+        "alignment"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Run a 10-minute 'pre-mortem' before signing off on any plan",
+        "hook": "People rarely share doubts before a launch. Then when it fails, everyone says: 'I knew that would happen.'",
+        "action": "Before approving a project, tell your team: 'Imagine it's six months from now and this has failed catastrophically. Write down exactly why.' Review the answers together.",
+        "key_phrase": "Fast-forward six months: this launch flopped completely. What killed it?",
+        "when": "The final decision checkpoint before committing budget, hiring, or engineering resources.",
+        "why": "Asking 'does anyone have concerns?' invites social pressure to stay silent. Asking 'why did it fail?' legitimizes criticism and exposes blind spots.",
+        "example": "Before greenlighting the marketing campaign: 'Assume it's December and we lost 80% of our ad spend with zero conversions. Take three minutes: write what killed us.' The lead dev writes: 'The checkout gateway breaks on iOS.'",
+        "mistake": "Asking 'is everyone aligned?' and assuming polite silence means the plan is bulletproof."
+      },
+      "ar": {
+        "title": "اعمل ميتينج 'وفاة المشروع مقدمًا' قبل ما تبدأ",
+        "hook": "الفرق في الشغل مبتتكلمش عن المصايب غير بعد ما المشروع يلبس في الحيط، وساعتها الكل يقول 'كنت عارف!'",
+        "action": "قبل ما تعتمد أي قرار كبير، قول للتيم: 'تخيلوا إننا بعد 6 شهور والمشروع ده فشل فشل ذريع. كل واحد يكتب إيه السبب بالظبط.' اديهم 3 دقايق كتابة في سرهم وناقشوا المخاطر دي.",
+        "key_phrase": "تخيلوا إننا بعد 6 شهور والقرار ده لبسنا في الحيط، إيه اللي موّته؟",
+        "when": "آخر ميتينج قبل ما ترصد ميزانية أو تطلق حملة أو مشروع جديد.",
+        "why": "سؤال 'حد عنده اعتراض؟' بيخلي الناس تسكت مجاملة. لكن فرضية 'المشروع مات خلاص، ليه؟' بتشجع الناس تطلع العيوب المستخبية من غير إحراج.",
+        "example": "قبل اعتماد الحملة: 'تخيلوا إننا في ديسمبر وصرفنا الميزانية كلها ومجالناش عميل واحد. معاكم 3 دقايق تكتبوا السبب.' الديفلوبر كتب: 'صفحة الدفع بتهنج على الآيفون'. فصلحوها قبل ما يدفعوا مليم.",
+        "mistake": "إنك تسأل 'كله تمام يا شباب؟' وتفتكر سكوت الناس معناه إن الخطة مفيهاش غلطة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You are about to launch a high-budget product feature. How do you uncover critical hidden risks in the room?",
+          "options": [
+            "Send an anonymous survey asking if employees believe in the leadership vision.",
+            "Present a standard SWOT slide and ask if anyone wants to challenge it.",
+            "Tell the team that confidence is crucial so everyone must stay optimistic.",
+            "Ask the team to assume it is six months later and the launch has failed, then list the reasons why."
+          ],
+          "explanation": "A pre-mortem flips the cognitive frame: it makes identifying flaws an act of creative problem-solving rather than appearing disloyal or pessimistic."
+        },
+        "ar": {
+          "question": "داخل على إطلاق ميزة جديدة بميزانية كبيرة في شركتك. إزاي تكشف العيوب والمخاطر المستخبية وسط التيم؟",
+          "options": [
+            "تبعت استبيان مجهول تسألهم فيه إذا كانوا واثقين في رؤية الإدارة.",
+            "تعرض سلايد فيها نقاط القوة والضعف وتسأل لو حد عنده اعتراض.",
+            "تطلب من التيم يركز على التفاؤل ويبعد عن أي طاقة سلبية قبل الإطلاق.",
+            "تطلب منهم يتخيلوا إن المشروع فشل بعد 6 شهور ويكتبوا إيه اللي موّته بالتفصيل."
+          ],
+          "explanation": "تمرين 'وفاة المشروع مقدماً' بيغير التفكير النفسي؛ بيخلي إظهار العيوب ذكاء ومساعدة للمشروع بدل ما يبان إنه تشاؤم أو تكسير مقاديف."
+        }
+      }
+    },
+    {
+      "id": "2026-11-28_leadership_delegate-intent-not-steps",
+      "created_at": "2026-11-28T15:33:38.798135+00:00",
+      "topic": "leadership",
+      "tags": [
+        "delegation",
+        "empowerment",
+        "management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Delegate the end state instead of a rigid checklist",
+        "hook": "If your team messages you for every tiny decision, you didn't delegate authority—you delegated chores.",
+        "action": "Hand off projects by defining three boundaries: the target outcome, forbidden guardrails (budget/policies), and what 'done' looks like. Let them select the path.",
+        "key_phrase": "Here is the exact outcome and budget cap. You decide how to get there—as long as it ships by Thursday.",
+        "when": "Assigning ownership of a project or workflow to a direct report.",
+        "why": "Dictating every micro-step shuts down initiative. Giving clear boundaries with outcome freedom forces people to think like owners.",
+        "example": "Our goal is cutting customer ticket response time to under 15 minutes without hiring. You have authority over scheduling and software up to $300/month. What experiment will you test first?",
+        "mistake": "Listing every mouse click they must perform and then wondering why they lack strategic initiative."
+      },
+      "ar": {
+        "title": "سلّم الهدف والحدود بدل ما ترص خطوات بالمسطرة",
+        "hook": "لو التيم بتاعك بيبعتلك يسألك في كل تفصيلة صغيرة، يبقى إنت فوضت مهام روتينية.. مفوضتش مسؤولية حقيقية.",
+        "action": "لما تسلم شغلانة، حدد 3 حاجات بس: الهدف النهائي إيه، الحدود اللي ميتعدوهاش (الميزانية أو الممنوعات)، وشكل النتيجة الناجحة إيه. وسيبهم يختاروا الطريقة.",
+        "key_phrase": "ده الهدف النهائي ودي حدود ميزانيتك. اختار الطريقة اللي تريحك طالما النتيجة هتتحقق يوم الخميس.",
+        "when": "لما تيجي توزع مشاريع جديدة أو مهام قيادية على حد من فريقك.",
+        "why": "لما بتمليهم الخطوات خطوة بخطوة، بيبطلوا يشغلوا دماغهم. تحديد النتيجة والحدود هو اللي بيبني ناس بتعرف تحل مشاكلها بنفسها.",
+        "example": "الهدف إننا نقلل وقت الرد على العملاء لأقل من ربع ساعة من غير ما نعين حد. معاك صلاحية تغير الشيفتات وتجرب برامج في حدود 5000 جنيه. هتبدأ بإيه؟",
+        "mistake": "إنك تمليهم الشغل بالتفصيل الممل، وتستغرب بعدين ليه مبيعرفوش يتصرفوا من غيرك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You want your team lead to take true ownership of client onboarding without pinging you constantly. How should you assign the role?",
+          "options": [
+            "Write a step-by-step checklist of every email template they must send daily.",
+            "Define the required turnaround time, quality standard, and budget, then let them design the process.",
+            "Tell them to figure everything out on their own with no constraints or budget guidelines.",
+            "Have them shadow your meetings for four months before letting them send a single email."
+          ],
+          "explanation": "Specifying outcomes and boundary guardrails empowers ownership while safeguarding standards. Checklists create passive order-takers, while total ambiguity leads to chaos."
+        },
+        "ar": {
+          "question": "عايز تيم ليدر عندك يستلم ملف تدريب العملاء الجداد ويبقى مسؤول عنه بجد من غير ما يرجعلك في كل صغيرة وكبيرة. تسلمه الشغل إزاي؟",
+          "options": [
+            "تكتبله لستة خطوات بالمسطرة بكل إيميل لازم يبعته كل يوم الصبح.",
+            "تحددله وقت الرد المطلوب، ومعايير الجودة، والميزانية المسموحة، وتسيبه هو يصمم طريقة الشغل.",
+            "تقوله اتصرف تماماً مع نفسك ومتحطلوش أي سقف للمصاريف أو حدود للقرارات.",
+            "تخليه يقعد جنبك في كل الميتنجز 4 شهور لحد ما يحفظ طريقتك بالضبط."
+          ],
+          "explanation": "تحديد النتيجة النهائية مع رسم حدود واضحة (Guardrails) هو اللي بيصنع قيادات بتعرف تاخد قرارات. أسلوب الخطوات الإلزامية بيخلق موظف مبيفكرش ومستني أوامرك في كل خطوة."
+        }
+      }
+    }
+  ]
+}

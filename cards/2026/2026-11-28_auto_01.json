@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-11-28_auto_01",
+  "created_at": "2026-11-28T15:07:44.712935+00:00",
+  "source": "groq:openai/gpt-oss-120b",
+  "cards": [
+    {
+      "id": "2026-11-28_meetings_agenda_preview",
+      "created_at": "2026-11-28T15:07:44.712935+00:00",
+      "topic": "meetings",
+      "tags": [
+        "agenda",
+        "focus"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Start meetings with a 1‑minute agenda preview",
+        "hook": "Ever sat through a meeting that drifted after 5 minutes? I used a 60‑second agenda and it snapped back.",
+        "action": "At the start say, “In the next minute I’ll outline our three goals and the decision we need.” Then list them concisely.",
+        "key_phrase": "Our three goals are...",
+        "when": "First 60 seconds of any meeting",
+        "why": "Sets expectations, creates focus and an anchoring cue for participants’ attention.",
+        "example": "Facilitator: “Give me 60 seconds – our three goals are (1) approve the budget, (2) set the launch date, (3) assign owners. By the end we need a go/no‑go decision.” Team nods and stays on track.",
+        "mistake": "Jumping straight into discussion without framing the purpose."
+      },
+      "ar": {
+        "title": "ابدأ الاجتماع بنظرة سريعة على الأجندة",
+        "hook": "قعدت في اجتماع بيفوت وبيضيع بعد خمس دقايق، لحد ما جربت أبدأ بدقيقة واحدة توضح الأهداف.",
+        "action": "في أول دقيقة قول: “هقولكم دلوقتي على تلات أهداف وقرار لازم نقرره.” وبعدها اذكرهم باختصار.",
+        "key_phrase": "تلات أهدافنا هي...",
+        "when": "أول دقيقة من أي اجتماع",
+        "why": "بيدي توقعات واضحة وبيثبت التركيز، المخ بيفكر في النقطة دي كمرساة للانتباه.",
+        "example": "المُدير: “خدوا دقيقة – هدفنا التلاتة دلوقتي (1) الموافقة على الميزانية، (2) تحديد تاريخ الإطلاق، (3) تعيين المسؤولين. في النهاية محتاجين قرار نعم/لا.” الكل يوافق ويبقى الاجتماع مركز.",
+        "mistake": "تبدأ النقاش من غير ما توضح الهدف."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "The meeting is running late and you have only 2 minutes before the agenda time expires. What’s the best move?",
+          "options": [
+            "Jump straight into the discussion",
+            "Apologize and skip the agenda",
+            "Quickly state the three goals and the decision needed",
+            "Cancel the meeting"
+          ],
+          "explanation": "Stating the goals and decision keeps the group focused despite the delay. Jumping in wastes time, skipping the agenda loses structure, and cancelling is extreme."
+        },
+        "ar": {
+          "question": "الاجتماع متأخر ومبقى لك دقيقتين قبل ما يخلص وقت الأجندة. إيه أحسن خطوة؟",
+          "options": [
+            "نق jump على النقاش على طول",
+            "نعتذر ونتخطى الأجندة",
+            "نوضح بسرعة تلات أهداف والقرار المطلوب",
+            "نلغي الاجتماع"
+          ],
+          "explanation": "إنك توضح الأهداف والقرار يخلّي الناس مركزة رغم التأخير. القفز على النقاش يضيع وقت، وتخطى الأجندة يخلّي الاجتماع فوضوي، وإلغاء الاجتماع حل مبالغ فيه."
+        }
+      }
+    },
+    {
+      "id": "2026-11-28_negotiation_mirror_label",
+      "created_at": "2026-11-28T15:07:44.712935+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "mirroring",
+        "labeling"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the “mirror‑then‑label” to defuse tension",
+        "hook": "When the other side gets aggressive, I repeat their last words and label the feeling – they calm down instantly.",
+        "action": "Repeat their last sentence verbatim, then say, “It sounds like you’re worried about risk.”",
+        "key_phrase": "It sounds like you’re",
+        "when": "When the counterpart shows resistance or raises objections",
+        "why": "Mirroring signals you’re listening; labeling validates emotion, lowering defensiveness and opening space for collaboration.",
+        "example": "Client: “Your price is absurd!”\nYou: “Your price is absurd.”\nYou: “It sounds like you’re worried about the risk of overspending.” Client pauses, then asks for more detail.",
+        "mistake": "Arguing or ignoring the emotion and jumping to a counter‑argument."
+      },
+      "ar": {
+        "title": "استخدم “المرآة‑ثم‑التسمية” لتخفيف التوتر",
+        "hook": "لما الطرف التاني يبقى عدواني، أكرر آخر كلمة ويقول اسم المشاعر – بيهدوا فورًا.",
+        "action": "كرر جملتهم الأخيرة بالظبط، بعدين قول: “يظهر إنك قلقان من المخاطرة.”",
+        "key_phrase": "يظهر إنك قلقان",
+        "when": "لما الطرف التاني يبقى مقاوم أو يعترض",
+        "why": "المرآة بتظهر إنك بتسمع، والتسمية بتعترف بالمشاعر، فبتقلل الدفاعية وتفتح مساحة للتعاون.",
+        "example": "العميل: “سعركم غالي أوي!”\nأنت: “سعركم غالي أوي.”\nأنت: “يظهر إنك قلقان من مخاطر الإنفاق الزايد.” العميل يوقف شوية ويسأل تفاصيل أكتر.",
+        "mistake": "تبدأ تجادل أو تتجاهل المشاعر وتروح لرد مضاد فورًا."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "The client says, “Your price is too high!” What’s the best reply?",
+          "options": [
+            "“That’s not true.”",
+            "Mirror then label: “It sounds like you’re concerned about cost.”",
+            "Immediately lower the price.",
+            "End the negotiation."
+          ],
+          "explanation": "Mirroring then labeling acknowledges the concern and reduces defensiveness. Direct denial, price cuts, or quitting miss the chance to rebuild rapport."
+        },
+        "ar": {
+          "question": "العميل قال: “سعركم غالي أوي!” إيه أنسب رد؟",
+          "options": [
+            "“ده مش صحيح.”",
+            "نكرر ونسمّي: “يظهر إنك قلقان من التكلفة.”",
+            "نخفض السعر فورًا.",
+            "نقفل المفاوضات."
+          ],
+          "explanation": "المرآة والتسمية بتعترف بالقلق وبتقلل الدفاعية. الإنكار المباشر أو خفض السعر أو الإنهاء بيضيعوا فرصة بناء علاقة."
+        }
+      }
+    }
+  ]
+}
