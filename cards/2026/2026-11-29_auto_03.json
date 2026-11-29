@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-11-29_auto_03",
+  "created_at": "2026-11-29T15:17:00.664949+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-11-29_sales_labeling-price-objections",
+      "created_at": "2026-11-29T15:17:00.664949+00:00",
+      "topic": "sales",
+      "tags": [
+        "sales",
+        "objections",
+        "negotiation"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Label objections before the client says them out loud",
+        "hook": "You feel the room go cold when price comes up, but you stay quiet hoping they won't complain.",
+        "action": "Call out their unspoken fear directly using an observation label like 'It sounds like...'.",
+        "key_phrase": "It sounds like you're worried this investment will eat up your entire quarterly budget.",
+        "when": "Right before delivering a high quote or when you feel subtle hesitation.",
+        "why": "Naming negative emotions diffuses threat responses in the brain before they turn into hard rejections.",
+        "example": "Salesperson: 'Before I share the numbers, it might look like this timeline requires more hand-holding than your team can afford.' Client: 'Honestly, yes, that was my main concern.'",
+        "mistake": "Ignoring obvious red flags and hoping the client forgets to bring them up."
+      },
+      "ar": {
+        "title": "سمّي اعتراض العميل قبل ما ينطقه بصوت عالي",
+        "hook": "بتحس السكوت ينزل على المكالمة أول ما تفتح سيرة السعر، وبتفضل تدعي في سرك ما يفتخوش الموضوع؟",
+        "action": "قول القلق المخفي بتاعهم بنفسك وبصوت هادي باستخدام صيغة 'شكله كده...'.",
+        "key_phrase": "شكله كده الرقم ده حاسينه هيبلع ميزانية الربع التاني كلها.",
+        "when": "قبل ما تقول الرقم في العرض السعري أو لما تحس بتردد في صوت العميل.",
+        "why": "لما بتسمي المخاوف بنفسك، مخ اللي قدامك بيهدى وتهديد الاعتراض بيروح بدل ما يكبر في سكات.",
+        "example": "المبيعات: 'قبل ما أبعت الميل، جايز تكونوا حاسين إن المشروع ده هياخد وقت أكتر من اللي فريقكم يقدر يديه حالياً.' العميل: 'بصراحة اه، ده اللي كان شاغلني بالظبط.'",
+        "mistake": "إنك تتجاهل المشكلة الواضحة وتدعي إن العميل مش هيلاحظها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You sense a client is terrified that your service will take too long to implement. What is the best move?",
+          "options": [
+            "Avoid mentioning implementation time and focus only on the high ROI.",
+            "Say: 'Don't worry, our setup is super fast and easy!'",
+            "Say: 'It sounds like you're concerned about how much bandwidth this setup will demand from your team.'",
+            "Wait for them to complain at the end, then send a slide deck explaining your process."
+          ],
+          "explanation": "Option 3 labels the hesitation directly. Option 1 ignores it, Option 2 sounds defensive/invalidating, and Option 4 reacts too late."
+        },
+        "ar": {
+          "question": "حاسس إن العميل خايف جداً إن تنفيذ الخدمة بتاعتك ياخد وقت طويل. التصرّف الصح إيه؟",
+          "options": [
+            "متجيبش سيرة وقت التنفيذ وركز بس على الأرباح اللي هتجيله.",
+            "تقول له: 'متخافش خالص، التركيب عندنا سريع وسهل جداً!'",
+            "تقول له: 'شكلك قلقان من الوقت والمجهود اللي التركيب ده هيحتاجه من فريقك.'",
+            "تستنى لما يعترض في الآخر، وبعدين تبعت له ملف تشرح فيه الخطوات."
+          ],
+          "explanation": "الخيار 3 بيسمي الخوف بوضوح وبيخليه يتكلم. الخيار 1 بيتجاهل المشكلة، الخيار 2 دفاعي ومبيطمنش، والخيار 4 رد فعل متأخر."
+        }
+      }
+    },
+    {
+      "id": "2026-11-29_business_two-way-doors",
+      "created_at": "2026-11-29T15:17:00.664949+00:00",
+      "topic": "business",
+      "tags": [
+        "decision_making",
+        "leadership",
+        "productivity"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Separate decisions into 1-way and 2-way doors",
+        "hook": "You spent two hours arguing over button colors while critical business deals sat untouched.",
+        "action": "Ask if the decision can be easily reversed (a 2-way door). If yes, decide within 5 minutes.",
+        "key_phrase": "Is this a one-way door or a two-way door?",
+        "when": "When your team gets stuck in endless debates over minor operational choices.",
+        "why": "Reversible decisions have a low cost of failure, so execution speed matters far more than perfection.",
+        "example": "Team: 'Should we test blue or green headers?' You: 'That's a 2-way door. Pick green, launch today, and if it fails, we swap it on Monday.'",
+        "mistake": "Treating small, reversible tweaks with the same caution as irreversible acquisitions or legal contracts."
+      },
+      "ar": {
+        "title": "قسم القرارات لـ 'باب باتجاه واحد' و 'باب باتجاهين'",
+        "hook": "ضيعت ساعتين في خناقة على لون زرار في الويبسايت، في حين إن العقود التقيلة مركونة على مكتبك؟",
+        "action": "اسأل نفسك: لو القرار ده طلع غلط، ينفع نرجع فيه بسهولة؟ لو اه، خده في 5 دقايق.",
+        "key_phrase": "هو القرار ده باب برَجعة ولا باب مقفول للأبد؟",
+        "when": "لما تلاقي الفريق غرقان في مناقشات ملهاش آخر على تفاصيل عملية صغيرة.",
+        "why": "القرارات اللي ينفع ترجع فيها تكلفتها قليلة لو غلطت، والسرعة هنا أهم بكتير من المثالية.",
+        "example": "الفريق: 'نخلي الهيدر أزرق ولا أخضر؟' أنت: 'ده باب باتجاهين. اختاروا الأخضر، انشروا النهاردة، ولو منفعش نغيره الإثنين.'",
+        "mistake": "معاملة والتفكير في التفاصيل التافهة بنفس صعوبة القرارات المصيرية اللي مفيهاش رجوع."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Your marketing lead is paralyzed deciding between two email subject lines for a weekly newsletter. What should you do?",
+          "options": [
+            "Schedule a 1-hour brainstorming meeting to test focus groups.",
+            "Remind them it's a 2-way door decision: pick one, send it, and review open rates later.",
+            "Make the final decision yourself after thorough market research.",
+            "Cancel the newsletter until clear data emerges."
+          ],
+          "explanation": "Subject lines are easily reversible/repeatable (2-way doors). Speed is best here. Option 1 and 3 waste time on reversible choices."
+        },
+        "ar": {
+          "question": "مدير التسويق محتار ومش عارف يختار بين عنوانين لايميل النشرة الأسبوعية. تتصرف إزاي؟",
+          "options": [
+            "تحدد اجتماع ساعة عشان تتناقشوا وتعملوا استطلاع رأي.",
+            "تفكرهم إن ده قرار 'باب باتجاهين': اختار واحد، ابعت، وشوف النتائج بعدين.",
+            "تاخد القرار النهائي بنفسك بعد ما تعمل دراسة سوق عميقة.",
+            "تلغي الايميل الأسبوع ده لغاية ما تظهر داتا واضحة."
+          ],
+          "explanation": "عنوان الايميل قرار ينفع تتجاوزه الأسبوع الجاي عادي (باب باتجاهين)، فسرعة التنفيذ أهم. الخيارات 1 و3 بتضيع وقت في تفاصيل مفيهاش مخاطرة."
+        }
+      }
+    },
+    {
+      "id": "2026-11-29_career_weekly-impact-log",
+      "created_at": "2026-11-29T15:17:00.664949+00:00",
+      "topic": "career",
+      "tags": [
+        "career",
+        "productivity",
+        "promotion"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Keep a 3-bullet Friday 'Impact Log' for reviews",
+        "hook": "Performance review season arrives, your boss asks for your wins, and your brain goes completely blank.",
+        "action": "Every Friday before logging off, record 3 quantified outcomes you delivered that week in a private note.",
+        "key_phrase": "Saved X hours by doing Y, or resolved Z issue for client A.",
+        "when": "Set a recurring 10-minute calendar block every Friday afternoon.",
+        "why": "Recency bias causes managers to forget 90% of your work; clear data gives you unmatched promotion leverage.",
+        "example": "Entry: 'Nov 14: Reduced API response time by 30%. Resolved billing glitch for 15 key accounts. Trained 2 interns.'",
+        "mistake": "Relying on your memory or assuming your manager remembers every extra effort you made."
+      },
+      "ar": {
+        "title": "اعمل 'سجل إنجازات أسبوعي' من 3 سطور لتقييم الشغل",
+        "hook": "وقت التقييم السنوي يجي، ومديرك يقولك 'عملت إيه السنة دي؟'، فتلاقي دماغك مسحت ومش فاكر حاجة.",
+        "action": "كل جمعة قبل ما تقفل جهازك، اكتب 3 حاجات محددة أنجزتها الأسبوع ده بالأرقام والنتائج.",
+        "key_phrase": "وفرت X ساعات عن طريق Y، أو حليت مشكلة Z للعميل A.",
+        "when": "حط ميعاد ثابت 10 دقايق في أجندتك كل آخر أسبوع.",
+        "why": "المديرين بيكتكروا بس اللي حصل آخر أسبوعين، السجل ده بيدي دليل قاطع ومحسوب لجهدك طول السنة.",
+        "example": "كتابة الأسبوع: '14 نوفمبر: قللت وقت التحميل 30%، حليت مشكلة الفواتير لـ 15 عميل، ودربت 2 من الجداد.'",
+        "mistake": "الاعتماد على الذاكرة أو الافتراض إن مديرك متابع ومسجل كل عرق بتعرقه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "How should you prepare for your upcoming salary review meeting?",
+          "options": [
+            "Explain how much your living expenses have increased recently.",
+            "List your job duties directly from your original employment contract.",
+            "Tell your manager that you feel you've worked really hard this year.",
+            "Present a compiled summary of metrics and specific wins from your weekly impact log."
+          ],
+          "explanation": "Option 4 relies on hard, objective evidence created over time. Options 1, 2, and 3 lack business value leverage."
+        },
+        "ar": {
+          "question": "إزاي تجهز لنفسك قبل اجتماع مناقشة الزيادة في المرتب؟",
+          "options": [
+            "تشرح له إن مصاريف معيشتك زادت في الفترة الأخيرة.",
+            "ترص له مهام شغلانة من واقع العقد القديم اللي كتبته من سنة.",
+            "تقول لمديرك إنك حاسس إنك بذلت مجهود كبير جداً السنة دي.",
+            "تعرض ملخص بالأرقام والإنجازات المحددة اللي سجلتها أسبوع بأسبوع طول السنة."
+          ],
+          "explanation": "الخيار 4 بيعتمد على أدلة حقيقية وأرقام ملموسة. الخيارات 1 و2 و3 مفيهاش أي إثبات على القيمة الفعليه اللي ضفتها للشركة."
+        }
+      }
+    },
+    {
+      "id": "2026-11-29_communication_clear-check-in",
+      "created_at": "2026-11-29T15:17:00.664949+00:00",
+      "topic": "communication",
+      "tags": [
+        "communication",
+        "leadership",
+        "clarity"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Never ask 'Does that make sense?' to verify clarity",
+        "hook": "You explain a complex task, ask 'Does that make sense?', everyone nods, and the final deliverable is completely wrong.",
+        "action": "Ask what specific step they will take first, putting responsibility on your delivery rather than their intelligence.",
+        "key_phrase": "Which part of this plan should we walk through again?",
+        "when": "Right after explaining instructions, delegation, or complex project scopes.",
+        "why": "'Does that make sense?' makes listeners feel insecure to admit confusion, forcing fake nods.",
+        "example": "Instead of: 'Is that clear?' Say: 'To make sure I didn't miss anything in my explanation, what is our team's immediate priority on Monday?'",
+        "mistake": "Assuming head nods or silence equal total understanding."
+      },
+      "ar": {
+        "title": "متقولش أبداً 'فاهم قصدي؟' لما تشرح مهمة جديدة",
+        "hook": "تشرح مشروع معقد، وتقول 'فاهمين قصدي؟'، الكل يهز راسه بنعم، وتتفاجئ إن الشغل طالع باظ خالص!",
+        "action": "حوّل المسئولية على طريقة شرحك أنت واسألهم عن الخطوة الجاية اللي هيبدأوا بيها.",
+        "key_phrase": "إيه النقطة في الخطة دي اللي تحبوا نراجعها تاني مع بعض؟",
+        "when": "أول ما تخلص شرح تعليمات أو تفويض مهمة جديدة لفريقك.",
+        "why": "جملة 'فاهم قصدي؟' بتخلي اللي قدامك يحس بالإحراج لو قال 'لا'، فيفضل يبتسم ويهز رأسه وخلاص.",
+        "example": "بدل: 'واضحة كده؟'، قول: 'عشان أتأكد إني شرحت كل حاجة صح، إيه أول خطوة هنعملها يوم الأحد؟'",
+        "mistake": "إنك تفتكر إن السكوت أو هز الرأس معناه إنهم فهموا كل التفاصيل صح."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You just handed off a client presentation deck to a junior designer. How do you ensure they understand expectations?",
+          "options": [
+            "Ask: 'To check if I laid out the guidelines clearly, what style changes are you starting with?'",
+            "Ask: 'Does that all make sense to you?'",
+            "Say: 'Let me know if you get confused later,' and leave immediately.",
+            "Ask: 'Do you understand what to do or do I need to repeat it?'"
+          ],
+          "explanation": "Option 1 asks for a specific confirmation of steps without putting the designer on the defensive. Option 2 & 4 induce social pressure to nod yes."
+        },
+        "ar": {
+          "question": "لسه ملم فريق الديزاين مشروع عرض تقديمي لعميل. تتأكد إزاي إنهم فهموا المظلوب صح؟",
+          "options": [
+            "تسأل: 'عشان أتأكد إني وضحت الشروط صح، إيه أول التعديلات اللي هتبدأوا بيها في الديزاين؟'",
+            "تسأل: 'الكلام ده كله مفهوم بالنسبة لكم؟'",
+            "تقول: 'لو عطلتم في حاجة ابقوا قولولي'، وتمشي على طول.",
+            "تسأل: 'فهمتوا هنعمل إيه ولا أعيد الكلام تاني؟'"
+          ],
+          "explanation": "الخيار 1 بيطلب تأكيد بفرص خطوات واضحة من غير ما يحرج المصمم. الخيارات 2 و4 بتضغط على الشخص يحرج يقول لا."
+        }
+      }
+    },
+    {
+      "id": "2026-11-29_decision_making_10-10-10-rule",
+      "created_at": "2026-11-29T15:17:00.664949+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "decision_making",
+        "psychology",
+        "stress_management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 10/10/10 rule to break decision paralysis",
+        "hook": "You've been delaying a uncomfortable email for days, feeling a pit in your stomach every time you open your laptop.",
+        "action": "Evaluate how you will feel about the outcome in 10 minutes, 10 months, and 10 years.",
+        "key_phrase": "How much will this decision matter 10 months from today?",
+        "when": "When short-term anxiety or fear of momentary awkwardness freezes you.",
+        "why": "Short-term emotion distorts perspective; forced time horizons activate your rational prefrontal cortex.",
+        "example": "Sending a bold proposal pitch: 10 minutes = severe anxiety; 10 months = completely forgotten or won new revenue; 10 years = zero negative impact.",
+        "mistake": "Letting 10 minutes of temporary discomfort hijack months of potential growth."
+      },
+      "ar": {
+        "title": "استخدم قاعدة 10/10/10 عشان تكسر شلل القرارات",
+        "hook": "بقالك أيام مأجل ايميل بايخ أو مكالمة مريضة، وبطنك متكركبة وكل ما تفكر في الموضوع تقلق أكتر؟",
+        "action": "اسأل نفسك القرار ده هيأثر عليك إزاي بعد: 10 دقايق، 10 شهور، و10 سنين.",
+        "key_phrase": "الموضوع ده هيبقى فارق معايا إزاي كمان 10 شهور؟",
+        "when": "لما الخوف من الإحراج اللحظي أو التوتر القصير يخلوك متكتف ومش عارف تاخد خطوة.",
+        "why": "التوتر اللحظي بيزيف الواقع، وقاعدة 10/10/10 بتجبر عقلك المنطقي يقيم الأمور بحجمها الحقيقي.",
+        "example": "تبعت عرض جريء لعميل: كمان 10 دقايق هتبقى متوتر، كمان 10 شهور يا كسبت يا نسيت الموضوع، كمان 10 سنين مش هتمثل أي حاجة سلبي.",
+        "mistake": "إنك تسيطر عليك 10 دقايق إحراج وتعطل مستقبلك لشهور وسنين."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You need to fire an underperforming contractor, but you are dreading the awkward conversation. How does 10/10/10 help?",
+          "options": [
+            "It reminds you to wait 10 days before taking any drastic action.",
+            "It guarantees the contractor will react calmly after 10 minutes.",
+            "It clarifies that while 10 minutes will be uncomfortable, in 10 months your project will be thriving.",
+            "It helps you delegate the firing process to someone else in 10 steps."
+          ],
+          "explanation": "Option 3 applies the framework correctly by balancing short-term discomfort against long-term operational impact."
+        },
+        "ar": {
+          "question": "مضطر تنهي التعاقد مع مستشار شغله ضعيف، بس مرعوب من المكالمة البايخة دي. قاعدة 10/10/10 بتساعدك إزاي؟",
+          "options": [
+            "بتفكرك تستنى 10 أيام قبل ما تاخد أي قرار مفاجئ.",
+            "بتضمن لك إن المستشار ده هيهدأ بعد 10 دقايق من الكلام.",
+            "بتوضح لك إنه رغم إن الـ 10 دقايق الجايين مش مريحين، كمان 10 شهور مشروعك هيكون في مكان أحسن بكثير.",
+            "بتساعدك تفوض حد تاني يعمل المكالمة بدالك على 10 خطوات."
+          ],
+          "explanation": "الخيار 3 بيطبق القاعدة صح عن طريق موازنة الإحراج اللحظي مع المصلحة الحقيقية على المدى الطويل."
+        }
+      }
+    }
+  ]
+}

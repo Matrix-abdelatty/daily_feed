@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-11-29_auto_01",
+  "created_at": "2026-11-29T15:09:37.121336+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-11-29_money_24hr-cooling-rule",
+      "created_at": "2026-11-29T15:09:37.121336+00:00",
+      "topic": "money",
+      "tags": [
+        "budgeting",
+        "spending",
+        "psychology",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Stop Impulse Buying with the 24-Hour Friction Rule",
+        "hook": "You see a trendy gadget on sale, buy it in 10 seconds, and regret it two days later when it sits unused.",
+        "action": "For any non-essential purchase over $50, add it to your cart, close the app, and wait exactly 24 hours before checking out.",
+        "key_phrase": "If I still want this tomorrow at 5 PM, I will buy it.",
+        "when": "When browsing online sales or shopping in-store and feeling an urge to buy an unplanned item.",
+        "why": "It introduces friction to separate the temporary dopamine rush of browsing from actual utility.",
+        "example": "You see a $120 coffee maker on discount. Instead of tapping 'Buy Now', you put a reminder on your phone for tomorrow at 3 PM. By next day, the excitement fades and you realize your current machine works fine.",
+        "mistake": "Buying instantly while emotional excitement is at its peak."
+      },
+      "ar": {
+        "title": "وقف الشراء المندفع بقاعدة الـ 24 ساعة",
+        "hook": "تشوف حاجة عليها خصم تشتريها في ثواني، وبعد يومين تندم وهي مركونة في علبتها مش بتستخدمها.",
+        "action": "أي حاجة غير أساسية سعرها يعدي 1000 جنيه، حطها في السلة واقفل الابلكيشن وما تشتريش إلا بعد 24 ساعة بالظبط.",
+        "key_phrase": "لو لسه عايزها بكرة الساعة 5 هشتريها.",
+        "when": "وأنت بتتسوق أونلاين أو في محل وشفت حاجة عجبابك فجأة ومش متخطط لها.",
+        "why": "الطريقة دي بتعمل فرملة تفصل بين اندفاع الدوبامين السريع بتاع الشراء وبين المنفعة الحقيقية للحاجة.",
+        "example": "شفت ماكينة قهوة عليها عرض بـ 3000 جنيه. بدل ما تدوس 'شراء الآن'، حط تذكير على تليفونك بكرة نفس الوقت. تاني يوم الحماس هيهدى وهتكتشف إن ماكيناتك القديمة شغالة تمام وزي الفل.",
+        "mistake": "الشراء الفوري وأنت في قمة حماسك العاطفي."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You spot an expensive smartwatch online and want to buy it immediately. What is the best application of the 24-hour rule?",
+          "options": [
+            "Buy it immediately before the discount code expires.",
+            "Add it to your cart, close the tab, and re-evaluate 24 hours later.",
+            "Ask 5 friends on social media if they think it looks good.",
+            "Buy a cheaper alternative right away without waiting."
+          ],
+          "explanation": "Waiting 24 hours cools down emotional impulse, letting you evaluate true necessity rather than buying on a dopamine rush."
+        },
+        "ar": {
+          "question": "شفت ساعة ذكية غالية أونلاين وعايز تشتريها حالاً. إيه أحسن تطبيق لقاعدة الـ 24 ساعة؟",
+          "options": [
+            "تشتريها فوراً قبل ما كود الخصم يخلص.",
+            "تحطها في السلة، تقفل الموقع، وترجع تفكر فيها بعد 24 ساعة.",
+            "تسأل 5 من أصحابك على السوشيال ميديا عن رأيهم فيها.",
+            "تشتري بديل أرخص حالاً من غير ما تستنى."
+          ],
+          "explanation": "الانتظار 24 ساعة بيهدي الحماس العاطفي المؤقت وبيخليك تقيم احتياجك الفعلي بعيداً عن اندفاع اللحظة."
+        }
+      }
+    },
+    {
+      "id": "2026-11-29_pricing_bracket-anchor-method",
+      "created_at": "2026-11-29T15:09:37.121336+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "negotiation",
+        "sales",
+        "anchoring"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Anchor Your Price by Presenting Three Tiers",
+        "hook": "When you offer a client one price, they ask 'Is it worth it?' When you offer three, they ask 'Which one fits best?'",
+        "action": "Always present proposals in three tiers: Basic, Standard (your target price), and Premium (an expensive anchor).",
+        "key_phrase": "Most clients in your situation go with Option B because it includes...",
+        "when": "Sending a proposal or quote for freelance, consulting, or project-based work.",
+        "why": "The expensive Premium tier shifts the reference point, making your target middle price feel reasonable.",
+        "example": "Instead of quoting $3,000 for a website, offer Basic ($1,800), Professional ($3,200), and VIP ($7,500). The client compares the options against each other rather than comparing your price to zero.",
+        "mistake": "Giving a single take-it-or-leave-it price quote."
+      },
+      "ar": {
+        "title": "ثبت سعرك العالي بتقديم 3 باقات",
+        "hook": "لما تدي للعميل سعر واحد بيسأل 'هل الخدمة تسوى؟'، بس لما تديه 3 اختيارات بيسأل 'أختار أنهي فيهم؟'.",
+        "action": "دايماً اعرض عرض السعر في 3 باقات: أساسية، ومستهدفة (السعر اللي أنت عايزه)، ومتقدمة (بسعر غالي كمرساة).",
+        "key_phrase": "معظم العملاء في موقفك بيختاروا الباقة الثانية عشان بتغطي...",
+        "when": "وأنت بتبعث عرض سعر (Proposal) فشغل فريلانس أو استشارات.",
+        "why": "الباقة الغالية أوي بتغير خط الأساس في عقل العميل، فبتخلي الباقة المتوسطة تبان منطقية ومناسبة جداً.",
+        "example": "بدل ما تطلب 30 ألف جنيه في تصميم موقع، اعرض: أساسي (18 ألف)، احترافي (32 ألف)، وفي آي بي (75 ألف). العميل هنا هيقارن الاختيارات ببعضها بدل ما يقارن سعرك بـ زيرو.",
+        "mistake": "تقديم سعر واحد مفيش غيره يا يقبله يا يرفضه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A prospect asks for a pricing proposal for your design services. How should you format your pricing?",
+          "options": [
+            "Send your lowest possible price to guarantee you win the deal.",
+            "Send a single fixed price and refuse any changes.",
+            "Present three tiered options (Basic, Standard target, Premium anchor).",
+            "Ask the prospect to tell you their exact budget first."
+          ],
+          "explanation": "Offering 3 tiers uses price anchoring to make your target middle tier look attractive while giving the buyer control."
+        },
+        "ar": {
+          "question": "عميل محتمل طلب منك عرض سعر لخدمات التصميم. إيه أفضل طريقة لتقديم السعر؟",
+          "options": [
+            "تبعت أقل سعر ممكن عشان تضمن إنك تكسب الصفقة.",
+            "تبعت سعر واحد ثابت وترفض أي تعديل عليه.",
+            "تعرض 3 باقات متدرجة (أساسية، متوسطة مستهدفة، متقدمة غالية).",
+            "تطلب من العميل هو اللي يحدد ميزانيته بالظبط الأول."
+          ],
+          "explanation": "تقديم 3 باقات بيستغل تثبيت السعر (Anchoring) عشان يخلي الباقة المتوسطة تبان فرصة ممتازة ويدي للعميل حرية الاختيار."
+        }
+      }
+    },
+    {
+      "id": "2026-11-29_business_smoke-test-demand",
+      "created_at": "2026-11-29T15:09:37.121336+00:00",
+      "topic": "business",
+      "tags": [
+        "validation",
+        "startups",
+        "mvp",
+        "product"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Validate Market Demand Before Building the Product",
+        "hook": "A founder spent 6 months building an app nobody downloaded. He could have tested demand in 3 hours.",
+        "action": "Create a one-page landing page pitching the solution with a 'Pre-Order' button, then run $30 of ads to measure clicks.",
+        "key_phrase": "We are currently collecting waitlist applications for our next launch cohort.",
+        "when": "Before starting development, buying inventory, or hiring for a new business idea.",
+        "why": "Verbal interest is free; click-throughs and deposit attempts reveal true market demand.",
+        "example": "Before manufacturing custom leather bags, Sarah built a simple landing page showing 3D models with a 'Pre-order now' button. Only 2 people clicked in a week, saving her $5,000 in unsellable stock.",
+        "mistake": "Spending months building a product based purely on assumptions."
+      },
+      "ar": {
+        "title": "اختبر الطلب على فكرتك قبل ما تصرف عليها مليم",
+        "hook": "مؤسس مشروع قعد 6 شهور يبني أبلكيشن مفيش حد نزله، كان ممكن يتأكد من طلب السوق في 3 ساعات بس!",
+        "action": "اعمل صفحة هبوط بسيطة تشرح الحل وفيها زرار 'حجز مسبق'، واعمل إعلان بـ 500 جنيه عشان تقيس نسبة الضغط.",
+        "key_phrase": "إحنا حالياً بنستقبل طلبات قائمة الانتظار للدفعة الجاية.",
+        "when": "قبل ما تبدأ برمجة، أو تشتري بضاعة، أو تؤجر مكان لمشروع جديد.",
+        "why": "الكلام المكتوب أو التشجيع مجاني، لكن ضغطات الماوس ومحاولات الدفع هي اللي بتقول الحقيقة.",
+        "example": "قبل ما تصنع شنط جلد، سارة عملت صفحة بسيطة بصور 3D وزرار 'اطلب الآن'. خلال أسبوع شخصين بس ضغطوا، فأنقذت نفسها من خسارة 100 ألف جنيه بضاعة مركونة.",
+        "mistake": "قضاء شهور في بناء منتج كامل بناءً على مجرد افتراضات شخصية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You have an idea for a new online subscription service. What is the smartest first step?",
+          "options": [
+            "Build a landing page with a waitlist/pre-order button to test click conversion.",
+            "Hire a developer immediately to build the full web application.",
+            "Ask your close friends and family if they like the idea.",
+            "Rent an office space and buy business cards."
+          ],
+          "explanation": "A smoke test landing page measures real behavioral commitment before you invest significant time and money."
+        },
+        "ar": {
+          "question": "جاتلك فكرة مشروع جديد لخدمة اشتراكات أونلاين. إيه أذكى خطوة تبدأ بيها؟",
+          "options": [
+            "تعمل صفحة هبوط بزرار حجز مسبق عشان تقيس اهتمام الناس الحقيقي.",
+            "تأجر مبرمج فوراً يبني الموقع بالكامل بكل تفاصيله.",
+            "تسأل قرايبك وأصحابك المقربين لو الفكرة عجباهم.",
+            "تأجر مكتب وتطبع كروت عمل باسم الشركة."
+          ],
+          "explanation": "اختبار الطلب بصفحة الهبوط بيقيس السلوك الحقيقي للعملاء قبل ما تستثمر وقتك وفلوسك في حاجة محدش عايزها."
+        }
+      }
+    },
+    {
+      "id": "2026-11-29_learning_feynman-technique-gaps",
+      "created_at": "2026-11-29T15:09:37.121336+00:00",
+      "topic": "learning",
+      "tags": [
+        "study",
+        "learning",
+        "feynman",
+        "comprehension"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Master Complex Concepts using the Feynman Technique",
+        "hook": "If you can't explain a concept to a 10-year-old without technical jargon, you don't fully understand it yet.",
+        "action": "Take a blank sheet of paper, write the topic title, and explain it out loud in simple terms. Note where you stumble.",
+        "key_phrase": "In plain words, this works just like...",
+        "when": "Studying complex technical concepts, business models, or hard textbook chapters.",
+        "why": "Forcing plain language strips away buzzwords and exposes hidden gaps in your comprehension.",
+        "example": "Instead of saying 'Blockchains use decentralized consensus algorithms', explain: 'It's like a shared notebook where 100 people keep identical copies, so nobody can cheat by erasing a page.'",
+        "mistake": "Re-reading highlighted notes and confusing familiarity with actual understanding."
+      },
+      "ar": {
+        "title": "اتقن المفاهيم الصعبة بطريقة فاينمان",
+        "hook": "لو مش عارف تشرح موضوع لطفل عنده 10 سنين بدون مصطلحات معقدة، يبقى أنت لسه مش فاهمه كويس.",
+        "action": "هات ورقة بيضاء، اكتب اسم الموضوع، واشرحه بصوت عالي بلغة بسيطة جداً. أول ما تعطل في نقطة اعرف إن هي دي فجوة فهمك.",
+        "key_phrase": "ببساطة شديدة، الفكرة دي شغال زي...",
+        "when": "وأنت بتذاكر كورس تقني، أو بتفهم نموذج عمل معقد، أو بتستعد لشرح فكرة.",
+        "why": "التبسيط بيجبر مخك يستغنى عن المصطلحات المعقدة وبيكشف لك النقط اللي أنت حافظها مش فاهمها.",
+        "example": "بدل ما تقول 'البلوكشين بيعتمد على التوافق اللامركزي'، قول: 'زي كشكول حسابات مع 100 شخص، كل ما حد يكتب معاملة بتتسجل في الـ 100 كشكول في نفس اللحظة فمحدش يقدر يزور.'",
+        "mistake": "قراءة الملاحظات المتظللة كذا مرة وتوهم إنك فهمت الموضوع."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "How do you test if you truly understand a complex technical framework?",
+          "options": [
+            "Re-read the chapter three times with a yellow highlighter.",
+            "Memorize all the definitions word for word.",
+            "Recite all the official technical jargon to a coworker.",
+            "Explain it out loud in simple language without using technical jargon."
+          ],
+          "explanation": "Explaining without jargon forces you to rely on true conceptual understanding rather than memorized vocabulary."
+        },
+        "ar": {
+          "question": "إزاي تتأكد إنك فاهم مفهوم تقني معقد بجد مش مجرد حافظه؟",
+          "options": [
+            "تعيد قراءة الفصل 3 مرات وتعلم بالقلم الماركر.",
+            "تحفظ التعريفات المصطلحات حرفياً زي ما هي.",
+            "تردد المصطلحات التقنية المعقدة قدام زميلك في العمل.",
+            "تشرح الفكرة بصوت عالي بلغة بسيطة جداً بدون مصطلحات معقدة."
+          ],
+          "explanation": "الشرح بدون مصطلحات معقدة بيجبرك تعتمد على الفهم الفعلي للفكرة بدل الاعتماد على الكلمات المظلية المحفوظة."
+        }
+      }
+    },
+    {
+      "id": "2026-11-29_meetings_action-item-owner",
+      "created_at": "2026-11-29T15:09:37.121336+00:00",
+      "topic": "meetings",
+      "tags": [
+        "productivity",
+        "meetings",
+        "accountability",
+        "leadership"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Lock In Meeting Results with Single-Owner Action Items",
+        "hook": "An hour-long meeting ends with great energy, but next week nobody has done anything because 'everyone' was responsible.",
+        "action": "5 minutes before ending, stop all discussion and write down every task with exactly ONE owner name and a firm deadline.",
+        "key_phrase": "Who is the single owner for this output, and when is it due?",
+        "when": "During the final 5 minutes of any strategic, planning, or decision-making meeting.",
+        "why": "Shared responsibility means zero responsibility; named individuals take ownership.",
+        "example": "Instead of writing 'Team will update the client deck', write 'Karim owns the client deck update, due Thursday at 3 PM.'",
+        "mistake": "Ending a meeting with vague consensus like 'Let's all work on this'."
+      },
+      "ar": {
+        "title": "انهي الاجتماع بتحديد مسئول واحد وميعاد تسليم",
+        "hook": "اجتماع مدته ساعة يخلص بحماس عالي، وتيجي الأسبوع اللي بعده تكتشف إن محدش عمل حاجة لأن المسئولية كانت على 'الجميع'.",
+        "action": "قبل ما الاجتماع يخلص بـ 5 دقايق، اوقف أي نقاش واكتب كل مهمة قدامها شخص واحد بس تاريخ تسليم مفيش فيه فصال.",
+        "key_phrase": "مين الشخص المسئول عن التسليمة دي بالظبط، وهتخلص يوم إيه؟",
+        "when": "في آخر 5 دقايق من أي اجتماع تخطيط أو اتخاذ قرارات مع الفريق.",
+        "why": "المسئولية المشتركة معناها إن محدش هينفذ؛ لما تحدد اسم واحد هو اللي بيتحاسب.",
+        "example": "بدل ما تكتب في المحضر 'الفريق هيحدث برزنتيشن العميل'، اكتب 'كريم مسئول عن تحديث البرزنتيشن وتسليمها الخميس الساعة 3 عصراً'.",
+        "mistake": "إنهاء الاجتماع باتفاق عام مبهم زي 'يلا كلنا نشتغل على الموضوع ده'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Your team finished brainstorming for a new launch. How should action items be assigned before closing?",
+          "options": [
+            "Assign each task to the entire group so everyone helps out.",
+            "Assign each task to exactly one person with a clear deadline.",
+            "Leave task assignment for people to pick voluntarily later.",
+            "Schedule another meeting tomorrow to figure out who does what."
+          ],
+          "explanation": "Assigning a single owner per task eliminates bystander apathy and ensures clear personal accountability."
+        },
+        "ar": {
+          "question": "فريقك خلص عصف ذهني لإطلاق مشروع جديد. إزاي توزع المهام قبل ما تقفل الاجتماع؟",
+          "options": [
+            "توزع كل مهمة على المجموعة كلها عشان الكل يساعد بعضه.",
+            "تحدد شخص واحد بس مسئول عن كل مهمة وتحدد معاد تسليم واضح.",
+            "تسيب توزيع المهام للناس تختار اللي يعجبها بعدين براحتها.",
+            "تحدد اجتماع تاني بكرة عشان تفكروا مين هيعمل إيه."
+          ],
+          "explanation": "تحديد مسئول واحد لكل مهمة بيمنع اتكال الأفراد على بعض وبيضمن مسئولية شخصية واضحة للتنفيذ."
+        }
+      }
+    }
+  ]
+}

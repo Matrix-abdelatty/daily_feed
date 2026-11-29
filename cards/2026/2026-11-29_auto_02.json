@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-11-29_auto_02",
+  "created_at": "2026-11-29T15:14:02.976963+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-11-29_money_the-48-hour-rule",
+      "created_at": "2026-11-29T15:14:02.976963+00:00",
+      "topic": "money",
+      "tags": [
+        "budgeting",
+        "spending",
+        "finance",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Delay non-essential purchases for 48 hours to kill impulse spending",
+        "hook": "You're online late at night, and suddenly that $150 gadget feels like a life-changing necessity.",
+        "action": "Put the item in your cart, set a 48-hour timer on your phone, and close the tab. Buy it only if you still want it when the timer rings.",
+        "key_phrase": "If I still want this in 48 hours, I'll buy it.",
+        "when": "When browsing online stores or feeling an urge to buy an unbudgeted item.",
+        "why": "It breaks the emotional dopamine rush of impulse shopping and restores rational decision-making.",
+        "example": "You see a smart jacket on sale. Instead of clicking 'Buy Now', add it to saved items, set a timer for Friday 9 PM, and recheck. 80% of the time, the urge is gone.",
+        "mistake": "Buying immediately during an emotional peak to feel a temporary mood boost."
+      },
+      "ar": {
+        "title": "استنى 48 ساعة قبل ما تشتري أي حاجة مش ضرورية",
+        "hook": "بتتسحل بالليل على النت وفجأة تلاقي نفسك حاسس إن الساعة أو الجزمة دي هي اللي هتغير حياتك!",
+        "action": "حط الحاجة في السلة، واعمل تايمر 48 ساعة على تليفونك واقفل الموقع. لو لسة عايزها لما التايمر يرن، اشتريها.",
+        "key_phrase": "لو لسة عايزها بعد 48 ساعة هشتريها.",
+        "when": "أول ما تلاقي نفسك عايز تشتري حاجة برة ميزانيتك على النت أو في المحل.",
+        "why": "الطريقة دي بتهدّي اندفاع الدوبامين والرغبة اللحظية، وترجع العقل يستوعب هل هي فعلاً تستاهل ولا لأ.",
+        "example": "شفت جاكيت شكله جامد عليه خصم. بدل ما تدوس شراء فوراً، حطه في المفضلة واعمل تايمر ليومين. هكتشف إن 80% من المرات الشغف بيختفي.",
+        "mistake": "الشراء اللحظي وأنت في قمة الفرحة أو الزهق عشان تاخد جرعة انبساط مؤقتة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You feel a sudden urge to buy an expensive gadget online. What is the best strategy?",
+          "options": [
+            "Buy it right away before the discount expires",
+            "Ask three friends if they think it looks cool",
+            "Add to cart and set a 48-hour delay timer before deciding",
+            "Buy it on credit so you don't use liquid cash"
+          ],
+          "explanation": "Waiting 48 hours allows emotional impulse to fade so you can evaluate the purchase rationally."
+        },
+        "ar": {
+          "question": "لقيت نضارة عجبابك جداً وسعرها غالي على النت وعايز تشتريها حالاً. إيه صح تصرف؟",
+          "options": [
+            "اشتريها فوراً قبل ما العرض يخلص",
+            "اسأل 3 من أصحابك رأيهم فيها إيه",
+            "حطها في السلة واعمل تايمر 48 ساعة قبل ما تأخد القرار",
+            "اشترِ بقسط أو كارت ائتمان عشان متصرفش كاش"
+          ],
+          "explanation": "الانتظار 48 ساعة بيهدي الحماس اللحظي ويخليك تقيم الشروة بعقلك مش بعاطفتك."
+        }
+      }
+    },
+    {
+      "id": "2026-11-29_persuasion_labeling-emotions",
+      "created_at": "2026-11-29T15:14:02.976963+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "communication",
+        "psychology",
+        "influence"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Neutralize pushback by labeling your counterpart's negative emotion",
+        "hook": "Ever notice how arguing with an angry person only makes them double down on their anger?",
+        "action": "State their underlying negative feeling starting with 'It seems like...' or 'It sounds like...' without judging or apologizing.",
+        "key_phrase": "It seems like you're feeling rushed on this timeline.",
+        "when": "When someone shows hesitation, anger, or silent resistance in a discussion.",
+        "why": "Naming a negative emotion disarms the amygdala in the brain, turning emotional defense into cognitive listening.",
+        "example": "Client: 'Your proposal is way too complex.' You: 'It sounds like you're worried this will take too much team effort to execute.' Client: 'Exactly! We don't have the bandwidth.'",
+        "mistake": "Defending your stance or telling the person 'calm down' when they feel frustrated."
+      },
+      "ar": {
+        "title": "سمّي الشعور السلبي عشان تكسر المقاومة اللي قدامك",
+        "hook": "أخدت بالك قبل كده إنك لما تجادل حد زعلان، بيتقمص أكتر ويمسك في رأيه؟",
+        "action": "قول الشعور السلبي اللي حاسس بيه من غير ما تدافع أو تتأسف، وابدأ بـ 'شكلك حاسس إن...' أو 'واضح إن...'.",
+        "key_phrase": "شكلك حاسس إن الوقت ده مزنوق بالنسبة لك.",
+        "when": "لما تلاقي اللي قدامك متردد، متضايق، أو بيقاوم كلامك بأسلوب غير مباشر.",
+        "why": "لما بتسمي المشاعر السلبية بصوت عالي، المخ بيهدى وتلقائياً المقاومة بتقل وبيبدأ يسمعك.",
+        "example": "العميل: 'العرض بتاعكم معقد قوي.' أنت: 'شكلك قلقان إن تنفيذه ياخد مجهود كبير من فريقك.' العميل: 'بالظبط! إحنا معندناش وقت كفاية.'",
+        "mistake": "إنك تقعد تدافع عن وجهة نظرك أو تقول للي قدامك 'اهدأ مفيش مشكلة'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A team member resists your new project plan, saying 'We don't have time for this.' What's the persuasive response?",
+          "options": [
+            "'Yes we do, I calculated all the hours carefully.'",
+            "'It sounds like you're overwhelmed by the current workload.'",
+            "'Don't worry, it's actually super easy.'",
+            "'If you work faster, we can easily meet the deadline.'"
+          ],
+          "explanation": "Labeling their underlying stress ('It sounds like you're overwhelmed...') validates their perspective, lowering their defense."
+        },
+        "ar": {
+          "question": "زميلك في الفريق معترض على خطة المشروع الجديدة وبيقول 'معندناش وقت للكلام ده'. إيه أرد بذكاء؟",
+          "options": [
+            "'لا عندنا وقت، أنا حسبت الساعات بالضبط.'",
+            "'شكلك حاسس إن ضغط شغل الفترة دي متقل عليك.'",
+            "'متقلقش الموضوع سهل جداً مش هياخد حاجة.'",
+            "'لو اشتغلت أسرع شوية هنخلص بدري عادي.'"
+          ],
+          "explanation": "تسمية الشعور بالضغط بيهدي المقاومة ويديه إحساس إنك فاهم مشاكله الحقيقية."
+        }
+      }
+    },
+    {
+      "id": "2026-11-29_pricing_the-decoy-effect",
+      "created_at": "2026-11-29T15:14:02.976963+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "sales",
+        "strategy",
+        "value"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Add a decoy option to make your target package an obvious choice",
+        "hook": "Apple offers a $999 iPhone and a $1,099 iPhone. Suddenly, the extra $100 feels like a bargain.",
+        "action": "Create three price tiers where the middle option is slightly cheaper than the premium one but significantly less valuable, steering buyers to the top.",
+        "key_phrase": "For just $20 more, you get double the features of Option B.",
+        "when": "Designing pricing plans for services, products, or subscription packages.",
+        "why": "People rarely judge value in isolation; they judge it relative to nearby comparative anchors.",
+        "example": "Basic: $50/mo (1 account). Standard: $90/mo (2 accounts). Premium: $100/mo (10 accounts + VIP support). Standard acts as a decoy; most choose Premium.",
+        "mistake": "Presenting a single flat price without comparative framing options."
+      },
+      "ar": {
+        "title": "استخدم خيار 'الطُعم' عشان تخلي عرضك الرئيسي لقطة",
+        "hook": "شركة آبل بتقدم تليفون بـ 999 دولار وتليفون تاني أعلى بـ 1099 دولار.. فجأة الـ 100 دولار الزيادة بتحس إنها لقطة!",
+        "action": "اعمل 3 مستويات أسعار، واجعل الخيار الأوسط سعره قريب من الأعلى بس إمكانياته أقل بكتير، عشان يوجه الزبون للفئة الأعلى تلقائياً.",
+        "key_phrase": "بفرق 50 جنيه بس بتاخد ضعف المميزات.",
+        "when": "وأنت بتصمم باقات الأسعار لخدماتك أو منتجاتك.",
+        "why": "الناس مبتقيمش السعر لوحده، بتقيمه بالمقارنة بالحاجات المعروضة جنب منه.",
+        "example": "باقة أساسية: 500 جنيه. باقة متوسطة: 900 جنيه (ميزتين). باقة بريميوم: 1000 جنيه (10 مميزات). الباقة المتوسطة طُعم بيخلي البريميوم تبان ببلاش.",
+        "mistake": "إنك تعرض سعر واحد بس من غير ما تدي الزبون بدائل يستسهل المقارنة بينها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You want customers to select your $300 Premium Consulting Package. Which pricing tier strategy works best?",
+          "options": [
+            "Basic $100, Standard $270 (minimal features), Premium $300 (full features)",
+            "Offer only the Premium package at $300",
+            "Discount the Premium package to $150 for a limited time",
+            "Offer Basic $50 and Premium $300 with no middle tier"
+          ],
+          "explanation": "The Standard option at $270 acts as a decoy, making Premium look like vastly superior value for just $30 more."
+        },
+        "ar": {
+          "question": "عايز العملاء يختاروا باقة الاستشارات العالية بسعر 3000 جنيه. أنهي تقسيمة أسعار أفضل؟",
+          "options": [
+            "باقة 1000، باقة 2700 (بمميزات قليلة)، باقة 3000 (بكل المميزات)",
+            "اعرض الباقة العالية بس بـ 3000 جنيه من غير خيارات تانية",
+            "اعمل خصم 50% على الباقة العالية وخليها بـ 1500 جنيه",
+            "اعمل باقة بـ 500 وباقة بـ 3000 بس"
+          ],
+          "explanation": "باقة 2700 جنيه بتشتغل كـ 'طُعم' تخلي باقة الـ 3000 تبان فرصة عظيمة مقابل فرق سعر بسيط."
+        }
+      }
+    },
+    {
+      "id": "2026-11-29_productivity_two-minute-rule",
+      "created_at": "2026-11-29T15:14:02.976963+00:00",
+      "topic": "productivity",
+      "tags": [
+        "productivity",
+        "time-management",
+        "habits",
+        "workflow"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Execute any micro-task immediately if it takes under two minutes",
+        "hook": "Your inbox is overflowing not with huge challenges, but with tiny tasks you promised to do later.",
+        "action": "Whenever an incoming task arrives, estimate its time. If it takes under 2 minutes, do it right now instead of writing it down.",
+        "key_phrase": "If it takes less than two minutes, do it now.",
+        "when": "Processing emails, quick messages, approvals, or filing documents during work hours.",
+        "why": "Tracking and organizing a micro-task takes more brain power and time than simply finishing it.",
+        "example": "An email asks for a PDF receipt. Don't add 'Send receipt' to your to-do list. Open folder, attach receipt, send—done in 45 seconds.",
+        "mistake": "Adding tiny 30-second tasks to your to-do list, creating mental debt and stress."
+      },
+      "ar": {
+        "title": "نفذ أي مهمة صغيرة فوراً لو بتاخد أقل من دقيقتين",
+        "hook": "الإيميل والواتساب بتاعك مليان زحمة مش بسبب مشاكل كبيرة، لكن بسبب حاجات هبلة أجّلتها لـ 'بعدين'!",
+        "action": "أول ما تجيلك مهمة، اسأل نفسك هتستغرق أد إيه؟ لو أقل من دقيقتين، اعملها حالاً بدل ما تسجلها في قائمة المهام.",
+        "key_phrase": "لو بتاخد أقل من دقيقتين، خلصها دلوقتي.",
+        "when": "وأنت بتراجع الإيميلات، بترد على الرسائل السريعة، أو بترتب ورق الشغل.",
+        "why": "المجهود الذهني والوقت اللي بياخده تسجيل وتذكر المهمة الصغير أكبر من وقت تنفيذها فعلياً.",
+        "example": "عميل طالب منك فايل PDF. بدل ما تكتب في النوتة 'أبعت الفايل للعميل'، افتح الفولدر وأبعته في ساعتها.. خلصت في 40 ثانية.",
+        "mistake": "إنك تسجل المهام السريعة اللي بتاخد ثواني في قائمة التودو ليست وتراكم على نفسك زنقة دماغ."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You receive a quick message asking to confirm a meeting time for tomorrow. What should you do?",
+          "options": [
+            "Flag it and review it at the end of the day",
+            "Write it on your paper daily planner",
+            "Ignore it until the sender follows up",
+            "Check your calendar and reply right now within 60 seconds"
+          ],
+          "explanation": "Since confirming takes less than two minutes, doing it immediately prevents cognitive clutter and task decay."
+        },
+        "ar": {
+          "question": "جالك مسج سريع من زميلك بيسألك هتعرف تحضر اجتماع بكرة الساعة 2 ولا لأ؟ إيه أفضل تصرف؟",
+          "options": [
+            "اعلم على المسج بأحمر وأراجعها آخر اليوم",
+            "أكتبها في الأجندة عشان أفتكر أرد",
+            "أطنشها لحد ما يبعت يفكرني تاني",
+            "أبص في النتيجة وأرد عليه فوراً في ساعتها"
+          ],
+          "explanation": "لأن الرد مش هياخد أكتر من دقيقتين، إنجازه فوراً بيوفر وقت التفكير والمتابعة وبيريح دماغك."
+        }
+      }
+    },
+    {
+      "id": "2026-11-29_psychology_peak-end-rule",
+      "created_at": "2026-11-29T15:14:02.976963+00:00",
+      "topic": "psychology",
+      "tags": [
+        "psychology",
+        "customer-experience",
+        "memory",
+        "relationships"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Shape memories by engineering the peak moment and the final note",
+        "hook": "People don't remember an entire experience second-by-second; they only recall two specific moments.",
+        "action": "Deliberately create one surprising positive highlight during an interaction, and make the very last interaction warm and memorable.",
+        "key_phrase": "Let's make sure we finish on an absolute high note.",
+        "when": "Delivering a customer service experience, conducting a meeting, or hosting an event.",
+        "why": "Memory relies on the Peak-End Rule: human brains average the intense peak moment and the ending moment.",
+        "example": "A hotel guest has a plain stay, but receives a free fresh warm dessert mid-stay (peak) and a personalized handwritten thank-you note at checkout (end). They leave a 5-star review.",
+        "mistake": "Focusing purely on average consistency while ignoring how the interaction concludes."
+      },
+      "ar": {
+        "title": "احفر في ذاكرة اللي قدامك بأقوى لحظة وأخر لحظة",
+        "hook": "الناس مبيتذكروش التجربة بالثانية واللحظة، مخهم بيفتكر حاجتين اثنين بس!",
+        "action": "خطط تعمل لفتة حلوة مفاجئة في نص التعامل (قمة الانطباع)، وخلي أخر لحظة في المقابلة دافية ومميزة جداً.",
+        "key_phrase": "لازم ننهي المقابلة بأحسن شكل ممكن.",
+        "when": "لما تكون بتقدم خدمة لعميل، بتدير اجتماع، أو بتنهي مقابلة شغل.",
+        "why": "مخ الإنسان بيقيم أي تجربة بناءً على أعلى نقطة إيجابية (أو سلبية) ونهاية الموقف (قاعدة الذروة والنهاية).",
+        "example": "عميل في مطعم، الأكل كان عادي، بس الشيف نزل يدوقه حلو مجاناً (ذروة)، وعند الحساب أدو ه هدية بسيطة للبيت (نهاية). يخرج يكتب ريفيو 5 نجوم.",
+        "mistake": "إنك تهتم بالروتين وتنسى إن طريقة إنهائك للموقف هي اللي بتثبت في الذاكرة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You want a client to remember a long, tedious 2-hour update meeting favorably. According to the Peak-End Rule, what should you do?",
+          "options": [
+            "Deliver an unexpected valuable insight in the middle and end with an inspiring success story",
+            "Keep every single minute of the presentation equally detailed",
+            "Apologize repeatedly for taking so much of their time",
+            "Send a 20-page slide deck immediately after the call ends"
+          ],
+          "explanation": "Creating a positive peak insight and a strong inspiring end guarantees a positive overall memory of the event."
+        },
+        "ar": {
+          "question": "عندك اجتماع طويل وممل ساعتين مع عميل، وعايزه يفتكر الاجتماع بطريقة إيجابية. طبقاً لقاعدة (الذروة والنهاية)، تعمل إيه؟",
+          "options": [
+            "اديله معلومة أو حل غير متوقع في النص واختم القعدة بقصة نجاح مشجعة",
+            "خلي كل دقيقة بنفس مستوى الشرح التفصيلي الممل",
+            "اقعد اتأسف له كل شوية إنك عطلته واستهلكت وقته",
+            "ابعتله ملف 50 صفحة تفاصيل أول ما تخلصوا"
+          ],
+          "explanation": "خلق نقطة إيجابية مميزة في المنتصف مع ختام ملهم بيخلي الدماغ يفتكر الاجتماع كله بصورة ممتازة."
+        }
+      }
+    }
+  ]
+}

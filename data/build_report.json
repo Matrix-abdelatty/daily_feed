@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-11-28T15:35:07.061132+00:00",
-  "total_files_scanned": 46,
-  "total_patches": 46,
-  "total_valid_cards": 221,
-  "total_active_search_cards": 221,
+  "timestamp": "2026-11-29T15:22:16.796337+00:00",
+  "total_files_scanned": 49,
+  "total_patches": 49,
+  "total_valid_cards": 235,
+  "total_active_search_cards": 235,
   "deleted_cards_count": 0,
-  "highest_card_number": 221,
-  "skipped_cards_count": 2,
+  "highest_card_number": 235,
+  "skipped_cards_count": 3,
   "skipped_details": [
     {
       "file": "cards/2026/2026-11-25_auto_03.json",
@@ -17,6 +17,11 @@
       "file": "cards/2026/2026-11-26_auto_02.json",
       "card_id": "2026-11-26_productivity_five-minute-rule",
       "reason": "Too similar (0.86 >= 0.85) to '2026-11-21_productivity_micro-start-rule'"
+    },
+    {
+      "file": "cards/2026/2026-11-29_auto_03.json",
+      "card_id": "2026-11-29_decision_making_10-10-10-rule",
+      "reason": "Too similar (0.89 >= 0.85) to '2026-11-27_decision_making_10-10-10-rule'"
     }
   ]
 }

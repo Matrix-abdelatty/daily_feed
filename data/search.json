@@ -1,5 +1,351 @@
 [
   {
+    "id": "2026-11-29_sales_labeling-price-objections",
+    "number": 235,
+    "patch_number": 49,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "objections",
+      "negotiation"
+    ],
+    "created_at": "2026-11-29T15:17:00.664949+00:00",
+    "file": "cards/2026/2026-11-29_auto_03.json",
+    "en": {
+      "title": "Label objections before the client says them out loud",
+      "hook": "You feel the room go cold when price comes up, but you stay quiet hoping they won't complain.",
+      "key_phrase": "It sounds like you're worried this investment will eat up your entire quarterly budget."
+    },
+    "ar": {
+      "title": "سمّي اعتراض العميل قبل ما ينطقه بصوت عالي",
+      "hook": "بتحس السكوت ينزل على المكالمة أول ما تفتح سيرة السعر، وبتفضل تدعي في سرك ما يفتخوش الموضوع؟",
+      "key_phrase": "شكله كده الرقم ده حاسينه هيبلع ميزانية الربع التاني كلها."
+    }
+  },
+  {
+    "id": "2026-11-29_communication_clear-check-in",
+    "number": 234,
+    "patch_number": 49,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "communication",
+      "leadership",
+      "clarity"
+    ],
+    "created_at": "2026-11-29T15:17:00.664949+00:00",
+    "file": "cards/2026/2026-11-29_auto_03.json",
+    "en": {
+      "title": "Never ask 'Does that make sense?' to verify clarity",
+      "hook": "You explain a complex task, ask 'Does that make sense?', everyone nods, and the final deliverable is completely wrong.",
+      "key_phrase": "Which part of this plan should we walk through again?"
+    },
+    "ar": {
+      "title": "متقولش أبداً 'فاهم قصدي؟' لما تشرح مهمة جديدة",
+      "hook": "تشرح مشروع معقد، وتقول 'فاهمين قصدي؟'، الكل يهز راسه بنعم، وتتفاجئ إن الشغل طالع باظ خالص!",
+      "key_phrase": "إيه النقطة في الخطة دي اللي تحبوا نراجعها تاني مع بعض؟"
+    }
+  },
+  {
+    "id": "2026-11-29_career_weekly-impact-log",
+    "number": 233,
+    "patch_number": 49,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "career",
+      "productivity",
+      "promotion"
+    ],
+    "created_at": "2026-11-29T15:17:00.664949+00:00",
+    "file": "cards/2026/2026-11-29_auto_03.json",
+    "en": {
+      "title": "Keep a 3-bullet Friday 'Impact Log' for reviews",
+      "hook": "Performance review season arrives, your boss asks for your wins, and your brain goes completely blank.",
+      "key_phrase": "Saved X hours by doing Y, or resolved Z issue for client A."
+    },
+    "ar": {
+      "title": "اعمل 'سجل إنجازات أسبوعي' من 3 سطور لتقييم الشغل",
+      "hook": "وقت التقييم السنوي يجي، ومديرك يقولك 'عملت إيه السنة دي؟'، فتلاقي دماغك مسحت ومش فاكر حاجة.",
+      "key_phrase": "وفرت X ساعات عن طريق Y، أو حليت مشكلة Z للعميل A."
+    }
+  },
+  {
+    "id": "2026-11-29_business_two-way-doors",
+    "number": 232,
+    "patch_number": 49,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "decision_making",
+      "leadership",
+      "productivity"
+    ],
+    "created_at": "2026-11-29T15:17:00.664949+00:00",
+    "file": "cards/2026/2026-11-29_auto_03.json",
+    "en": {
+      "title": "Separate decisions into 1-way and 2-way doors",
+      "hook": "You spent two hours arguing over button colors while critical business deals sat untouched.",
+      "key_phrase": "Is this a one-way door or a two-way door?"
+    },
+    "ar": {
+      "title": "قسم القرارات لـ 'باب باتجاه واحد' و 'باب باتجاهين'",
+      "hook": "ضيعت ساعتين في خناقة على لون زرار في الويبسايت، في حين إن العقود التقيلة مركونة على مكتبك؟",
+      "key_phrase": "هو القرار ده باب برَجعة ولا باب مقفول للأبد؟"
+    }
+  },
+  {
+    "id": "2026-11-29_psychology_peak-end-rule",
+    "number": 231,
+    "patch_number": 48,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "psychology",
+      "customer-experience",
+      "memory",
+      "relationships"
+    ],
+    "created_at": "2026-11-29T15:14:02.976963+00:00",
+    "file": "cards/2026/2026-11-29_auto_02.json",
+    "en": {
+      "title": "Shape memories by engineering the peak moment and the final note",
+      "hook": "People don't remember an entire experience second-by-second; they only recall two specific moments.",
+      "key_phrase": "Let's make sure we finish on an absolute high note."
+    },
+    "ar": {
+      "title": "احفر في ذاكرة اللي قدامك بأقوى لحظة وأخر لحظة",
+      "hook": "الناس مبيتذكروش التجربة بالثانية واللحظة، مخهم بيفتكر حاجتين اثنين بس!",
+      "key_phrase": "لازم ننهي المقابلة بأحسن شكل ممكن."
+    }
+  },
+  {
+    "id": "2026-11-29_productivity_two-minute-rule",
+    "number": 230,
+    "patch_number": 48,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "time-management",
+      "habits",
+      "workflow"
+    ],
+    "created_at": "2026-11-29T15:14:02.976963+00:00",
+    "file": "cards/2026/2026-11-29_auto_02.json",
+    "en": {
+      "title": "Execute any micro-task immediately if it takes under two minutes",
+      "hook": "Your inbox is overflowing not with huge challenges, but with tiny tasks you promised to do later.",
+      "key_phrase": "If it takes less than two minutes, do it now."
+    },
+    "ar": {
+      "title": "نفذ أي مهمة صغيرة فوراً لو بتاخد أقل من دقيقتين",
+      "hook": "الإيميل والواتساب بتاعك مليان زحمة مش بسبب مشاكل كبيرة، لكن بسبب حاجات هبلة أجّلتها لـ 'بعدين'!",
+      "key_phrase": "لو بتاخد أقل من دقيقتين، خلصها دلوقتي."
+    }
+  },
+  {
+    "id": "2026-11-29_pricing_the-decoy-effect",
+    "number": 229,
+    "patch_number": 48,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "sales",
+      "strategy",
+      "value"
+    ],
+    "created_at": "2026-11-29T15:14:02.976963+00:00",
+    "file": "cards/2026/2026-11-29_auto_02.json",
+    "en": {
+      "title": "Add a decoy option to make your target package an obvious choice",
+      "hook": "Apple offers a $999 iPhone and a $1,099 iPhone. Suddenly, the extra $100 feels like a bargain.",
+      "key_phrase": "For just $20 more, you get double the features of Option B."
+    },
+    "ar": {
+      "title": "استخدم خيار 'الطُعم' عشان تخلي عرضك الرئيسي لقطة",
+      "hook": "شركة آبل بتقدم تليفون بـ 999 دولار وتليفون تاني أعلى بـ 1099 دولار.. فجأة الـ 100 دولار الزيادة بتحس إنها لقطة!",
+      "key_phrase": "بفرق 50 جنيه بس بتاخد ضعف المميزات."
+    }
+  },
+  {
+    "id": "2026-11-29_persuasion_labeling-emotions",
+    "number": 228,
+    "patch_number": 48,
+    "topic": "persuasion",
+    "level": "intermediate",
+    "tags": [
+      "persuasion",
+      "communication",
+      "psychology",
+      "influence"
+    ],
+    "created_at": "2026-11-29T15:14:02.976963+00:00",
+    "file": "cards/2026/2026-11-29_auto_02.json",
+    "en": {
+      "title": "Neutralize pushback by labeling your counterpart's negative emotion",
+      "hook": "Ever notice how arguing with an angry person only makes them double down on their anger?",
+      "key_phrase": "It seems like you're feeling rushed on this timeline."
+    },
+    "ar": {
+      "title": "سمّي الشعور السلبي عشان تكسر المقاومة اللي قدامك",
+      "hook": "أخدت بالك قبل كده إنك لما تجادل حد زعلان، بيتقمص أكتر ويمسك في رأيه؟",
+      "key_phrase": "شكلك حاسس إن الوقت ده مزنوق بالنسبة لك."
+    }
+  },
+  {
+    "id": "2026-11-29_money_the-48-hour-rule",
+    "number": 227,
+    "patch_number": 48,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "budgeting",
+      "spending",
+      "finance",
+      "habits"
+    ],
+    "created_at": "2026-11-29T15:14:02.976963+00:00",
+    "file": "cards/2026/2026-11-29_auto_02.json",
+    "en": {
+      "title": "Delay non-essential purchases for 48 hours to kill impulse spending",
+      "hook": "You're online late at night, and suddenly that $150 gadget feels like a life-changing necessity.",
+      "key_phrase": "If I still want this in 48 hours, I'll buy it."
+    },
+    "ar": {
+      "title": "استنى 48 ساعة قبل ما تشتري أي حاجة مش ضرورية",
+      "hook": "بتتسحل بالليل على النت وفجأة تلاقي نفسك حاسس إن الساعة أو الجزمة دي هي اللي هتغير حياتك!",
+      "key_phrase": "لو لسة عايزها بعد 48 ساعة هشتريها."
+    }
+  },
+  {
+    "id": "2026-11-29_pricing_bracket-anchor-method",
+    "number": 226,
+    "patch_number": 47,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "negotiation",
+      "sales",
+      "anchoring"
+    ],
+    "created_at": "2026-11-29T15:09:37.121336+00:00",
+    "file": "cards/2026/2026-11-29_auto_01.json",
+    "en": {
+      "title": "Anchor Your Price by Presenting Three Tiers",
+      "hook": "When you offer a client one price, they ask 'Is it worth it?' When you offer three, they ask 'Which one fits best?'",
+      "key_phrase": "Most clients in your situation go with Option B because it includes..."
+    },
+    "ar": {
+      "title": "ثبت سعرك العالي بتقديم 3 باقات",
+      "hook": "لما تدي للعميل سعر واحد بيسأل 'هل الخدمة تسوى؟'، بس لما تديه 3 اختيارات بيسأل 'أختار أنهي فيهم؟'.",
+      "key_phrase": "معظم العملاء في موقفك بيختاروا الباقة الثانية عشان بتغطي..."
+    }
+  },
+  {
+    "id": "2026-11-29_money_24hr-cooling-rule",
+    "number": 225,
+    "patch_number": 47,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "budgeting",
+      "spending",
+      "psychology",
+      "habits"
+    ],
+    "created_at": "2026-11-29T15:09:37.121336+00:00",
+    "file": "cards/2026/2026-11-29_auto_01.json",
+    "en": {
+      "title": "Stop Impulse Buying with the 24-Hour Friction Rule",
+      "hook": "You see a trendy gadget on sale, buy it in 10 seconds, and regret it two days later when it sits unused.",
+      "key_phrase": "If I still want this tomorrow at 5 PM, I will buy it."
+    },
+    "ar": {
+      "title": "وقف الشراء المندفع بقاعدة الـ 24 ساعة",
+      "hook": "تشوف حاجة عليها خصم تشتريها في ثواني، وبعد يومين تندم وهي مركونة في علبتها مش بتستخدمها.",
+      "key_phrase": "لو لسه عايزها بكرة الساعة 5 هشتريها."
+    }
+  },
+  {
+    "id": "2026-11-29_meetings_action-item-owner",
+    "number": 224,
+    "patch_number": 47,
+    "topic": "meetings",
+    "level": "advanced",
+    "tags": [
+      "productivity",
+      "meetings",
+      "accountability",
+      "leadership"
+    ],
+    "created_at": "2026-11-29T15:09:37.121336+00:00",
+    "file": "cards/2026/2026-11-29_auto_01.json",
+    "en": {
+      "title": "Lock In Meeting Results with Single-Owner Action Items",
+      "hook": "An hour-long meeting ends with great energy, but next week nobody has done anything because 'everyone' was responsible.",
+      "key_phrase": "Who is the single owner for this output, and when is it due?"
+    },
+    "ar": {
+      "title": "انهي الاجتماع بتحديد مسئول واحد وميعاد تسليم",
+      "hook": "اجتماع مدته ساعة يخلص بحماس عالي، وتيجي الأسبوع اللي بعده تكتشف إن محدش عمل حاجة لأن المسئولية كانت على 'الجميع'.",
+      "key_phrase": "مين الشخص المسئول عن التسليمة دي بالظبط، وهتخلص يوم إيه؟"
+    }
+  },
+  {
+    "id": "2026-11-29_learning_feynman-technique-gaps",
+    "number": 223,
+    "patch_number": 47,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "study",
+      "learning",
+      "feynman",
+      "comprehension"
+    ],
+    "created_at": "2026-11-29T15:09:37.121336+00:00",
+    "file": "cards/2026/2026-11-29_auto_01.json",
+    "en": {
+      "title": "Master Complex Concepts using the Feynman Technique",
+      "hook": "If you can't explain a concept to a 10-year-old without technical jargon, you don't fully understand it yet.",
+      "key_phrase": "In plain words, this works just like..."
+    },
+    "ar": {
+      "title": "اتقن المفاهيم الصعبة بطريقة فاينمان",
+      "hook": "لو مش عارف تشرح موضوع لطفل عنده 10 سنين بدون مصطلحات معقدة، يبقى أنت لسه مش فاهمه كويس.",
+      "key_phrase": "ببساطة شديدة، الفكرة دي شغال زي..."
+    }
+  },
+  {
+    "id": "2026-11-29_business_smoke-test-demand",
+    "number": 222,
+    "patch_number": 47,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "validation",
+      "startups",
+      "mvp",
+      "product"
+    ],
+    "created_at": "2026-11-29T15:09:37.121336+00:00",
+    "file": "cards/2026/2026-11-29_auto_01.json",
+    "en": {
+      "title": "Validate Market Demand Before Building the Product",
+      "hook": "A founder spent 6 months building an app nobody downloaded. He could have tested demand in 3 hours.",
+      "key_phrase": "We are currently collecting waitlist applications for our next launch cohort."
+    },
+    "ar": {
+      "title": "اختبر الطلب على فكرتك قبل ما تصرف عليها مليم",
+      "hook": "مؤسس مشروع قعد 6 شهور يبني أبلكيشن مفيش حد نزله، كان ممكن يتأكد من طلب السوق في 3 ساعات بس!",
+      "key_phrase": "إحنا حالياً بنستقبل طلبات قائمة الانتظار للدفعة الجاية."
+    }
+  },
+  {
     "id": "2026-11-28_sales_give-permission-to-say-no",
     "number": 221,
     "patch_number": 46,
