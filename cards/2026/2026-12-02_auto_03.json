@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-02_auto_03",
+  "created_at": "2026-12-02T01:32:14.215079+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-02_business_pre-mortem-ritual",
+      "created_at": "2026-12-02T01:32:14.215079+00:00",
+      "topic": "business",
+      "tags": [
+        "strategy",
+        "risk",
+        "planning"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Run a Pre-Mortem Before Launching Any Project",
+        "hook": "We always analyze why projects fail after they crash. Doing it before is how you actually save them.",
+        "action": "Gather your team before launch and say: 'Assume it is one year from now and this project completely failed. Take 5 minutes to write down why.'",
+        "key_phrase": "Assume it is one year from now and this project completely failed.",
+        "when": "During project kickoff or right before committing a major budget.",
+        "why": "It removes the social pressure of false optimism, allowing team members to voice real risks without sounding like pessimists.",
+        "example": "Leader: 'Imagine it is December and the launch failed. Write 3 reasons why.' Dev: 'Our server cannot handle 10k users.' The flaw is fixed before launching.",
+        "mistake": "Asking 'What could go wrong?' which leads to polite silence."
+      },
+      "ar": {
+        "title": "اعمل 'تشريح قبل الوفاة' للمشروع قبل ما تبدأ",
+        "hook": "إحنا دايماً بنحلل المشاكل بعد ما المشروع يفشل.. لكن لو عملت ده قبل ما تبدأ هتقدر تنقذه بجد.",
+        "action": "جمع فريقك قبل الإطلاق وقولهم: 'تخيلوا إننا بعد سنة من دلوقتي والمشروع فشل تماماً. خدوا 5 دقايق واكتبوا الأسباب'.",
+        "key_phrase": "افترضوا إننا بعد سنة من دلوقتي والمشروع فشل تماماً.",
+        "when": "في اجتماع بداية المشروع أو قبل ما تصرف ميزانية كبيرة.",
+        "why": "ده بيشيل الحرج والمجاملات، وبيخلي الناس تقول المخاطر الحقيقية من غير ما يبانوا سلبين.",
+        "example": "المدير: 'تخيلوا إننا في ديسمبر والإطلاق فشل، اكتبوا 3 أسباب.' المهندس: 'السيرفر مش هيستحمل 10 آلاف مستخدم.' اتصلحت المشكلة بدري.",
+        "mistake": "إنك تسأل 'إيه اللي ممكن يباظ؟' فالمعظم بيسكت مجاملة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You are kicking off a high-stakes campaign. How should you ask for risk feedback?",
+          "options": [
+            "Ask: 'Does anyone have any concerns about this plan?'",
+            "Ask: 'Assume we failed 6 months from now. Write down why it happened.'",
+            "Ask: 'Who thinks this plan will fail?'",
+            "Say: 'Let us stay positive and avoid focusing on failure modes.'"
+          ],
+          "explanation": "Assuming failure in the future tricking the brain into finding flaws without feeling disloyal to the project."
+        },
+        "ar": {
+          "question": "بدأت مشروع جديد ومحتاج تعرف المخاطر الحقيقية، تسأل فريقك إزاي؟",
+          "options": [
+            "تسألهم: 'حد عنده أي تقييم سلبي للتقطيط ده؟'",
+            "تسألهم: 'تخيلوا إننا فشلنا بعد 6 شهور، اكتبوا ده حصل ليه.'",
+            "تسألهم: 'مين هنا شايف إن الفكرة دي هتفشل؟'",
+            "تقولهم: 'خلينا إيجابيين وبلاش نفكر في الفشل خالص.'"
+          ],
+          "explanation": "افتراض الفشل في المستقبل بيحرر الناس من مجاملة الفكرة وبيخليهم يكتشفوا العيوب بذكاء."
+        }
+      }
+    },
+    {
+      "id": "2026-12-02_career_brag-document",
+      "created_at": "2026-12-02T01:32:14.215079+00:00",
+      "topic": "career",
+      "tags": [
+        "career",
+        "promotion",
+        "visibility"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Keep a Weekly 'Impact Log' for Performance Reviews",
+        "hook": "When review time comes, you will forget 80% of what you achieved this year. Your boss forgot 95%.",
+        "action": "Spend 5 minutes every Friday logging concrete metrics, solved problems, and positive feedback into a private document.",
+        "key_phrase": "Here is the summary of project metrics and outcomes I delivered this quarter.",
+        "when": "Every week, and right before annual review or salary negotiation meetings.",
+        "why": "Managers evaluate based on recent memory and hard numbers; documented evidence makes your case bulletproof.",
+        "example": "Boss: 'What were your main contributions this quarter?' You: 'I led Project X, cutting response time by 30% and saving 15 hours weekly for operations.'",
+        "mistake": "Relying on memory or assuming your manager naturally tracks your daily achievements."
+      },
+      "ar": {
+        "title": "اعمل 'ملف إنجازات' يضمن لك الترقية",
+        "hook": "لما ييجي وقت التقييم السنوي، هتنسا 80% من اللي عملته، ومديرك هيكون نسي 95%.",
+        "action": "خصص 5 دقايق كل يوم جمعة واكتب في ملف خاص الأرقام اللي حققتها، المشاكل اللي حليتها، والرأي الإيجابي اللي جالك.",
+        "key_phrase": "ده ملخص الأرقام والنتائج اللي حققتها الربع ده.",
+        "when": "كل أسبوع، وقبل اجتماعات التقييم السنوي أو طلب الزيادة.",
+        "why": "المديرين بيقيموا بناءً على الذاكرة القريبة والأرقام الواضحة؛ لما تقدم إثباتات مكتوبة موقفك بيبقى أقوى.",
+        "example": "المدير: 'عملت إيه الفترة اللي فاتت؟' أنت: 'مسكت مشروع X وقللت وقت الاستجابة 30% ووفرت 15 ساعة شغل أسبوعياً.'",
+        "mistake": "إنك تعتمد على الذاكرة أو تستنى المدير يفتكر إنجازاتك من نفسه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "Your annual review is next week and you want to ask for a raise. What is your best preparation?",
+          "options": [
+            "Explain that your cost of living has increased significantly this year.",
+            "Promise that you will double your output if you receive the raise.",
+            "Present a documented log of specific metrics, projects, and time saved over the past year.",
+            "Remind your manager how loyal you have been to the company for years."
+          ],
+          "explanation": "Concrete documented outcomes prove your leverage and ROI, while emotional appeals rarely work."
+        },
+        "ar": {
+          "question": "اجتماع تقييمك السنوي الأسبوع الجاي وعايز تطلب زيادة، أفضل تحضير إيه؟",
+          "options": [
+            "تشرح إن مصاريف المعيشة زادت عليك جداً السنة دي.",
+            "توعدهم إنك هتقاعف إنتاجيتك لو خدت الزيادة.",
+            "تقدم ملف بالأرقام والمشاريع والوقت اللي وفرته للشركة طول السنة.",
+            "تفكر المدير بإنك بقالك سنوات مخلص للشركة."
+          ],
+          "explanation": "الأرقام والنتائج الموثقة هي الإثبات الحقيقي لقيمتك في الشركة عكس الوعود أو الكلام العاطفي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-02_communication_labeling-emotions",
+      "created_at": "2026-12-02T01:32:14.215079+00:00",
+      "topic": "communication",
+      "tags": [
+        "empathy",
+        "conflict",
+        "listening"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "De-escalate Anger by Labeling the Emotion",
+        "hook": "Telling an angry person to 'calm down' is like throwing gasoline on a fire. Try naming their feeling instead.",
+        "action": "Use the neutral phrase 'It sounds like you are frustrated about...' followed by total silence to let them talk.",
+        "key_phrase": "It sounds like you feel...",
+        "when": "When dealing with an upset client, colleague, or customer.",
+        "why": "Labeling an emotion activates the brain's rational prefrontal cortex, lowering emotional intensity.",
+        "example": "Client: 'This delivery delay is completely unacceptable!' You: 'It sounds like you are frustrated that this delay disrupted your event schedule.' Client: 'Exactly!'",
+        "mistake": "Defending your mistake immediately or telling them to calm down."
+      },
+      "ar": {
+        "title": "سمّ الشعور عشان تظبط الشخص الغضبان",
+        "hook": "لما تقول لواحد زعلان 'اهدى'، كأنك بتكب بنزين على النار. جرب تسمي إحساسه بداله.",
+        "action": "استخدم جملة محايدة زي 'شكلك متضايق جداً من...' وبعدها اسكت خالص وسيبه يتكلم.",
+        "key_phrase": "يعني إنت حاسس إن...",
+        "when": "لما تتعامل مع عميل أو زميل منفعل وزعلان.",
+        "why": "تسمية المشاعر بتشغل الجزء العقلاني في المخ وتقلل شدة الانفعال فوراً.",
+        "example": "العميل: 'التأخير ده غير مقبول تماماً!' أنت: 'شكلك متضايق جداً إن التأخير ده بوظ جدول فعاليتك.' العميل: 'بالظبط!' ويهدى.",
+        "mistake": "إنك تدافع عن نفسك أو تقوله اهدى ومش مستاهلة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A client screams: 'You ruined our entire timeline with this mistake!' How do you respond?",
+          "options": [
+            "Say: 'It sounds like you are worried this will impact your project launch.'",
+            "Say: 'Please calm down so we can speak rationally.'",
+            "Say: 'It was not entirely our fault, the specs arrived late.'",
+            "Say: 'I apologize, I will fix it right now without talking.'"
+          ],
+          "explanation": "Labeling their emotion makes them feel heard instantly, neutralizing raw anger before moving to solutions."
+        },
+        "ar": {
+          "question": "عميل بيزعق: 'أنتوا بوظتوا الجدول الزمني بتاعنا بالغلطة دي!' ترد عليه إزاي؟",
+          "options": [
+            "تقوله: 'شكلك قلقان إن التأخير ده يأثر على إطلاق مشروعك.'",
+            "تقوله: 'اهدى لو سمحت عشان نعرف نتكلم بعقل.'",
+            "تقوله: 'على فكرة الغلط مش عندنا لوحدنا، أنتوا بعتوا التفاصيل متأخر.'",
+            "تقوله: 'آسف جداً هصلحها حالاً' وتنفذ من غير ما تسمعه."
+          ],
+          "explanation": "تسمية الشعور بتخلي اللي قدامك يحس إنك فاهمه تماماً، وده بيهدي الغضب قبل ما تبدأوا تحلوا المشكلة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-02_decision_making_10-10-10-rule-34",
+      "created_at": "2026-12-02T01:32:14.215079+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "decisions",
+        "clarity",
+        "stress"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 10/10/10 Rule to Beat Overthinking",
+        "hook": "Stuck on an agonizing decision? Your brain is over-weighting immediate awkwardness over long-term impact.",
+        "action": "Evaluate the outcome across three time horizons: ask how you will feel about this choice in 10 minutes, 10 months, and 10 years.",
+        "key_phrase": "How will I feel about this decision in 10 months?",
+        "when": "When paralyzed by tough conversations, risky choices, or career changes.",
+        "why": "It forces temporal distance, neutralizing short-term fear and anxiety.",
+        "example": "Hesitating to send critical feedback to a vendor. 10 minutes: awkward. 10 months: service quality is higher. 10 years: won't matter at all. Decision: send it.",
+        "mistake": "Focusing entirely on the immediate short-term discomfort."
+      },
+      "ar": {
+        "title": "استخدم قاعدة 10/10/10 عشان تخلص من التفكير الزائد",
+        "hook": "متردد في قرار صعب؟ دماغك حالياً مكبرة الإحراج الفوري ومستقلة بالنتيجة طويلة المدى.",
+        "action": "اسأل نفسك: إحساسي إيه تجاه القرار ده بعد 10 دقايق، 10 شهور، و10 سنين؟",
+        "key_phrase": "هكون حاسس بإيه ناحية القرار ده بعد 10 شهور؟",
+        "when": "لما تكون محتار في مواجهة صعبة، قرار مهني، أو خطوة فيها مخاطرة.",
+        "why": "الطريقة دي بتوسع رؤيتك الزمانية وتقلل القلق والخوف اللحظي.",
+        "example": "متردد تبعت ميل فيه ملاحظات شديدة. بعد 10 دقايق: محرج. بعد 10 شهور: أداء الفريق تحسن. بعد 10 سنين: مش هتفتكر. فبتبعته.",
+        "mistake": "التركيز الكامل على الإحراج أو الضغط النفسي بتاع دلوقتي بس."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You need to decline a project offer that doesn't fit your goals, but feel guilty. What thought process helps?",
+          "options": [
+            "Accept it now to avoid offending them, then exit later.",
+            "Delay your response for a week hoping they move on.",
+            "Focus strictly on how uncomfortable the phone call will be today.",
+            "Ask how declining will affect your life in 10 months vs 10 minutes."
+          ],
+          "explanation": "Looking 10 months ahead reveals that short-term awkwardness is trivial compared to months of wasted energy."
+        },
+        "ar": {
+          "question": "محتاج ترفض مشروع مش مناسب لك بس حاسس بالذنب، تفكر في الموضوع إزاي؟",
+          "options": [
+            "توافق دلوقتي عشان ميزعلوش وبعدين تعتذر بعدين.",
+            "تأجل الرد أسبوع على أمل يدوروا على غيرك.",
+            "تركز على قد إيه المكالمة هتكون مخرجة النهاردة.",
+            "تسأل نفسك رفض المشروع هينفعك إزاي بعد 10 شهور مقارنة بـ 10 دقايق حرج."
+          ],
+          "explanation": "التفكير في المستقبل لـ 10 شهور يوضح لك إن إحراج 10 دقايق لا يقارن بتضييع شهور في شغل مش مناسب."
+        }
+      }
+    },
+    {
+      "id": "2026-12-02_leadership_intent-based-delegation",
+      "created_at": "2026-12-02T01:32:14.215079+00:00",
+      "topic": "leadership",
+      "tags": [
+        "leadership",
+        "delegation",
+        "autonomy"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Shift from 'What Should I Do?' to 'I Intent To...'",
+        "hook": "If your team asks you for permission on every detail, you built a bottleneck, not an organization.",
+        "action": "Train your team to come with solutions by asking them to state: 'I intend to [action] because [reason].'",
+        "key_phrase": "I intend to...",
+        "when": "When team members bring you operational problems without proposed solutions.",
+        "why": "It forces ownership and problem-solving at lower levels while giving you full oversight without micromanaging.",
+        "example": "Junior: 'The client wants a refund.' You: 'What do you intend to do?' Junior: 'I intend to offer a 20% discount on next month because our delivery was late.' You: 'Approved.'",
+        "mistake": "Giving step-by-step instructions every time someone asks a question."
+      },
+      "ar": {
+        "title": "حوّل فريقك من 'أعمل إيه؟' لـ 'أنا ناوي أعمل...'",
+        "hook": "لو فريقك بيسألك في كل خطوة تعملوا إيه، إنت كده عملت زحمة وعطلت الشغل مش بنيت بيزنس.",
+        "action": "درب فريقك يقولوا: 'أنا ناوي أعمل [القرار] عشان [السبب]'. وردك يكون 'موافق' أو سؤال للتوجيه.",
+        "key_phrase": "أنا ناوي أعمل...",
+        "when": "لما الموظفين ييجوا يسألوك عن حلول لمشاكلهم اليومية.",
+        "why": "بتخليهم يفكروا في الحل ويتحملوا المسؤولية مع إبقاء المدير على علم باللي بيحصل.",
+        "example": "الموظف: 'العميل طالب يعوضه.' أنت: 'ناوي تعمل إيه؟' الموظف: 'ناوي أقدم له خصم 20% على الشهر الجاي عشان اتأخرنا عليه.'",
+        "mistake": "إنك تديهم تعليمات خطوة بخطوة كل ما ييجوا يسألوك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A team member asks: 'Boss, the vendor raised prices by 10%. What should I do?' How do you respond?",
+          "options": [
+            "Tell them exactly which alternative vendor to switch to.",
+            "Ask: 'What do you intend to do about it?'",
+            "Take over the vendor negotiations yourself.",
+            "Tell them to ignore the price hike and keep paying."
+          ],
+          "explanation": "Asking what they intend to do shifts them from passive order-takers to active problem-solvers."
+        },
+        "ar": {
+          "question": "موظف بيقولك: 'يا فندم المورد زود السعر 10%، أعمل إيه؟' ترد عليه تقول إيه؟",
+          "options": [
+            "تقوله بالظبط اسم المورد الجديد اللي ينقل له.",
+            "تسأله: 'أنت ناوي تعمل إيه في الموضوع ده؟'",
+            "تاخد منه المفاوضات وتعملها بنفسك.",
+            "تقوله كبر دماغك وادفع السعر الجديد وخلاص."
+          ],
+          "explanation": "لما تسأله هو ناوي يعمل إيه، بتحوله من شخص مستني أوامر لشخص بيفكر وبيحل المشاكل بنفسه."
+        }
+      }
+    }
+  ]
+}

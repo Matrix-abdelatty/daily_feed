@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-02_auto_02",
+  "created_at": "2026-12-02T01:29:12.454730+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-02_decision_making_10-10-10-rule",
+      "created_at": "2026-12-02T01:29:12.454730+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "decisions",
+        "mindset",
+        "clarity"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use 10-10-10 to break short-term decision paralysis",
+        "hook": "You are spiraling over a risky email. Your brain treats a slight awkwardness like a tiger attack.",
+        "action": "Before deciding, ask yourself how you will feel about this choice in 10 minutes, 10 months, and 10 years.",
+        "key_phrase": "How will I feel about this in 10 minutes, 10 months, and 10 years?",
+        "when": "When you are stuck overthinking a decision due to short-term fear or anxiety.",
+        "why": "It forces your brain to shift perspective from immediate emotional panic to long-term reality.",
+        "example": "Should I ask for a raise? In 10 minutes: nervous. In 10 months: glad I asked. In 10 years: won't even remember the nervousness.",
+        "mistake": "Letting momentary embarrassment stop you from making high-leverage moves."
+      },
+      "ar": {
+        "title": "استخدم قاعدة 10-10-10 عشان تخلص من التفكير الزيادة",
+        "hook": "محتار تبعت الإيميل وخايف؟ مخك بيتعامل مع الموقف المحرج الكسيف كأنه خطر حياة أو موت.",
+        "action": "قبل ما تاخد القرار، اسأل نفسك: هتكون حاسس بإيه بعد 10 دقائق، و10 شهور، و10 سنين؟",
+        "key_phrase": "إحساسي هيبقى إيه ناحية القرار ده بعد 10 دقايق، 10 شهور، و10 سنين؟",
+        "when": "لما تلاقي نفسك مزنوق ومحتار في قرار بسبب الخوف أو القلق السريع.",
+        "why": "ده بيبعد مخك عن التوتر والانفعال الخاطف ويخليه يفكر في الصورة الكبيرة المريحة.",
+        "example": "أطلب زيادة في المرتب ولا لأ؟ بعد 10 دقايق: قلقان. بعد 10 شهور: مبسوط إني طلبت. بعد 10 سنين: مش فاكر القلق أصلاً.",
+        "mistake": "إنك تسيب إحساس الأحراج اللحظي يعطلك عن قرارات مهمة لمستقبلك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You are terrified to send a proposal to a big client. How does 10-10-10 help?",
+          "options": [
+            "It delays the decision for 10 days.",
+            "It guarantees the client says yes.",
+            "It reveals that short-term embarrassment won't matter in 10 months.",
+            "It breaks the proposal into 10 smaller steps."
+          ],
+          "explanation": "10-10-10 puts immediate emotional friction into long-term context, reducing fear."
+        },
+        "ar": {
+          "question": "متردد تبعت عرض لعميل كبير وخايف يترفض. قاعدة 10-10-10 تساعدك إزاي؟",
+          "options": [
+            "بتخليك تؤجل القرار 10 أيام.",
+            "بتضمن إن العميل يوافق فوراً.",
+            "بتوضحلك إن إحراج دلوقت مش هيكون ليه أي قيمة بعد 10 شهور.",
+            "بتثبتلك إن التفكير الزيادة مفيد."
+          ],
+          "explanation": "القاعدة بتخليك تشوف الموقف في المدى الطويل فتقلل الخوف اللحظي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-02_persuasion_because-justification",
+      "created_at": "2026-12-02T01:29:12.454730+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "communication",
+        "influence"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Give a reason—any reason—to double your compliance rate",
+        "hook": "People naturally hate being interrupted, but adding a single key word instantly lowers their guard.",
+        "action": "When asking for a minor favor, always attach the word 'because' followed by a reason, even an obvious one.",
+        "key_phrase": "Can I do X, because Y?",
+        "when": "Asking colleagues to skip the line, approve a small favor, or fast-track a low-risk request.",
+        "why": "Human brains listen for the acoustic cue 'because' as a shortcut signal that the request is legitimate.",
+        "example": "Can I use the printer right now? Because I need to print these pages for a meeting starting in two minutes.",
+        "mistake": "Asking for favors as bare demands without giving the brain a logical anchor."
+      },
+      "ar": {
+        "title": "استخدم كلمة \"عشان\" عشان تضاعف فرصة موافقة اللي قدامك",
+        "hook": "الناس بطبعها بتتضايق لما تطلب منها حاجة، بس كلمة واحدة تقدر تخليهم يستجيبوا على طول.",
+        "action": "لما تطلب طلب صغير، لازم تزود كلمة \"عشان\" وبعدها سبب، حتى لو كان السبب ده بديهي جداً.",
+        "key_phrase": "ممكن أعمل كذا، عشان محتاج كذا؟",
+        "when": "لما تعوز تعدي دورك في حاجة بسيطة أو تطلب خدمة سريعة من زميلك.",
+        "why": "العقل بيعتبر كلمة \"عشان\" إشارة تلقائية إن الطلب مبرر وله سبب منطقي.",
+        "example": "ممكن أطبع الورقتين دول قبلك؟ عشان محتاج أطبعهم قبل الاجتماع بربع ساعة.",
+        "mistake": "إنك تطلب الطلب كأنه أمر حاف من غير ما تدي عقله سبب يستوعبه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You need to cut ahead of a colleague at the coffee machine. What request works best?",
+          "options": [
+            "Step aside, I'm late.",
+            "Can I jump in quickly, because I have a client call in two minutes?",
+            "Do you mind if I get coffee first?",
+            "I really need coffee right now."
+          ],
+          "explanation": "Using 'because' with a clear rationale triggers automatic compliance."
+        },
+        "ar": {
+          "question": "محتاج تسحب قهوة بسرعة وزميلك واقف قبلك. أنهي أسلوب هيخليه يوافق أسرع؟",
+          "options": [
+            "عديني بعد إذنك أنا مستعجل.",
+            "ممكن أعمل قهوتي قبلك، عشان عندي مكالمة عميل كمان دقيقتين؟",
+            "عندك مانع أعمل القهوة قبلك؟",
+            "أنا محتاج القهوة دي ضروري جداً."
+          ],
+          "explanation": "استخدام كلمة 'عشان' ومعاها سبب يزود نسبة الموافقة جداً."
+        }
+      }
+    },
+    {
+      "id": "2026-12-02_productivity_five-minute-rule",
+      "created_at": "2026-12-02T01:29:12.454730+00:00",
+      "topic": "productivity",
+      "tags": [
+        "productivity",
+        "focus",
+        "procrastination"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Trick procrastination with the 5-minute commitment rule",
+        "hook": "Staring at a massive, boring spreadsheet makes your brain want to scroll social media instead.",
+        "action": "Tell yourself you only have to work on the task for exactly 5 minutes, then you can stop.",
+        "key_phrase": "I'll just do 5 minutes of this.",
+        "when": "When struggling with task initiation and chronic procrastination on heavy work.",
+        "why": "The hardest part of work is starting; once momentum kicks in, emotional friction disappears.",
+        "example": "I don't want to write this report. Okay, I'll just open the doc and write bullet points for 5 minutes. (30 minutes later, it's done).",
+        "mistake": "Waiting to feel 'motivated' before starting a heavy, uncomfortable task."
+      },
+      "ar": {
+        "title": "اضحك على التسويف بقاعدة الـ 5 دقائق",
+        "hook": "لما تقعد قدام تقرير طويل ورخم، مخك بيهرب فوراً للسكرولينج على السوشيال ميديا.",
+        "action": "قول لنفسك هشتغل على المادة دي لمدة 5 دقايق بس، وبعدها من حقي أقفل وأقوم.",
+        "key_phrase": "هشتغل عليها 5 دقايق بس وخلاص.",
+        "when": "لما تكون مأجل مهمة تقيلة ومش قادر تبدأ فيها خالص.",
+        "why": "أصعب خطوة في أي شغل هي البداية، أول ما تاخد زقة البداية الحماس والتركيز بيجوا لوحدهم.",
+        "example": "مش قادر أكتب التقرير ده.. خلاص هفتح الملف وأكتب كام نقطة لمدة 5 دقايق بس. (تعدي نص ساعة وتلاقيك خلصته).",
+        "mistake": "إنك تستنى الشغف أو المزاج الحماسي عشان تبدأ تشتغل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Why is the 5-minute rule highly effective against procrastination?",
+          "options": [
+            "It removes task initiation friction by committing to a tiny start.",
+            "It forces you to work 5 minutes every hour.",
+            "It relies on sheer willpower to finish everything fast.",
+            "It delegates the work to someone else."
+          ],
+          "explanation": "Starting is the hardest emotional barrier. Reducing the commitment to 5 minutes lowers resistance."
+        },
+        "ar": {
+          "question": "ليه قاعدة الـ 5 دقايق فعالة جداً ضد التسويف والمماطلة؟",
+          "options": [
+            "عشان بتقلل مقاومة البداية لما تلتزم بوقت قليل جداً.",
+            "عشان بتجبرك تشتغل 5 دقايق كل ساعة.",
+            "عشان بتعتمد على قوة الإرادة الجبارة.",
+            "عشان بتلغي المهمة الصعبة خالص."
+          ],
+          "explanation": "البداية هي العائق الأكبر، فلما تطلب من نفسك 5 دقايق بس، المقاومة النفسية بتقل جداً."
+        }
+      }
+    },
+    {
+      "id": "2026-12-02_psychology_peak-end-rule",
+      "created_at": "2026-12-02T01:29:12.454730+00:00",
+      "topic": "psychology",
+      "tags": [
+        "psychology",
+        "experience",
+        "memory"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Engineer long-term memories using the Peak-End Rule",
+        "hook": "People don't remember the average of an experience—they only remember two key moments.",
+        "action": "Focus your energy on creating one high peak moment and an unforgettable, high-note finish.",
+        "key_phrase": "Let's make sure we end on a memorable win.",
+        "when": "Designing client presentations, running meetings, or hosting customer experiences.",
+        "why": "Human memory ignores overall duration and evaluates past events strictly by their emotional peak and ending.",
+        "example": "The 2-hour meeting was dense, but the host ended with a clear summary and a high-value bonus gift. Clients left thrilled.",
+        "mistake": "Spreading effort evenly throughout, leaving the ending weak or anti-climactic."
+      },
+      "ar": {
+        "title": "ابني انطباع ممتاز بقاعدة الذروة والنهاية",
+        "hook": "الناس مش بتفتكر كل تفاصيل التجربة اللي عاشوها، بيفتكروا لحظتين بس!",
+        "action": "ركز طاقتك على إنك تعمل لحظة ممتازة في النص (الذروة)، ونهاية قوية وقيمة تفتح النفس.",
+        "key_phrase": "لازم ننهي الاجتماع بنقطة إيجابية تفتح النفس.",
+        "when": "وأنت بتجهز عرض لعميل، بتدير اجتماع، أو بتظبط تجربة العميل معاك.",
+        "why": "الذاكرة البشرية بتتجاهل مدة الموقف، وبتسجل الانطباع بناءً على أعلى نقطة مشاعر والنهاية بالذات.",
+        "example": "الاجتماع كان طويل، بس في الآخر الشركة قدمت عرض خصم حقيقي وهدية. العميل خرج وهو مبسوط جداً.",
+        "mistake": "إنك توزع مجهودك بالتساوي، وتنهي القعدة بطريقة مملة أو باهتة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A team presentation had minor issues in the middle, but ended with an inspiring demo. How will clients remember it?",
+          "options": [
+            "They will only remember the technical issues.",
+            "They will rate every minute equally.",
+            "They will forget the presentation entirely.",
+            "They will remember it positively because of the strong ending."
+          ],
+          "explanation": "According to the Peak-End Rule, emotional intensity at the climax and ending dictates final memory."
+        },
+        "ar": {
+          "question": "عرض تقديمي حصل فيه عطل فني في النص، بس انتهى بنتيجة مبهرة وعرض ممتاز. العميل هيفتكره إزاي؟",
+          "options": [
+            "هيفتكر العطل الفني بس ويرفض التعامل.",
+            "هيقيم كل دقيقة في العرض بالتساوي.",
+            "هينسى العرض كله فوراً.",
+            "هيفتكره بشكل إيجابي عشان نهايته كانت قوية."
+          ],
+          "explanation": "قاعدة الذروة والنهاية بتأكد إن الانطباع النهائي بيتبني على أقوى لحظة وعلى الختام."
+        }
+      }
+    },
+    {
+      "id": "2026-12-02_sales_labeling-emotions",
+      "created_at": "2026-12-02T01:29:12.454730+00:00",
+      "topic": "sales",
+      "tags": [
+        "sales",
+        "negotiation",
+        "empathy"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Neutralize client hesitation by labeling their fear",
+        "hook": "Telling a hesitant client 'don't worry' actually makes them distrust you even more.",
+        "action": "Instead of arguing, directly name their hidden fear using neutral observational phrases like 'It seems like...'.",
+        "key_phrase": "It seems like you're worried about implementation time.",
+        "when": "A prospect stalls, becomes guarded, or shows unspoken hesitation during a deal.",
+        "why": "Labeling negative emotions deactivates the brain's threat center and builds deep trust.",
+        "example": "Prospect: 'We need time to think.' Sales Rep: 'It seems like you feel our onboarding might disrupt your team?' Prospect: 'Exactly...'",
+        "mistake": "Minimizing or ignoring the prospect's unspoken concerns with shallow reassurance."
+      },
+      "ar": {
+        "title": "امتص تردد العميل بإنك تسمي الخوف اللي عنده",
+        "hook": "لما تقول لعميل متردد \"متخافش خالص\"، ده بيخليه يشك فيك ويعند أكتر!",
+        "action": "بدل ما تجادل، سمي الخوف المستخبي عنده بصراحة وبأسلوب هادي زي \"شكل حضرتك قلقان من...\"",
+        "key_phrase": "يبدو إن حضرتك قلقان من نقطة الوقت في التشغيل؟",
+        "when": "لما العميل يتردد فجأة، يتهرب، أو يقفل في الكلام أثناء البيعة.",
+        "why": "تسمية المشاعر السلبية بتهدي مركز الخوف في المخ وبتخليه يحس إنك فاهمه ومشتري صحبته.",
+        "example": "العميل: محتاجين وقت نفكر. البياع: يبدو إن حضرتك قلقان إن السيستم الجديد يعطل الشغل؟ العميل: بالظبط! أصل الفريق عندي...",
+        "mistake": "إنك تتجاهل خوف العميل أو تدافع عن منتجك بردود سطحية زي \"لا مفيش قلق خالص\"."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A buyer says, 'Your price is pretty high.' What is the best labeling response?",
+          "options": [
+            "No it's not, we are cheaper than competitors.",
+            "Can I offer you a 10% discount right now?",
+            "Why do you think it's high?",
+            "It seems like you're concerned about getting a clear ROI on this investment."
+          ],
+          "explanation": "Labeling neutralizes emotional tension without being defensive or discounting early."
+        },
+        "ar": {
+          "question": "العميل قالك: 'السعر بتاعكم غالي شوية'. إيه أفضل رد بأسلوب التسمية (Labeling)؟",
+          "options": [
+            "لا خالص، إحنا أرخص من المنافسين.",
+            "طب إيه رأيك أعملك خصم 10% دلوقت؟",
+            "ليه شايفه غالي؟",
+            "يبدو إن حضرتك خايف إن العائد من الاستثمار ده ما يعوضش التكلفة؟"
+          ],
+          "explanation": "تسمية الخوف بتهدي التوتر من غير ما تدافع أو تضيع هامش ربحك فوراً."
+        }
+      }
+    }
+  ]
+}

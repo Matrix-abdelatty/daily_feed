@@ -1,5 +1,370 @@
 [
   {
+    "id": "2026-12-02_leadership_intent-based-delegation",
+    "number": 250,
+    "patch_number": 52,
+    "topic": "leadership",
+    "level": "advanced",
+    "tags": [
+      "leadership",
+      "delegation",
+      "autonomy"
+    ],
+    "created_at": "2026-12-02T01:32:14.215079+00:00",
+    "file": "cards/2026/2026-12-02_auto_03.json",
+    "en": {
+      "title": "Shift from 'What Should I Do?' to 'I Intent To...'",
+      "hook": "If your team asks you for permission on every detail, you built a bottleneck, not an organization.",
+      "key_phrase": "I intend to..."
+    },
+    "ar": {
+      "title": "حوّل فريقك من 'أعمل إيه؟' لـ 'أنا ناوي أعمل...'",
+      "hook": "لو فريقك بيسألك في كل خطوة تعملوا إيه، إنت كده عملت زحمة وعطلت الشغل مش بنيت بيزنس.",
+      "key_phrase": "أنا ناوي أعمل..."
+    }
+  },
+  {
+    "id": "2026-12-02_decision_making_10-10-10-rule-34",
+    "number": 249,
+    "patch_number": 52,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "decisions",
+      "clarity",
+      "stress"
+    ],
+    "created_at": "2026-12-02T01:32:14.215079+00:00",
+    "file": "cards/2026/2026-12-02_auto_03.json",
+    "en": {
+      "title": "Use the 10/10/10 Rule to Beat Overthinking",
+      "hook": "Stuck on an agonizing decision? Your brain is over-weighting immediate awkwardness over long-term impact.",
+      "key_phrase": "How will I feel about this decision in 10 months?"
+    },
+    "ar": {
+      "title": "استخدم قاعدة 10/10/10 عشان تخلص من التفكير الزائد",
+      "hook": "متردد في قرار صعب؟ دماغك حالياً مكبرة الإحراج الفوري ومستقلة بالنتيجة طويلة المدى.",
+      "key_phrase": "هكون حاسس بإيه ناحية القرار ده بعد 10 شهور؟"
+    }
+  },
+  {
+    "id": "2026-12-02_communication_labeling-emotions",
+    "number": 248,
+    "patch_number": 52,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "empathy",
+      "conflict",
+      "listening"
+    ],
+    "created_at": "2026-12-02T01:32:14.215079+00:00",
+    "file": "cards/2026/2026-12-02_auto_03.json",
+    "en": {
+      "title": "De-escalate Anger by Labeling the Emotion",
+      "hook": "Telling an angry person to 'calm down' is like throwing gasoline on a fire. Try naming their feeling instead.",
+      "key_phrase": "It sounds like you feel..."
+    },
+    "ar": {
+      "title": "سمّ الشعور عشان تظبط الشخص الغضبان",
+      "hook": "لما تقول لواحد زعلان 'اهدى'، كأنك بتكب بنزين على النار. جرب تسمي إحساسه بداله.",
+      "key_phrase": "يعني إنت حاسس إن..."
+    }
+  },
+  {
+    "id": "2026-12-02_career_brag-document",
+    "number": 247,
+    "patch_number": 52,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "career",
+      "promotion",
+      "visibility"
+    ],
+    "created_at": "2026-12-02T01:32:14.215079+00:00",
+    "file": "cards/2026/2026-12-02_auto_03.json",
+    "en": {
+      "title": "Keep a Weekly 'Impact Log' for Performance Reviews",
+      "hook": "When review time comes, you will forget 80% of what you achieved this year. Your boss forgot 95%.",
+      "key_phrase": "Here is the summary of project metrics and outcomes I delivered this quarter."
+    },
+    "ar": {
+      "title": "اعمل 'ملف إنجازات' يضمن لك الترقية",
+      "hook": "لما ييجي وقت التقييم السنوي، هتنسا 80% من اللي عملته، ومديرك هيكون نسي 95%.",
+      "key_phrase": "ده ملخص الأرقام والنتائج اللي حققتها الربع ده."
+    }
+  },
+  {
+    "id": "2026-12-02_business_pre-mortem-ritual",
+    "number": 246,
+    "patch_number": 52,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "strategy",
+      "risk",
+      "planning"
+    ],
+    "created_at": "2026-12-02T01:32:14.215079+00:00",
+    "file": "cards/2026/2026-12-02_auto_03.json",
+    "en": {
+      "title": "Run a Pre-Mortem Before Launching Any Project",
+      "hook": "We always analyze why projects fail after they crash. Doing it before is how you actually save them.",
+      "key_phrase": "Assume it is one year from now and this project completely failed."
+    },
+    "ar": {
+      "title": "اعمل 'تشريح قبل الوفاة' للمشروع قبل ما تبدأ",
+      "hook": "إحنا دايماً بنحلل المشاكل بعد ما المشروع يفشل.. لكن لو عملت ده قبل ما تبدأ هتقدر تنقذه بجد.",
+      "key_phrase": "افترضوا إننا بعد سنة من دلوقتي والمشروع فشل تماماً."
+    }
+  },
+  {
+    "id": "2026-12-02_sales_labeling-emotions",
+    "number": 245,
+    "patch_number": 51,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "negotiation",
+      "empathy"
+    ],
+    "created_at": "2026-12-02T01:29:12.454730+00:00",
+    "file": "cards/2026/2026-12-02_auto_02.json",
+    "en": {
+      "title": "Neutralize client hesitation by labeling their fear",
+      "hook": "Telling a hesitant client 'don't worry' actually makes them distrust you even more.",
+      "key_phrase": "It seems like you're worried about implementation time."
+    },
+    "ar": {
+      "title": "امتص تردد العميل بإنك تسمي الخوف اللي عنده",
+      "hook": "لما تقول لعميل متردد \"متخافش خالص\"، ده بيخليه يشك فيك ويعند أكتر!",
+      "key_phrase": "يبدو إن حضرتك قلقان من نقطة الوقت في التشغيل؟"
+    }
+  },
+  {
+    "id": "2026-12-02_psychology_peak-end-rule",
+    "number": 244,
+    "patch_number": 51,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "psychology",
+      "experience",
+      "memory"
+    ],
+    "created_at": "2026-12-02T01:29:12.454730+00:00",
+    "file": "cards/2026/2026-12-02_auto_02.json",
+    "en": {
+      "title": "Engineer long-term memories using the Peak-End Rule",
+      "hook": "People don't remember the average of an experience—they only remember two key moments.",
+      "key_phrase": "Let's make sure we end on a memorable win."
+    },
+    "ar": {
+      "title": "ابني انطباع ممتاز بقاعدة الذروة والنهاية",
+      "hook": "الناس مش بتفتكر كل تفاصيل التجربة اللي عاشوها، بيفتكروا لحظتين بس!",
+      "key_phrase": "لازم ننهي الاجتماع بنقطة إيجابية تفتح النفس."
+    }
+  },
+  {
+    "id": "2026-12-02_productivity_five-minute-rule",
+    "number": 243,
+    "patch_number": 51,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "focus",
+      "procrastination"
+    ],
+    "created_at": "2026-12-02T01:29:12.454730+00:00",
+    "file": "cards/2026/2026-12-02_auto_02.json",
+    "en": {
+      "title": "Trick procrastination with the 5-minute commitment rule",
+      "hook": "Staring at a massive, boring spreadsheet makes your brain want to scroll social media instead.",
+      "key_phrase": "I'll just do 5 minutes of this."
+    },
+    "ar": {
+      "title": "اضحك على التسويف بقاعدة الـ 5 دقائق",
+      "hook": "لما تقعد قدام تقرير طويل ورخم، مخك بيهرب فوراً للسكرولينج على السوشيال ميديا.",
+      "key_phrase": "هشتغل عليها 5 دقايق بس وخلاص."
+    }
+  },
+  {
+    "id": "2026-12-02_persuasion_because-justification",
+    "number": 242,
+    "patch_number": 51,
+    "topic": "persuasion",
+    "level": "beginner",
+    "tags": [
+      "persuasion",
+      "communication",
+      "influence"
+    ],
+    "created_at": "2026-12-02T01:29:12.454730+00:00",
+    "file": "cards/2026/2026-12-02_auto_02.json",
+    "en": {
+      "title": "Give a reason—any reason—to double your compliance rate",
+      "hook": "People naturally hate being interrupted, but adding a single key word instantly lowers their guard.",
+      "key_phrase": "Can I do X, because Y?"
+    },
+    "ar": {
+      "title": "استخدم كلمة \"عشان\" عشان تضاعف فرصة موافقة اللي قدامك",
+      "hook": "الناس بطبعها بتتضايق لما تطلب منها حاجة، بس كلمة واحدة تقدر تخليهم يستجيبوا على طول.",
+      "key_phrase": "ممكن أعمل كذا، عشان محتاج كذا؟"
+    }
+  },
+  {
+    "id": "2026-12-02_decision_making_10-10-10-rule",
+    "number": 241,
+    "patch_number": 51,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "decisions",
+      "mindset",
+      "clarity"
+    ],
+    "created_at": "2026-12-02T01:29:12.454730+00:00",
+    "file": "cards/2026/2026-12-02_auto_02.json",
+    "en": {
+      "title": "Use 10-10-10 to break short-term decision paralysis",
+      "hook": "You are spiraling over a risky email. Your brain treats a slight awkwardness like a tiger attack.",
+      "key_phrase": "How will I feel about this in 10 minutes, 10 months, and 10 years?"
+    },
+    "ar": {
+      "title": "استخدم قاعدة 10-10-10 عشان تخلص من التفكير الزيادة",
+      "hook": "محتار تبعت الإيميل وخايف؟ مخك بيتعامل مع الموقف المحرج الكسيف كأنه خطر حياة أو موت.",
+      "key_phrase": "إحساسي هيبقى إيه ناحية القرار ده بعد 10 دقايق، 10 شهور، و10 سنين؟"
+    }
+  },
+  {
+    "id": "2026-12-02_money_48-hour-wishlist",
+    "number": 240,
+    "patch_number": 50,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "personal-finance",
+      "budgeting",
+      "habits",
+      "mindset"
+    ],
+    "created_at": "2026-12-02T01:22:23.983862+00:00",
+    "file": "cards/2026/2026-12-02_auto_01.json",
+    "en": {
+      "title": "Pause impulse buying with the 48-hour wishlist rule",
+      "hook": "E-commerce sites spend billions on '1-Click Buy' buttons to bypass your brain's rational filter.",
+      "key_phrase": "Wishlist today, decide in 48 hours."
+    },
+    "ar": {
+      "title": "وقف الشراء الاندفاعي بقاعدة الـ 48 ساعة",
+      "hook": "مواقع التسوق بتصرف ملايين عشان تخلي زرار 'اشتري الآن' يضحك على عقلك ويخليك تشتري قبل ما تفكر.",
+      "key_phrase": "حطها في القائمة النهاردة، وفكر بعد 48 ساعة."
+    }
+  },
+  {
+    "id": "2026-12-02_meetings_five-minute-wrap",
+    "number": 239,
+    "patch_number": 50,
+    "topic": "meetings",
+    "level": "beginner",
+    "tags": [
+      "accountability",
+      "productivity",
+      "management",
+      "teamwork"
+    ],
+    "created_at": "2026-12-02T01:22:23.983862+00:00",
+    "file": "cards/2026/2026-12-02_auto_01.json",
+    "en": {
+      "title": "Lock in accountability before anyone leaves the call",
+      "hook": "80% of meeting action items vanish the moment the call ends because nobody explicitly owns them.",
+      "key_phrase": "Who owns what by when?"
+    },
+    "ar": {
+      "title": "اطلب التزام واضح من كل شخص قبل ما تنهي المكالمة",
+      "hook": "80% من القرارات والمهام بتتبخر أول ما تقفل الاجتماع لأن محدش اتحدد بالاسم يعمل إيه بالظبط.",
+      "key_phrase": "مين هيسلم إيه وإمتى بالظبط؟"
+    }
+  },
+  {
+    "id": "2026-12-02_learning_feynman-jargon-test",
+    "number": 238,
+    "patch_number": 50,
+    "topic": "learning",
+    "level": "intermediate",
+    "tags": [
+      "skill-building",
+      "feynman",
+      "comprehension",
+      "study"
+    ],
+    "created_at": "2026-12-02T01:22:23.983862+00:00",
+    "file": "cards/2026/2026-12-02_auto_01.json",
+    "en": {
+      "title": "Test your learning by completely eliminating jargon",
+      "hook": "Physicist Richard Feynman noticed that people often hide their lack of knowledge behind complex terminology.",
+      "key_phrase": "How would I explain this to a 10-year-old?"
+    },
+    "ar": {
+      "title": "اختبر فهمك لأي فكرة باختبار إلغاء المصطلحات الصعبة",
+      "hook": "العالم ريتشارد فاينمان لاحظ إن معظم الناس بتداري عدم فهمها للمواضيع الصعبة ورا مصطلحات معقدة.",
+      "key_phrase": "ازاي أشرح الفكرة دي لطفل عنده 10 سنين؟"
+    }
+  },
+  {
+    "id": "2026-12-02_decision_making_two-way-doors",
+    "number": 237,
+    "patch_number": 50,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "decisions",
+      "speed",
+      "leadership"
+    ],
+    "created_at": "2026-12-02T01:22:23.983862+00:00",
+    "file": "cards/2026/2026-12-02_auto_01.json",
+    "en": {
+      "title": "Speed up decisions with the Two-Way Door rule",
+      "hook": "Amazon makes thousands of decisions daily without slowing down. Their secret? Spotting doors you can walk back through.",
+      "key_phrase": "Is this a one-way or a two-way door?"
+    },
+    "ar": {
+      "title": "خد قراراتك أسرع بقاعدة الباب المفتوح للناحيتين",
+      "hook": "شركة زي أمازون بتاخد آلاف القرارات يومياً من غير ما تعطل.. سرهم؟ بيعرفوا يفرّقوا بين القرار اللي ينفع نرجع فيه والقرار اللي مفيوش رجوع.",
+      "key_phrase": "هل القرار ده باب برجلين ولا باب مقفول من ناحية واحدة؟"
+    }
+  },
+  {
+    "id": "2026-12-02_communication_bluf-method",
+    "number": 236,
+    "patch_number": 50,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "writing",
+      "email",
+      "clarity",
+      "productivity"
+    ],
+    "created_at": "2026-12-02T01:22:23.983862+00:00",
+    "file": "cards/2026/2026-12-02_auto_01.json",
+    "en": {
+      "title": "Put your main request in the very first sentence",
+      "hook": "Busy people don't read long emails to find the point. They glance, get confused, and archive.",
+      "key_phrase": "Action needed: [Request] by [Date]."
+    },
+    "ar": {
+      "title": "حط طلبك الأساسي في أول جملة في الإيميل",
+      "hook": "الناس المشغولة مش هتقعد تقرا إيميل طويل عشان تفهم انت عايز إيه.. هيبصوا بصة سريعة، يتلخبطوا، ويأجلوا الرد.",
+      "key_phrase": "مطلوب موافقة على: [الطلب] قبل [المعاد]."
+    }
+  },
+  {
     "id": "2026-11-29_sales_labeling-price-objections",
     "number": 235,
     "patch_number": 49,

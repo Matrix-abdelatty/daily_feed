@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-02_auto_01",
+  "created_at": "2026-12-02T01:22:23.983862+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-02_decision_making_two-way-doors",
+      "created_at": "2026-12-02T01:22:23.983862+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "productivity",
+        "decisions",
+        "speed",
+        "leadership"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Speed up decisions with the Two-Way Door rule",
+        "hook": "Amazon makes thousands of decisions daily without slowing down. Their secret? Spotting doors you can walk back through.",
+        "action": "Ask: 'If this goes wrong, can we easily revert it?' If yes, make the decision in under 10 minutes with current data.",
+        "key_phrase": "Is this a one-way or a two-way door?",
+        "when": "When you feel stuck analyzing low-risk decisions like email copy, meeting times, or software tools.",
+        "why": "90% of decisions are reversible. Treating reversible choices like permanent ones causes decision fatigue and delays.",
+        "example": "'We've debated the landing page title for 3 days.' -> 'Is it a one-way or two-way door?' -> 'Two-way, we can change it in 5 mins.' -> 'Pick option A now.'",
+        "mistake": "Spending days researching minor choices as if they are permanent contracts."
+      },
+      "ar": {
+        "title": "خد قراراتك أسرع بقاعدة الباب المفتوح للناحيتين",
+        "hook": "شركة زي أمازون بتاخد آلاف القرارات يومياً من غير ما تعطل.. سرهم؟ بيعرفوا يفرّقوا بين القرار اللي ينفع نرجع فيه والقرار اللي مفيوش رجوع.",
+        "action": "اسأل نفسك: 'لو القرار ده طلع غلط، ينفع نرجع فيه بسهولة؟' لو ينفع، خد القرار في أقل من 10 دقائق بالمؤشرات اللي معاك حالياً.",
+        "key_phrase": "هل القرار ده باب برجلين ولا باب مقفول من ناحية واحدة؟",
+        "when": "لما تلاقي نفسك متوتر ومحتار في قرارات بسيطة زي اختيار عنوان إيميل، أو معاد اجتماع، أو برنامج شغل جديد.",
+        "why": "90% من القرارات ينفع نعدلها عادي. لما تدي القرارات البسيطة أهمية زي القرارات المصيرية بتستنزف طاقتك على الفاضي.",
+        "example": "'بقالمنا 3 أيام بنتناقش في عنوان الصفحة.' -> 'هو القرار ده باب ينفع نرجع فيه؟' -> 'أه عادي ده يتغير في دقيقتين.' -> 'خلاص اختار أصل أ دلوقتي وتوكل على الله.'",
+        "mistake": "إنك تقعد أيام تدرس قرار بسيط وكأنه عقد بيع ملوش رجعة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Your team has spent two hours debating which color to use for a newsletter sign-up button. What should you do?",
+          "options": [
+            "Schedule a follow-up focus group meeting next week to test colors.",
+            "Identify it as a two-way door decision, pick a color now, and test performance live.",
+            "Escalate the debate to upper management to make the final call.",
+            "Delay the newsletter launch until full team consensus is reached."
+          ],
+          "explanation": "Changing a button color is a fast, reversible choice (two-way door). Action beats endless analysis for low-risk decisions."
+        },
+        "ar": {
+          "question": "فريقك بقاله ساعتين بيتناقش في لون زرار التسجيل في الإيميل. تتصرف ازاي؟",
+          "options": [
+            "تعمل اجتماع تاني الأسبوع الجاي عشان تعملوا استطلاع رأي.",
+            "تتعامل معاه كقرار ينفع نرجع فيه، تختار لون فوراً وتجربه في الواقع.",
+            "تبعث للادارة العليا هي اللي تختار اللون.",
+            "تأجل بعث الإيميل لحد ما الكل يتفق 100%."
+          ],
+          "explanation": "تغيير لون الزرار قرار سهل نرجع فيه (باب برجلين)، فالمطلوب تاخد قرار سريع وتجرب بدل تضيع الوقت."
+        }
+      }
+    },
+    {
+      "id": "2026-12-02_communication_bluf-method",
+      "created_at": "2026-12-02T01:22:23.983862+00:00",
+      "topic": "communication",
+      "tags": [
+        "writing",
+        "email",
+        "clarity",
+        "productivity"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Put your main request in the very first sentence",
+        "hook": "Busy people don't read long emails to find the point. They glance, get confused, and archive.",
+        "action": "Start every work message with your exact request and deadline upfront before giving any background context.",
+        "key_phrase": "Action needed: [Request] by [Date].",
+        "when": "Writing emails or chat messages to managers, clients, or busy colleagues.",
+        "why": "Cognitive load drops when the reader immediately understands what action is expected of them.",
+        "example": "Instead of 3 backstory paragraphs, write: 'Action needed: Approve $200 server upgrade by 3 PM. Context below: Server load reached 95% today...'",
+        "mistake": "Burying your call-to-action at the very end of a long narrative paragraph."
+      },
+      "ar": {
+        "title": "حط طلبك الأساسي في أول جملة في الإيميل",
+        "hook": "الناس المشغولة مش هتقعد تقرا إيميل طويل عشان تفهم انت عايز إيه.. هيبصوا بصة سريعة، يتلخبطوا، ويأجلوا الرد.",
+        "action": "ابدأ أي رسالة شغل بالطلب المطلوب بالظبط والميعاد النهائي قبل ما تحكي أي تفاصيل أو خلفيات.",
+        "key_phrase": "مطلوب موافقة على: [الطلب] قبل [المعاد].",
+        "when": "وانت بتبعث إيميل أو رسالة لمديرك، لعميل، أو لزميل مشغول.",
+        "why": "المخ بيرتاح لما يفهم المطلوب منه فوراً، فبياخد قرار أسرع بدل ما يتشتت في التفاصيل.",
+        "example": "بدل ما تكتب 3 فقرات تشرح المشكلة، اكتب: 'مطلوب موافقة: اعتماد 200$ لسيرفر جديد قبل الساعة 3. التفاصيل: السيرفر وصل 95% حمولة...'",
+        "mistake": "إنك تحكي القصة كلها وتخبي الطلب في أخر سطر في الإيميل."
+      },
+      "ar_quiz": null,
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You need your director to sign a vendor contract today. What is the best opening line for your email?",
+          "options": [
+            "Hope you are having a great week! Yesterday we reviewed vendor profiles...",
+            "Attached is the vendor context history and financial report for Q4.",
+            "Action needed: Please sign the attached vendor contract by 4 PM today.",
+            "We have been negotiating with vendor X for 2 weeks and finally reached terms."
+          ],
+          "explanation": "Starting directly with the actionable request (BLUF) gets immediate clarity and priority from busy decision-makers."
+        },
+        "ar": {
+          "question": "محتاج مديرك يوقع عقد مع مورد النهاردة ضروري. إيه أحسن جملة تبدأ بيها الإيميل؟",
+          "options": [
+            "أتمنى تكون بخير! أمبارح كنا بنراجع ملفات الموردين...",
+            "مرفق ملف التاريخ الكامل للمورد والتقرير المالي للربع الأخير.",
+            "مطلوب إجراء: توقيع عقد المورد المرفق قبل الساعة 4 مساءً النهاردة.",
+            "احنا بنفاوض المورد ده بقالنا أسبوعين وأخيراً وصلنا لاتفاق."
+          ],
+          "explanation": "البداية بطلب واضح ومحدد بالميعاد بتخلي المدير ياخد إجراء فوراً من غير ما يتشتت."
+        }
+      }
+    },
+    {
+      "id": "2026-12-02_learning_feynman-jargon-test",
+      "created_at": "2026-12-02T01:22:23.983862+00:00",
+      "topic": "learning",
+      "tags": [
+        "skill-building",
+        "feynman",
+        "comprehension",
+        "study"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Test your learning by completely eliminating jargon",
+        "hook": "Physicist Richard Feynman noticed that people often hide their lack of knowledge behind complex terminology.",
+        "action": "Write down the concept you are studying on paper using zero technical buzzwords. If you stall, review that specific gap.",
+        "key_phrase": "How would I explain this to a 10-year-old?",
+        "when": "Learning complex business tools, financial models, or technical frameworks.",
+        "why": "Jargon creates a false sense of mastery. Forcing plain words exposes missing mental links.",
+        "example": "Explaining APIs: Don't say 'Application Programming Interface handling HTTP calls'. Say 'It's like a waiter taking your order to the kitchen and bringing food back.'",
+        "mistake": "Memorizing technical definitions word-for-word without understanding the mechanics."
+      },
+      "ar": {
+        "title": "اختبر فهمك لأي فكرة باختبار إلغاء المصطلحات الصعبة",
+        "hook": "العالم ريتشارد فاينمان لاحظ إن معظم الناس بتداري عدم فهمها للمواضيع الصعبة ورا مصطلحات معقدة.",
+        "action": "اكتب المفهوم اللي بتتعلمه على ورقة من غير ما تستخدم أي مصطلحات تخص المجال. لو عطلت في حتة، ارجع اقرا الحتة دي تاني.",
+        "key_phrase": "ازاي أشرح الفكرة دي لطفل عنده 10 سنين؟",
+        "when": "وانت بتتعلم مجال جديد، تقنية معقدة، أو مصطلحات بيزنس جديدة.",
+        "why": "المصطلحات الكبيرة بتديك إحساس مزيف بالفهم. الكلام البسيط هو الوحيد اللي بيبيّن الحتت الفاضية في مخك.",
+        "example": "بتشرح الـ API؟ بلاش تقول 'واجهة برمجة تطبيقات بتنقل طلبات HTTP'. قول 'زي الويتر في المطعم، بياخد طلبك يوديه المطبخ ويرجعلك بالأكل.'",
+        "mistake": "إنك تحفظ التعريفات الحرفية المعقدة من غير ما تكون فاهم الفكرة ببساطة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You want to check if you truly understand your company's new cloud architecture. What is the best test?",
+          "options": [
+            "Explain how it works to a non-technical friend using simple everyday analogies.",
+            "Re-read the technical documentation and memo three more times.",
+            "Recite the architectural diagram terminology from memory.",
+            "Use standard industry acronyms in your next presentation to sound authoritative."
+          ],
+          "explanation": "If you can translate complex mechanics into everyday terms, you truly understand the concepts underlying the jargon."
+        },
+        "ar": {
+          "question": "عايز تضمن إنك فاهم النظام السحابي (Cloud) الجديد بتاع الشركة صح. إيه أفضل اختبار؟",
+          "options": [
+            "تشرح الفكرة لصاحبك اللي ملوش في التكنولوجيا باستعمال تشبيهات بسيطة من الحياة.",
+            "تقرا الملف التقني والشرح 3 مرات كمان.",
+            "تحفظ أسامي الأجهزة والأنظمة ورسمة التوضيح زي ما هي.",
+            "تستخدم مصطلحات إنجليزية معقدة في العرض الجاي عشان تبان فاهم."
+          ],
+          "explanation": "قدرتك على شرح فكرة معقدة بكلمات بسيطة جداً هي الإثبات الحقيقي إنك فاهمها مش حافظها."
+        }
+      }
+    },
+    {
+      "id": "2026-12-02_meetings_five-minute-wrap",
+      "created_at": "2026-12-02T01:22:23.983862+00:00",
+      "topic": "meetings",
+      "tags": [
+        "accountability",
+        "productivity",
+        "management",
+        "teamwork"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Lock in accountability before anyone leaves the call",
+        "hook": "80% of meeting action items vanish the moment the call ends because nobody explicitly owns them.",
+        "action": "Stop the meeting 5 minutes early and ask each attendee to state their single clear deliverable and deadline out loud.",
+        "key_phrase": "Who owns what by when?",
+        "when": "In the final 5 minutes of any internal or client meeting.",
+        "why": "Verbal commitment in front of peers creates psychological ownership and eliminates post-meeting confusion.",
+        "example": "'Great discussion. Let's wrap up. Sarah, what's your deliverable?' -> 'I'll email the client proposal draft by Thursday 2 PM.' -> 'Perfect.'",
+        "mistake": "Ending meetings with vague statements like 'Great, let's keep in touch on this!'"
+      },
+      "ar": {
+        "title": "اطلب التزام واضح من كل شخص قبل ما تنهي المكالمة",
+        "hook": "80% من القرارات والمهام بتتبخر أول ما تقفل الاجتماع لأن محدش اتحدد بالاسم يعمل إيه بالظبط.",
+        "action": "وقف الاجتماع قبل معاده بـ 5 دقائق وخلي كل واحد ينطق بصوت عالي إيه مهمته المحددة وميعاد تسليمها.",
+        "key_phrase": "مين هيسلم إيه وإمتى بالظبط؟",
+        "when": "في آخر 5 دقائق من أي اجتماع شغل أو مع عميل.",
+        "why": "التعهد الشخصي بالصوت قدام زمايله بيخلق مسؤولية ونفسية الالتزام وبيمنع التهرب بعدها.",
+        "example": "'تمام يا شباب، قبل ما نقفل: سارة، إيه تسليمك؟' -> 'هبعت مسودة العرض للعميل الخميس الساعة 2.' -> 'ممتاز، كدة اتّفقنا.'",
+        "mistake": "إنهاء الاجتماع بجمل عايمة زي 'تمام يا جماعة، نبقى نتابع الموضوع ده سوى!'"
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A project meeting is ending, and several tasks were discussed. How should the meeting leader wrap up?",
+          "options": [
+            "Send a 10-paragraph summary email to everyone tomorrow morning.",
+            "Ask: 'Does anyone have any general questions before we end?'",
+            "Assume everyone wrote down their own tasks during the meeting.",
+            "Go around the room and ask each person to state their task and deadline."
+          ],
+          "explanation": "Having attendees state their own specific commitments out loud ensures complete clarity and accountability."
+        },
+        "ar": {
+          "question": "اجتماع المشروع بيخلص وكان فيه مهام كتير اتكلمتوا فيها. قائد الاجتماع ينهيه ازاي؟",
+          "options": [
+            "يبعت إيميل طويل جداً بكرة الصبح فيه كل اللي اتقال.",
+            "يسأل: 'حد عنده أي سؤال عام قبل ما نقفل؟'",
+            "يفترض إن كل واحد كتب المهام بتاعته بنفسه خلاص.",
+            "يمر على الحاضرين واحد واحد ويطلب منهم يقولوا مهمتهم وميعاد التسليم."
+          ],
+          "explanation": "لما كل شخص ينطق مهمته وميعادها بنفسه قدام الكل، بيزيد الالتزام وبيختفي اللبس."
+        }
+      }
+    },
+    {
+      "id": "2026-12-02_money_48-hour-wishlist",
+      "created_at": "2026-12-02T01:22:23.983862+00:00",
+      "topic": "money",
+      "tags": [
+        "personal-finance",
+        "budgeting",
+        "habits",
+        "mindset"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Pause impulse buying with the 48-hour wishlist rule",
+        "hook": "E-commerce sites spend billions on '1-Click Buy' buttons to bypass your brain's rational filter.",
+        "action": "When wanting an unplanned non-essential item, add it to a wishlist document with today's date. Buy only if you still want it 48 hours later.",
+        "key_phrase": "Wishlist today, decide in 48 hours.",
+        "when": "Shopping online or browsing sales while feeling bored, tired, or stressed.",
+        "why": "Delaying gratification lets emotional dopamine spikes fade, handing control back to your rational brain.",
+        "example": "You see a $120 smart gadget on sale. Instead of buying instantly, paste the link in a note titled 'Check Nov 14'. Two days later, you realize you don't even want it.",
+        "mistake": "Buying non-essential items immediately to get a temporary mood boost."
+      },
+      "ar": {
+        "title": "وقف الشراء الاندفاعي بقاعدة الـ 48 ساعة",
+        "hook": "مواقع التسوق بتصرف ملايين عشان تخلي زرار 'اشتري الآن' يضحك على عقلك ويخليك تشتري قبل ما تفكر.",
+        "action": "لما تعجبك حاجة مش أساسية، حطها في قائمة أمنيات (Wishlist) واكتب جنبها تاريخ النهاردة. اشترها بس لو لسه عايزها بعد 48 ساعة.",
+        "key_phrase": "حطها في القائمة النهاردة، وفكر بعد 48 ساعة.",
+        "when": "وانت بتتصفح مواقع التسوق في وقت زهق، تعب، أو بعد يوم شغل طويل.",
+        "why": "تأجيل الشراء بيهدّي اندفاع الدوبامين المؤقت، وبيرجع عقلك المنطقي يقيم هل المشتريات دي تستاهل فعلاً ولا لأ.",
+        "example": "شفت ساعة سمارت عليها خصم. بدل ما تشتري فوراً، حط اللينك في نوتة باسم 'الجمعة الساعة 5'. بعد يومين هتكتشف إن الموضوع مكانش فارق معاك أصلاً.",
+        "mistake": "إنك تشتري حاجات مش محتاجها فوراً عشان تحس بمزاج حلو لحظي."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You are feeling stressed late at night and find a expensive jacket online on sale. What is the smartest move?",
+          "options": [
+            "Buy it immediately before the discount timer expires.",
+            "Add it to a note app with the date and set a reminder for 48 hours later.",
+            "Buy it now, but promise yourself to save money next month.",
+            "Ask a colleague tomorrow if they think the jacket fits your style."
+          ],
+          "explanation": "Enforcing a mandatory 48-hour cool-off period cuts out emotional impulse spending entirely."
+        },
+        "ar": {
+          "question": "حاسس بضغط ومزاجك مش تمام بليل، وشفت جاكيت غالي عليه خصم على النت. إيه أذكى تصرف؟",
+          "options": [
+            "تشتريه فوراً قبل ما عداد الخصم يخلص.",
+            "تحط اللينك في الملاحظات وتعمل تذكير بعد 48 ساعة.",
+            "تشتريه دلوقتي وتوعد نفسك توفر الشهر الجاي.",
+            "تسأل زميلك بكرة في الشغل هل الجاكيت ده يليق عليك ولا لأ."
+          ],
+          "explanation": "مهلة الـ 48 ساعة بتديك فرصة تفصل بين رغبة الشراء اللحظية وبين الاحتياج الحقيقي."
+        }
+      }
+    }
+  ]
+}

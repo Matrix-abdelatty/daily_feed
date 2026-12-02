@@ -1,11 +1,86 @@
 {
-  "generated_at": "2026-11-29T15:22:16.789683+00:00",
-  "total_files": 49,
-  "total_patches": 49,
-  "total_cards": 235,
+  "generated_at": "2026-12-02T01:35:37.372263+00:00",
+  "total_files": 52,
+  "total_patches": 52,
+  "total_cards": 250,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-02_auto_03",
+      "path": "cards/2026/2026-12-02_auto_03.json",
+      "date": "2026-12-02",
+      "created_at": "2026-12-02T01:32:14.215079+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-02_business_pre-mortem-ritual",
+        "2026-12-02_career_brag-document",
+        "2026-12-02_communication_labeling-emotions",
+        "2026-12-02_decision_making_10-10-10-rule-34",
+        "2026-12-02_leadership_intent-based-delegation"
+      ],
+      "patch_number": 52,
+      "card_numbers": [
+        246,
+        247,
+        248,
+        249,
+        250
+      ],
+      "min_number": 246,
+      "max_number": 250
+    },
+    {
+      "batch_id": "2026-12-02_auto_02",
+      "path": "cards/2026/2026-12-02_auto_02.json",
+      "date": "2026-12-02",
+      "created_at": "2026-12-02T01:29:12.454730+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-02_decision_making_10-10-10-rule",
+        "2026-12-02_persuasion_because-justification",
+        "2026-12-02_productivity_five-minute-rule",
+        "2026-12-02_psychology_peak-end-rule",
+        "2026-12-02_sales_labeling-emotions"
+      ],
+      "patch_number": 51,
+      "card_numbers": [
+        241,
+        242,
+        243,
+        244,
+        245
+      ],
+      "min_number": 241,
+      "max_number": 245
+    },
+    {
+      "batch_id": "2026-12-02_auto_01",
+      "path": "cards/2026/2026-12-02_auto_01.json",
+      "date": "2026-12-02",
+      "created_at": "2026-12-02T01:22:23.983862+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-02_decision_making_two-way-doors",
+        "2026-12-02_communication_bluf-method",
+        "2026-12-02_learning_feynman-jargon-test",
+        "2026-12-02_meetings_five-minute-wrap",
+        "2026-12-02_money_48-hour-wishlist"
+      ],
+      "patch_number": 50,
+      "card_numbers": [
+        236,
+        237,
+        238,
+        239,
+        240
+      ],
+      "min_number": 236,
+      "max_number": 240
+    },
     {
       "batch_id": "2026-11-29_auto_03",
       "path": "cards/2026/2026-11-29_auto_03.json",
