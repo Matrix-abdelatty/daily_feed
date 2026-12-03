@@ -1,5 +1,100 @@
 [
   {
+    "id": "2026-12-03_sales_3question_close",
+    "number": 254,
+    "patch_number": 55,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "closing",
+      "questions",
+      "sales"
+    ],
+    "created_at": "2026-12-03T06:51:18.221964+00:00",
+    "file": "cards/2026/2026-12-03_auto_03.json",
+    "en": {
+      "title": "Use the 3‑Question Close to lock in deals",
+      "hook": "Ever watched a prospect stall and thought you’re losing them? One quick trio of questions flips the script.",
+      "key_phrase": "Which start date works best for you?"
+    },
+    "ar": {
+      "title": "استخدم طريقة الإغلاق بـ 3 أسئلة",
+      "hook": "أنت بتشوف العميل متردد وفكرت هتضيع الصفقة؟ 3 أسئلة سريعة تغير الموقف.",
+      "key_phrase": "أنهي ميعاد بداية يناسبك؟"
+    }
+  },
+  {
+    "id": "2026-12-03_negotiation_mirror-pause",
+    "number": 253,
+    "patch_number": 54,
+    "topic": "negotiation",
+    "level": "beginner",
+    "tags": [
+      "silence",
+      "leverage"
+    ],
+    "created_at": "2026-12-03T06:39:17.531789+00:00",
+    "file": "cards/2026/2026-12-03_auto_02.json",
+    "en": {
+      "title": "Use the mirrored pause to gain leverage",
+      "hook": "In my last salary talk, I let silence do the heavy lifting and got $5k more.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "استخدم الصمت المكرر لتقوي موقفك",
+      "hook": "في مكالمة الراتب الأخيرة، خليت الصمت يشتغل وطلعت ب5 آلاف أكتر.",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2026-12-03_psychology_name-feeling",
+    "number": 252,
+    "patch_number": 53,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "psychology",
+      "communication",
+      "conflict"
+    ],
+    "created_at": "2026-12-03T06:22:25.482168+00:00",
+    "file": "cards/2026/2026-12-03_auto_01.json",
+    "en": {
+      "title": "Name the feeling to calm a heated chat",
+      "hook": "Ever felt a conversation spiral because nobody admits how they feel?",
+      "key_phrase": "I hear you’re feeling ___"
+    },
+    "ar": {
+      "title": "سمِّي الإحساس عشان تهدي الكلام",
+      "hook": "حسيت إن النقاش بقى نار ومحدش عارف يوضح إحساسه؟",
+      "key_phrase": "أنا سامع إنك حاسس بـ ___"
+    }
+  },
+  {
+    "id": "2026-12-03_business_three-questions",
+    "number": 251,
+    "patch_number": 53,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "business",
+      "finance",
+      "analysis"
+    ],
+    "created_at": "2026-12-03T06:22:25.482168+00:00",
+    "file": "cards/2026/2026-12-03_auto_01.json",
+    "en": {
+      "title": "Three quick questions to spot profit leaks",
+      "hook": "I once lost $5k a month before I realized a tiny oversight was draining cash.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "ثلاث أسئلة سريعة تكشف تسريب الأرباح",
+      "hook": "كنت بخسر 5 آلاف دولار كل شهر لحد ما لاحظت غلطة بسيطة بتسرّب الفلوس.",
+      "key_phrase": ""
+    }
+  },
+  {
     "id": "2026-12-02_leadership_intent-based-delegation",
     "number": 250,
     "patch_number": 52,

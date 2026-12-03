@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-03_auto_02",
+  "created_at": "2026-12-03T06:39:17.531789+00:00",
+  "source": "groq:openai/gpt-oss-120b",
+  "cards": [
+    {
+      "id": "2026-12-03_negotiation_mirror-pause",
+      "created_at": "2026-12-03T06:39:17.531789+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "silence",
+        "leverage"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the mirrored pause to gain leverage",
+        "hook": "In my last salary talk, I let silence do the heavy lifting and got $5k more.",
+        "action": "When the other side states a number, repeat it back (“So $70k?”) and stay silent for 5‑7 seconds.",
+        "key_phrase": "",
+        "when": "During any negotiation when a figure is proposed.",
+        "why": "Silence creates discomfort, prompting the counterpart to fill the gap with a better offer.",
+        "example": "Employer: “We can offer $70,000.” You: “$70,000?” *silence* Employer: “We could stretch to $75,000.”",
+        "mistake": "Filling the silence with filler words or immediate acceptance."
+      },
+      "ar": {
+        "title": "استخدم الصمت المكرر لتقوي موقفك",
+        "hook": "في مكالمة الراتب الأخيرة، خليت الصمت يشتغل وطلعت ب5 آلاف أكتر.",
+        "action": "لما الطرف التاني يذكر رقم، كرره (“يعني 70 ألف؟”) وسكت 5‑7 ثواني.",
+        "key_phrase": "",
+        "when": "في أي تفاوض لما يقدّموا رقم.",
+        "why": "الصمت بيخلّي الطرف التاني يتوتر ويحاول يحسّن العرض عشان يملأ الفراغ.",
+        "example": "المدير: “نقدر نديك 70 ألف.” إنت: “70 ألف؟” *صمت* المدير: “ممكن نزود لـ75 ألف.”",
+        "mistake": "إنك تكسر الصمت بكلام فاضي أو توافق فورًا."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Your boss offers a salary of $70k. What’s the best reply?",
+          "options": [
+            "Mirror the number and pause",
+            "Accept immediately",
+            "Counter with $90k",
+            "Ask about benefits"
+          ],
+          "explanation": "Mirroring and pausing leverages discomfort, often leading to a higher counter‑offer. Jumping to acceptance or an extreme counter loses that leverage."
+        },
+        "ar": {
+          "question": "مديرك عرض عليك 70 ألف. إيه أحسن رد؟",
+          "options": [
+            "تكرر الرقم وتسكت",
+            "تقبله فورًا",
+            "تطلب 90 ألف",
+            "تسأل عن المزايا"
+          ],
+          "explanation": "تكرار الرقم مع الصمت بيستغل التوتر وبيخلي الطرف التاني يحسّن العرض. القبول فورًا أو طلب رقم عالي جدًا بيضيع الفرصة."
+        }
+      }
+    }
+  ]
+}

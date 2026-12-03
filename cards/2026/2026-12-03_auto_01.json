@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-03_auto_01",
+  "created_at": "2026-12-03T06:22:25.482168+00:00",
+  "source": "groq:openai/gpt-oss-120b",
+  "cards": [
+    {
+      "id": "2026-12-03_psychology_name-feeling",
+      "created_at": "2026-12-03T06:22:25.482168+00:00",
+      "topic": "psychology",
+      "tags": [
+        "psychology",
+        "communication",
+        "conflict"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Name the feeling to calm a heated chat",
+        "hook": "Ever felt a conversation spiral because nobody admits how they feel?",
+        "action": "When tension rises, say “I hear you’re feeling ___”. Fill the blank with the emotion you observe.",
+        "key_phrase": "I hear you’re feeling ___",
+        "when": "During a conflict or heated discussion",
+        "why": "Labeling emotions triggers the brain’s calming response, reducing fight‑or‑flight.",
+        "example": "Colleague: “I’m furious the report’s late!”\nYou: “I hear you’re feeling furious about the deadline. Let’s see how we can fix it.”",
+        "mistake": "Ignoring the emotion or arguing instead of naming it"
+      },
+      "ar": {
+        "title": "سمِّي الإحساس عشان تهدي الكلام",
+        "hook": "حسيت إن النقاش بقى نار ومحدش عارف يوضح إحساسه؟",
+        "action": "لما التوتر يزيد قول: “أنا سامع إنك حاسس بـ ___”. حط الإحساس اللي شايفه.",
+        "key_phrase": "أنا سامع إنك حاسس بـ ___",
+        "when": "وقت الخلاف أو نقاش حار",
+        "why": "تسمية المشاعر بتفعل رد فعل مهدئ في المخ، بتقلل من رد الفعل القتالي",
+        "example": "زميل: “أنا غاضب إن التقرير متأخر!”\nأنت: “أنا سامع إنك حاسس بالغضب بخصوص الموعد. يلا نشوف إزاي نحل المشكلة.”",
+        "mistake": "تجاهل الإحساس أو الجدال بدل ما تسميه"
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Your teammate says, “I’m frustrated because the deadline moved.” What’s the best reply?",
+          "options": [
+            "That’s not my problem.",
+            "I understand you’re frustrated.",
+            "We need to speed up now.",
+            "Let’s ignore it."
+          ],
+          "explanation": "Acknowledging the feeling (“I understand you’re frustrated”) validates emotion and opens a collaborative tone. Ignoring or jumping to solutions skips the calming step."
+        },
+        "ar": {
+          "question": "زميلك قال: “أنا متضايق لأن الموعد اتغير”. إيه أحسن رد؟",
+          "options": [
+            "ده مش شغلي.",
+            "أنا فاهم إنك متضايق.",
+            "لازم نسرّع دلوقتي.",
+            "نطنش الموضوع."
+          ],
+          "explanation": "الإقرار بالمشاعر (“أنا فاهم إنك متضايق”) بيهدي الجو ويفتح باب الحوار. التجاهل أو الانتقال مباشرة للحل بيضيع الخطوة المهدئة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-03_business_three-questions",
+      "created_at": "2026-12-03T06:22:25.482168+00:00",
+      "topic": "business",
+      "tags": [
+        "business",
+        "finance",
+        "analysis"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Three quick questions to spot profit leaks",
+        "hook": "I once lost $5k a month before I realized a tiny oversight was draining cash.",
+        "action": "Ask: 1) Are we charging enough? 2) Are there hidden costs? 3) Is payment timing optimal?",
+        "key_phrase": "",
+        "when": "When reviewing a monthly P&L or before pricing changes",
+        "why": "These questions force you to examine revenue, cost structure, and cash flow—three common leak points.",
+        "example": "After the numbers, you pause: “Are we charging enough for this service? Any hidden expenses we missed? Could we get payments faster?”",
+        "mistake": "Assuming the profit line is fine without digging into these three areas"
+      },
+      "ar": {
+        "title": "ثلاث أسئلة سريعة تكشف تسريب الأرباح",
+        "hook": "كنت بخسر 5 آلاف دولار كل شهر لحد ما لاحظت غلطة بسيطة بتسرّب الفلوس.",
+        "action": "اسأل: 1) هل بنحاسب كفاية؟ 2) فيه تكاليف مخفية؟ 3) توقيت الدفع مناسب؟",
+        "key_phrase": "",
+        "when": "لما تراجع كشف الأرباح الشهري أو قبل تعديل الأسعار",
+        "why": "الأسئلة دي بتخلّيك تراجع الإيرادات، التكاليف، وتوقيت التدفق النقدي—ثلاث نقاط تسريب شائعة.",
+        "example": "بعد ما تشوف الأرقام، تقول: “هل بنحاسب كفاية على الخدمة دي؟ في تكاليف مخفية؟ ممكن نحسّن توقيت التحصيل؟”",
+        "mistake": "إنك تفترض إن الخط الربحي تمام من غير ما تغوص في النقاط دي"
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Revenue is up but profit fell. Which question should you ask first?",
+          "options": [
+            "Are we charging enough?",
+            "How many new customers did we get?",
+            "Who’s on the sales team?",
+            "What’s our brand message?"
+          ],
+          "explanation": "Pricing directly impacts profit margin; checking if you’re charging enough is the quickest way to spot a leak."
+        },
+        "ar": {
+          "question": "الإيرادات زادت لكن الأرباح نزلت. إيه أول سؤال تسأله؟",
+          "options": [
+            "هل بنحاسب كفاية؟",
+            "كم عدد العملاء الجدد؟",
+            "مين في فريق المبيعات؟",
+            "إيه رسالة العلامة التجارية؟"
+          ],
+          "explanation": "السعر بيأثر مباشرة على هامش الربح؛ فحص ما إذا كنا بنحاسب كفاية هو أسرع طريقة لاكتشاف التسريب."
+        }
+      }
+    }
+  ]
+}

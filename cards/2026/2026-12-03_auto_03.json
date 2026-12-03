@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-03_auto_03",
+  "created_at": "2026-12-03T06:51:18.221964+00:00",
+  "source": "groq:openai/gpt-oss-120b",
+  "cards": [
+    {
+      "id": "2026-12-03_sales_3question_close",
+      "created_at": "2026-12-03T06:51:18.221964+00:00",
+      "topic": "sales",
+      "tags": [
+        "closing",
+        "questions",
+        "sales"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 3‑Question Close to lock in deals",
+        "hook": "Ever watched a prospect stall and thought you’re losing them? One quick trio of questions flips the script.",
+        "action": "Ask: 1) Does this solution meet your main goal? 2) Is there anything stopping you from moving forward today? 3) Which start date works best for you?",
+        "key_phrase": "Which start date works best for you?",
+        "when": "During the final negotiation, right before the prospect decides",
+        "why": "It forces the buyer to verbalize agreement, surface hidden objections, and commit to a concrete next step.",
+        "example": "Salesperson: “Do you feel this platform solves the reporting issue you mentioned?”\nProspect: “Yes, it does.”\nSalesperson: “Is there anything else holding you back from starting this week?”\nProspect: “No, I’m good.”\nSalesperson: “Great – which start date works best for you, Monday or Wednesday?”",
+        "mistake": "Asking “Do you want to buy now?” which puts pressure without clearing doubts."
+      },
+      "ar": {
+        "title": "استخدم طريقة الإغلاق بـ 3 أسئلة",
+        "hook": "أنت بتشوف العميل متردد وفكرت هتضيع الصفقة؟ 3 أسئلة سريعة تغير الموقف.",
+        "action": "اسأل: 1) هل الحل ده بيحقق هدفك الرئيسي؟ 2) في حاجة بتمنعك تبدأ دلوقتي؟ 3) أنهي ميعاد بداية يناسبك؟",
+        "key_phrase": "أنهي ميعاد بداية يناسبك؟",
+        "when": "في آخر مرحلة من التفاوض قبل ما العميل يقرر",
+        "why": "بيدفع العميل يقول موافق صراحة، ويظهر أي اعتراضات، ويحدد خطوة فعلية.",
+        "example": "المندوب: “هل المنصة دي بتحل مشكلة التقارير اللي قولتها؟”\nالعميل: “أيوه، بتحل.”\nالمندوب: “في حاجة تانية بتقلقك من إنك تبدأ النهاردة؟”\nالعميل: “لا، مفيش.”\nالمندوب: “تمام – أنهي ميعاد بداية يناسبك، يوم الاتنين ولا الأربعاء؟”",
+        "mistake": "إنك تقول “عايز تشتري دلوقتي؟” وتضغط من غير ما تستكشف الاعتراضات."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "The prospect says, “I need to think about it.” What’s the best reply?",
+          "options": [
+            "Sure, take your time.",
+            "What would help you decide today?",
+            "We can give you a discount.",
+            "I'll call you next week."
+          ],
+          "explanation": "Asking what would help them decide uncovers the real objection and moves toward a commitment. The other options either delay the decision or apply pressure without insight."
+        },
+        "ar": {
+          "question": "العميل قال: “عايز أفكر في الموضوع.” إيه الرد الأنسب؟",
+          "options": [
+            "خد وقتك، ما فيش مشكلة.",
+            "إيه اللي ممكن يساعدك تقرر دلوقتي؟",
+            "نقدر نديك خصم.",
+            "هكلمك الأسبوع الجاي."
+          ],
+          "explanation": "سؤال إيه اللي ممكن يساعدك تقرر بيكشف الاعتراض الحقيقي وبيخلي العميل يقترب من اتخاذ قرار. باقي الخيارات بتأخر أو بضغط من غير ما تعرف السبب."
+        }
+      }
+    }
+  ]
+}
