@@ -1,5 +1,370 @@
 [
   {
+    "id": "2026-12-04_leadership_the-praise-in-public-rule",
+    "number": 269,
+    "patch_number": 58,
+    "topic": "leadership",
+    "level": "beginner",
+    "tags": [
+      "feedback",
+      "motivation",
+      "team-building"
+    ],
+    "created_at": "2026-12-04T14:37:00.190977+00:00",
+    "file": "cards/2026/2026-12-04_auto_03.json",
+    "en": {
+      "title": "Praise Specific Behaviors in Public, Fix Mistakes in Private",
+      "hook": "Generic compliments feel fake, and public criticism creates toxic resentment.",
+      "key_phrase": "Shoutout to Alex for catching that calculation error before it went to the client."
+    },
+    "ar": {
+      "title": "امتدح قدام الكل وانقد بينك وبينه",
+      "hook": "الشكر العام بيبان ملوش طعم، والنقد قدام الناس بيخلق غل وعداء في التيم!",
+      "key_phrase": "عاش لأحمد إنه لقط غلطة الحسابات دي قبل ما تروح للعميل!"
+    }
+  },
+  {
+    "id": "2026-12-04_decision_making_two-way-door-decisions",
+    "number": 268,
+    "patch_number": 58,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "decisiveness",
+      "agility",
+      "speed"
+    ],
+    "created_at": "2026-12-04T14:37:00.190977+00:00",
+    "file": "cards/2026/2026-12-04_auto_03.json",
+    "en": {
+      "title": "Categorize Decisions by Reversibility to Act Faster",
+      "hook": "Treating every decision like a life-or-death choice causes analysis paralysis and kills momentum.",
+      "key_phrase": "This is a two-way door. Let's test it for two weeks and pivot if it fails."
+    },
+    "ar": {
+      "title": "فرق بين القرارات اللي ينفع ترجع فيها واللي متينفعش",
+      "hook": "لما تتعامل مع كل قرار كأنه مصيري، هتقع في شلل التفكير وهتعطل نفسك وتيمك!",
+      "key_phrase": "القرار ده باب رايح جاي، يلا نجربه أسبوعين ولو مانجحش نغيره."
+    }
+  },
+  {
+    "id": "2026-12-04_communication_the-headline-first-method",
+    "number": 267,
+    "patch_number": 58,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "speaking",
+      "clarity",
+      "brevity"
+    ],
+    "created_at": "2026-12-04T14:37:00.190977+00:00",
+    "file": "cards/2026/2026-12-04_auto_03.json",
+    "en": {
+      "title": "State the Headline First to Avoid Rambling",
+      "hook": "Starting with backstory makes people tune out before you reach your actual point.",
+      "key_phrase": "I need your approval on $2k for software X. Here's why..."
+    },
+    "ar": {
+      "title": "ابدأ بالخلاصة على طول عشان محدش يفصل منك",
+      "hook": "لما تدردش وتجيب القصة من الأول، اللي قدامك بيفصل قبل ما توصل لنقطتك الأساسية!",
+      "key_phrase": "محتاج موافقتك على ميزانية 2000 جنيه لبرنامج كذا.. والسبب كالتالي:"
+    }
+  },
+  {
+    "id": "2026-12-04_career_brag-sheet-habit",
+    "number": 266,
+    "patch_number": 58,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "career-growth",
+      "promotion",
+      "visibility"
+    ],
+    "created_at": "2026-12-04T14:37:00.190977+00:00",
+    "file": "cards/2026/2026-12-04_auto_03.json",
+    "en": {
+      "title": "Maintain a Weekly Win Log for Review Season",
+      "hook": "When performance review season comes, you'll forget 80% of what you achieved three months ago.",
+      "key_phrase": "This quarter, I increased delivery speed by 25% and saved 40 team hours."
+    },
+    "ar": {
+      "title": "اعمل ملف إنجازات أسبوعي لتقييمات الشغل",
+      "hook": "لما ييجي وقت الـ Appraisal، بتنسى 80% من الحاجات الجامدة اللي عملتها من 3 شهور!",
+      "key_phrase": "الربع ده أنا زودت سرعة التسليم 25% ووفرت 40 ساعة شغل للتيم."
+    }
+  },
+  {
+    "id": "2026-12-04_business_pre-mortem-analysis",
+    "number": 265,
+    "patch_number": 58,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "risk-management",
+      "planning",
+      "strategy"
+    ],
+    "created_at": "2026-12-04T14:37:00.190977+00:00",
+    "file": "cards/2026/2026-12-04_auto_03.json",
+    "en": {
+      "title": "Run a Pre-Mortem Before Launching Any Project",
+      "hook": "Instead of asking 'How will this succeed?', ask your team to imagine it's 6 months later and the project failed disastrously.",
+      "key_phrase": "Assume it's 6 months from now and we failed completely. Why did it happen?"
+    },
+    "ar": {
+      "title": "اعمل موت مفاجئ لمشروعك قبل ما تبدأه",
+      "hook": "بدل ما تسأل تيمك أزاي هنجح؟ قولهم تخيلوا إننا بعد 6 شهور والمشروع فشل تماماً وعمل كارثة!",
+      "key_phrase": "تخيلوا إننا بعد 6 شهور والمشروع فشل على الآخر.. تفتكروا إيه اللي خرب الدنيا؟"
+    }
+  },
+  {
+    "id": "2026-12-04_psychology_ben-franklin-effect",
+    "number": 264,
+    "patch_number": 57,
+    "topic": "psychology",
+    "level": "beginner",
+    "tags": [
+      "relationships",
+      "psychology",
+      "networking"
+    ],
+    "created_at": "2026-12-04T14:32:06.389272+00:00",
+    "file": "cards/2026/2026-12-04_auto_02.json",
+    "en": {
+      "title": "Ask for a tiny favor to make someone like you more",
+      "hook": "Counter-intuitive truth: people don't like you because you do them favors; they like you because *they* did *you* a favor.",
+      "key_phrase": "Could you recommend a good tool/book you use for X? I really value your opinion."
+    },
+    "ar": {
+      "title": "اطلب خدمة صغيرة جداً عشان تخلي القدامك يعزك أكتر",
+      "hook": "حقيقة صادمة: الناس مش بتحبك عشان أنت بتخدمهم، الناس بتحبك أكتر لما هم يعملولك خدمة!",
+      "key_phrase": "ممكن ترشحلي كتاب أو أداة بتستخدمها في الموضوع ده؟ باثق في رأيك جداً."
+    }
+  },
+  {
+    "id": "2026-12-04_pricing_extreme-anchor",
+    "number": 263,
+    "patch_number": 57,
+    "topic": "pricing",
+    "level": "advanced",
+    "tags": [
+      "sales",
+      "pricing",
+      "negotiation"
+    ],
+    "created_at": "2026-12-04T14:32:06.389272+00:00",
+    "file": "cards/2026/2026-12-04_auto_02.json",
+    "en": {
+      "title": "Anchor high with a premium package to make your main offer look cheap",
+      "hook": "Presenting your standard price alone makes it look expensive. Put a massive package next to it, and suddenly it's a bargain.",
+      "key_phrase": "Most enterprise clients take Option A at $10k, but Option B at $3k covers everything you asked for."
+    },
+    "ar": {
+      "title": "ثبت سعر عالي جداً في الأول عشان عرضك الأساسي يبان لقطة",
+      "hook": "لما تقدم سعرك العادي لوحده، العميل بيشوفه غالي. حط جنبه باقة في آي بي شاطحة، فجأة السعر الأساسي هيبقى يابلاش.",
+      "key_phrase": "معظم الشركات الكبيرة بتاخد الباقة الأولى بـ 50 ألف، بس الباقة التانية بـ 15 ألف فيها كل اللي تحتاجه."
+    }
+  },
+  {
+    "id": "2026-12-04_persuasion_labeling-emotions",
+    "number": 262,
+    "patch_number": 57,
+    "topic": "persuasion",
+    "level": "intermediate",
+    "tags": [
+      "psychology",
+      "communication",
+      "persuasion"
+    ],
+    "created_at": "2026-12-04T14:32:06.389272+00:00",
+    "file": "cards/2026/2026-12-04_auto_02.json",
+    "en": {
+      "title": "Neutralize resistance by labeling their unstated fear",
+      "hook": "Trying to convince someone who is defensive is like pushing a brick wall. Name their underlying concern first.",
+      "key_phrase": "It seems like you're worried this project will drain your team's budget."
+    },
+    "ar": {
+      "title": "فك مقاومة القدامك بإنك تسمى الخوف المستخبي بصوت عالٍ",
+      "hook": "إنك تحاول تقنع حد محصن نفسه زي ما تكون بتزق حيطة. سمّ القلق اللي عنده الأول وهتلاقيه يلين.",
+      "key_phrase": "شكلك قلقان إن المشروع ده ياكل من ميزانية التيم بتاعك."
+    }
+  },
+  {
+    "id": "2026-12-04_money_72-hour-cooling-rule",
+    "number": 261,
+    "patch_number": 57,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "budgeting",
+      "spending",
+      "finance"
+    ],
+    "created_at": "2026-12-04T14:32:06.389272+00:00",
+    "file": "cards/2026/2026-12-04_auto_02.json",
+    "en": {
+      "title": "Enforce a 72-hour delay on non-essential purchases",
+      "hook": "That targeted ad got you, and your brain is screaming \"buy now!\" Wait 3 days, and 80% of the urge vanishes.",
+      "key_phrase": "If I still want this on Thursday, I'll buy it."
+    },
+    "ar": {
+      "title": "طبق قانون الـ 72 ساعة قبل ما تشتري أي حاجة مش ضرورية",
+      "hook": "الإعلان زغزغ دماغك وحاسس إن حياتك واقفة على الجزمة دي؟ اصبر 3 أيام و80% من الشغف ده هيروح.",
+      "key_phrase": "لو لسة محتاجه يوم الخميس، هعمد واشتريه."
+    }
+  },
+  {
+    "id": "2026-12-04_leadership_blame-free-post-mortem",
+    "number": 260,
+    "patch_number": 57,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "management",
+      "teamwork",
+      "leadership"
+    ],
+    "created_at": "2026-12-04T14:32:06.389272+00:00",
+    "file": "cards/2026/2026-12-04_auto_02.json",
+    "en": {
+      "title": "Ask \"What system failed?\" instead of \"Who made the mistake?\"",
+      "hook": "When a mistake happens, your team's instinct is to hide it or point fingers. A single word shift stops the panic instantly.",
+      "key_phrase": "What process failed that allowed this mistake to happen?"
+    },
+    "ar": {
+      "title": "اسأل \"إيه السيستم اللي اتكسر؟\" مش \"مين اللي غفل؟\"",
+      "hook": "لما تحصل مصيبة في الشغل، أول رد فعل عند التيم إنه يداري أو يرمي التهم. كلمة واحدة منك تنهي الرعب ده في ساعتها.",
+      "key_phrase": "إيه الخطوة في السيستم اللي سمحت للمشكلة دي تحصل؟"
+    }
+  },
+  {
+    "id": "2026-12-04_meetings_parking-lot-technique",
+    "number": 259,
+    "patch_number": 56,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "meetings",
+      "time-management",
+      "facilitation",
+      "productivity"
+    ],
+    "created_at": "2026-12-04T14:23:46.531451+00:00",
+    "file": "cards/2026/2026-12-04_auto_01.json",
+    "en": {
+      "title": "Use a 'Parking Lot' for meeting tangents",
+      "hook": "Your 30-minute alignment meeting dragged to an hour because two teammates spent 25 minutes debating slide colors.",
+      "key_phrase": "That is an important topic—let's put it in the Parking Lot so we can finish our key agenda item first."
+    },
+    "ar": {
+      "title": "استخدم 'الجراج' للرغي الجانبي في الاجتماع",
+      "hook": "اجتماع الـ 30 دقيقة دخل في ساعة كاملة لأن اتنين زمايل قعدوا 25 دقيقة يتخانقوا على لون السلايدز!",
+      "key_phrase": "نقطة مهمة جداً—تعال نأجلها في الـ Parking Lot عشان نلحق نخلص الهدف الرئيسي من الاجتماع الأول."
+    }
+  },
+  {
+    "id": "2026-12-04_learning_10-year-old-explanation",
+    "number": 258,
+    "patch_number": 56,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "learning",
+      "feynman-technique",
+      "comprehension",
+      "memory"
+    ],
+    "created_at": "2026-12-04T14:23:46.531451+00:00",
+    "file": "cards/2026/2026-12-04_auto_01.json",
+    "en": {
+      "title": "Explain core concepts like teaching a child",
+      "hook": "You read a technical article for 2 hours, but when a client asked how it works, you hid behind complicated buzzwords.",
+      "key_phrase": "An API is like a waiter taking your order to the kitchen and bringing your food back."
+    },
+    "ar": {
+      "title": "اشرح الفكرة الصعبة كأنك بتعلم طفل",
+      "hook": "قعدت تقرأ مقال تقني 2 ساعتين، ولما عميل سألك الفكرة شغالة إزاي، استخبيت ورا مصطلحات معقدة ومش مفهومة!",
+      "key_phrase": "الـ API زي الويتر اللي بياخد طلبك للمطبخ ويرجعلك بالأكل جاهز."
+    }
+  },
+  {
+    "id": "2026-12-04_leadership_delegate-by-outcome",
+    "number": 257,
+    "patch_number": 56,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "leadership",
+      "delegation",
+      "management",
+      "teamwork"
+    ],
+    "created_at": "2026-12-04T14:23:46.531451+00:00",
+    "file": "cards/2026/2026-12-04_auto_01.json",
+    "en": {
+      "title": "Delegate by outcome, not micro-steps",
+      "hook": "You spent 40 minutes explaining every mouse click, only for your employee to stop completely at step 4 because of a minor hiccup.",
+      "key_phrase": "Here is the target and budget. Show me your action plan by 3 PM."
+    },
+    "ar": {
+      "title": "كلف بالهدف مش بالخطوات التفصيلية",
+      "hook": "قعدت 40 دقيقة تشرح للموظف كل كليكة يعملها، وفي الآخر وقف عند الخطوة الرابعة ومكملش عشان حاجة بسيطة اتغيرت!",
+      "key_phrase": "ده الهدف وتلك الميزانية، جهزلي اقتراحك بخطة الشغل على الساعة 3."
+    }
+  },
+  {
+    "id": "2026-12-04_communication_bluf-method",
+    "number": 256,
+    "patch_number": 56,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "communication",
+      "email",
+      "clarity",
+      "productivity"
+    ],
+    "created_at": "2026-12-04T14:23:46.531451+00:00",
+    "file": "cards/2026/2026-12-04_auto_01.json",
+    "en": {
+      "title": "Put your bottom line upfront (BLUF)",
+      "hook": "You sent a long email with 4 paragraphs of background context, and your manager replied: 'What is the decision needed here?'",
+      "key_phrase": "DECISION REQUIRED: Need approval on $1,500 software budget by 4 PM today."
+    },
+    "ar": {
+      "title": "حط الخلاصة والطلب في أول السطر",
+      "hook": "كتبت إيميل من 4 فقرات بتشرح فيه التفاصيل، فمديرك رد عليك بـ: 'هو إيه المطلوب مني بالظبط؟'",
+      "key_phrase": "مطلوب موافقة: محتاج اعتماد ميزانية 1500 جنيه قبل الساعة 4 النهاردة."
+    }
+  },
+  {
+    "id": "2026-12-04_career_impact-log",
+    "number": 255,
+    "patch_number": 56,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "career",
+      "promotion",
+      "visibility",
+      "performance"
+    ],
+    "created_at": "2026-12-04T14:23:46.531451+00:00",
+    "file": "cards/2026/2026-12-04_auto_01.json",
+    "en": {
+      "title": "Keep a weekly impact log for reviews",
+      "hook": "It is evaluation time, and your mind goes blank. You cannot recall a single impactful project you finished four months ago.",
+      "key_phrase": "Reduced checkout bugs by 25% and onboarded 2 new team members."
+    },
+    "ar": {
+      "title": "اعمل ملف إنجازات أسبوعي عشان التقييم",
+      "hook": "جه وقت التقييم السنوي، وفجأة حسيت إن مخك فص ملح وذاب ومش فاكر ولا إنجاز عملته طول الـ 6 شهور اللي فاتوا!",
+      "key_phrase": "قللت أخطاء السيستم بنسبة 25% ودربت 2 من زمايلي الجدد."
+    }
+  },
+  {
     "id": "2026-12-03_sales_3question_close",
     "number": 254,
     "patch_number": 55,

@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-04_auto_02",
+  "created_at": "2026-12-04T14:32:06.389272+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-04_leadership_blame-free-post-mortem",
+      "created_at": "2026-12-04T14:32:06.389272+00:00",
+      "topic": "leadership",
+      "tags": [
+        "management",
+        "teamwork",
+        "leadership"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask \"What system failed?\" instead of \"Who made the mistake?\"",
+        "hook": "When a mistake happens, your team's instinct is to hide it or point fingers. A single word shift stops the panic instantly.",
+        "action": "Shift focus from people to processes. When a deadline or quality check fails, ask the team to audit the system, not the person.",
+        "key_phrase": "What process failed that allowed this mistake to happen?",
+        "when": "Right after a team member makes an expensive or visible error.",
+        "why": "People defend themselves when attacked, but solve problems when invited to fix a broken tool.",
+        "example": "Manager: \"Don't worry about who pushed the code. What check did our deployment pipeline miss?\" Developer: \"We don't have an automated test for that edge case. I'll add one.\"",
+        "mistake": "Asking \"Why did you do that?\" which triggers defensiveness and cover-ups."
+      },
+      "ar": {
+        "title": "اسأل \"إيه السيستم اللي اتكسر؟\" مش \"مين اللي غفل؟\"",
+        "hook": "لما تحصل مصيبة في الشغل، أول رد فعل عند التيم إنه يداري أو يرمي التهم. كلمة واحدة منك تنهي الرعب ده في ساعتها.",
+        "action": "غير التركيز من الأشخاص للخطوات. لما تفوت تسليمة، اطلب منهم يراجعوا خطوات الشغل مش الشخص نفسه.",
+        "key_phrase": "إيه الخطوة في السيستم اللي سمحت للمشكلة دي تحصل؟",
+        "when": "بعد أي غلطة كبيرة أو مكلفة تسيب أثر في الشغل.",
+        "why": "البني آدم بيتحول لنمط الدفاع لما تهاجمه، بس بيتجه لحل المشكلة لما تطلب منه يصلح أداة باظت.",
+        "example": "المدير: \"سيبك من مين اللي رفع الكود ده. إيه الاختبار اللي كان ناقص في السيستم؟\" المهندس: \"مفيش اختبار أوتوماتيك للحالة دي، هكتبه دلوقتي.\"",
+        "mistake": "السؤال الشائع \"ليه عملت كده؟\" اللي بيخلي الموظف يدافع عن نفسه ويخبي الحقيقة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "An employee leaks an unreleased report to a client by accident. How should a leader handle it?",
+          "options": [
+            "Issue a public reprimand so the rest of the team learns the lesson.",
+            "Take over the employee's work completely so it doesn't happen again.",
+            "Ask: \"What step in our sending process failed to catch this draft?\"",
+            "Ignore it to keep morale high."
+          ],
+          "explanation": "Option 3 focuses on fixing the systemic flaw so the mistake cannot reoccur, while avoiding defensiveness."
+        },
+        "ar": {
+          "question": "موظف بعت التقرير غلط للعميل بالخطأ قبل ما يتمراجع. تتصرف معاه إزاي كقائد؟",
+          "options": [
+            "تأنبه قدام التيم كله عشان باقي الناس تتعلم.",
+            "تاخد الشغل منه خالص وماتخليهوش يبعت حاجة تاني.",
+            "تسأله: \"إيه الخطوة اللي كانت ناقصة في المراجعة وخلت التقرير يطير كدا؟\"",
+            "تطنش الموضوع خالص عشان ماتزعلش الموظف."
+          ],
+          "explanation": "الإجابة التالتة بتركز على تصليح خلل السيستم عشان المشكلة متتكررش، وبتبعد عن الدفاع واللوم."
+        }
+      }
+    },
+    {
+      "id": "2026-12-04_money_72-hour-cooling-rule",
+      "created_at": "2026-12-04T14:32:06.389272+00:00",
+      "topic": "money",
+      "tags": [
+        "budgeting",
+        "spending",
+        "finance"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Enforce a 72-hour delay on non-essential purchases",
+        "hook": "That targeted ad got you, and your brain is screaming \"buy now!\" Wait 3 days, and 80% of the urge vanishes.",
+        "action": "When you want an unplanned item, put it in your cart and close the tab. Set a 72-hour timer before buying.",
+        "key_phrase": "If I still want this on Thursday, I'll buy it.",
+        "when": "Browsing online stores or feeling an impulse to buy non-essential gear.",
+        "why": "Impulse buying is driven by short-term dopamine spikes. Delaying breaks the neuro-chemical spell.",
+        "example": "You see a $150 smartwatch deal. Instead of clicking buy, you save it. 3 days later, you realize your current watch works fine.",
+        "mistake": "Buying immediately because of artificial urgency like \"Only 2 left in stock!\"."
+      },
+      "ar": {
+        "title": "طبق قانون الـ 72 ساعة قبل ما تشتري أي حاجة مش ضرورية",
+        "hook": "الإعلان زغزغ دماغك وحاسس إن حياتك واقفة على الجزمة دي؟ اصبر 3 أيام و80% من الشغف ده هيروح.",
+        "action": "لما يعجبك أي منتج غير أساسي، حطه في السلة واقفل الصفحة. اضبط منبه بعد 72 ساعة وقرر ساعتها.",
+        "key_phrase": "لو لسة محتاجه يوم الخميس، هعمد واشتريه.",
+        "when": "وأنت بتتصفح محلات أونلاين وحاسس برغبة مفاجئة في الشراء.",
+        "why": "الشراء الاندفاعي سبب هرمون الدوبامين المؤقت. التأخير بيجبر عقلك يرجع للتفكير العقلاني.",
+        "example": "شفت ساعة سمارت عليها خصم، بدل ما تدوس شراء، حطيتها في الـ Wishlist. بعد 3 أيام لقيت نفسك مش محتاجها أصلاً.",
+        "mistake": "الشراء الفوري بسبب الإحساس المزيف بالعجلة زي \"فاضل قطعتين بس!\"."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You see an expensive gadget on a flash sale ending in 1 hour. What is the smartest move?",
+          "options": [
+            "Buy it now so you don't miss the discount, then return it later if needed.",
+            "Add it to a wishlist and wait 72 hours, accepting you might miss a minor deal to save 100% of the money.",
+            "Ask your friends on social media if they think you should get it.",
+            "Buy it on credit so you don't feel the cash impact today."
+          ],
+          "explanation": "Option 2 forces dopamine to cool down. Missing a 15% sale is better than spending money on something you don't need."
+        },
+        "ar": {
+          "question": "شفت جهاز جادجيت غالي عليه عرض هيخلص كمان ساعة. إيه أذكى تصرف؟",
+          "options": [
+            "تشتريه فوراً عشان ملحقش العرض وتسترجع الفلوس بعدين لو حبيت.",
+            "تحطه في القائمة وتستنى 72 ساعة، وتقبل إن العرض يفوتك عشان توفر فلوسك كاملة.",
+            "تسأل صحابك على السوشيال ميديا لو الشروة تستاهل ولا لأ.",
+            "تشتريه بالقسط عشان ماديًا متحسش بالمبلغ دلوقتي."
+          ],
+          "explanation": "الاختيار التاني بيهدي اندفاع الدوبامين. إنك تفوت خصم 15% أحسن بكتير من إنك تدفع 100% من سعر حاجة مش محتاجها."
+        }
+      }
+    },
+    {
+      "id": "2026-12-04_persuasion_labeling-emotions",
+      "created_at": "2026-12-04T14:32:06.389272+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "psychology",
+        "communication",
+        "persuasion"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Neutralize resistance by labeling their unstated fear",
+        "hook": "Trying to convince someone who is defensive is like pushing a brick wall. Name their underlying concern first.",
+        "action": "Use \"It seems like...\" or \"It sounds like...\" followed by the exact fear holding them back.",
+        "key_phrase": "It seems like you're worried this project will drain your team's budget.",
+        "when": "When an ally or decision-maker keeps giving weak objections or hesitates to agree.",
+        "why": "When people feel their unspoken fears are accurately understood, their brain lowers emotional defenses.",
+        "example": "\"It seems like you're concerned we won't deliver on time.\" Client: \"Exactly! Last vendor failed us.\" Now you can address the real issue.",
+        "mistake": "Arguing against their objections with logical points before validating their emotional concern."
+      },
+      "ar": {
+        "title": "فك مقاومة القدامك بإنك تسمى الخوف المستخبي بصوت عالٍ",
+        "hook": "إنك تحاول تقنع حد محصن نفسه زي ما تكون بتزق حيطة. سمّ القلق اللي عنده الأول وهتلاقيه يلين.",
+        "action": "استخدم جمل زي \"شكلك قلقان من...\" أو \"شكلك حاسس إن...\" وبعدها قول الخوف الحقيقي اللي معطله.",
+        "key_phrase": "شكلك قلقان إن المشروع ده ياكل من ميزانية التيم بتاعك.",
+        "when": "لما تلاقي العميل أو المدير متردد ومتمسك بأعذار واهية مش منطقية.",
+        "why": "لما البني آدم يحس إن خوفه المستخبي اتفهم صح، عقله بيبطل يدافع ويبدأ يسمع.",
+        "example": "\"شكلك خايف متسلمش في الميعاد.\" العميل: \"بالظبط! الشركة اللي فاتت بوظت الدنيا.\" بكده حطيت إيدك على المشكلة الحقيقية.",
+        "mistake": "إنك تقعد تقنعه بالحجج والمنطق قبل ما تعترف بمشاعره وخوفه الأول."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A prospect keeps delaying signing the contract, claiming they are \"too busy to review.\" What do you say?",
+          "options": [
+            "\"It seems like you're worried this onboarding process will take up too much of your team's time.\"",
+            "\"The review only takes 5 minutes! Can you just read it now?\"",
+            "\"If you sign today, I can give you an extra 5% discount.\"",
+            "\"Our service is fast, so being busy shouldn't be an issue.\""
+          ],
+          "explanation": "Option 1 labels the hidden anxiety behind \"too busy,\" prompting the prospect to confirm the real obstacle."
+        },
+        "ar": {
+          "question": "عميل محتمل كل شوية يأجل توقيع العقد بحجة إنه \"مش فاضي يراجعه\". تقول له إيه؟",
+          "options": [
+            "\"شكلك قلقان إن خطوات التشغيل هتاخد وقت مجهد من التيم بتاعك.\"",
+            "\"المراجعة مش هتاخد 5 دقايق! ممكن تبص عليه دلوقتي؟\"",
+            "\"لو مضيت النهارده هعملك خصم 5% إضافي.\"",
+            "\"خدمتنا سريعة جداً فموضوع الوقت ده مش مفروض يعطلك.\""
+          ],
+          "explanation": "الاختيار الأول بيحط إيده على الخوف المستخبي ورا كلمة \"مش فاضي\"، فيخلي العميل يعترف بالسبب الحقيقي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-04_pricing_extreme-anchor",
+      "created_at": "2026-12-04T14:32:06.389272+00:00",
+      "topic": "pricing",
+      "tags": [
+        "sales",
+        "pricing",
+        "negotiation"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Anchor high with a premium package to make your main offer look cheap",
+        "hook": "Presenting your standard price alone makes it look expensive. Put a massive package next to it, and suddenly it's a bargain.",
+        "action": "Always present 3 options: an extreme high-end tier (with VIP support/extras), your target standard tier, and a budget tier.",
+        "key_phrase": "Most enterprise clients take Option A at $10k, but Option B at $3k covers everything you asked for.",
+        "when": "Sending proposals or presenting pricing tiers to clients.",
+        "why": "Human brain evaluates price relatively, not absolutely. The first high price sets the cognitive reference point.",
+        "example": "Software company offers VIP tier for $5,000/mo and Standard for $1,200/mo. Clients buy Standard feeling like they got a deal.",
+        "mistake": "Offering only one flat price, forcing the client to compare you against competitors instead of your own tiers."
+      },
+      "ar": {
+        "title": "ثبت سعر عالي جداً في الأول عشان عرضك الأساسي يبان لقطة",
+        "hook": "لما تقدم سعرك العادي لوحده، العميل بيشوفه غالي. حط جنبه باقة في آي بي شاطحة، فجأة السعر الأساسي هيبقى يابلاش.",
+        "action": "اعرض دايماً 3 باقات: باقة فاخرة جداً بسعر مرتفع، باقتك الأساسية المستهدفة، وباقة اقتصادية بسيطة.",
+        "key_phrase": "معظم الشركات الكبيرة بتاخد الباقة الأولى بـ 50 ألف، بس الباقة التانية بـ 15 ألف فيها كل اللي تحتاجه.",
+        "when": "وأنت بتبعث عروض الأسعار (Proposals) أو بتعرض خدماتك على عميل.",
+        "why": "المخ بيقيم الأسعار بالمقارنة مش بالقيمة المطلقة. السعر العالي الأولاني بيبني النقطة المرجعية في عقله.",
+        "example": "شركة بتعرض باقة VIP بـ 20 ألف وباقة عادية بـ 5 آلاف. العميل بيشتري العادية وهو حاسس إنه وفر مبلغ ضخم.",
+        "mistake": "إنك تقدم سعر واحد بس، فتجبر العميل يقارن سعرك بالمنافسين بدل ما يقارن باقاتك ببعض."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You want to sell a consulting package for $2,000. How should you format your proposal price list?",
+          "options": [
+            "Show only the $2,000 package with a detailed list of features.",
+            "Start with a $500 basic package, then show the $2,000 package.",
+            "Offer a discounted price of $1,800 if they sign within 24 hours.",
+            "Lead with a $7,000 VIP Executive package, followed by your $2,000 target package."
+          ],
+          "explanation": "Option 4 sets a high cognitive anchor ($7,000), making the $2,000 target offer look reasonable and attractive by contrast."
+        },
+        "ar": {
+          "question": "عايز تبيع كورس أو استشارة بـ 10 آلاف جنيه. تبعث عرض الأسعار إزاي؟",
+          "options": [
+            "تعرض باقة الـ 10 آلاف بس مع كتابة كل المميزات بالتفصيل.",
+            "تبدأ بباقة بسيطة بـ 2000 جنيه، وبعدها تعرض باقة الـ 10 آلاف.",
+            "تعمل خصم سريع لـ 8 آلاف لو اشتركوا في خلال 24 ساعة.",
+            "تبدأ بباقة VIP كاملة بـ 35 ألف، وبعدها تعرض باقة الـ 10 آلاف المستهدفة."
+          ],
+          "explanation": "الاختيار الرابع بيثبت مرجع عالي (35 ألف) في دماغ العميل، فيخلي باقة الـ 10 آلاف تبان معقولة ولقطة بالمقارنة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-04_psychology_ben-franklin-effect",
+      "created_at": "2026-12-04T14:32:06.389272+00:00",
+      "topic": "psychology",
+      "tags": [
+        "relationships",
+        "psychology",
+        "networking"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask for a tiny favor to make someone like you more",
+        "hook": "Counter-intuitive truth: people don't like you because you do them favors; they like you because *they* did *you* a favor.",
+        "action": "Ask a cold colleague or distant connection for a low-stakes piece of advice or quick recommendation.",
+        "key_phrase": "Could you recommend a good tool/book you use for X? I really value your opinion.",
+        "when": "Trying to build rapport with a reserved coworker, tough manager, or new contact.",
+        "why": "Cognitive dissonance forces their brain to think: \"I helped them, so I must like them and consider them trustworthy.\"",
+        "example": "You ask a quiet developer: \"Hey, what keyboard shortcut did you just use? That was slick.\" They explain and instantly feel warmly toward you.",
+        "mistake": "Constantly doing favors for someone trying to buy their affection, which can feel needy."
+      },
+      "ar": {
+        "title": "اطلب خدمة صغيرة جداً عشان تخلي القدامك يعزك أكتر",
+        "hook": "حقيقة صادمة: الناس مش بتحبك عشان أنت بتخدمهم، الناس بتحبك أكتر لما هم يعملولك خدمة!",
+        "action": "اطلب من زميل تقيل أو حد لسة متعرف عليه نصيحة بسيطة أو ترشيح حاجة سهلة مش بتاخد مجهود.",
+        "key_phrase": "ممكن ترشحلي كتاب أو أداة بتستخدمها في الموضوع ده؟ باثق في رأيك جداً.",
+        "when": "لما تحب تبني علاقة وطيدة مع زميل جديد أو مدير تحسه مالي إيده منك أو قفل.",
+        "why": "التنافر المعرفي بيخلي عقله يبرر: \"طالما أنا ساعدته، يبقى أنا بحبه وبثق فيه.\"",
+        "example": "تقول لزميل ساكت: \"هو إيه الاختصار اللي استخدمته على الشاشة ده؟ فاجئني بصراحة!\" هيفرح ويشرحلك ويحس بقرب منك.",
+        "mistake": "إنك تفضل تعمل خدمات وتسدي جمائل للناس عشان تحاول تخليهم يحبوك، فتبان مدلوق."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You are assigned to work with a distant, aloof senior colleague. How do you quickly warm up the relationship?",
+          "options": [
+            "Bring them coffee every morning without asking.",
+            "Ask for their recommendation on a quick, specific problem in their domain.",
+            "Flatter them profusely on every team call.",
+            "Avoid speaking to them unless strictly necessary."
+          ],
+          "explanation": "Option 2 triggers the Ben Franklin Effect: helping you forces their brain to reframe you as someone they like and respect."
+        },
+        "ar": {
+          "question": "اتحطيت في مشروع مع زميل قديم في الشركة طَبعه ناشف وقافل. تكسب ودّه بسرعة إزاي؟",
+          "options": [
+            "تجيب له قهوة معاك كل يوم الصبح من غير ما يطلب.",
+            "تطلب رأيه في مشكلة صغيرة ومحددة في حتة هو شاطر فيها.",
+            "تقعد تطبل له بزيادة في كل اجتماع قدام الناس.",
+            "تتجنب الكلام معاه خالص إلا في الشديد القوي."
+          ],
+          "explanation": "الاختيار التاني بيستغل أثر \"بن فرانكلين\": لما يساعدك في حاجة صغيرة، عقله بيقتنع تلقائياً إنه بيحبك وبيحترمك."
+        }
+      }
+    }
+  ]
+}

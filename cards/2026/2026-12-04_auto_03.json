@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-04_auto_03",
+  "created_at": "2026-12-04T14:37:00.190977+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-04_business_pre-mortem-analysis",
+      "created_at": "2026-12-04T14:37:00.190977+00:00",
+      "topic": "business",
+      "tags": [
+        "risk-management",
+        "planning",
+        "strategy"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Run a Pre-Mortem Before Launching Any Project",
+        "hook": "Instead of asking 'How will this succeed?', ask your team to imagine it's 6 months later and the project failed disastrously.",
+        "action": "Ask everyone to write down every reason why it failed. Pick the top 3 risks and build prevention steps now.",
+        "key_phrase": "Assume it's 6 months from now and we failed completely. Why did it happen?",
+        "when": "During project kickoffs or strategy sessions before launching.",
+        "why": "It removes optimism bias and makes people comfortable sharing doubts without sounding negative.",
+        "example": "Boss: 'Assume this launch failed completely. What killed it?' Tech Lead: 'Servers crashed under peak traffic because we didn't stress-test.' Boss: 'Great, let's test servers this week.'",
+        "mistake": "Asking 'What could go wrong?' which makes people give soft, polite answers."
+      },
+      "ar": {
+        "title": "اعمل موت مفاجئ لمشروعك قبل ما تبدأه",
+        "hook": "بدل ما تسأل تيمك أزاي هنجح؟ قولهم تخيلوا إننا بعد 6 شهور والمشروع فشل تماماً وعمل كارثة!",
+        "action": "اطلب من كل واحد يكتب أسباب الفشل ده، وخدوا أعلى 3 مخاطر وحطوا لها خطة وقاية من دلوقتي.",
+        "key_phrase": "تخيلوا إننا بعد 6 شهور والمشروع فشل على الآخر.. تفتكروا إيه اللي خرب الدنيا؟",
+        "when": "في اجتماعات بداية أي مشروع جديد قبل ما تبدأوا شغل فعلي.",
+        "why": "بيشيل التفاؤل الزيادة وبيخلي التيم يجرؤ يقول تخوفاته الحقيقية من غير ما يبان مودي أو بومة.",
+        "example": "المدير: 'تخيلوا إن اللانش فشل.. إيه السبب؟' المطور: 'السيرفر وقع عشان ما اختبرناش الضغط العالي.' المدير: 'تمام، نختبر السيرفرات الأسبوع ده.'",
+        "mistake": "سؤال التيم 'إيه الأخطاء اللي ممكن تحصل؟' فبيردوا بإجابات عامة ومجاملة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You are starting a major product launch. How should you frame the risk session?",
+          "options": [
+            "Let's stay positive and list all potential success drivers.",
+            "What are some minor issues we might face if we don't work hard?",
+            "Imagine it's 6 months later and we completely failed. What caused it?",
+            "Who among us is most likely to make mistakes in this project?"
+          ],
+          "explanation": "Option 2 uses prospective hindsight to reveal blind spots without triggering defensiveness."
+        },
+        "ar": {
+          "question": "طالع بمنتج جديد وعايز تعمل جلسة تقييم مخاطر صح مع التيم. تسألهم إزاي؟",
+          "options": [
+            "تفتكروا إيه اللي هيخلينا ننجح بشكل خيالي؟",
+            "إيه المشاكل البسيطة اللي ممكن تقابلنا لو ما اشتغلناش بجد؟",
+            "تخيلوا إننا بعد 6 شهور والمشروع فشل كلياً.. إيه السبب؟",
+            "مين أكتر واحد فينا ممكن يغ غلط في المشروع ده؟"
+          ],
+          "explanation": "الإجابة التالتة بتستخدم التفكير العكسي عشان تكشف النقاط العميقة اللي الناس خايفة تقولها."
+        }
+      }
+    },
+    {
+      "id": "2026-12-04_career_brag-sheet-habit",
+      "created_at": "2026-12-04T14:37:00.190977+00:00",
+      "topic": "career",
+      "tags": [
+        "career-growth",
+        "promotion",
+        "visibility"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Maintain a Weekly Win Log for Review Season",
+        "hook": "When performance review season comes, you'll forget 80% of what you achieved three months ago.",
+        "action": "Spend 5 minutes every Friday logging measurable achievements, complimented emails, and solved crises into a single document.",
+        "key_phrase": "This quarter, I increased delivery speed by 25% and saved 40 team hours.",
+        "when": "Every Friday afternoon during your weekly wrap-up routine.",
+        "why": "Managers forget your daily wins; hard metrics and timestamps make your appraisal evidence-based and easy to approve.",
+        "example": "Instead of saying 'I worked hard on the migration', write: 'Completed database migration 2 days early with zero downtime, preventing $5k potential loss.'",
+        "mistake": "Relying on memory during annual reviews or listing routine job duties instead of impact."
+      },
+      "ar": {
+        "title": "اعمل ملف إنجازات أسبوعي لتقييمات الشغل",
+        "hook": "لما ييجي وقت الـ Appraisal، بتنسى 80% من الحاجات الجامدة اللي عملتها من 3 شهور!",
+        "action": "خُد 5 دقائق كل جمعة واكتب في ملف واحد كل إنجاز برقم، الإيميلات اللي فيها إشادة، والمشاكل اللي حلّيتها.",
+        "key_phrase": "الربع ده أنا زودت سرعة التسليم 25% ووفرت 40 ساعة شغل للتيم.",
+        "when": "آخر كل أسبوع وأنت بتقفل شغلك.",
+        "why": "المديرين بينسوا، والأرقام الموثقة بتخلي تقييمك مبني على أدلة ملموسة ويصعب رفض طلب الترقية أو الزيادة.",
+        "example": "بدل ما تقول 'أنا تعبت في نقل البيانات'، قول: 'نقلت الداتا بيز بدري يومين وبدون أي تعطل للموقع، ووفرت على الشركة 5 آلاف دولار.'",
+        "mistake": "الاعتماد على الذاكرة وقت التقييم السنوي أو كتابة مهام شغلك العادية بدل أثر شغلك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Performance review is next week. How do you pitch your raise to your manager?",
+          "options": [
+            "I've been working late hours recently and feel I deserve a bump.",
+            "Over the last 6 months, I automated report X, saving 15 hours/week for the team.",
+            "Prices went up this year, so my baseline salary needs to adjust.",
+            "I completed all the tasks listed in my basic job description reliably."
+          ],
+          "explanation": "Option 1 highlights business impact and metrics rather than input hours or personal need."
+        },
+        "ar": {
+          "question": "ميعاد تقييمك السنوي الأسبوع الجاي. إزاي تطلب زيادة المرتب من مديرك؟",
+          "options": [
+            "أنا بسهر كتير الفترة دي وحاسس إن استحق زيادة.",
+            "خلال الـ 6 شهور اللي فاتوا، عملت أوتوميشن للتقارير ووفرت 15 ساعة أسبوعياً للتيم.",
+            "الأسعار غليت السنة دي فمحتاج المرتب يتعدل مع الغلاء.",
+            "أنا عملت كل التاسكات المطلوبة مني في الوصف الوظيفي بالضبط."
+          ],
+          "explanation": "الاختيار التاني بيعتمد على إثبات الأثر الحقيقي والأرقام مش مجرد الساعات أو الظروف."
+        }
+      }
+    },
+    {
+      "id": "2026-12-04_communication_the-headline-first-method",
+      "created_at": "2026-12-04T14:37:00.190977+00:00",
+      "topic": "communication",
+      "tags": [
+        "speaking",
+        "clarity",
+        "brevity"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "State the Headline First to Avoid Rambling",
+        "hook": "Starting with backstory makes people tune out before you reach your actual point.",
+        "action": "Give the bottom line or main request in your very first sentence, then provide context only if needed.",
+        "key_phrase": "I need your approval on $2k for software X. Here's why...",
+        "when": "Sending quick messages, pitching ideas, or answering direct questions from leadership.",
+        "why": "Senior leaders think in executive summaries; giving conclusions first lowers cognitive load and shows respect for time.",
+        "example": "Wrong: 'So yesterday I looked at our tools, compared pricing, talked to sales, and...' Right: 'We should switch to Tool B to cut costs by 30%. Here is the 2-minute breakdown.'",
+        "mistake": "Giving chronological details before stating your core takeaway or call to action."
+      },
+      "ar": {
+        "title": "ابدأ بالخلاصة على طول عشان محدش يفصل منك",
+        "hook": "لما تدردش وتجيب القصة من الأول، اللي قدامك بيفصل قبل ما توصل لنقطتك الأساسية!",
+        "action": "قول الطلب أو النتيجة في أول جملة بالظبط، وبعدين اشرح التفاصيل لو حد سأل.",
+        "key_phrase": "محتاج موافقتك على ميزانية 2000 جنيه لبرنامج كذا.. والسبب كالتالي:",
+        "when": "وأنت بتبعث إيميل، أو بتعرض فكرة، أو بترد على سؤال مباشر من الإدارة.",
+        "why": "المديرين والناس المشغولة بتفكر في الخلاصة، فلما تدي المربط في الأول بتوفر مجهودهم وبتبان محترف.",
+        "example": "غلط: 'مبارح كنت قاعد ببص على الأدوات وقارنت الأسعار واتكلمت مع فلان...' صح: 'المفروض ننقل لبرنامج B عشان نوفر 30% من المصاريف، ودي التفاصيل في دقيقتين.'",
+        "mistake": "حكي التفاصيل بالترتيب الزمني قبل ما تقول الهدف الأساسي أو الطلب."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You need your boss to approve a budget shift during a busy meeting. What is your first sentence?",
+          "options": [
+            "I recommend reallocating $1k to Ads to get 50 more leads. Here's why.",
+            "So last week we noticed Facebook engagement was slightly dipping...",
+            "Can we talk about marketing metrics whenever you get a free moment?",
+            "We've been analyzing many channels and spent hours gathering data."
+          ],
+          "explanation": "Option 0 gives the recommendation and benefit instantly, allowing immediate decision-making."
+        },
+        "ar": {
+          "question": "محتاج تطلب موافقة مديرك على تحويل جزء من الميزانية في اجتماع سريع. تقول إيه في أول جملة؟",
+          "options": [
+            "بقترح ننقل 1000 جنيه لإعلانات الميديا عشان نرجع 50 عميل زيادة، والتفاصيل اهي.",
+            "الداعي إننا الأسبوع اللي فات لاحظنا إن التفاعل على الفيسبوك نازل حبة...",
+            "ممكن نتكلم في أرقام التسويق لما تفضى في أي وقت؟",
+            "أنا وقعدت أحلل قنوات كتير وقضيت ساعات أجمع داتا..."
+          ],
+          "explanation": "الاختيار الأول بيدي التوصية والأثر فوراً، فبيساعد المدير ياخد قرار سريع."
+        }
+      }
+    },
+    {
+      "id": "2026-12-04_decision_making_two-way-door-decisions",
+      "created_at": "2026-12-04T14:37:00.190977+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "decisiveness",
+        "agility",
+        "speed"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Categorize Decisions by Reversibility to Act Faster",
+        "hook": "Treating every decision like a life-or-death choice causes analysis paralysis and kills momentum.",
+        "action": "Ask if a decision is a 'two-way door' (reversible). If yes, decide immediately with 70% information.",
+        "key_phrase": "This is a two-way door. Let's test it for two weeks and pivot if it fails.",
+        "when": "Stuck overthinking operational choices like pricing tests, tool selection, or workflow tweaks.",
+        "why": "Fast decisions create momentum; reversible mistakes are cheap lessons, whereas slow decisions destroy opportunities.",
+        "example": "Team: 'Should we change the CTA button color?' Manager: 'That's a 2-way door. Change it now, check metrics on Monday, revert if conversions drop.'",
+        "mistake": "Holding endless meetings for reversible decisions as if they are permanent, one-way doors."
+      },
+      "ar": {
+        "title": "فرق بين القرارات اللي ينفع ترجع فيها واللي متينفعش",
+        "hook": "لما تتعامل مع كل قرار كأنه مصيري، هتقع في شلل التفكير وهتعطل نفسك وتيمك!",
+        "action": "اسأل نفسك: 'هل القرار ده باب ينفع ارجع منه؟' لو الإجابة أيوه، خده فوراً وبـ 70% بس من المعلومات.",
+        "key_phrase": "القرار ده باب رايح جاي، يلا نجربه أسبوعين ولو مانجحش نغيره.",
+        "when": "لما تلاقي نفسك محتار ومتردد في قرارات تشغيلية زي تجربة سعر جديد أو اختيارات أدوات العمل.",
+        "why": "السرعة بتخلق قوة دفع، والأخطاء اللي ينفع ترجع فيها تعليمها رخيص، عكس البطء اللي بيضيع فرص.",
+        "example": "التيم: 'نغير لون زرار الشراء؟' المدير: 'ده قرار ينفع نرجع فيه، غيروه دلوقتي ونشوف الأرقام الإثنين الجاي، لو قل نرجعه.'",
+        "mistake": "عمل اجتماعات ملهاش آخر عشان قرارات بسيطة وسهل التراجع عنها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "Your team is debating for two hours over the exact phrasing of a weekly newsletter subject line. What should you do?",
+          "options": [
+            "Schedule a follow-up meeting with stakeholders to reach consensus.",
+            "Hire an external copywriter to audit both options thoroughly.",
+            "Delay the launch until complete 100% data certainty is reached.",
+            "Pick Option A now, send it, and measure open rates. It's fully reversible next week."
+          ],
+          "explanation": "Subject line choices are reversible 'two-way doors' that should be executed fast and tested live."
+        },
+        "ar": {
+          "question": "التيم بقاله ساعتين بيتناقش في صيغة عنوان الإيميل الأسبوعي. تتصرف إزاي؟",
+          "options": [
+            "نعمل اجتماع تاني عشان نوصل لإجماع من كل الأطراف.",
+            "نجيب خبير كاتب محتوى خارجي يراجع الخيارين بتعمق.",
+            "نأجل البعث لحد ما نكون متأكدين 100% بالإحصائيات.",
+            "اختار خيار (أ) ابعته دلوقتي وقيس نسبة الفتح، القرار ده ينفع نغيره عادي الأسبوع الجاي."
+          ],
+          "explanation": "عنوان الإيميل قرار ينفع تتراجع عنه وتعدله (Two-way door)، فما يستاهلش تعطيل ويستحسن يترسّل ويتقاس فوراً."
+        }
+      }
+    },
+    {
+      "id": "2026-12-04_leadership_the-praise-in-public-rule",
+      "created_at": "2026-12-04T14:37:00.190977+00:00",
+      "topic": "leadership",
+      "tags": [
+        "feedback",
+        "motivation",
+        "team-building"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Praise Specific Behaviors in Public, Fix Mistakes in Private",
+        "hook": "Generic compliments feel fake, and public criticism creates toxic resentment.",
+        "action": "Highlight specific actions publicly ('Sarah spotted the edge case on task X'), but handle mistakes one-on-one.",
+        "key_phrase": "Shoutout to Alex for catching that calculation error before it went to the client.",
+        "when": "Giving feedback during team standups, group chats, or general review meetings.",
+        "why": "Public specific praise reinforces high standards across the team without triggering defensiveness in others.",
+        "example": "In Slack channel: 'Huge thanks to Mina for fixing the server crash at 10 PM yesterday.' Privately: 'Hey Mina, let's look at why the alert was missed initially.'",
+        "mistake": "Criticizing someone in front of their peers or giving vague praise like 'good job team.'"
+      },
+      "ar": {
+        "title": "امتدح قدام الكل وانقد بينك وبينه",
+        "hook": "الشكر العام بيبان ملوش طعم، والنقد قدام الناس بيخلق غل وعداء في التيم!",
+        "action": "اذكر فعل محدد بالشخص قدام الناس ('سارة قفشت غلطة في الفاتورة قبل ما تطلع')، والنقد اعمله في جلسة فردية.",
+        "key_phrase": "عاش لأحمد إنه لقط غلطة الحسابات دي قبل ما تروح للعميل!",
+        "when": "وأنت بتدي ملاحظات في اجتماعات التيم أو جروب الشغل.",
+        "why": "الإشادة المحددة قدام الناس بتعلم التيم كله السلوك الصح من غير ما تقفل الباقيين.",
+        "example": "في جروب الشغل: 'تسلم إيد مينا إنه لحق السيرفر لما وقع مبارح.' بينك وبينه: 'يا مينا تعال نشوف ليه التنبيه ما انطلقش من الأول.'",
+        "mistake": "إنك تلوم حد قدام زمايله أو تدي إشادة عامة مالهاش معنى زي 'عاش يا شباب'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "An employee made a mistake in a presentation during a client meeting. How should the leader react?",
+          "options": [
+            "Correct them loudly in the meeting to set boundaries immediately.",
+            "Smooth it over during the meeting, then review the mistake 1-on-1 afterward.",
+            "Ignore the mistake completely so you don't hurt their feelings.",
+            "Post about the mistake in the company channel as a learning opportunity."
+          ],
+          "explanation": "Protect dignity in public to maintain trust, then address performance privately to drive improvement."
+        },
+        "ar": {
+          "question": "موظف عندك غلط في طريقة العرض قدام العميل أثناء الاجتماع. تصرفك الصح كقائد إيه؟",
+          "options": [
+            "تصلحله غلطته بصوت عالي في الاجتماع عشان تثبت حدودك.",
+            "تعدي الموقف بشياكة في الاجتماع، وبعدها تقعد معاه لوحدكم تناقشوا الغلطة.",
+            "تتجاهل الغلطة تماماً عشان ما تجرحش مشاعره.",
+            "تنزل منشور بخصوص الغلطة دي في شات الشركة العام عشان الكل يتعلم."
+          ],
+          "explanation": "احمي هيبة الموظف قدام الناس عشان تبني ثقة، وناقش النقد في جلسة خاصة لتطوير الأداء."
+        }
+      }
+    }
+  ]
+}
