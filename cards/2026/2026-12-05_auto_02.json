@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-05_auto_02",
+  "created_at": "2026-12-05T15:29:07.333006+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-05_learning_blank-page-audit",
+      "created_at": "2026-12-05T15:29:07.333006+00:00",
+      "topic": "learning",
+      "tags": [
+        "memory",
+        "study-skills",
+        "retention"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Test yourself on a blank page before reviewing notes",
+        "hook": "Highlighting notes feels productive, but it tricks your brain into confusing recognition with true recall.",
+        "action": "Close your materials completely. Take a blank sheet of paper and write down everything you remember about the topic. Only consult notes afterward.",
+        "key_phrase": "",
+        "when": "Right after finishing a chapter, article, or lecture.",
+        "why": "Active retrieval forces your brain to build strong neural pathways, instantly exposing what you actually know versus what you merely recognized.",
+        "example": "After reading a 10-page market analysis, Omar closes his laptop, grabs paper, and maps every metric he recalls. He nails 4 out of 7, then checks the gaps.",
+        "mistake": "Re-reading highlighted passages and assuming you know the material because it looks familiar."
+      },
+      "ar": {
+        "title": "اختبر نفسك على ورقة بيضا قبل ما تفتح الملاحظات",
+        "hook": "التظليل بالألوان وقراية الملخصات بيديك إحساس خادع بالفهلوة، وتيجي وقت التطبيق تلاقي دماغك مسحت كل حاجة.",
+        "action": "اقفل الكتاب أو الشاشة خالص، هات ورقة بيضا واكتب كل اللي فاكره بمخك. متفتحش الملخص إلا بعد ما تقف عشان تشوف النواقص.",
+        "key_phrase": "",
+        "when": "أول ما تخلص قراية فصل، كورس، أو تقرير مهم وعايز تثبته.",
+        "why": "المخ بيقوى لما يبذل مجهود في استرجاع المعلومة مش لما يعيد قرايتها وهو مسترخي، وده بيكشف النقط الضعيفة فوراً.",
+        "example": "عمر خلص كورس تسويق، بدل ما يعيد السلايدز، قفل اللاب وكتب على ورقة المبادئ اللي فاكرها. كتب 4 من 7 ورجع يذاكر التلاتة الباقيين بس.",
+        "mistake": "إعادة قراية الكلام المتظلل والاعتماد على إن العين متعودة على شكل الجملة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You just finished an online strategy module. What is the most effective immediate next step?",
+          "options": [
+            "Re-read the slide deck with a yellow highlighter to mark key concepts.",
+            "Close the deck and sketch out the framework from memory on a blank sheet.",
+            "Immediately start the next module while your motivation is high.",
+            "Write a verbatim transcript of the instructor's summary slide."
+          ],
+          "explanation": "Active recall from a blank page forces real cognitive effort and exposes gaps, whereas passive re-reading creates an illusion of competence."
+        },
+        "ar": {
+          "question": "لسه مخلص كورس أونلاين عن التخطيط. إيه أحسن خطوة تعملها حالاً؟",
+          "options": [
+            "تعيد قراية السلايدز وتظلل النقط المهمة بلون أصفر.",
+            "تقفل الكورس وترسم الهيكل اللي فهمته من دماغك على ورقة بيضا فاضية.",
+            "تدخل في الدرس اللي بعده علطول عشان تستغل الحماس.",
+            "تنقل ملخص المحاضر حرفياً في كشكولك."
+          ],
+          "explanation": "الكتابة من الذاكرة بتجبر عقلك يسترجع المعلومة بجد وتبين اللي وقع منك، بينما القراية السلبية بتديك إحساس كاذب إنك فاهم."
+        }
+      }
+    },
+    {
+      "id": "2026-12-05_persuasion_autonomy-anchor",
+      "created_at": "2026-12-05T15:29:07.333006+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "influence",
+        "psychology",
+        "communication"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Reaffirm their freedom to say no before pitching",
+        "hook": "Pushing someone hard to agree triggers instant defensiveness. Granting full control paradoxically lowers their guard.",
+        "action": "Explicitly state that they are entirely free to decline right before you ask for a commitment or favor.",
+        "key_phrase": "Feel completely free to say no, but...",
+        "when": "When asking for a favor, pilot project, or meeting from someone guarded.",
+        "why": "Eliminating perceived pressure neutralizes psychological reactance, allowing the person to evaluate your proposal on merit rather than defending their autonomy.",
+        "example": "\"Feel completely free to say no, but would you be open to reviewing this draft for 5 minutes?\" The manager smiles and says, \"Sure, send it over.\"",
+        "mistake": "Cornering people with aggressive closing questions that leave them feeling trapped and defensive."
+      },
+      "ar": {
+        "title": "فكرهم إن من حقهم يرفضوا عشان يوافقوا",
+        "hook": "لما بتزن وتضغط على حد عشان يوافق، دماغه بتدخل في وضع الدفاع تلقائياً. اديله حق الرفض وهتلاقيه هدي وسمعك.",
+        "action": "قول للشخص التاني بوضوح ومن غير لف ودوران إنه حر تماماً يرفض قبل ما تعرض عليه طلبك أو مقترحك.",
+        "key_phrase": "براحتك تماماً وحقك ترفض، بس...",
+        "when": "لما تطلب خدمة تقيلة، ميعاد اجتماع، أو موافقة من عميل متردد.",
+        "why": "لما بتشيل الإحساس بالضغط أو الحصار، الشخص مبيحتاجش يحمي استقلاليته، وبيركز في فايدة العرض نفسه.",
+        "example": "\"براحتك خالص وحقك ترفض لو مشغول، بس هل ممكن تبص 5 دقايق على المقترح ده؟\"، المدير رد: \"مفيش مشكلة، هاته أبص عليه.\"",
+        "mistake": "زن العميل في زاوية وتضييق الخناق عليه بأسئلة هجومية بتخليه يقفل منك تماماً."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You need an executive from another department to sponsor your pilot project. How do you open the ask?",
+          "options": [
+            "\"We must lock this down today before leadership moves the budget elsewhere.\"",
+            "\"Everyone else agreed, so I assumed you'd naturally be on board as well.\"",
+            "\"You're completely free to say no to this, but would you review a 2-page brief on the pilot?\"",
+            "\"There is no reason anyone would turn this down given the clear benefits.\""
+          ],
+          "explanation": "Explicitly granting autonomy removes reactance, making the executive far more comfortable and receptive to your request."
+        },
+        "ar": {
+          "question": "محتاج مدير من قسم تاني يوافق يدعم مشروعك التجريبي. تفتح معاه الموضوع إزاي؟",
+          "options": [
+            "\"لازم نخلص الموضوع النهاردة قبل ما الإدارة تنقل الميزانية لقسم تاني.\"",
+            "\"كل الناس وافقت خلاص، فكنت متأكد إنك طبعاً هتوافق زيهم.\"",
+            "\"براحتك تماماً ومن حقك ترفض لو مش مناسبك، بس ممكن تبص على ملخص المشروع في صفحتين؟\"",
+            "\"مفيش أي بني آدم عاقل ممكن يرفض العرض ده بكل المميزات اللي فيه.\""
+          ],
+          "explanation": "التأكيد على حرية الرفض بيكسر حاجز الدفاع النفسي وبيخلي المدير مرتاح ومستعد يسمع بدون إحساس بالضغط."
+        }
+      }
+    },
+    {
+      "id": "2026-12-05_pricing_bracket-anchoring",
+      "created_at": "2026-12-05T15:29:07.333006+00:00",
+      "topic": "pricing",
+      "tags": [
+        "anchoring",
+        "sales",
+        "consulting"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Use price brackets when the prospect hides their budget",
+        "hook": "Asking 'What is your budget?' almost always gets the same stone-faced answer: 'We do not know, just tell us your price.'",
+        "action": "Provide two clear price brackets with defined scope floors, then ask which ballpark aligns with their goals.",
+        "key_phrase": "Typically, these rollouts fall into two tiers: a focused implementation around $6k, or an enterprise build around $18k. Which universe are we in?",
+        "when": "When qualifying a potential client who refuses to disclose their spending limit.",
+        "why": "People struggle to name a number from thin air, but they easily identify whether they belong in the basic or advanced bracket.",
+        "example": "\"Projects like this usually run between $5k for core modules or $15k for full automation. Where do you sit?\" The client replies, \"Closer to $5k.\"",
+        "mistake": "Spending days drafting a detailed proposal without knowing if they have $500 or $50,000."
+      },
+      "ar": {
+        "title": "اطرح فئتين سعر لو العميل مخبي ميزانيته",
+        "hook": "لما تسأل العميل 'ميزانيتك كام؟' في الأغلب هيرد عليك ببرود: 'مش محددين، قولنا إنت التكلفة كام الأول'.",
+        "action": "اذكر فئتين واضحين للشغل بأسعارهم المبدئية، واسأله أنهي فئة فيهم بتخدم طموحه وإمكانياته أكتر.",
+        "key_phrase": "في العادة المشاريع دي بتمشي في اتجاهين: حل مركّز بحوالي 6 آلاف، أو نظام متكامل بـ 18 ألف. إحنا أقرب لأنهي فئة؟",
+        "when": "لما تكون بتحدد ملامح شغل مع عميل جديد ورافض يصرح بميزانيته.",
+        "why": "العميل بيخاف يقول رقم عشان ميتضحكش عليه، بس سهل جداً يختار بين فئة بسيطة وفئة متطورة بناءً على وضعه.",
+        "example": "\"الشغل ده بياخد مسارين: أساسيات بـ 5 آلاف، أو أوتوميشن كامل بـ 15 ألف. أنهي سكة تناسبكم؟\" العميل رد: \"لأ إحنا سكة الـ 5 آلاف حالياً.\"",
+        "mistake": "إنك تقعد أيام تكتب عرض سعر مفصل وإنت مش عارف هو معاه 500 جنيه ولا 50 ألف."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A prospect says: 'Just send your quote first, we haven't set a budget yet.' How should you respond?",
+          "options": [
+            "\"To give an accurate quote: implementations run either around $4k for a starter setup or $12k for fully managed. Which range fits your scope?\"",
+            "\"I cannot prepare any quote unless you tell me your maximum spending limit right now.\"",
+            "\"No problem at all! I will draft a 20-page custom proposal covering every conceivable tier by tomorrow.\"",
+            "\"Our pricing is strictly confidential until you sign a non-disclosure agreement.\""
+          ],
+          "explanation": "Offering two defined brackets anchors the conversation and reveals their real budget range without creating friction."
+        },
+        "ar": {
+          "question": "عميل قالك: 'ابعتلنا عرض السعر الأول عشان لسه مخصصناش ميزانية.' ترد عليه إزاي؟",
+          "options": [
+            "\"عشان أقدملك عرض دقيق: الشغل بيمشي إما نسخة مبدئية بحدود 4 آلاف أو نظام كامل بـ 12 ألف. أنهي نطاق يناسبكم أكتر؟\"",
+            "\"مش هقدر أعمل أي عرض سعر إلا لو قولتلي ميزانيتك القصوى كام بالظبط دلوقتي.\"",
+            "\"تمام جداً! هقعد يومين أعملك بروبوزال من 20 صفحة يغطي كل الاحتمالات الممكنة.\"",
+            "\"أسعارنا سرية ومينفعش أقولها إلا لما تمضي اتفاقية عدم إفصاح الأول.\""
+          ],
+          "explanation": "طرح فئتين كبار بيثبت السعر (Anchoring) وبيخلي العميل يحدد مستواه المالي بكل سهولة من غير إحراج."
+        }
+      }
+    },
+    {
+      "id": "2026-12-05_productivity_hemingway-half-step",
+      "created_at": "2026-12-05T15:29:07.333006+00:00",
+      "topic": "productivity",
+      "tags": [
+        "focus",
+        "habits",
+        "work-friction"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Stop working mid-stride when the next step is obvious",
+        "hook": "Finishing everything clean leaves you facing a cold, intimidating blank screen tomorrow morning. Friction kills starts.",
+        "action": "End your workday in the middle of a sentence or an easy action. Leave a sticky note stating the exact next minute of work.",
+        "key_phrase": "",
+        "when": "At the final 10 minutes of your workday on an ongoing project.",
+        "why": "Starting from zero takes enormous mental energy. Starting by finishing an obvious half-done task takes almost none, creating instant momentum.",
+        "example": "Writing a long report, Sara stops mid-paragraph at 5:00 PM. She leaves: 'Finish listing Q3 conversion numbers.' Next morning, she starts typing instantly.",
+        "mistake": "Pushing until total mental exhaustion just to hit a clean endpoint, making tomorrow's reboot painful."
+      },
+      "ar": {
+        "title": "وقف شغل وإنت لسه عارف الخطوة الجاية إيه",
+        "hook": "لما بتخلص التاسك ع الآخر، بتصحى تاني يوم الصبح قدام صفحة بيضا ومخك بيقاوح ومكسل يبدأ من الصفر.",
+        "action": "انهي يومك وإنت في نص خطوة سهلة ومعروفة. سيب لنفسك نوتة فيها أول جملة هتكتبها أو أول حاجة هتدوس عليها بكرة الصبح.",
+        "key_phrase": "",
+        "when": "في آخر 10 دقايق من يوم عملك وإنت شغال على مشروع طويل ومستمر.",
+        "why": "البداية من الصفر بتستهلك طاقة ذهنية جبارة، لكن لما تبدأ بتكميل خطوة واضحة وسهلة، بتدخل في المود فوراً وبدون تسويف.",
+        "example": "سارة بتكتب بريزنتيشن تقيلة، وقفت الساعة 5 في نص سلايد وسابت نوتة: 'حطي أرقام الربع التالت هنا'. تاني يوم الصبح بدأت تكتب في ثانيتين.",
+        "mistake": "إنك تعصر نفسك لآخر قطرة عشان تقفل كل حاجة ع الزيرو، فتصحى تاني يوم مش قادر تبدأ أي حاجة جديدة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "It's 5:30 PM and you have 15 minutes left on an article. You know the exact next paragraph. What should you do?",
+          "options": [
+            "Force yourself to stay an extra hour late until the whole article is completed.",
+            "Delete the rough draft so you can rewrite it with fresh eyes tomorrow morning.",
+            "Immediately close the laptop without leaving any notes so your mind disconnects completely.",
+            "Write the first sentence of that paragraph, jot down the next bullet point, and shut down."
+          ],
+          "explanation": "Leaving a clear, easy entry point for tomorrow destroys morning start-up friction and guarantees immediate momentum."
+        },
+        "ar": {
+          "question": "الساعة 5:30 وفاضلك ربع ساعة في كتابة مقال ومحدد في دماغك الفقرة الجاية بالظبط. تعمل إيه؟",
+          "options": [
+            "تغصب على نفسك وتقعد ساعة زيادة لحد ما تخلص المقال كله ع الآخر.",
+            "تمسح المسودة عشان تبدأ تكتبها من أول وجديد بمزاج بكرة الصبح.",
+            "تقفل اللاب توب فوراً من غير أي ملاحظات عشان تفصل دماغك تماماً.",
+            "تكتب أول سطر من الفقرة دي وتسيب نوتة بالنقطة اللي بعدها وتقفل على كده."
+          ],
+          "explanation": "إنك تسيب لنفسك بداية سهلة ومفتوحة بيكسر صعوبة البداية تاني يوم الصبح وبيخليك تدخل في التركيز بسرعة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-05_psychology_negative-inquiry",
+      "created_at": "2026-12-05T15:29:07.333006+00:00",
+      "topic": "psychology",
+      "tags": [
+        "emotional-intelligence",
+        "conflict-resolution",
+        "feedback"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Defuse hostile criticism by asking for exact details",
+        "hook": "When someone criticizes your work with broad, angry insults, defending yourself immediately locks you into a losing shouting match.",
+        "action": "Do not justify or counter-attack. Ask them calmly to clarify exactly which specific element failed to meet expectations.",
+        "key_phrase": "What specifically about the layout isn't working for you?",
+        "when": "When receiving vague, aggressive, or emotionally charged professional criticism.",
+        "why": "Vague hostility relies on emotional fog. Asking for specifics shifts the critic from emotional venting to rational analysis, neutralising drama.",
+        "example": "\"This deck is totally unprofessional!\" Alex calmly replies, \"What specifically about the formatting feels unprofessional to you?\" The manager pauses: \"Well, the font size on slide 3 is too small.\"",
+        "mistake": "Becoming defensive, apologizing reflexively, or firing back insults when attacked with vague critiques."
+      },
+      "ar": {
+        "title": "طفي الانتقاد الهجومي بسؤال هادي عن التفاصيل",
+        "hook": "لما حد يرمي عليك كلمة هجومية عامة زي 'الشغل ده كله عك'، لو دافعت عن نفسك هتدخل في خناقة خسرانة.",
+        "action": "متبررش ومتهاجمش، رد بنبرة هادية واطلب منه يشاورلك على الجزئية المحددة بالظبط اللي فيها مشكلة.",
+        "key_phrase": "إيه بالظبط في التقرير حسيت إنه مش مظبوط أو مش مريحك؟",
+        "when": "لما تاخد نقد عايم، هجومي، أو فيه نبرة عصبية ومش محدد.",
+        "why": "الهجوم العايم بيتغذى على الانفعال، لما تطلب تفاصيل بتجبر الشخص التاني يشغل الجانب العقلاني في دماغه بدل الزعيق.",
+        "example": "\"العرض التقديمي ده مش بروفيشينال خالص!\" كريم رد بهدوء: \"إيه بالظبط في التصميم مش بروفيشينال؟\" المدير سكت ثواني وقال: \"حجم الخط في سلايد 3 صغير بس.\"",
+        "mistake": "إنك تتشنج وتدافع عن نفسك بعصبية أو تعتذر عن حاجة إنت لسه مش فاهم هي غلط ليه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A stakeholder looks at your spreadsheet and snaps: 'This whole thing is a complete mess!' What is your best response?",
+          "options": [
+            "\"I worked 12 hours on this, you clearly don't appreciate the effort!\"",
+            "\"Which specific columns or calculations are not making sense to you?\"",
+            "\"I'm so sorry, I will delete it and redo the entire sheet from scratch.\"",
+            "\"Well, your instructions were terrible so what did you expect?\""
+          ],
+          "explanation": "Asking for specifics (Negative Inquiry) forces the speaker out of emotional criticism into factual specifics without escalating tension."
+        },
+        "ar": {
+          "question": "مدير مشروع بص في الشيت اللي عملته وقالك بعصبية: 'الشيت ده كله عك وملخبط جداً!' ترد عليه إزاي؟",
+          "options": [
+            "\"أنا شغال عليه 12 ساعة متواصل، إنت باين عليك مش بتقدر مجهود حد!\"",
+            "\"أنهي أعمدة أو معادلات بالظبط حاسس إنها مش واضحة ومحتاجة تتظبط؟\"",
+            "\"أنا آسف جداً، همسحه وأقعد أعمل الشيت كله من الأول تاني حالاً.\"",
+            "\"ما هو بصراحة توجيهاتك من الأول كانت ملخبطة فمستني إيه يعني؟\""
+          ],
+          "explanation": "طلب تفاصيل محددة بهدوء بيفكك الهجوم العاطفي ويحول الحوار لمشكلة عملية واضحة يسهل حلها."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-05_auto_01",
+  "created_at": "2026-12-05T15:16:29.193061+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-05_learning_feynman-technique-explained-to-child",
+      "created_at": "2026-12-05T15:16:29.193061+00:00",
+      "topic": "learning",
+      "tags": [
+        "learning",
+        "feynman-technique",
+        "mental-models"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Teach It to an 8-Year-Old to Spot Your Blindsides",
+        "hook": "You read a 300-page book and feel smart until someone asks you to explain chapter three, and your mind goes completely blank.",
+        "action": "Write down the concept using only simple words a child would understand. Whenever you hit a complex jargon word, stop and re-learn that exact gap.",
+        "key_phrase": "If I can't explain this without buzzwords, I don't truly understand it yet.",
+        "when": "Studying a complex topic or preparing to explain a technical idea to non-technical stakeholders.",
+        "why": "Explaining simply forces your brain to build genuine mental models instead of relying on memorized jargon.",
+        "example": "Instead of saying 'We utilize asynchronous microservices,' say 'Our servers leave messages in a mailbox so they don't have to wait on each other.'",
+        "mistake": "Re-reading notes repeatedly, which creates the illusion of mastery without actual retention."
+      },
+      "ar": {
+        "title": "اشرح الفكرة لطفل عنده ٨ سنين عشان تكتشف ثغرات فهمك",
+        "hook": "تقرأ كتاب كامل وتحس إنك فاهم، بس أول ما حد يسألك تشرح له، تلاقي نفسك مش عارف تطلع جملة مفيدة.",
+        "action": "اكتب المفهوم بكلمات بسيطة جداً يفهمها طفل. أول ما تلاقي نفسك بتستخدم مصطلحات معقدة، اعرف إن دي النقطة اللي محتاج تذاكرها تاني.",
+        "key_phrase": "لو مش عارف أشرحها بكلمات بسيطة، يبقى أنا لسه مش فاهمها صح.",
+        "when": "لما تكون بتتعلم حاجة جديدة وصعبة، أو رايح تشرح موضوع فني لحد مش متخصص.",
+        "why": "التبسيط بيجبر عقلك يبني نموذج ذهني حقيقي للموضوع بدل ما تحفظ مصطلحات على الفاضي.",
+        "example": "بدل ما تقول 'إحنا بنستخدم ميكروسيرفيسز غير متزامنة'، قول 'السيرفرات بتاعتنا بتسيب رسائل لبعض في البوسطة عشان محدش يقف يستنى الثاني.'",
+        "mistake": "تكرار قراءة الملاحظات كذا مرة، وده بيدي إحساس وهمي بالفهم من غير ما تثبت المعلومة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You studied a complex system design but struggle to explain it to a junior colleague without using heavy jargon. What is the best next step?",
+          "options": [
+            "Re-read the documentation three more times.",
+            "Write a simple explanation avoiding all jargon, then re-study the parts where you got stuck.",
+            "Send them the documentation and tell them to read it themselves.",
+            "Use technical terms and assume they will look them up later."
+          ],
+          "explanation": "Simplifying forces you to identify exact knowledge gaps. Re-reading creates passive familiarity, not deep understanding."
+        },
+        "ar": {
+          "question": "ذاكرت نظام معقد وحاسس إنك فاهمه، بس مش عارف تشرحه لزميل جديد من غير مصطلحات صعبة. أسلوب التعلم الأفضل هنا إيه؟",
+          "options": [
+            "تقرأ الورق تاني ٣ مرات.",
+            "تكتب شرح بسيط خالص من غير مصطلحات، والمكان اللي تعطل فيه ترجع تذاكره تاني.",
+            "تبعث له الملفات وتقول له يقراها مع نفسه.",
+            "تستخدم المصطلحات الصعبة وتفترض إنه هتدور عليها."
+          ],
+          "explanation": "التبسيط بيخليك تعرف الثغرات اللي عندك بالظبط. تكرار القراءة بيدي إحساس وهمي بالفهم مش أكتر."
+        }
+      }
+    },
+    {
+      "id": "2026-12-05_productivity_two-minute-rule-execution",
+      "created_at": "2026-12-05T15:16:29.193061+00:00",
+      "topic": "productivity",
+      "tags": [
+        "productivity",
+        "time-management",
+        "focus"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "The 2-Minute Rule to End Micro-Procrastination",
+        "hook": "Your to-do list is clogged with 15 tiny tasks like replying to an email or filing a receipt, draining your focus all day.",
+        "action": "If an incoming task takes less than two minutes, do it immediately. Do not add it to a list or schedule it for later.",
+        "key_phrase": "If it takes less than 2 minutes, do it right now.",
+        "when": "Processing incoming messages, emails, or admin tasks during your workday.",
+        "why": "The cognitive overhead of tracking and scheduling a tiny task costs more energy than executing it immediately.",
+        "example": "A client asks for a PDF copy of an invoice. Instead of starring the email for later, attach and send it immediately—it takes 45 seconds.",
+        "mistake": "Adding quick 1-minute tasks to your task manager, creating a mountain of admin clutter."
+      },
+      "ar": {
+        "title": "قاعدة الدقيقتين عشان تخلص من التكاسل الصغير",
+        "hook": "قائمة مهامك مليانة 15 شغلة صغيرة زي الرد على إيميل أو حفظ فاتورة، وعمالة تسحب من تركيزك طول اليوم.",
+        "action": "لو جاتلك شغلة هتاخد منك أقل من دقيقتين، اعملها فوراً. متسجلهاش في قائمة ولا تأجلها لوقت تاني.",
+        "key_phrase": "لو بياخد أقل من دقيقتين، اعمله دلوقتي حالا.",
+        "when": "وأنت بتفحص الإيميلات أو الرسائل أو المهام الإدارية السريعة في يومك.",
+        "why": "التفكير في تسجيل ومتابعة مهام صغيرة بياخد طاقة ذهنية أكبر بكثير من إنك تخلصها في ساعتها.",
+        "example": "عميل طلب نسخة PDF من فاتورة. بدل ما تعمل علامة على الإيميل عشان تفتكره بعدين، ارفق الملف وابعت فوراً—مش هتاخد 45 ثانية.",
+        "mistake": "إنك تقعد تسجل المهام اللي بتاخد دقيقة واحدة في نوت، فتعمل على نفسك زحمة قوايم ملهاش لازمة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You receive an email asking for a link to a shared drive folder, which takes 30 seconds to copy and paste. What should you do?",
+          "options": [
+            "Add it to your task manager under 'Low Priority'.",
+            "Wait until the end of the day to process all quick tasks together.",
+            "Send the link immediately and archive the email.",
+            "Flag the email to review during tomorrow's morning routine."
+          ],
+          "explanation": "Tasks under 2 minutes should be executed immediately because organizing them takes more effort than finishing them."
+        },
+        "ar": {
+          "question": "جالك إيميل بيطلب لينك فولدر مشترك، وده بياخد منك 30 ثانية عشان تجيبه وتبعته. تصرفك الصح إيه؟",
+          "options": [
+            "تضيفه في قائمة مهامك تحت بند 'أولويات منخفضة'.",
+            "تستنى لآخر اليوم وتجمع المهام السريعة كلها مع بعض.",
+            "تبعث اللينك فوراً وتأرشف الإيميل.",
+            "تعمل علامة على الإيميل عشان تشوفه في روتين بكرة الصبح."
+          ],
+          "explanation": "المهام اللي بتاخد أقل من دقيقتين اخلص منها فوراً لأن تنظيمها وتأجيلها بياخد مجهود ذهني أكبر من تنفيذها."
+        }
+      }
+    },
+    {
+      "id": "2026-12-05_meetings_elicit-silent-dissent",
+      "created_at": "2026-12-05T15:16:29.193061+00:00",
+      "topic": "meetings",
+      "tags": [
+        "meetings",
+        "communication",
+        "leadership"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Uncover Hidden Objections Before Wrapping Up",
+        "hook": "Everyone nods at the end of the meeting, but three days later, project deadlines fall apart because nobody spoke up about potential flaws.",
+        "action": "Never ask 'Does anyone have questions?' Instead, ask a specific question that assumes flaws exist and invites honest dissent.",
+        "key_phrase": "What is the biggest risk we are ignoring in this plan?",
+        "when": "Ending a strategy or project rollout meeting to ensure real alignment.",
+        "why": "Asking for questions signals closure; asking for hidden risks grants psychological permission to voice doubts.",
+        "example": "Instead of: 'Is everyone good with this timeline?' Say: 'If this launch fails next month, what will be the main reason?'",
+        "mistake": "Treating silence as genuine consensus and moving forward without testing assumptions."
+      },
+      "ar": {
+        "title": "اكشف الاعتراضات المستخبية قبل ما تنهي الاجتماع",
+        "hook": "الكل بيهز رأسه في آخر الاجتماع وموافق، وبعد ٣ أيام المشروع يقف لأن محدش اتكلم عن المشاكل اللي كانت واضحة!",
+        "action": "متسألش أبداً 'حد عنده أي أسئلة؟'. اسأل سؤال محدد يفترض وجود عيوب وبيشجع الناس تقول رأيها بصراحة.",
+        "key_phrase": "إيه أكبر خطر إحنا طنشناه في الخطة دي؟",
+        "when": "في آخر اجتماع استراتيجية أو تسليم مشروع عشان تتأكد إن الكل متفق بجد.",
+        "why": "لما تسأل 'حد عنده أسئلة' الناس بتحس إن الاجتماع خلص، لكن السؤال عن المخاطر بيديهم أمان نفسي يقولوا شكوكهم.",
+        "example": "بدل ما تقول: 'كده الكل تمام مع الجدول الزمني؟'، قول: 'لو المشروع ده فشل الشهر الجاي، تفتكروا إيه السبب الرئيسي؟'",
+        "mistake": "اعتبار السكوت معناه موافقة حقيقية، والمشي في الخطة من غير ما تختبر افتراضاتك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You want to test if your team actually believes a new deadline is realistic. How should you ask?",
+          "options": [
+            "'If we miss this deadline, what will be the exact reason why?'",
+            "'Does everyone agree with this deadline?'",
+            "'Any questions or comments about the timing?'",
+            "'Can we all commit to finishing by Friday?'"
+          ],
+          "explanation": "Framing the question around potential failure breaks social pressure and encourages honest risk detection."
+        },
+        "ar": {
+          "question": "عاوز تتأكد هل فريقك شايف إن الميعاد النهائي للمشروع واقعي ولا لأ، تسألهم إزاي؟",
+          "options": [
+            "'لو معرفناش نسلم في الميعاد ده، إيه السبب الرئيسي اللي هيعطلنا؟'",
+            "'هل الكل موافق على الميعاد ده؟'",
+            "'حد عنده أي أسئلة أو تعليقات على المواعيد؟'",
+            "'تقدروا كلكم تلتزموا إننا نخلص على الجمعة؟'"
+          ],
+          "explanation": "صياغة السؤال حول احتمالية الفشل بتكسر الإحراج الاجتماعي وبتشجع الناس تقول المخاطر الحقيقية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-05_money_pause-rule-impulse-buys",
+      "created_at": "2026-12-05T15:16:29.193061+00:00",
+      "topic": "money",
+      "tags": [
+        "money",
+        "personal-finance",
+        "mindfulness"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "The 72-Hour Friction Test for Non-Essential Buys",
+        "hook": "You see a shiny gadget online, buy it instantly, and two weeks later it sits on your desk collecting dust while your savings take a hit.",
+        "action": "When you feel the urge to buy an unplanned non-essential item, place it in an online cart or write it down, then wait 72 hours.",
+        "key_phrase": "I like this, but I will decide in 72 hours.",
+        "when": "Browsing online sales or feeling impulse purchase triggers for non-essential tech/gear.",
+        "why": "Waiting lowers dopamine-driven impulse excitement, allowing rational cost-benefit analysis to kick in.",
+        "example": "You see a $150 smart mug. Add to cart, set a phone reminder for 3 days later. By day 3, the impulse usually fades and you delete it.",
+        "mistake": "Buying immediately based on emotional excitement or artificial 'limited time offer' pressure."
+      },
+      "ar": {
+        "title": "اختبار الـ ٧٢ ساعة للشرى المندفع",
+        "hook": "تشوف جهاز جديد ع النت، تشتريه في ساعتها، وبعد أسبوعين يتركن على الترابيزة يلم تراب وفلوسك تقل على الفاضي.",
+        "action": "لما تجيلك رغبة مفاجئة تشتري حاجة مش أساسية، حطها في سلة الشراء أو اكتبها في ورقة، واستنى ٧٢ ساعة بالضبط قبل ما تدفع.",
+        "key_phrase": "الحاجة دي عجباني، بس هاخد القرار بعد ٧٢ ساعة.",
+        "when": "وأنت بتتصفح العروض على النت أو حسيت برغبة مفاجئة تشري حاجة رفاهية.",
+        "why": "الانتظار بيقلل اندفاع الدوبامين اللحظي، وبيدي فرصة لعقلك المنطقي يقيّم هل الحاجة دي تستاهل فعلاً ولا لأ.",
+        "example": "شفت ماج ذكي بـ ١٥٠ دولار. حطه في السلة واعمل تنبيه بعد ٣ أيام. في اليوم التالت، الحماس غالباً بيروح وبتمسحه.",
+        "mistake": "الشراء الفوري تحت تأثير الانبهار اللحظي أو الخوف من إن العرض يفوتك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You feel a strong urge to buy a high-end noise-canceling headphone on sale, even though your current ones work fine. What is the smart move?",
+          "options": [
+            "Buy it right away because discounts don't last forever.",
+            "Justify it as an investment in productivity and click checkout.",
+            "Ask a friend if they think you should buy it.",
+            "Add it to a wishlist and wait 72 hours before deciding."
+          ],
+          "explanation": "Creating a 72-hour delay cools off emotional triggers and prevents regretful impulse spending."
+        },
+        "ar": {
+          "question": "حسيت برغبة قوية تشتري سماعة غالية فيها عزل دوشة عشان عليها خصم، مع إن سماعتك القديمة شغالها تمام. التصرف الذكي إيه؟",
+          "options": [
+            "تشتريها في ساعتها عشان الخصومات مش بتستنى.",
+            "تقنع نفسك إنها استثمار في إنتاجيتك وتشتري فوراً.",
+            "تسأل صاحبك تشتريها ولا لأ.",
+            "تحطها في قائمة الأمنيات وتستنى ٧٢ ساعة قبل ما تأخد القرار."
+          ],
+          "explanation": "مهلة الـ ٧٢ ساعة بتهدي حماس الدوبامين وتمنع الشراء المندفع اللي بتندم عليه بعدين."
+        }
+      }
+    },
+    {
+      "id": "2026-12-05_negotiation_anchoring-with-ranges",
+      "created_at": "2026-12-05T15:16:29.193061+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "pricing",
+        "career"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Anchor with a Bolstering Range to Stay Flexible",
+        "hook": "If you name a single target salary or price, the other side will either shut down or push you lower immediately.",
+        "action": "State your offer as a calibrated range where your ideal target is at the low end, backed by market rationale.",
+        "key_phrase": "Based on market standards, similar roles range between $90k and $105k.",
+        "when": "Discussing compensation, project quotes, or contract pricing with prospective clients or employers.",
+        "why": "Ranges feel less aggressive than fixed figures, while setting a psychological anchor that protects your minimum target.",
+        "example": "Instead of asking for $90,000 flat, say: 'Based on my recent achievements, roles like this usually fall between $90,000 and $100,000.'",
+        "mistake": "Giving a single fixed number that anchors the negotiation lower or makes you appear unyielding."
+      },
+      "ar": {
+        "title": "حط نطاق سعري مرن يحمي الحد الأدنى لطلبك",
+        "hook": "لو طلبت رقم واحد ثابت في المرتب أو السعر، الطرف التاني إما هيرفض فوراً أو هيحاول ينزل بيه لأقل درجة ممكنة.",
+        "action": "اطلب سعرك في شكل 'رينج' بحيث يكون الرقم اللي أنت تتمناه هو حدك الأدنى في النطاق ده، مع الاستناد على سعر السوق.",
+        "key_phrase": "بناءً على السوق، أدوار زي دي بتتراوح بين ٩٠ ألف و١٠٥ ألف.",
+        "when": "لما تكون بتتفاوض على مرتب، أو بتعرض سعر مشروع لعميل جديد.",
+        "why": "إعطاء نطاق بيخليك تبان مرن ومش صدامي، وفي نفس الوقت بيحط مرساة نفسية تحمي الحد الأدنى اللي أنت عايزه.",
+        "example": "بدل ما تقول 'أنا محتاج ٩٠ ألف'، قول: 'بناءً على خبرتي والسوق، الوظائف دي بتترواح بين ٩٠ ألف و١٠٠ ألف.'",
+        "mistake": "إعطاء رقم واحد ثابت يخلي المفاوضة تبتدي من تحته أو يبينك غير مرن."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A client asks for your project rate. Your target expectation is $5,000. How should you present your offer?",
+          "options": [
+            "'I charge $4,000 but I can do $5,000 if you want extra features.'",
+            "'Based on the scope, similar projects typically range between $5,000 and $6,500.'",
+            "'My price is exactly $5,000, take it or leave it.'",
+            "'What is your budget? I can match whatever you offer.'"
+          ],
+          "explanation": "A range with your desired rate at the bottom anchors high while giving the counterparty a sense of flexibility."
+        },
+        "ar": {
+          "question": "عميل بيسألك عن تكلفة المشروع، وأنت مستهدف تاخد ٥٠٠٠ جنيه. العرض الأفضل تقدمه إزاي؟",
+          "options": [
+            "'أنا باخد ٤٠٠٠ بس ممكن أخليها ٥٠٠٠ لو عاوز مميزات زيادة.'",
+            "'بناءً على حجم الشغل، المشاريع دي بتتراوح عادة بين ٥٠٠٠ و٦٥٠٠ جنيه.'",
+            "'سعري ٥٠٠٠ جنيه بالضبط، يا تقبل يا ترفض.'",
+            "'ميزانيتك كام؟ وأنا هعملك اللي عايزه بأي سعر.'"
+          ],
+          "explanation": "تقديم نطاق سعري بحيث يكون هدفك هو الحد الأدنى بيبني مرساة عالية وبيدي انطباع بالمرونة بدون ما تنازل عن حقك."
+        }
+      }
+    }
+  ]
+}

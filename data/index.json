@@ -1,11 +1,86 @@
 {
-  "generated_at": "2026-12-04T14:43:29.369601+00:00",
-  "total_files": 58,
-  "total_patches": 58,
-  "total_cards": 269,
+  "generated_at": "2026-12-05T15:41:34.225258+00:00",
+  "total_files": 61,
+  "total_patches": 61,
+  "total_cards": 284,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-05_auto_03",
+      "path": "cards/2026/2026-12-05_auto_03.json",
+      "date": "2026-12-05",
+      "created_at": "2026-12-05T15:38:08.324794+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-05_sales_uncover-dealbreaker-early",
+        "2026-12-05_business_define-kill-metrics",
+        "2026-12-05_career_three-bullet-friday-update",
+        "2026-12-05_decision_making_reversible-door-filter",
+        "2026-12-05_leadership_intent-based-delegation"
+      ],
+      "patch_number": 61,
+      "card_numbers": [
+        280,
+        281,
+        282,
+        283,
+        284
+      ],
+      "min_number": 280,
+      "max_number": 284
+    },
+    {
+      "batch_id": "2026-12-05_auto_02",
+      "path": "cards/2026/2026-12-05_auto_02.json",
+      "date": "2026-12-05",
+      "created_at": "2026-12-05T15:29:07.333006+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-05_learning_blank-page-audit",
+        "2026-12-05_persuasion_autonomy-anchor",
+        "2026-12-05_pricing_bracket-anchoring",
+        "2026-12-05_productivity_hemingway-half-step",
+        "2026-12-05_psychology_negative-inquiry"
+      ],
+      "patch_number": 60,
+      "card_numbers": [
+        275,
+        276,
+        277,
+        278,
+        279
+      ],
+      "min_number": 275,
+      "max_number": 279
+    },
+    {
+      "batch_id": "2026-12-05_auto_01",
+      "path": "cards/2026/2026-12-05_auto_01.json",
+      "date": "2026-12-05",
+      "created_at": "2026-12-05T15:16:29.193061+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-05_learning_feynman-technique-explained-to-child",
+        "2026-12-05_productivity_two-minute-rule-execution",
+        "2026-12-05_meetings_elicit-silent-dissent",
+        "2026-12-05_money_pause-rule-impulse-buys",
+        "2026-12-05_negotiation_anchoring-with-ranges"
+      ],
+      "patch_number": 59,
+      "card_numbers": [
+        270,
+        271,
+        272,
+        273,
+        274
+      ],
+      "min_number": 270,
+      "max_number": 274
+    },
     {
       "batch_id": "2026-12-04_auto_03",
       "path": "cards/2026/2026-12-04_auto_03.json",

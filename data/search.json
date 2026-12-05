@@ -1,5 +1,365 @@
 [
   {
+    "id": "2026-12-05_sales_uncover-dealbreaker-early",
+    "number": 284,
+    "patch_number": 61,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "discovery",
+      "closing",
+      "objections"
+    ],
+    "created_at": "2026-12-05T15:38:08.324794+00:00",
+    "file": "cards/2026/2026-12-05_auto_03.json",
+    "en": {
+      "title": "Ask for the dealbreaker before sending the quote",
+      "hook": "You had a great demo, sent the proposal, and got completely ghosted. Here's how to kill hesitation before it starts.",
+      "key_phrase": "Between now and signing, what is most likely to get in our way?"
+    },
+    "ar": {
+      "title": "اسأل عن العائق المستخبي قبل ما تبعت عرض السعر",
+      "hook": "عملت ميتنج هايل، بعت البروبوزال، وفجأة العميل فص ملح وداب وما بيردش. السر إنك سبت التردد مستخبي.",
+      "key_phrase": "من هنا ولحد ما نمضي، إيه أكتر حاجة ممكن تعطلنا أو تقف في طريقنا؟"
+    }
+  },
+  {
+    "id": "2026-12-05_leadership_intent-based-delegation",
+    "number": 283,
+    "patch_number": 61,
+    "topic": "leadership",
+    "level": "advanced",
+    "tags": [
+      "delegation",
+      "empowerment",
+      "management"
+    ],
+    "created_at": "2026-12-05T15:38:08.324794+00:00",
+    "file": "cards/2026/2026-12-05_auto_03.json",
+    "en": {
+      "title": "Banish 'What should I do?' with 'I intend to...'",
+      "hook": "If your team interrupts you 15 times a day to ask for permission, you haven't built a team—you have built a bottleneck.",
+      "key_phrase": "Please come back and start your sentence with: 'I intend to [Action] because [Reason].'"
+    },
+    "ar": {
+      "title": "امنع جملة 'أعمل إيه يا ريس؟' وعلّم تيمك يقول: 'أنا ناوي أعمل كذا'",
+      "hook": "لو التيم بتاعك بيقطع يومك ١٥ مرة عشان يسألوك يتصرفوا إزاي، إنت كده مش قائد، إنت خنقت الشغل وبقيت أكبر عطلة في الشركة.",
+      "key_phrase": "ما تسألنيش أعمل إيه.. ادخل عليا وقولي: 'أنا ناوي أعمل كذا عشان السبب الفلاني'."
+    }
+  },
+  {
+    "id": "2026-12-05_decision_making_reversible-door-filter",
+    "number": 282,
+    "patch_number": 61,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "speed",
+      "heuristics",
+      "problem-solving"
+    ],
+    "created_at": "2026-12-05T15:38:08.324794+00:00",
+    "file": "cards/2026/2026-12-05_auto_03.json",
+    "en": {
+      "title": "Use the Reversible Door test to make decisions in minutes",
+      "hook": "You are spending three weeks agonizing over a choice that could easily be undone in twenty minutes if it fails.",
+      "key_phrase": "If this turns out to be wrong, can we revert to our original state in under 48 hours?"
+    },
+    "ar": {
+      "title": "اسأل نفسك: هل القرار ده باب بضلفة ولا ضلفتين؟",
+      "hook": "بتضيع أسبوعين في حيرة وتفكير في قرار تافه لو طلع غلط هترجع عنه في خمس دقايق بدون أي خساير حقيقية.",
+      "key_phrase": "لو القرار ده طلع غلط، نقدر نرجع لوضعنا الطبيعي في أقل من ٤٨ ساعة؟"
+    }
+  },
+  {
+    "id": "2026-12-05_career_three-bullet-friday-update",
+    "number": 281,
+    "patch_number": 61,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "visibility",
+      "managing-up",
+      "communication"
+    ],
+    "created_at": "2026-12-05T15:38:08.324794+00:00",
+    "file": "cards/2026/2026-12-05_auto_03.json",
+    "en": {
+      "title": "Send the 3-bullet Friday status flash to your manager",
+      "hook": "Your manager isn't ignoring your hard work out of malice; they are simply overwhelmed with their own problems.",
+      "key_phrase": "Weekly Flash: Done: [Win]. Up Next: [Top priority]. Blocker: [Need your input on X]."
+    },
+    "ar": {
+      "title": "ابعت أبديت الجمعة في ٣ نقط وماتستناش مديرك يخمن إنجازاتك",
+      "hook": "مديرك مش متجاهل تعبك عن قصد؛ هو ببساطة غرقان في مشاكله وضغوطاته ومش فاضي يفتكر إنت عملت إيه.",
+      "key_phrase": "أبديت سريع: خلصت: [إنجاز محدد]. الأسبوع الجاي: [أهم هدف]. معطلني: [محتاج موافقتك على كذا]."
+    }
+  },
+  {
+    "id": "2026-12-05_business_define-kill-metrics",
+    "number": 280,
+    "patch_number": 61,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "strategy",
+      "execution",
+      "metrics"
+    ],
+    "created_at": "2026-12-05T15:38:08.324794+00:00",
+    "file": "cards/2026/2026-12-05_auto_03.json",
+    "en": {
+      "title": "Set a strict 'Kill Metric' before funding any new bet",
+      "hook": "Projects rarely die because the idea was doomed; they die slowly because nobody agreed in advance on when to pull the plug.",
+      "key_phrase": "If this does not generate [X results] by [Date], we kill it immediately without renegotiation."
+    },
+    "ar": {
+      "title": "حدد 'رقم الإيقاف' قبل ما تصرف مليم في أي تجربة جديدة",
+      "hook": "المشاريع مش بتموت عشان الفكرة فاشلة، بتموت على نار هادية عشان مفيش حد اتفق من الأول إمتى نقفل الحنفية.",
+      "key_phrase": "لو ما حققناش [الرقم ده] يوم [التاريخ ده]، هنقفل المشروع ده فوراً ومن غير أي تمديد."
+    }
+  },
+  {
+    "id": "2026-12-05_psychology_negative-inquiry",
+    "number": 279,
+    "patch_number": 60,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "emotional-intelligence",
+      "conflict-resolution",
+      "feedback"
+    ],
+    "created_at": "2026-12-05T15:29:07.333006+00:00",
+    "file": "cards/2026/2026-12-05_auto_02.json",
+    "en": {
+      "title": "Defuse hostile criticism by asking for exact details",
+      "hook": "When someone criticizes your work with broad, angry insults, defending yourself immediately locks you into a losing shouting match.",
+      "key_phrase": "What specifically about the layout isn't working for you?"
+    },
+    "ar": {
+      "title": "طفي الانتقاد الهجومي بسؤال هادي عن التفاصيل",
+      "hook": "لما حد يرمي عليك كلمة هجومية عامة زي 'الشغل ده كله عك'، لو دافعت عن نفسك هتدخل في خناقة خسرانة.",
+      "key_phrase": "إيه بالظبط في التقرير حسيت إنه مش مظبوط أو مش مريحك؟"
+    }
+  },
+  {
+    "id": "2026-12-05_productivity_hemingway-half-step",
+    "number": 278,
+    "patch_number": 60,
+    "topic": "productivity",
+    "level": "intermediate",
+    "tags": [
+      "focus",
+      "habits",
+      "work-friction"
+    ],
+    "created_at": "2026-12-05T15:29:07.333006+00:00",
+    "file": "cards/2026/2026-12-05_auto_02.json",
+    "en": {
+      "title": "Stop working mid-stride when the next step is obvious",
+      "hook": "Finishing everything clean leaves you facing a cold, intimidating blank screen tomorrow morning. Friction kills starts.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "وقف شغل وإنت لسه عارف الخطوة الجاية إيه",
+      "hook": "لما بتخلص التاسك ع الآخر، بتصحى تاني يوم الصبح قدام صفحة بيضا ومخك بيقاوح ومكسل يبدأ من الصفر.",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2026-12-05_pricing_bracket-anchoring",
+    "number": 277,
+    "patch_number": 60,
+    "topic": "pricing",
+    "level": "advanced",
+    "tags": [
+      "anchoring",
+      "sales",
+      "consulting"
+    ],
+    "created_at": "2026-12-05T15:29:07.333006+00:00",
+    "file": "cards/2026/2026-12-05_auto_02.json",
+    "en": {
+      "title": "Use price brackets when the prospect hides their budget",
+      "hook": "Asking 'What is your budget?' almost always gets the same stone-faced answer: 'We do not know, just tell us your price.'",
+      "key_phrase": "Typically, these rollouts fall into two tiers: a focused implementation around $6k, or an enterprise build around $18k. Which universe are we in?"
+    },
+    "ar": {
+      "title": "اطرح فئتين سعر لو العميل مخبي ميزانيته",
+      "hook": "لما تسأل العميل 'ميزانيتك كام؟' في الأغلب هيرد عليك ببرود: 'مش محددين، قولنا إنت التكلفة كام الأول'.",
+      "key_phrase": "في العادة المشاريع دي بتمشي في اتجاهين: حل مركّز بحوالي 6 آلاف، أو نظام متكامل بـ 18 ألف. إحنا أقرب لأنهي فئة؟"
+    }
+  },
+  {
+    "id": "2026-12-05_persuasion_autonomy-anchor",
+    "number": 276,
+    "patch_number": 60,
+    "topic": "persuasion",
+    "level": "intermediate",
+    "tags": [
+      "influence",
+      "psychology",
+      "communication"
+    ],
+    "created_at": "2026-12-05T15:29:07.333006+00:00",
+    "file": "cards/2026/2026-12-05_auto_02.json",
+    "en": {
+      "title": "Reaffirm their freedom to say no before pitching",
+      "hook": "Pushing someone hard to agree triggers instant defensiveness. Granting full control paradoxically lowers their guard.",
+      "key_phrase": "Feel completely free to say no, but..."
+    },
+    "ar": {
+      "title": "فكرهم إن من حقهم يرفضوا عشان يوافقوا",
+      "hook": "لما بتزن وتضغط على حد عشان يوافق، دماغه بتدخل في وضع الدفاع تلقائياً. اديله حق الرفض وهتلاقيه هدي وسمعك.",
+      "key_phrase": "براحتك تماماً وحقك ترفض، بس..."
+    }
+  },
+  {
+    "id": "2026-12-05_learning_blank-page-audit",
+    "number": 275,
+    "patch_number": 60,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "memory",
+      "study-skills",
+      "retention"
+    ],
+    "created_at": "2026-12-05T15:29:07.333006+00:00",
+    "file": "cards/2026/2026-12-05_auto_02.json",
+    "en": {
+      "title": "Test yourself on a blank page before reviewing notes",
+      "hook": "Highlighting notes feels productive, but it tricks your brain into confusing recognition with true recall.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "اختبر نفسك على ورقة بيضا قبل ما تفتح الملاحظات",
+      "hook": "التظليل بالألوان وقراية الملخصات بيديك إحساس خادع بالفهلوة، وتيجي وقت التطبيق تلاقي دماغك مسحت كل حاجة.",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2026-12-05_productivity_two-minute-rule-execution",
+    "number": 274,
+    "patch_number": 59,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "time-management",
+      "focus"
+    ],
+    "created_at": "2026-12-05T15:16:29.193061+00:00",
+    "file": "cards/2026/2026-12-05_auto_01.json",
+    "en": {
+      "title": "The 2-Minute Rule to End Micro-Procrastination",
+      "hook": "Your to-do list is clogged with 15 tiny tasks like replying to an email or filing a receipt, draining your focus all day.",
+      "key_phrase": "If it takes less than 2 minutes, do it right now."
+    },
+    "ar": {
+      "title": "قاعدة الدقيقتين عشان تخلص من التكاسل الصغير",
+      "hook": "قائمة مهامك مليانة 15 شغلة صغيرة زي الرد على إيميل أو حفظ فاتورة، وعمالة تسحب من تركيزك طول اليوم.",
+      "key_phrase": "لو بياخد أقل من دقيقتين، اعمله دلوقتي حالا."
+    }
+  },
+  {
+    "id": "2026-12-05_negotiation_anchoring-with-ranges",
+    "number": 273,
+    "patch_number": 59,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "pricing",
+      "career"
+    ],
+    "created_at": "2026-12-05T15:16:29.193061+00:00",
+    "file": "cards/2026/2026-12-05_auto_01.json",
+    "en": {
+      "title": "Anchor with a Bolstering Range to Stay Flexible",
+      "hook": "If you name a single target salary or price, the other side will either shut down or push you lower immediately.",
+      "key_phrase": "Based on market standards, similar roles range between $90k and $105k."
+    },
+    "ar": {
+      "title": "حط نطاق سعري مرن يحمي الحد الأدنى لطلبك",
+      "hook": "لو طلبت رقم واحد ثابت في المرتب أو السعر، الطرف التاني إما هيرفض فوراً أو هيحاول ينزل بيه لأقل درجة ممكنة.",
+      "key_phrase": "بناءً على السوق، أدوار زي دي بتتراوح بين ٩٠ ألف و١٠٥ ألف."
+    }
+  },
+  {
+    "id": "2026-12-05_money_pause-rule-impulse-buys",
+    "number": 272,
+    "patch_number": 59,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "money",
+      "personal-finance",
+      "mindfulness"
+    ],
+    "created_at": "2026-12-05T15:16:29.193061+00:00",
+    "file": "cards/2026/2026-12-05_auto_01.json",
+    "en": {
+      "title": "The 72-Hour Friction Test for Non-Essential Buys",
+      "hook": "You see a shiny gadget online, buy it instantly, and two weeks later it sits on your desk collecting dust while your savings take a hit.",
+      "key_phrase": "I like this, but I will decide in 72 hours."
+    },
+    "ar": {
+      "title": "اختبار الـ ٧٢ ساعة للشرى المندفع",
+      "hook": "تشوف جهاز جديد ع النت، تشتريه في ساعتها، وبعد أسبوعين يتركن على الترابيزة يلم تراب وفلوسك تقل على الفاضي.",
+      "key_phrase": "الحاجة دي عجباني، بس هاخد القرار بعد ٧٢ ساعة."
+    }
+  },
+  {
+    "id": "2026-12-05_meetings_elicit-silent-dissent",
+    "number": 271,
+    "patch_number": 59,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "meetings",
+      "communication",
+      "leadership"
+    ],
+    "created_at": "2026-12-05T15:16:29.193061+00:00",
+    "file": "cards/2026/2026-12-05_auto_01.json",
+    "en": {
+      "title": "Uncover Hidden Objections Before Wrapping Up",
+      "hook": "Everyone nods at the end of the meeting, but three days later, project deadlines fall apart because nobody spoke up about potential flaws.",
+      "key_phrase": "What is the biggest risk we are ignoring in this plan?"
+    },
+    "ar": {
+      "title": "اكشف الاعتراضات المستخبية قبل ما تنهي الاجتماع",
+      "hook": "الكل بيهز رأسه في آخر الاجتماع وموافق، وبعد ٣ أيام المشروع يقف لأن محدش اتكلم عن المشاكل اللي كانت واضحة!",
+      "key_phrase": "إيه أكبر خطر إحنا طنشناه في الخطة دي؟"
+    }
+  },
+  {
+    "id": "2026-12-05_learning_feynman-technique-explained-to-child",
+    "number": 270,
+    "patch_number": 59,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "learning",
+      "feynman-technique",
+      "mental-models"
+    ],
+    "created_at": "2026-12-05T15:16:29.193061+00:00",
+    "file": "cards/2026/2026-12-05_auto_01.json",
+    "en": {
+      "title": "Teach It to an 8-Year-Old to Spot Your Blindsides",
+      "hook": "You read a 300-page book and feel smart until someone asks you to explain chapter three, and your mind goes completely blank.",
+      "key_phrase": "If I can't explain this without buzzwords, I don't truly understand it yet."
+    },
+    "ar": {
+      "title": "اشرح الفكرة لطفل عنده ٨ سنين عشان تكتشف ثغرات فهمك",
+      "hook": "تقرأ كتاب كامل وتحس إنك فاهم، بس أول ما حد يسألك تشرح له، تلاقي نفسك مش عارف تطلع جملة مفيدة.",
+      "key_phrase": "لو مش عارف أشرحها بكلمات بسيطة، يبقى أنا لسه مش فاهمها صح."
+    }
+  },
+  {
     "id": "2026-12-04_leadership_the-praise-in-public-rule",
     "number": 269,
     "patch_number": 58,

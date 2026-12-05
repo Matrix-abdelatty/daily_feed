@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-05_auto_03",
+  "created_at": "2026-12-05T15:38:08.324794+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-05_sales_uncover-dealbreaker-early",
+      "created_at": "2026-12-05T15:38:08.324794+00:00",
+      "topic": "sales",
+      "tags": [
+        "discovery",
+        "closing",
+        "objections"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask for the dealbreaker before sending the quote",
+        "hook": "You had a great demo, sent the proposal, and got completely ghosted. Here's how to kill hesitation before it starts.",
+        "action": "Right before agreeing to send the quote, ask what internal roadblock could stall it. Get them to voice hidden hesitations while you are still on the call.",
+        "key_phrase": "Between now and signing, what is most likely to get in our way?",
+        "when": "At the very end of a discovery or demo call when the prospect says 'Looks great, email me the proposal.'",
+        "why": "People hide hesitations to avoid conflict. Asking permission to talk about failure frees them to reveal real decision bottlenecks.",
+        "example": "Prospect: 'Loved the platform, send over the pricing PDF.' You: 'Will do today. Usually between this call and signing, something unexpected pops up. What's most likely to get in our way?' Prospect: 'Honestly, procurement takes 4 weeks unless our VP flags it.'",
+        "mistake": "Hanging up excitedly to write a 10-page proposal without knowing who holds the veto power."
+      },
+      "ar": {
+        "title": "اسأل عن العائق المستخبي قبل ما تبعت عرض السعر",
+        "hook": "عملت ميتنج هايل، بعت البروبوزال، وفجأة العميل فص ملح وداب وما بيردش. السر إنك سبت التردد مستخبي.",
+        "action": "أول ما العميل يقولك ابعتلي العرض، اسأله فوراً عن المشكلة الداخلية اللي ممكن تعطل الاتفاق وخليه ينطق بمخاوفه وإنت معاه.",
+        "key_phrase": "من هنا ولحد ما نمضي، إيه أكتر حاجة ممكن تعطلنا أو تقف في طريقنا؟",
+        "when": "في آخر دقيقتين في مكالمة البيع لما العميل يقولك: 'عظيم جداً، ابعتلي بقى عرض السعر على الإيميل.'",
+        "why": "الناس بتتحرج ترفض في وشك، فلما تديهم مساحة يتكلموا عن المعطلات بيطلعوا العقدة الحقيقية قبل ما يقفلوا.",
+        "example": "العميل: 'تمام، ابعتلي التفاصيل والأسعار.' إنت: 'من عينيا النهاردة هتكون عندك، بس عادة بين الخطوة دي والإمضاء بيطلع تعقيد مفاجئ.. إيه أكتر حاجة شايل همها ممكن تعطلنا؟' العميل: 'بصراحة، إدارة الحسابات بتبهدلنا لو الميزانية مش واخدة استثناء.'",
+        "mistake": "إنك تقفل المكالمة فرحان وتجري تعمل عرض سعر لعميل لسه عنده شكوك مش واضحة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A prospect nods along and says: 'Send the contract, we're ready.' What is your best response?",
+          "options": [
+            "Send it immediately within 5 minutes so they don't change their mind.",
+            "Ask: 'Glad to hear! Before I send it, what internal hurdle could delay approval?'",
+            "Offer a 10% discount if they sign before the end of the day.",
+            "Schedule a contract signing ceremony next week with their entire team."
+          ],
+          "explanation": "Option 2 uncovers hidden friction points before the prospect disappears behind closed doors. Option 1 leads to ghosting, while option 3 drops margin unnecessarily."
+        },
+        "ar": {
+          "question": "العميل قالك في آخر المكالمة: 'كلامك مقنع جداً، ابعت العقد وإحنا جاهزين.' أحسن رد تقوله إيه؟",
+          "options": [
+            "تبعت العقد في ٥ دقايق فوراً عشان ما يلحقش يرجع في كلامه.",
+            "تقوله: 'ممتاز! بس قبل ما أبعت، تفتكر إيه العقبة الداخلية اللي ممكن تأخر اعتماد العقد؟'",
+            "تعرض عليه خصم ١٠٪ لو مضى النهاردة قبل الساعة ٥.",
+            "تطلب ميتنج تاني الأسبوع الجاي تجمع فيه كل المديرين عشان يوقعوا سوا."
+          ],
+          "explanation": "الرد التاني بيكشف المعوقات الإدارية اللي العميل مكسوف يقولها قبل ما يقفل. الاستعجال والخصومات مش بيحلوا مشاكل التردد المستخبية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-05_business_define-kill-metrics",
+      "created_at": "2026-12-05T15:38:08.324794+00:00",
+      "topic": "business",
+      "tags": [
+        "strategy",
+        "execution",
+        "metrics"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Set a strict 'Kill Metric' before funding any new bet",
+        "hook": "Projects rarely die because the idea was doomed; they die slowly because nobody agreed in advance on when to pull the plug.",
+        "action": "Before spending any budget or writing code, document one numerical threshold and an exact date. If the project misses that number by that date, shut it down without debate.",
+        "key_phrase": "If this does not generate [X results] by [Date], we kill it immediately without renegotiation.",
+        "when": "During the planning phase of any new service, marketing channel, or product feature.",
+        "why": "Sunk cost fallacy makes people defend failing bets to protect ego. Pre-committing to failure conditions removes emotion from the decision.",
+        "example": "Founders launching a new B2B newsletter set the rule: 'If we don't reach 500 verified qualified leads in 60 days with $500 ad spend, we close it.' On day 60 they had 180 leads. They shut it down and repurposed the budget into cold outreach, saving 4 months of wasted effort.",
+        "mistake": "Saying 'Let's just test it and see what happens' without defining what failure looks like."
+      },
+      "ar": {
+        "title": "حدد 'رقم الإيقاف' قبل ما تصرف مليم في أي تجربة جديدة",
+        "hook": "المشاريع مش بتموت عشان الفكرة فاشلة، بتموت على نار هادية عشان مفيش حد اتفق من الأول إمتى نقفل الحنفية.",
+        "action": "قبل ما تصرف جنيه أو تكتب سطر كود، اكتب رقم واضح وتاريخ محدد. لو الرقم ده ما اتحققش في الميعاد ده، المشروع يتقفل فوراً ومن غير نقاش.",
+        "key_phrase": "لو ما حققناش [الرقم ده] يوم [التاريخ ده]، هنقفل المشروع ده فوراً ومن غير أي تمديد.",
+        "when": "وقت التخطيط لأي خدمة جديدة، قناة تسويق مجربة، أو ميزة إضافية في منتجك.",
+        "why": "فخ الخسارة الغارقة (Sunk Cost) بيخليك تكمل في حاجة خسرانة عشان صعبان عليك تعبك. لما تحط شرط الفشل مسبقاً بتلغي العواطف.",
+        "example": "شركة قررت تعمل قناة يوتيوب للبراند، كتبوا شرط: 'لو ما جمعناش ١٠٠٠ مشترك و١٠ عملاء محتملين في شهرين بميزانية ١٠ آلاف جنيه، هنقفلها.' الشهرين خلصوا بـ ٢٠٠ مشترك بس، قفلوا القناة وحطوا الفلوس في الإعلانات المباشرة ووفروا شهور تضييع وقت.",
+        "mistake": "إنك تقول 'يلا نجرب ونشوف الدنيا هتمشي إزاي' من غير ما تعرف شكل الفشل إيه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "Your team wants to spend $4,000 testing TikTok ads for your B2B software. What is the smartest operational guardrail?",
+          "options": [
+            "Review performance weekly and adjust creatives until the money runs out.",
+            "Wait until the entire $4,000 is spent before looking at customer acquisition cost.",
+            "Agree beforehand: 'If we don't get 15 qualified demo calls at under $150 each by day 30, we stop immediately.'",
+            "Only run ads on weekends when people have more leisure time."
+          ],
+          "explanation": "Option 3 sets an objective, time-bound kill metric that stops the team from rationalizing poor performance and burning cash."
+        },
+        "ar": {
+          "question": "التيم بتاعك عايز يصرف ٥٠ ألف جنيه يجرب إعلانات تيك توك لبرنامج محاسبة للشركات. إيه أحسن قرار إداري تعمله؟",
+          "options": [
+            "تراجع النتائج كل أسبوع وتغير الفيديوهات لحد ما الميزانية تخلص.",
+            "تستنى لما الـ ٥٠ ألف يخلصوا كلهم وبعدين تقرر تكمل ولا لأ.",
+            "تتفقوا من الأول: 'لو ما جالناش ١٥ مكالمة ديمو مؤكدة خلال شهر بتكلفة أقل من ٥٠٠ جنيه للعميل، الإعلانات تقف فوراً.'",
+            "تشغل الإعلانات في الويك إند بس عشان الناس رايقة."
+          ],
+          "explanation": "الاختيار التالت بيحدد معيار انسحاب رقمي وزمني واضح، وده بيمنع التيم إنه يبرر النتائج الضعيفة أو يحرق ميزانية الشركة في الفاضي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-05_career_three-bullet-friday-update",
+      "created_at": "2026-12-05T15:38:08.324794+00:00",
+      "topic": "career",
+      "tags": [
+        "visibility",
+        "managing-up",
+        "communication"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Send the 3-bullet Friday status flash to your manager",
+        "hook": "Your manager isn't ignoring your hard work out of malice; they are simply overwhelmed with their own problems.",
+        "action": "Every Friday by 3 PM, send a concise three-bullet Slack or email to your boss: 1 completed win, 1 primary focus for next week, and 1 blocker where you need their leverage.",
+        "key_phrase": "Weekly Flash: Done: [Win]. Up Next: [Top priority]. Blocker: [Need your input on X].",
+        "when": "At the close of business every Friday afternoon, unprompted.",
+        "why": "Managers reward autonomy and predictability. This eliminates micromanagement and keeps your accomplishments visible without bragging.",
+        "example": "Sarah stopped waiting for annual reviews. Every Friday she sent: 'Done: Closed audit with zero flags. Next: Finalizing the supplier contract drafts. Blocker: Need VP approval on the budget cap by Tuesday.' Her boss promoted her 6 months later citing her ownership.",
+        "mistake": "Assuming your boss knows what you achieved just because you worked 50 hours."
+      },
+      "ar": {
+        "title": "ابعت أبديت الجمعة في ٣ نقط وماتستناش مديرك يخمن إنجازاتك",
+        "hook": "مديرك مش متجاهل تعبك عن قصد؛ هو ببساطة غرقان في مشاكله وضغوطاته ومش فاضي يفتكر إنت عملت إيه.",
+        "action": "كل خميس أو جمعة قبل ما تمشي، ابعت رسالة سريعة من ٣ نقط: حاجة خلصت ونجحت، أولوية الأسبوع الجاي، والعطلة اللي محتاج تدخله فيها.",
+        "key_phrase": "أبديت سريع: خلصت: [إنجاز محدد]. الأسبوع الجاي: [أهم هدف]. معطلني: [محتاج موافقتك على كذا].",
+        "when": "في نهاية كل أسبوع عمل، من غير ما مديرك يطلبها منك.",
+        "why": "المدير بيحب الموظف اللي مابيوجعش دماغه وواضح في خطواته. الحركة دي بتلغي الميكرومانجمنت وبتثبت شطارتك بشكل رسمي ومهذب.",
+        "example": "سارة بطلت تستنى التقييم السنوي وبقت تبعت كل خميس: 'خلصت: قفلت حسابات الربع التالت بدون أي عجز. الأسبوع الجاي: هراجع عقود الموردين. المعطل: محتاجة توقيع حضرتك على بند النقل.' بعد ٦ شهور اترقت عشان مديرها شايف شغلها بوضوح.",
+        "mistake": "إنك تفترض إن مديرك شايف مجهودك وتستغرب لما تترقى حد تاني مكانك لمجرد إنه بيعرف يتكلم."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Your manager rarely talks to you unless something catches fire. What is your fastest path to earning trust and autonomy?",
+          "options": [
+            "Send an unprompted, 3-bullet status update every week showing progress, priorities, and blockers.",
+            "Wait for the annual review and dump a 10-page document listing everything you did.",
+            "Ask them for a 45-minute coffee chat every Monday morning to review your daily tasks.",
+            "Do your job quietly and complain to coworkers that leadership does not appreciate you."
+          ],
+          "explanation": "Option 1 respects their time, builds proactive transparency, and provides a documented trail of your output week after week."
+        },
+        "ar": {
+          "question": "مديرك مش بيكلمك خالص إلا لو فيه مصيبة حصلت. إيه أسرع طريقة تبني بيها ثقة وتخليه يديك مساحة أكبر؟",
+          "options": [
+            "تبعتله أسبوعياً من نفسك أبديت في ٣ نقط مركزة: إنجاز، خطة، وعطلة محتاجة تدخله.",
+            "تستنى معاد التقييم السنوي وتقدم ملف ٢٠ صفحة فيه كل صغيرة وكبيرة عملتها.",
+            "تطلب منه ميتنج ساعة كل اتنين الصبح تراجعوا فيه تفاصيل مهامك اليومية.",
+            "تشتغل في صمت وتشتكي لزمايلك إن الإدارة مش مقدرة تعبك."
+          ],
+          "explanation": "الاختيار الأول بيحترم وقت المدير، وبيثبت له إنك متحكم في شغلك، وبيسيب أثر موثق لكل إنجازاتك من غير تضييع وقت."
+        }
+      }
+    },
+    {
+      "id": "2026-12-05_decision_making_reversible-door-filter",
+      "created_at": "2026-12-05T15:38:08.324794+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "speed",
+        "heuristics",
+        "problem-solving"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the Reversible Door test to make decisions in minutes",
+        "hook": "You are spending three weeks agonizing over a choice that could easily be undone in twenty minutes if it fails.",
+        "action": "Before analyzing a decision, ask: 'Is this a one-way door (irreversible, high cost) or a two-way door (easy to walk back)?' If it is a two-way door, pick the best option right now.",
+        "key_phrase": "If this turns out to be wrong, can we revert to our original state in under 48 hours?",
+        "when": "When you or your team get stuck in analysis paralysis over operational, design, or minor pricing choices.",
+        "why": "Slow decisions cost more in lost momentum than small mistakes do. Most day-to-day decisions are fully reversible and should be made with 70% data.",
+        "example": "A marketing team debated for 12 days over whether to change button colors from blue to green. The lead asked: 'Is this a two-way door?' Yes. They pushed the change in 5 minutes, tracked conversion for 4 days, saw a drop, and reverted it in 30 seconds.",
+        "mistake": "Treating reversible choices like life-or-death commitments that require 10 committee meetings."
+      },
+      "ar": {
+        "title": "اسأل نفسك: هل القرار ده باب بضلفة ولا ضلفتين؟",
+        "hook": "بتضيع أسبوعين في حيرة وتفكير في قرار تافه لو طلع غلط هترجع عنه في خمس دقايق بدون أي خساير حقيقية.",
+        "action": "قبل ما تغرق في التحليل، صنف القرار: هل ده باب بضلفة واحدة (رجوعك منه مستحيل ومكلف) ولا باب بضلفتين (تقدر تفتحه وترجع منه عادي)؟ لو بضلفتين، قرر فوراً.",
+        "key_phrase": "لو القرار ده طلع غلط، نقدر نرجع لوضعنا الطبيعي في أقل من ٤٨ ساعة؟",
+        "when": "أول ما تحس إنك إنت والتيم بتلفوا في دواير ومترددين في قرارات عادية زي تصميم صفحة، كتابة إيميل، أو اختيار أداة.",
+        "why": "التأخير والتردد بيضيع فلوس وفرص أكتر بكتير من الغلطات الصغيرة. أغلب قرارات الشغل اليومية ينفع تتصلح بسهولة وبتحتاج ٧٠٪ بس من المعلومات.",
+        "example": "تيم قعد يتخانق أسبوعين يغيروا لون زرار التسجيل في الموقع ولا لأ. المدير سألهم: 'لو طلع وحش نعرف نرجعه في دقيقة؟' قالوا أه. غيروه في ٥ دقايق، لاحظوا إن التفاعل قل، فرجعوه لأصله في دقيقة واحدة وخلص الجدال.",
+        "mistake": "إنك تعامل القرارات السهلة اللي ينفع تتعدل كأنها قرارات مصيرية محتاجة لجان واجتماعات لا تنتهي."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "Your team has been debating for two weeks whether to try a new project management tool that offers a free 14-day trial and monthly cancellation. How should you handle this?",
+          "options": [
+            "Commission an external consultant to benchmark all available market tools.",
+            "Put it on hold until next quarter's strategic planning session.",
+            "Organize a vote with all 40 employees to ensure universal consensus.",
+            "Recognize it as a reversible decision, approve the trial today, and re-evaluate in two weeks."
+          ],
+          "explanation": "Option 4 treats this as a two-way door decision. It carries zero long-term risk and can be reversed instantly if it fails."
+        },
+        "ar": {
+          "question": "التيم بتاعك بقاله أسبوعين بيتخانق على تجربة برنامج تنظيم مهام جديد فيه أسبوعين تجربة مجانية وتقدر تلغيه في أي لحظة. تتصرف إزاي؟",
+          "options": [
+            "تجيب استشاري من برة الشركة يعمل تقرير مقارنة بين كل البرامج اللي في السوق.",
+            "تأجل الموضوع كله لاجتماع استراتيجية الربع الجاي عشان تكونوا فاضيين.",
+            "تعمل تصويت يشارك فيه الـ ٤٠ موظف كلهم عشان تضمن إن مفيش حد زعلان.",
+            "تعتبره قرار بضلفتين (ينفع ترجع منه)، تجربه النهاردة وتقيموا النتيجة بعد أسبوعين."
+          ],
+          "explanation": "الاختيار الرابع صح لأنه بيعامل القرار كباب بضلفتين، مفيش فيه أي مخاطرة حقيقية وممكن ترجع عنه بضغطة زرار لو ما عجبكوش."
+        }
+      }
+    },
+    {
+      "id": "2026-12-05_leadership_intent-based-delegation",
+      "created_at": "2026-12-05T15:38:08.324794+00:00",
+      "topic": "leadership",
+      "tags": [
+        "delegation",
+        "empowerment",
+        "management"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Banish 'What should I do?' with 'I intend to...'",
+        "hook": "If your team interrupts you 15 times a day to ask for permission, you haven't built a team—you have built a bottleneck.",
+        "action": "Refuse to give answers to simple problem statements. Institute a rule that questions must be framed with intent: stating the problem, the context, and the planned solution.",
+        "key_phrase": "Please come back and start your sentence with: 'I intend to [Action] because [Reason].'",
+        "when": "Whenever an employee walks into your office or Slacks you asking: 'Hey boss, what should I do about client X?'",
+        "why": "It shifts employees from passive instruction-takers to active problem-solvers while letting you maintain ultimate veto power without micromanaging.",
+        "example": "Employee: 'Client wants an extra discount, what do I do?' Manager: 'What do you intend to do?' Employee: 'I intend to offer free onboarding instead of dropping price, because protecting margin preserves our contract value.' Manager: 'Approved. Run with it.'",
+        "mistake": "Giving quick answers to every problem because it feels faster, which inadvertently trains your team to stop thinking."
+      },
+      "ar": {
+        "title": "امنع جملة 'أعمل إيه يا ريس؟' وعلّم تيمك يقول: 'أنا ناوي أعمل كذا'",
+        "hook": "لو التيم بتاعك بيقطع يومك ١٥ مرة عشان يسألوك يتصرفوا إزاي، إنت كده مش قائد، إنت خنقت الشغل وبقيت أكبر عطلة في الشركة.",
+        "action": "ارفض تحل المشكلة بنفسك أول ما حد يسألك. اشترط على أي موظف يجيلك يوضح المشكلة، وبعدها يقول الحل اللي قرر ينفذه والسبب.",
+        "key_phrase": "ما تسألنيش أعمل إيه.. ادخل عليا وقولي: 'أنا ناوي أعمل كذا عشان السبب الفلاني'.",
+        "when": "أول ما موظف يبعتلك أو يدخل عليك ويقولك: 'يا فندم العميل طالب تعديل مفاجئ، نعمل إيه بقى؟'",
+        "why": "الأسلوب ده بيحول الموظف من شخص مستني أوامر لحد بيشغل دماغه ويتحمل مسؤولية، ويديك إنت راحة بال وتأكيد قبل التنفيذ.",
+        "example": "الموظف: 'العميل بيشتكي إن السيرفر وقع ساعتين وعايز تعويض، أعمل إيه؟' المدير: 'إنت ناوي تعمل إيه؟' الموظف: 'أنا ناوي أعتذرله وأديله شهر مجاني تمديد لعقده بدل ما نرجع فلوس.' المدير: 'ممتاز، نفذ فوراً.'",
+        "mistake": "إنك تجاوب بنفسك علطول عشان تخلص المكالمة بسرعة، فتربي التيم إنه يبطل يفكر ويعتمد عليك في كل فتفوتة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A team lead comes to you saying: 'The client rejected our delivery timeline. What should we tell them?' What is the best leadership response?",
+          "options": [
+            "Tell them the exact 3-step compromise you want them to write in the email.",
+            "Ask: 'What do you intend to do, and what are the trade-offs of that approach?'",
+            "Take over the email thread yourself to guarantee the client does not churn.",
+            "Tell them to figure it out alone and refuse to provide any feedback."
+          ],
+          "explanation": "Option 2 trains the lead to generate solutions and think strategically while still keeping you informed before they hit send."
+        },
+        "ar": {
+          "question": "موظف عندك دخل يقولك: 'العميل رافض معاد التسليم اللي اتفقنا عليه، نقوله إيه دلوقتي؟' إيه أحسن تصرف تعمله كقائد؟",
+          "options": [
+            "تمليه الحل بالنص في ٣ خطوات عشان يكتبهم في الإيميل للعميل.",
+            "تسأله: 'إنت ناوي تقترح عليه إيه، وإيه النتيجة المتوقعة للحل بتاعك ده؟'",
+            "تدخل إنت على الإيميل بنفسك وترد على العميل عشان تضمن إنه ما يمشيش.",
+            "تقوله: 'اتصرف مع نفسك وملكش دعوة بيا' وتسيبه يخبط في الحيطة."
+          ],
+          "explanation": "الاختيار التاني بيعلم الموظف يفكر في الحلول والتبعات بتاعتها، وفي نفس الوقت بيفضل ليك حق الإشراف والتوجيه قبل ما يبعت."
+        }
+      }
+    }
+  ]
+}
