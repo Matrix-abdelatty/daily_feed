@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06_auto_01",
+  "created_at": "2026-12-06T15:18:50.928221+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-06_negotiation_accusation-audit",
+      "created_at": "2026-12-06T15:18:50.928221+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "communication",
+        "persuasion"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Diffuse tension early with an Accusation Audit",
+        "hook": "Before delivering bad news or asking a big favor, list every bad thing the other side might think about you first.",
+        "action": "Say every negative assumption out loud before they do. It disarms their emotional defense before they even build it.",
+        "key_phrase": "You're probably going to think I'm being completely unreasonable here...",
+        "when": "Before asking for a deadline extension, discount, or difficult budget shift.",
+        "why": "Speaking their negative thoughts triggers empathy and forces them to mentally defend you instead of attacking you.",
+        "example": "\"You probably think I'm disorganized for coming to you last minute, but our server crashed and I need 24 extra hours for this report.\"",
+        "mistake": "Starting with defensive excuses or hiding the bad news under fake politeness."
+      },
+      "ar": {
+        "title": "نزّل دفاعهم للأرض من الأول بجملة واحدة",
+        "hook": "قبل ما تطلب طلب صعب أو تقول خبر يرخم، كَرّ كل الأفكار السلبية اللي في دماغهم قبل ما هما يقولوها.",
+        "action": "اعترف بكل ظن سيء ممكن يفتكروه فيك بصوت عالي، ده بيكسر دفاعهم النفسي قبل ما يبدأوا يهجموا أصلاً.",
+        "key_phrase": "غالباً هتحس إن كلامي مش منطقي خالص وتقيل عليك...",
+        "when": "قبل ما تطلب مد الميعاد، أو خصم في السعر، أو تغير ميزانية متفق عليها.",
+        "why": "لما بتقول الأفكار السلبية اللي في دماغهم بصوت عالي، بتخليهم يتعاطفوا معاك بدل ما يهاجموك.",
+        "example": "\"غالباً هتشوفني غير منظم إني بكلمك في آخر لحظة، بس السيرفر وقع ومحتاج ٢٤ ساعة زيادة في التقرير.\"",
+        "mistake": "إنك تبدأ بمبررات ودفاع عن نفسك أو تخبي الخبر السلبي ورا ذوقيات مزيفة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You missed a client deadline due to an unexpected delay. How do you start the meeting?",
+          "options": [
+            "Act like nothing happened and present the completed work quickly.",
+            "Blame the third-party supplier extensively so they know it wasn't your fault.",
+            "Say: 'You probably think we're unreliable for missing this date, and you have every right to be upset.'",
+            "Offer an immediate 50% discount before they even ask about the delay."
+          ],
+          "explanation": "Addressing their anger head-on (Accusation Audit) acknowledges their perspective, diffusing hostility so you can focus on solutions."
+        },
+        "ar": {
+          "question": "أتأخرت في تسليم شغل للعميل بسبب مشكلة غير متوقعة. تبدأ الاجتماع معاه إزاي؟",
+          "options": [
+            "تتعامل إن مفيش حاجة حصلت وتعرض الشغل بسرعة.",
+            "ترمِ اللوم كله على الموردين عشان يفهم إن العيب مش عندك.",
+            "تقول له: 'غالباً شايفنا مش ملتزمين عشان تأخرنا، وحقك تزعل جداً.'",
+            "تعمل خصم ٥٠٪ فوراً قبل ما هو حتى يسأل عن التقرير."
+          ],
+          "explanation": "لما تعترف بالانطباع السيء الأول (Accusation Audit)، بتتفهم غضبهم وتنزّل شحنة الهجوم، فتعرفوا تتكلموا في حلول."
+        }
+      }
+    },
+    {
+      "id": "2026-12-06_meetings_silent-reading-start",
+      "created_at": "2026-12-06T15:18:50.928221+00:00",
+      "topic": "meetings",
+      "tags": [
+        "meetings",
+        "productivity",
+        "leadership"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Start meetings with 5 minutes of silent reading",
+        "hook": "Half your team didn't read the doc before joining. Instead of lecturing them, spend the first 5 minutes reading silently together.",
+        "action": "Share a short summary memo and enforce 5 minutes of total silence at the start of the meeting for everyone to read and comment.",
+        "key_phrase": "Let's take the first 5 minutes to quietly read this one-pager before we discuss.",
+        "when": "Kickoff meetings, proposal reviews, or decision-making sessions.",
+        "why": "It guarantees equal context, kills fake status updates, and forces the presenter to write clearly beforehand.",
+        "example": "\"We have 30 minutes. We'll start with 5 minutes of absolute silence to read the proposal. Add your comments directly in the doc.\"",
+        "mistake": "Spending 20 minutes presenting slides while people zone out or pretend they pre-read the material."
+      },
+      "ar": {
+        "title": "ابدأ الاجتماع بـ ٥ دقائق قراءة صامتة",
+        "hook": "نص الفريق بيدخل الاجتماع وهو مش قاري الملف. بدل ما تضيع وقتك تسرّحهم، خصص أول ٥ دقايق يقروا في سرهم.",
+        "action": "ابعت ملخص صفحة واحدة، وافرض سكوت تام أول ٥ دقائق في الاجتماع عشان الكل يقرأ ويكتب ملاحظاته قبل النقاش.",
+        "key_phrase": "خلونا ناخد أول ٥ دقايق نقرأ الورقة دي في سرنا قبل ما نبدأ نقاش.",
+        "when": "اجتماعات اتخاذ القرارات، أو مراجعة عروض الأسعار، أو إطلاق المشاريع.",
+        "why": "بتضمن إن الكل على نفس درجة الفهم، وتلغي الكلام الفاضي، وتجبر صاحب العرض يكتب أفكاره بوضوح.",
+        "example": "\"معانا ٣٠ دقيقة. هنبدأ بـ ٥ دقايق سكوت تام عشان نقرأ الملف. اكتبوا ملاحظاتكم جوه المستند علطول.\"",
+        "mistake": "إنك تقضي ٢٠ دقيقة تشرح سلايدز والناس سرحانة أو بتمثل إنها قرأت الملف قبل الاجتماع."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Your team frequently shows up to decision meetings unprepared. What is the best practical solution?",
+          "options": [
+            "Start the meeting with 5 minutes of silent reading of a concise memo.",
+            "Cancel the meeting and reschedule until everyone confirms they read the deck.",
+            "Spend 25 minutes explaining every slide in detail.",
+            "Send an angry email warning team members about unprofessionalism."
+          ],
+          "explanation": "Silent reading ensures everyone has the exact same baseline knowledge without wasting time on passive presentations."
+        },
+        "ar": {
+          "question": "الفريق بيحضر اجتماعات القرارات من غير ما يكون قاري الملفات. إيه أفضل حل عملي؟",
+          "options": [
+            "تبدأ الاجتماع بـ ٥ دقائق قراءة صامتة لملخص مركز.",
+            "تلغي الاجتماع وتأجله لحد ما الكل يحلف إنه قرأ البريزنتيشن.",
+            "تقضي ٢٥ دقيقة تشرح كل سلايد بالتفصيل المُمِل.",
+            "تبعت ميل زعيق تحذرهم فيه من قلة الاحترافية."
+          ],
+          "explanation": "القراءة الصامتة بتضمن إن الكل بدأ بنفس المعلومات من غير ما تضيع وقت الاجتماع في شاشات وعروض مكررة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-06_learning_explain-to-a-child",
+      "created_at": "2026-12-06T15:18:50.928221+00:00",
+      "topic": "learning",
+      "tags": [
+        "learning",
+        "communication",
+        "psychology"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Test your understanding by eliminating jargon",
+        "hook": "If you can't explain a concept using simple words a 10-year-old understands, you don't actually get it yet.",
+        "action": "Write down a summary of what you learned, replacing every technical buzzword with simple, real-world analogies.",
+        "key_phrase": "If I had to explain this without technical words, it's like...",
+        "when": "Learning complex business tools, financial models, or technical concepts.",
+        "why": "Jargon masks gaps in your understanding. Translating concepts to plain language forces absolute cognitive clarity.",
+        "example": "Instead of saying 'asynchronous API calls reduce latency', say 'it's like leaving a voicemail so they reply when ready, instead of waiting on hold.'",
+        "mistake": "Memorizing terms and definitions without understanding the underlying mechanism."
+      },
+      "ar": {
+        "title": "اختبر فهمك للموضوع بإنك تشيل المصطلحات المعقدة",
+        "hook": "لو مش عارف تشرح الفكرة طفل عنده ١٠ سنين بكلام بسيط، يبقى أنت نفسك لسة مش فاهمها كويس.",
+        "action": "اكتب ملخص للي اتعلمته واستبدل أي مصطلح معقد بتشبيه بسيط من الحياة اليومية.",
+        "key_phrase": "لو هشرح الفكرة دي من غير مصطلحات مكلكعة، هي عاملة زي...",
+        "when": "وأنت بتتعلم أدوات بيزنس معقدة، أو نماذج مالية، أو مفاهيم تقنية.",
+        "why": "المصطلحات الثقيلة بتستخبى وراها الفجوات اللي في فهمك. الشرح بالبلدي بيلزم عقلك بالفهم الحقيقي.",
+        "example": "بدل ما تقول 'الاتصال غير المتزامن بيقلل وقت الانتظار'، قول 'زي لما تسيب رسالة صوتية ويردوا لما يفضوا بدل ما تفضل مستني على الخط.'",
+        "mistake": "حفظ المصطلحات الأجنبية والتعريفات المعقدة من غير ما تفهم الميكانيزم المباشر شغال إزاي."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "How do you know you have truly mastered a complex new topic?",
+          "options": [
+            "You can quote the official textbook definition word-for-word.",
+            "You can explain it clearly using simple words and analogies to a beginner.",
+            "You can use advanced professional acronyms during conversations.",
+            "You can talk about it for an hour without looking at notes."
+          ],
+          "explanation": "Simplifying concepts without using jargon proves you understand the underlying principles, not just the vocabulary."
+        },
+        "ar": {
+          "question": "إزاي تتأكد إنك فهمت موضوع معقد جديد تماماً؟",
+          "options": [
+            "إنك تقدر تقول تعريف الكتاب بالنص من غير ولا غلطة.",
+            "إنك تقدر تشرحه ببساطة وبتشبيهات سهلة لواحد لسة مبتدئ.",
+            "إنك تستخدم اختصارات ومصطلحات ثقيلة وأنت بتتكلم.",
+            "إنك تقدر تتكلم فيه ساعة كاملا من غير ما تبص في الورق."
+          ],
+          "explanation": "تبسيط الأفكار من غير مصطلحات مكلكعة بيثبت إنك فاهم الجوهر والأساس، مش مجرد حافظ كلمات أجنبية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-06_persuasion_but-you-are-free",
+      "created_at": "2026-12-06T15:18:50.928221+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "psychology",
+        "communication"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Double compliance by giving them total freedom",
+        "hook": "People resist persuasion because they hate feeling controlled. Giving them an explicit way out makes them more likely to agree.",
+        "action": "Add an explicit phrase at the end of your request reminding the listener that they have complete autonomy to refuse.",
+        "key_phrase": "...but of course, you're completely free to say no.",
+        "when": "Pitching an idea to a stakeholder, asking for a favor, or closing a proposal.",
+        "why": "Reminding people of their agency lowers psychological reactance, making them drop their guard and evaluate your idea objectively.",
+        "example": "\"I think switching to this software will save us $5k monthly, but of course, it's completely your decision if you prefer our current setup.\"",
+        "mistake": "Cornering people with high-pressure tactics that trigger immediate defensive resistance."
+      },
+      "ar": {
+        "title": "ضاعف نسبة موافقتهم بإنك تديهم حرية الرفض",
+        "hook": "الناس بتقاوم الإقناع لما تحس إنها مجبورة. لما تديهم مخرج واضح من الطلب، بيزيد احتمال موافقتهم للضعف.",
+        "action": "ضيف جملة صريحة في آخر طلبك بتفكرهم فيها إنهم مش ملزمين خالص يوافقوا وعندهم حرية الاختيار.",
+        "key_phrase": "...بس طبعاً براحتك خالص، حقك ترفض لو مش مناسب.",
+        "when": "وأنت بتعرض فكرة على مديرك، أو بتطلب خدمة من حد، أو بتقفل اتفاق مع عميل.",
+        "why": "التذكير بحريتهم بيقلل الدفاع النفسي التلقائي، فبيخليهم يفكروا في عرضك بهدوء من غير ما يحسوا بضغط.",
+        "example": "\"أنا شايف تغيير البرنامج ده هيوفر ٥ آلاف دولار، بس طبعاً القرار قرارك تماماً لو حابب نفضل على القديم.\"",
+        "mistake": "إنك تضغط على القُدامك وتزنقه في زاوية، فترد فعله الطبيعية تكون الرفض لمجرد حماية استقلاليته."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You want your manager to approve a risky new initiative. Which phrasing is most persuasive?",
+          "options": [
+            "\"You have to sign off on this today or we lose the opportunity.\"",
+            "\"Everyone else in the market is doing this, so we must follow.\"",
+            "\"If you don't approve this, our team productivity will plummet.\"",
+            "\"Here is the plan to raise revenue by 10%, but of course, it's entirely your call.\""
+          ],
+          "explanation": "Highlighting their autonomy ('entirely your call') eliminates psychological resistance, making your proposal easier to accept."
+        },
+        "ar": {
+          "question": "عايز مديرك يوافق على مشروع جديد فيه نسبة مخاطرة. أنهي أسلوب هيقنعه أكتر؟",
+          "options": [
+            "\"لازم توافق على ده النهاردة وإلا الفرصة هتضيع مننا.\"",
+            "\"كل السوق بيعمل كده دلوقتي، فلازم نمشي وراهم.\"",
+            "\"لو موافقتش على المشروع ده، إنتاجية الفريق هتقع تماماً.\"",
+            "\"دي الخطة اللي هتزود الأرباح ١٠٪، بس طبعاً القرار الأخير يرجعلك تماماً.\""
+          ],
+          "explanation": "لما تأكد على حريته الكاملة في القرار ('القرار يرجعلك')، بتلغي دفاعه النفسي وبيشوف مميزات العرض بعقلانية أكتر."
+        }
+      }
+    },
+    {
+      "id": "2026-12-06_pricing_decoy-anchor",
+      "created_at": "2026-12-06T15:18:50.928221+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "sales",
+        "psychology"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Make your target offer obvious with a decoy option",
+        "hook": "Choosing between two options is hard. Adding a slightly worse third option makes the pick effortless.",
+        "action": "Offer three tiers: Basic, Target (your preferred choice), and Decoy—where the Decoy cost is close to Target but offers clearly less value.",
+        "key_phrase": "Most clients choose Option B because it offers double the capacity for just 10% more.",
+        "when": "Creating sales proposals, service packages, or product pricing pages.",
+        "why": "Human brains compare relative values. The decoy acts as a baseline that makes your target option look like an undeniable bargain.",
+        "example": "\"Basic: $100 for 1 draft. Target: $200 for 3 drafts + revisions. Decoy: $190 for 2 drafts with NO revisions.\"",
+        "mistake": "Presenting a single price point, forcing a binary yes/no decision instead of an option choice."
+      },
+      "ar": {
+        "title": "خلي العرض الرئيسي بتاعك يكسب بخدعة الطُعم",
+        "hook": "المقارنة بين اختيارين صعبة، بس لما تضيف اختيار تالت 'طُعم' مش مغري، بتسهل عليهم القرار جداً.",
+        "action": "اعمل ٣ باقات: بسيطة، واستهداف (اللي عايز تبيعه)، وطُعم سعرها قريب من الاستهداف بس ميزاتها أقل بكتير.",
+        "key_phrase": "معظم العملاء بياخدوا الباقة التانية عشان بتديهم ضعف الإمكانيات بزيادة بسيطة جداً.",
+        "when": "وأنت بتعمل عرض أسعار للعميل، أو بتصمم باقات الخدمات والمنتجات.",
+        "why": "المخ بيقيس القيمة بالمقارنة. وجود اختيار 'طُعم' بيخلي الباقة المستهدفة تبان إنها لُقطة وفرصة ما تتفوتش.",
+        "example": "\"باقة ١: ١٠٠ دولار لنسخة واحدة. باقة ٢ (المستهدفة): ٢٠٠ دولار لـ ٣ نسخ + تعديلات. باقة ٣ (طُعم): ١٩٠ دولار لنسختين من غير تعديل.\"",
+        "mistake": "إنك تقدم سعر واحد بس، فتقدر العميل على قرار إما يشتري أو يمشي بدل ما يختار أنهي باقة أسهل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You want to sell a $500 monthly coaching package. How should you structure your pricing tiers?",
+          "options": [
+            "Offer only the $500 package and give a discount if they hesitate.",
+            "Offer Basic ($300), Target ($500 for full access), and Decoy ($480 for limited access).",
+            "Offer Basic ($100), Target ($500), and Premium ($5,000).",
+            "Offer a single hourly rate of $50 per hour."
+          ],
+          "explanation": "The $480 decoy makes the $500 target option look remarkably superior for just $20 more, guiding the choice naturally."
+        },
+        "ar": {
+          "question": "عايز تبيع باقة استشارات بـ ٥٠٠ دولار في الشهر. تقسم أسعارك إزاي عشان تشجع العميل؟",
+          "options": [
+            "تعرض باقة الـ ٥٠٠ دولار بس، وتعمل خصم لو تردد.",
+            "تعرض باقة بسيطة (٣٠٠)، مستهدفة (٥٠٠ بجميع المزايا)، وطُعم (٤٨٠ بمزايا محدودة جداً).",
+            "تعرض باقة (١٠٠)، ومستهدفة (٥٠٠)، وباقة فائقة (٥٠٠٠ دولار).",
+            "تعرض سعر الساعة بـ ٥٠ دولار وخلاص."
+          ],
+          "explanation": "وجود باقة الطعم بـ ٤٨٠ دولار بيخلي باقة الـ ٥٠٠ تبان لقطة وبفرق بسيط جداً، فبيختاروها من غير تفكير كتير."
+        }
+      }
+    }
+  ]
+}

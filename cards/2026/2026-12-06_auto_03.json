@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06_auto_03",
+  "created_at": "2026-12-06T15:34:37.038236+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-06_negotiation_never-concede-free",
+      "created_at": "2026-12-06T15:34:37.038236+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "pricing",
+        "concessions",
+        "dealmaking"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Never drop your price without shrinking the scope",
+        "hook": "You drop your fee by 15% just to be nice. The client doesn't feel grateful; they wonder why you overcharged them in the first place.",
+        "action": "Never give a concession for free. Every time a client demands a lower price, instantly trade it for a reduced deliverable, tighter payment terms, or longer timelines.",
+        "key_phrase": "We can hit that budget, provided we drop the weekly reporting and move payment to 100% upfront.",
+        "when": "When a prospect or client pushes for a discount right before signing the deal.",
+        "why": "Unconditional discounts prove your original price was inflated. Requiring a concession in return defends your value while letting them save face.",
+        "example": "Client: 'Can you do $8,000 instead of $10,000?' You: 'We can hit $8k if we remove the on-site workshop and deliver it remotely. Does that work for you?'",
+        "mistake": "Slashing your price immediately to be agreeable, which erodes profit margins and destroys your credibility."
+      },
+      "ar": {
+        "title": "متخصمش مليم من غير ما تشيل قصاده خدمة",
+        "hook": "لما توافق تنزل في السعر بابتسامة، العميل مبيقولش 'يا راجل طيب'، بيقول 'يبقى كان بيستغفلني ومغلي عليا من الأول'.",
+        "action": "اوعى تدي تنازل ببلاش. أول ما العميل يطلب تخفيض، اربطه فوراً بحاجة تتشال من الشغل، شروط دفع أسرع، أو تسليم مرن.",
+        "key_phrase": "نقدر نوصل للرقم ده، بس هنشيل الدعم المباشر في الويك إند والدفع هيكون مقدم.",
+        "when": "لما العميل يزن على تخفيض السعر قبل توقيع العقد أو الاتفاق النهائي.",
+        "why": "التنازل المجاني بيثبت إن تسعيرك الأولاني كان كدب ومبالغ فيه. لما تطلب تنازل قصاده، بتحمي قيمتك وتخليه يحس بقيمة كل جنيه.",
+        "example": "العميل: 'الميزانية متقشفة، عايزينها بـ 40 ألف بدل 50'. إنت: 'تمام، نقدر نعمل كده بس هنلغي الزيارات الميدانية ونكتفي بالميتنج أونلاين. يناسبك؟'",
+        "mistake": "توافق على طول وتقول 'عشان خاطرك بس'، فتبان متساهل أو إن شغلك ملوش تسعيرة محددة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A prospect demands a 20% discount before signing a contract. What is your best response?",
+          "options": [
+            "Agree immediately provided they sign today.",
+            "Offer to hit that budget by removing a non-core deliverable.",
+            "Refuse outright and tell them your price is non-negotiable.",
+            "Say you will ask your manager for an exception."
+          ],
+          "explanation": "Tying every price reduction to reduced deliverables protects your profit baseline and reinforces that your time and services have real value."
+        },
+        "ar": {
+          "question": "عميل بيضغط عليك يطلب خصم 20% قبل التوقيع. إيه أذكى رد تتصرف بيه؟",
+          "options": [
+            "توافق فوراً بشرط إنه يمضي العقد النهاردة.",
+            "تقوله نقدر نوصل للرقم ده بس هنشيل ميزة أو خدمة معينة قصاده.",
+            "ترفض بحدة وتقول إن أسعارك مفيهاش فصال تماماً.",
+            "تقوله هسأل الإدارة وأشوف لو نقدر نعملك استثناء."
+          ],
+          "explanation": "ربط أي تخفيض بتقليل في حجم الشغل بيحمي ربحك وبيثبت للعميل إن خدماتك ليها قيمة حقيقية ومش مجرد أرقام بتفاصل فيها."
+        }
+      }
+    },
+    {
+      "id": "2026-12-06_career_pre-review-impact-memo",
+      "created_at": "2026-12-06T15:34:37.038236+00:00",
+      "topic": "career",
+      "tags": [
+        "performance-review",
+        "promotion",
+        "managing-up"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Send your impact memo 2 weeks before review season",
+        "hook": "Your boss manages six other people and can't remember what you achieved in March. Waiting for review day means letting them guess your worth.",
+        "action": "Two weeks before formal reviews, email your manager a concise bulleted summary of your top 3 wins, backed by data, revenue saved, or projects shipped.",
+        "key_phrase": "Ahead of our upcoming review, here is a quick recap of the 3 major initiatives I delivered this cycle and their measurable impact.",
+        "when": "Two weeks prior to your annual or bi-annual performance evaluation.",
+        "why": "Managers suffer from recency bias. Supplying a pre-written highlight reel equips them with ready-to-use justification when fighting for your raise in leadership meetings.",
+        "example": "You email: 'Hey Sara, prepped a brief 1-pager before our 1-on-1: 1) Shipped Project X 2 weeks early, 2) Reduced client churn by 4%, 3) Mentored 2 new hires. Looking forward to discussing future goals!'",
+        "mistake": "Showing up to the review empty-handed and assuming your manager tracked every effort you made over the last 12 months."
+      },
+      "ar": {
+        "title": "ابعت ملخص إنجازاتك قبل تقييم الشغل بأسبوعين",
+        "hook": "مديرك تحت إيده كذا موظف ومش فاكر إنت عملت إيه في شهر مارس. إنك تستنى يوم التقييم معناه إنك سايب تقديرك للصدفة وذاكرته التعبانة.",
+        "action": "قبل ميعاد تقييم الأداء بأسبوعين، ابعت لمديرك إيميل مختصر في صفحة واحدة فيه أهم 3 إنجازات حقيقية حققتها بالأرقام وتأثيرها على الشغل.",
+        "key_phrase": "قبل ميتنج التقييم الجاي، حبيت أشاركك ملخص سريع لأهم 3 مشاريع سلمتها الفترة دي وتأثيرها على الفريق.",
+        "when": "قبل أسبوعين من ميعاد التقييم السنوي أو نص السنوي في شركتك.",
+        "why": "المديرين بينسوا وبيفتكروا بس آخر شهر. لما تديله الورقة دي، إنت بتديله الحجة الجاهزة اللي هيدافع بيها عن ترقيتك وزيادتك قدام الإدارة.",
+        "example": "تبعت لمديرك: 'مساء الخير يا ريس، لخصت إنجازاتي قبل الميتنج: وفرنا 15% من ميزانية الإعلانات، قفلنا بروجكت أ قبل ميعاده، ودربت اتنين جونيورز. حابب نناقش الخطوات الجاية!'",
+        "mistake": "تدخل ميتنج التقييم إيدك فاضية ومستني المدير يفتكر من نفسه سهرك ومجهودك طول السنة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "Why is it critical to email an impact memo to your boss weeks before your official appraisal?",
+          "options": [
+            "To prove that your manager failed to document your progress.",
+            "To bypass HR and lock in a promotion before the formal meeting.",
+            "To counter recency bias and equip your boss with data to justify your raise.",
+            "To demand a salary adjustment before budget cuts hit the department."
+          ],
+          "explanation": "Managers rarely remember year-round work. Giving them bulleted, metric-driven achievements makes it easy for them to advocate for your compensation in private calibration rounds."
+        },
+        "ar": {
+          "question": "ليه خطوة حاسمة إنك تبعت ملخص إنجازاتك لمديرك قبل ميعاد التقييم بأسبوعين؟",
+          "options": [
+            "عشان تثبت للـ HR إن مديرك مبيتابعش شغلك أول بأول.",
+            "عشان تعدي الخطوات الرسمية وتجبرهم يرقوك قبل الميتنج.",
+            "عشان تلحق ذاكرة مديرك وتديله الأرقام الجاهزة اللي يبرر بيها زيادتك في اجتماعات الإدارة.",
+            "عشان تطلب زيادة فورية قبل ما ميزانية الشركة تتقفل."
+          ],
+          "explanation": "المدير طبيعي ينسى شغل سنة كاملة. لما تديله إنجازاتك بالأرقام، إنت بتسهل عليه يدافع عن ترقيتك وزيادتك قدام إدارة الشركة بدون مجهود منه."
+        }
+      }
+    },
+    {
+      "id": "2026-12-06_communication_what-makes-you-ask",
+      "created_at": "2026-12-06T15:34:37.038236+00:00",
+      "topic": "communication",
+      "tags": [
+        "difficult-conversations",
+        "deflection",
+        "boundaries"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Answer uncomfortable questions with: 'What makes you ask?'",
+        "hook": "A coworker asks: 'How much did you charge that client?' You freeze, panic, and blurt out an answer you immediately regret.",
+        "action": "When confronted with a nosey, aggressive, or ambiguous question, do not defend or disclose. Mirror back calm curiosity using a single neutral counter-question.",
+        "key_phrase": "Curious, what makes you ask?",
+        "when": "When someone asks an intrusive, loaded, or unexpectedly prying question at work.",
+        "why": "You cannot give a safe answer until you understand their motive. Asking this question shifts the spotlight back to them and gives you time to formulate a boundary.",
+        "example": "Colleague: 'Are you planning to leave the team soon?' You: 'Curious, what makes you ask?' Colleague: 'Our project budget got slashed and I'm worried about layoffs.' Now you can address the real anxiety.",
+        "mistake": "Over-explaining or getting immediately hostile, which makes you look guilty or defensive."
+      },
+      "ar": {
+        "title": "رد على الأسئلة المحرجة بـ: 'إيه اللي خلاك تسأل؟'",
+        "hook": "زميل في الشغل فاجأك: 'هو إنت بتقبض كام بالظبط؟' تتوتر، ترتبك، وترزع إجابة تفضل تندم عليها بقية الأسبوع.",
+        "action": "أول ما تتسأل سؤال رخم، فضولي، أو مش في محله، متدافعش ومتجاوبش. ارمي الكورة في ملعبه بنبرة هادية وفضول محايد.",
+        "key_phrase": "فضول بس، إيه اللي خلاك تسأل في النقطة دي؟",
+        "when": "لما حد يسألك سؤال محرج، شخصي، أو وراه فخ مش فاهمه في بيئة العمل.",
+        "why": "إنت متعرفش نيته إيه ورا السؤال. لما تسأله كده، بتجبره يكشف السياق الحقيقي وبتكسب وقت ترتب أفكارك بدون أي ارتباك.",
+        "example": "زميلك: 'هو إنت ناوي تسيب الشغل قريب؟' إنت: 'غريبة، إيه اللي خلاك تسأل؟' زميلك: 'أصل سمعت إن مشروعنا هيتوقف وخايف يمشونا.' كده عرفت أصل الحكاية!",
+        "mistake": "ترتبك وتبرر أو تكدب كدبة مفضوحة من التوتر، فتبان مهزوز أو بتخبي حاجة غلط."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A stakeholder blindsides you in a meeting by asking: 'Why did your team miss the internal benchmark?' What is the best immediate response?",
+          "options": [
+            "'Help me understand, what makes you ask about that specific benchmark today?'",
+            "'That benchmark is completely outdated and whoever set it doesn't understand operations.'",
+            "'I apologize, our team had unexpected personal issues and fell behind schedule.'",
+            "'I refuse to answer that question without my department head present.'"
+          ],
+          "explanation": "Clarifying the intent behind an aggressive question reveals whether they have legitimate concerns or political motives, preventing you from needlessly confessing flaws."
+        },
+        "ar": {
+          "question": "في نص الاجتماع، حد فاجأك بسؤال هجومي: 'ليه فريقك موصلش للتارجت الداخلي؟' تتصرف إزاي فوراً؟",
+          "options": [
+            "'وضحلي أكتر، إيه اللي خلاك تركز على التارجت ده بالذات النهاردة؟'",
+            "'التارجت ده أصلاً قديم واللي حطه مش فاهم طبيعة الشغل.'",
+            "'أنا بعتذر، الفريق كان عنده ظروف شخصية طارئة وعشان كده اتأخرنا.'",
+            "'مش هرد على السؤال ده إلا لما مدير القسم بتاعي يكون موجود.'"
+          ],
+          "explanation": "السؤال ده بيكشف نية الشخص اللي بيسأل، هل هو قلقان بجد من الشغل ولا بيصطاد في المية العكرة، وبيحميك من إنك تبرر وتلبس الغلط على الفاضي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-06_decision_making_vanishing-options-test",
+      "created_at": "2026-12-06T15:34:37.038236+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "clarity",
+        "problem-solving",
+        "critical-thinking"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the Vanishing Options Test when feeling stuck",
+        "hook": "'Should I quit my job or endure the misery?' Most bad decisions happen because you frame choices as an agonizing binary between Option A or Option B.",
+        "action": "Force your brain out of the deadlock: pretend both Option A and Option B have disappeared into thin air and are strictly forbidden. Ask: 'What would I do instead?'",
+        "key_phrase": "If neither Option A nor Option B were on the table, what else could I do?",
+        "when": "When paralyzed between two unappealing or high-friction alternatives.",
+        "why": "Human brains are cognitive misers that fall into whether-or-not traps. Removing the default choices unlocks hidden third paths that you were previously blind to.",
+        "example": "Debating whether to quit or stay in a painful role. You vanish both options. Suddenly you think: 'I can request an internal transfer to operations, or negotiate working remote 3 days a week.'",
+        "mistake": "Treating complex challenges as a simple coin flip, trapping yourself in false dilemmas."
+      },
+      "ar": {
+        "title": "جرب 'اختبار الخيارات المختفية' لما تحتار بين طريقين",
+        "hook": "'أسيب الشغل ولا استحمل القرف؟' معظم قراراتنا الفاشلة بتبدأ لما نحبس نفسنا في خناقة بين اختيارين اتنين بس: يا أبيض يا أسود.",
+        "action": "تخيل إن الاختيار (أ) والاختيار (ب) اختفوا من الوجود ومش متاحين إطلاقاً. اسأل نفسك: 'لو الاتنين دول ممنوعين تماماً، هعمل إيه تاني؟'",
+        "key_phrase": "لو لا خيار (أ) نافع ولا (ب) متاح، هعمل إيه غيرهم بالظبط؟",
+        "when": "لما تكون متسمر ومحتار بين اختيارين أحلاهما مُر ومفيش واحد فيهم عاجبك تماماً.",
+        "why": "مخنا بيحب يستسهل ويحصر المشاكل في خيارين بس. لما تحذف الخيارات السطحية، بتجبر مخك يشوف حلول تالتة ورابعة كانت مستخبية.",
+        "example": "محتار: 'أسيب الشغل ولا أكمل وأتضغط؟' لو لغيت الاتنين: ممكن تطلب نقل لقسم تاني، تتفاوض تشتغل يومين من البيت، أو تعيد توزيع المهام مع مديرك.",
+        "mistake": "تفضل محبوس في فكرة 'يا ده يا ده'، وتنسى إن في حل وسط أو مسار تالت مخك كسلان يدور عليه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You are agonizing over whether to fire a struggling vendor or tolerate their subpar work. How do you apply the Vanishing Options Test?",
+          "options": [
+            "Flip a coin so chance eliminates personal bias from the equation.",
+            "Lower quality expectations across the board so their output is acceptable.",
+            "Fire the vendor instantly and take on all of their workload yourself.",
+            "Assume both keeping them as-is and firing them are impossible; brainstorm alternative solutions."
+          ],
+          "explanation": "Eliminating the two obvious extremes prompts creative alternatives, such as renegotiating a performance-based retainer or outsourcing only their weakest deliverable."
+        },
+        "ar": {
+          "question": "محتار بين إنك تطرد مورد مبهدلك أو تستحمل شغله السيئ. إزاي تطبق اختبار الخيارات المختفية؟",
+          "options": [
+            "ترمي عملة وتخلي الحظ يحدد القرار عشان تشيل الحيرة من دماغك.",
+            "تقلل معايير الجودة وترضى بالشغل السيئ عشان تخلص من وجع الدماغ.",
+            "تطرد المورد فوراً وتشيل كل شغله بنفسك حتى لو هتتسحل في الوقت.",
+            "تفترض إن طردهم ممنوع واستمرارهم بنفس الجودة ممنوع، وتفكر: إيه الحل التالت الممكن؟"
+          ],
+          "explanation": "إلغاء الحلين المتطرفين بيخليك تفكر في حلول مبتكرة، زي إنك تربط فلوسهم بجودة كل تسليمة، أو تسيب معاهم جزء بسيط وتجيب حد تاني للأجزاء الصعبة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-06_leadership_intent-based-prompt",
+      "created_at": "2026-12-06T15:34:37.038236+00:00",
+      "topic": "leadership",
+      "tags": [
+        "delegation",
+        "autonomy",
+        "management"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Stop giving answers; demand: 'I intend to...'",
+        "hook": "Your team lines up outside your desk all day asking: 'What should I do about client X?' You answer, and you accidentally build a team of passive toddlers.",
+        "action": "Ban the question 'What should I do?' Train your team to arrive with an assessment and an explicit proposal framed around their intended action.",
+        "key_phrase": "I intend to [action], because [reason]. Do you concur?",
+        "when": "When team members constantly bring you small operational problems they should be handling themselves.",
+        "why": "Asking for permission transfers mental burden and accountability back to the leader. Stating intent forces team members to exercise critical judgment before speaking.",
+        "example": "Instead of: 'The client is furious about the delay, what should I tell them?' The employee says: 'Client is upset about the delay. I intend to offer a 10% credit and deliver on Friday, because the bug was our fault. Do you concur?'",
+        "mistake": "Solving every problem immediately because it feels faster, turning yourself into an operational bottleneck."
+      },
+      "ar": {
+        "title": "بطل توزع حلول.. علمهم يقولوا: 'أنا ناوي أعمل كذا'",
+        "hook": "موظفينك طوابير قدام مكتبك كل شوية: 'يا ريس أعمل إيه في المشكلة دي؟' إنت تجاوب، ومن غير ما تحس تحول فريقك لأطفال معتمدين عليك في كل نفس.",
+        "action": "امنع سؤال 'أعمل إيه يا فندم؟' وعود فريقك ميجيش بمشكلة إلا وهو جاي بحلها على هيئة: 'أنا ناوي أعمل [كذا] عشان [السبب ده]'.",
+        "key_phrase": "أنا ناوي أتصرف بالطريقة الفلانية عشان الأسباب دي، موافق على ده؟",
+        "when": "لما التيم يفضل يرجعلك في تفاصيل تشغيلية ومشاكل صغيرة هما يقدروا يحلوها بنفسهم.",
+        "why": "لما يسألوك تعمل إيه، إنت اللي بتشيل وجع الدماغ والمسؤولية لو باظت. لما يعلنوا نيتهم، هما بيتحولوا لأصحاب قرار وبيشغلوا مخهم قبلك.",
+        "example": "بدل ما الموظف يقول: 'العميل زعلان، أعمل إيه؟'، يجيلك يقول: 'العميل معترض على التأخير، أنا ناوي أديله أسبوع زيادة مجاناً ونسلم الجمعة، عشان الغلط عندنا. تمام كده؟'",
+        "mistake": "تحل كل مشكلة بنفسك بسرعة عشان 'تنجز'، فتفاجأ إنك بقيت عقبة في طريق الشغل وبتشتغل شغل 5 موظفين لوحدك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A team member asks: 'The client wants an extra report not in the contract. What should I do?' As an intent-based leader, what is your best response?",
+          "options": [
+            "'Just say no immediately; we never give away free work.'",
+            "'What do you intend to do, and what is your reasoning behind it?'",
+            "'Let me take over communication with the client directly.'",
+            "'Do whatever you think is best, I'm too busy to review this.'"
+          ],
+          "explanation": "Asking them to propose their intent forces them to evaluate client relationship tradeoffs and build operational autonomy instead of dumping the decision on you."
+        },
+        "ar": {
+          "question": "موظف جالك وسألك: 'العميل طالب تقرير إضافي مش مكتوب في العقد، أعمل إيه؟' كمدير بيعلم فريقه الاستقلالية، ترد بإيه؟",
+          "options": [
+            "'قوله لأ طبعاً، إحنا مابنعملش شغل ببلاش.'",
+            "'إنت ناوي تعمل إيه معاه، وإيه الأسباب اللي خلتك تختار الحل ده؟'",
+            "'سيبلي الموضوع ده وأنا هكلم العميل بنفسي وأتصرف.'",
+            "'اعمل اللي تشوفه صح، أنا ورايا مليون حاجة ومش فاضي للتفاصيل دي.'"
+          ],
+          "explanation": "لما تسأله عن نيته وحله، إنت بتجبره يفكر في عواقب القرار ومصلحة الشركة، وبتبني عنده عقلية المسؤول بدل ما يرمي الحمل عليك في كل صغيرة وكبيرة."
+        }
+      }
+    }
+  ]
+}

@@ -1,5 +1,365 @@
 [
   {
+    "id": "2026-12-06_negotiation_never-concede-free",
+    "number": 299,
+    "patch_number": 64,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "concessions",
+      "dealmaking"
+    ],
+    "created_at": "2026-12-06T15:34:37.038236+00:00",
+    "file": "cards/2026/2026-12-06_auto_03.json",
+    "en": {
+      "title": "Never drop your price without shrinking the scope",
+      "hook": "You drop your fee by 15% just to be nice. The client doesn't feel grateful; they wonder why you overcharged them in the first place.",
+      "key_phrase": "We can hit that budget, provided we drop the weekly reporting and move payment to 100% upfront."
+    },
+    "ar": {
+      "title": "متخصمش مليم من غير ما تشيل قصاده خدمة",
+      "hook": "لما توافق تنزل في السعر بابتسامة، العميل مبيقولش 'يا راجل طيب'، بيقول 'يبقى كان بيستغفلني ومغلي عليا من الأول'.",
+      "key_phrase": "نقدر نوصل للرقم ده، بس هنشيل الدعم المباشر في الويك إند والدفع هيكون مقدم."
+    }
+  },
+  {
+    "id": "2026-12-06_leadership_intent-based-prompt",
+    "number": 298,
+    "patch_number": 64,
+    "topic": "leadership",
+    "level": "advanced",
+    "tags": [
+      "delegation",
+      "autonomy",
+      "management"
+    ],
+    "created_at": "2026-12-06T15:34:37.038236+00:00",
+    "file": "cards/2026/2026-12-06_auto_03.json",
+    "en": {
+      "title": "Stop giving answers; demand: 'I intend to...'",
+      "hook": "Your team lines up outside your desk all day asking: 'What should I do about client X?' You answer, and you accidentally build a team of passive toddlers.",
+      "key_phrase": "I intend to [action], because [reason]. Do you concur?"
+    },
+    "ar": {
+      "title": "بطل توزع حلول.. علمهم يقولوا: 'أنا ناوي أعمل كذا'",
+      "hook": "موظفينك طوابير قدام مكتبك كل شوية: 'يا ريس أعمل إيه في المشكلة دي؟' إنت تجاوب، ومن غير ما تحس تحول فريقك لأطفال معتمدين عليك في كل نفس.",
+      "key_phrase": "أنا ناوي أتصرف بالطريقة الفلانية عشان الأسباب دي، موافق على ده؟"
+    }
+  },
+  {
+    "id": "2026-12-06_decision_making_vanishing-options-test",
+    "number": 297,
+    "patch_number": 64,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "clarity",
+      "problem-solving",
+      "critical-thinking"
+    ],
+    "created_at": "2026-12-06T15:34:37.038236+00:00",
+    "file": "cards/2026/2026-12-06_auto_03.json",
+    "en": {
+      "title": "Use the Vanishing Options Test when feeling stuck",
+      "hook": "'Should I quit my job or endure the misery?' Most bad decisions happen because you frame choices as an agonizing binary between Option A or Option B.",
+      "key_phrase": "If neither Option A nor Option B were on the table, what else could I do?"
+    },
+    "ar": {
+      "title": "جرب 'اختبار الخيارات المختفية' لما تحتار بين طريقين",
+      "hook": "'أسيب الشغل ولا استحمل القرف؟' معظم قراراتنا الفاشلة بتبدأ لما نحبس نفسنا في خناقة بين اختيارين اتنين بس: يا أبيض يا أسود.",
+      "key_phrase": "لو لا خيار (أ) نافع ولا (ب) متاح، هعمل إيه غيرهم بالظبط؟"
+    }
+  },
+  {
+    "id": "2026-12-06_communication_what-makes-you-ask",
+    "number": 296,
+    "patch_number": 64,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "difficult-conversations",
+      "deflection",
+      "boundaries"
+    ],
+    "created_at": "2026-12-06T15:34:37.038236+00:00",
+    "file": "cards/2026/2026-12-06_auto_03.json",
+    "en": {
+      "title": "Answer uncomfortable questions with: 'What makes you ask?'",
+      "hook": "A coworker asks: 'How much did you charge that client?' You freeze, panic, and blurt out an answer you immediately regret.",
+      "key_phrase": "Curious, what makes you ask?"
+    },
+    "ar": {
+      "title": "رد على الأسئلة المحرجة بـ: 'إيه اللي خلاك تسأل؟'",
+      "hook": "زميل في الشغل فاجأك: 'هو إنت بتقبض كام بالظبط؟' تتوتر، ترتبك، وترزع إجابة تفضل تندم عليها بقية الأسبوع.",
+      "key_phrase": "فضول بس، إيه اللي خلاك تسأل في النقطة دي؟"
+    }
+  },
+  {
+    "id": "2026-12-06_career_pre-review-impact-memo",
+    "number": 295,
+    "patch_number": 64,
+    "topic": "career",
+    "level": "intermediate",
+    "tags": [
+      "performance-review",
+      "promotion",
+      "managing-up"
+    ],
+    "created_at": "2026-12-06T15:34:37.038236+00:00",
+    "file": "cards/2026/2026-12-06_auto_03.json",
+    "en": {
+      "title": "Send your impact memo 2 weeks before review season",
+      "hook": "Your boss manages six other people and can't remember what you achieved in March. Waiting for review day means letting them guess your worth.",
+      "key_phrase": "Ahead of our upcoming review, here is a quick recap of the 3 major initiatives I delivered this cycle and their measurable impact."
+    },
+    "ar": {
+      "title": "ابعت ملخص إنجازاتك قبل تقييم الشغل بأسبوعين",
+      "hook": "مديرك تحت إيده كذا موظف ومش فاكر إنت عملت إيه في شهر مارس. إنك تستنى يوم التقييم معناه إنك سايب تقديرك للصدفة وذاكرته التعبانة.",
+      "key_phrase": "قبل ميتنج التقييم الجاي، حبيت أشاركك ملخص سريع لأهم 3 مشاريع سلمتها الفترة دي وتأثيرها على الفريق."
+    }
+  },
+  {
+    "id": "2026-12-06_sales_label-the-hesitation",
+    "number": 294,
+    "patch_number": 63,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "persuasion",
+      "communication"
+    ],
+    "created_at": "2026-12-06T15:27:40.469583+00:00",
+    "file": "cards/2026/2026-12-06_auto_02.json",
+    "en": {
+      "title": "Label Hesitation Instead of Pushing Features",
+      "hook": "When a prospect goes silent, bombarding them with feature updates just pushes them away.",
+      "key_phrase": "It sounds like you're concerned about implementation breaking your current workflow."
+    },
+    "ar": {
+      "title": "سمّي الخوف المخفي بدل ما تزن بالمميزات",
+      "hook": "لما العميل يسكت فجأة، كلامك الزيادة عن مميزات المنتج بيخليه يهرب أكتر.",
+      "key_phrase": "شكلك قلقان إن عملية التطبيق تلخبط نظام الشغل الحالي..."
+    }
+  },
+  {
+    "id": "2026-12-06_productivity_hemingway-bridge",
+    "number": 293,
+    "patch_number": 63,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "focus",
+      "habits"
+    ],
+    "created_at": "2026-12-06T15:27:40.469583+00:00",
+    "file": "cards/2026/2026-12-06_auto_02.json",
+    "en": {
+      "title": "Stop Mid-Task to Kill Next-Morning Friction",
+      "hook": "Starting work tomorrow morning feels like pushing a car uphill unless you paved the entry today.",
+      "key_phrase": "Tomorrow morning: Finish line 3 of this document."
+    },
+    "ar": {
+      "title": "سيب شغلك ناقص نص خطوة عشان تبدأ بكرة طيارة",
+      "hook": "البدء الصبح بيبقى شبه زق عربية عطلانة، إلا لو سبت الباب مفتوح من امبارح.",
+      "key_phrase": "بكرة الصبح: هكمل كتابة السطر التالت في الملف ده."
+    }
+  },
+  {
+    "id": "2026-12-06_negotiation_accusation-audit-21",
+    "number": 292,
+    "patch_number": 63,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "psychology",
+      "communication"
+    ],
+    "created_at": "2026-12-06T15:27:40.469583+00:00",
+    "file": "cards/2026/2026-12-06_auto_02.json",
+    "en": {
+      "title": "Defuse Objections Before They Are Raised",
+      "hook": "Before pitching a high price or tough demand, address the elephant in the room first.",
+      "key_phrase": "You're probably going to think we're being completely unreasonable..."
+    },
+    "ar": {
+      "title": "نزّل دفاعاتهم قبل ما يترددوا",
+      "hook": "قبل ما تطلب سعر عالٍ أو شرط صعب، ارمي الكروت الخسرانة بنفسك الأول.",
+      "key_phrase": "غالباً هتشوفوا إننا بنبالغ أو بنطلب حاجة مش منطقية..."
+    }
+  },
+  {
+    "id": "2026-12-06_meetings_silent-brainwriting",
+    "number": 291,
+    "patch_number": 63,
+    "topic": "meetings",
+    "level": "beginner",
+    "tags": [
+      "meetings",
+      "collaboration",
+      "leadership"
+    ],
+    "created_at": "2026-12-06T15:27:40.469583+00:00",
+    "file": "cards/2026/2026-12-06_auto_02.json",
+    "en": {
+      "title": "Silence Boss Bias with 3-Minute Silent Writing",
+      "hook": "The moment the highest-paid person speaks in a brainstorm, 80% of the room nods along.",
+      "key_phrase": "Let's all write down two solutions in total silence for three minutes before opening discussion."
+    },
+    "ar": {
+      "title": "اكسر هيمنة المدير بكتابة صامتة لمدة 3 دقائق",
+      "hook": "أول ما صاحب أعلى مرتب يتكلم في الاجتماع، 80% من القعدة بيهزوا راسهم وموافقين وخلاص.",
+      "key_phrase": "يلا كلنا نكتب حلين في صمت تام لمدة 3 دقايق قبل ما نفتح أي كلام."
+    }
+  },
+  {
+    "id": "2026-12-06_business_pre-mortem-planning",
+    "number": 290,
+    "patch_number": 63,
+    "topic": "business",
+    "level": "advanced",
+    "tags": [
+      "business",
+      "strategy",
+      "risk_management"
+    ],
+    "created_at": "2026-12-06T15:27:40.469583+00:00",
+    "file": "cards/2026/2026-12-06_auto_02.json",
+    "en": {
+      "title": "Run a Pre-Mortem to Spot Project Disasters Early",
+      "hook": "Teams often celebrate project launches, only to spend months putting out preventable fires.",
+      "key_phrase": "Imagine it's 6 months from today and we failed miserably. What caused the crash?"
+    },
+    "ar": {
+      "title": "اعمل \"تشريح ما قبل الفشل\" عشان تكشف البلاوي بدري",
+      "hook": "الفرق بتحتفل بإطلاق المشروع، وبعدها يفضلوا شهور يطفوا في حرايق كان ممكن تفاديها.",
+      "key_phrase": "تخيلوا إننا بعد 6 شهور والمشروع يفشل تماماً.. إيه اللي بوظه؟"
+    }
+  },
+  {
+    "id": "2026-12-06_pricing_decoy-anchor",
+    "number": 289,
+    "patch_number": 62,
+    "topic": "pricing",
+    "level": "advanced",
+    "tags": [
+      "pricing",
+      "sales",
+      "psychology"
+    ],
+    "created_at": "2026-12-06T15:18:50.928221+00:00",
+    "file": "cards/2026/2026-12-06_auto_01.json",
+    "en": {
+      "title": "Make your target offer obvious with a decoy option",
+      "hook": "Choosing between two options is hard. Adding a slightly worse third option makes the pick effortless.",
+      "key_phrase": "Most clients choose Option B because it offers double the capacity for just 10% more."
+    },
+    "ar": {
+      "title": "خلي العرض الرئيسي بتاعك يكسب بخدعة الطُعم",
+      "hook": "المقارنة بين اختيارين صعبة، بس لما تضيف اختيار تالت 'طُعم' مش مغري، بتسهل عليهم القرار جداً.",
+      "key_phrase": "معظم العملاء بياخدوا الباقة التانية عشان بتديهم ضعف الإمكانيات بزيادة بسيطة جداً."
+    }
+  },
+  {
+    "id": "2026-12-06_persuasion_but-you-are-free",
+    "number": 288,
+    "patch_number": 62,
+    "topic": "persuasion",
+    "level": "intermediate",
+    "tags": [
+      "persuasion",
+      "psychology",
+      "communication"
+    ],
+    "created_at": "2026-12-06T15:18:50.928221+00:00",
+    "file": "cards/2026/2026-12-06_auto_01.json",
+    "en": {
+      "title": "Double compliance by giving them total freedom",
+      "hook": "People resist persuasion because they hate feeling controlled. Giving them an explicit way out makes them more likely to agree.",
+      "key_phrase": "...but of course, you're completely free to say no."
+    },
+    "ar": {
+      "title": "ضاعف نسبة موافقتهم بإنك تديهم حرية الرفض",
+      "hook": "الناس بتقاوم الإقناع لما تحس إنها مجبورة. لما تديهم مخرج واضح من الطلب، بيزيد احتمال موافقتهم للضعف.",
+      "key_phrase": "...بس طبعاً براحتك خالص، حقك ترفض لو مش مناسب."
+    }
+  },
+  {
+    "id": "2026-12-06_negotiation_accusation-audit",
+    "number": 287,
+    "patch_number": 62,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "communication",
+      "persuasion"
+    ],
+    "created_at": "2026-12-06T15:18:50.928221+00:00",
+    "file": "cards/2026/2026-12-06_auto_01.json",
+    "en": {
+      "title": "Diffuse tension early with an Accusation Audit",
+      "hook": "Before delivering bad news or asking a big favor, list every bad thing the other side might think about you first.",
+      "key_phrase": "You're probably going to think I'm being completely unreasonable here..."
+    },
+    "ar": {
+      "title": "نزّل دفاعهم للأرض من الأول بجملة واحدة",
+      "hook": "قبل ما تطلب طلب صعب أو تقول خبر يرخم، كَرّ كل الأفكار السلبية اللي في دماغهم قبل ما هما يقولوها.",
+      "key_phrase": "غالباً هتحس إن كلامي مش منطقي خالص وتقيل عليك..."
+    }
+  },
+  {
+    "id": "2026-12-06_meetings_silent-reading-start",
+    "number": 286,
+    "patch_number": 62,
+    "topic": "meetings",
+    "level": "beginner",
+    "tags": [
+      "meetings",
+      "productivity",
+      "leadership"
+    ],
+    "created_at": "2026-12-06T15:18:50.928221+00:00",
+    "file": "cards/2026/2026-12-06_auto_01.json",
+    "en": {
+      "title": "Start meetings with 5 minutes of silent reading",
+      "hook": "Half your team didn't read the doc before joining. Instead of lecturing them, spend the first 5 minutes reading silently together.",
+      "key_phrase": "Let's take the first 5 minutes to quietly read this one-pager before we discuss."
+    },
+    "ar": {
+      "title": "ابدأ الاجتماع بـ ٥ دقائق قراءة صامتة",
+      "hook": "نص الفريق بيدخل الاجتماع وهو مش قاري الملف. بدل ما تضيع وقتك تسرّحهم، خصص أول ٥ دقايق يقروا في سرهم.",
+      "key_phrase": "خلونا ناخد أول ٥ دقايق نقرأ الورقة دي في سرنا قبل ما نبدأ نقاش."
+    }
+  },
+  {
+    "id": "2026-12-06_learning_explain-to-a-child",
+    "number": 285,
+    "patch_number": 62,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "learning",
+      "communication",
+      "psychology"
+    ],
+    "created_at": "2026-12-06T15:18:50.928221+00:00",
+    "file": "cards/2026/2026-12-06_auto_01.json",
+    "en": {
+      "title": "Test your understanding by eliminating jargon",
+      "hook": "If you can't explain a concept using simple words a 10-year-old understands, you don't actually get it yet.",
+      "key_phrase": "If I had to explain this without technical words, it's like..."
+    },
+    "ar": {
+      "title": "اختبر فهمك للموضوع بإنك تشيل المصطلحات المعقدة",
+      "hook": "لو مش عارف تشرح الفكرة طفل عنده ١٠ سنين بكلام بسيط، يبقى أنت نفسك لسة مش فاهمها كويس.",
+      "key_phrase": "لو هشرح الفكرة دي من غير مصطلحات مكلكعة، هي عاملة زي..."
+    }
+  },
+  {
     "id": "2026-12-05_sales_uncover-dealbreaker-early",
     "number": 284,
     "patch_number": 61,

@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06_auto_02",
+  "created_at": "2026-12-06T15:27:40.469583+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-06_negotiation_accusation-audit-21",
+      "created_at": "2026-12-06T15:27:40.469583+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "psychology",
+        "communication"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Defuse Objections Before They Are Raised",
+        "hook": "Before pitching a high price or tough demand, address the elephant in the room first.",
+        "action": "List every negative thought the other party might have about your proposal before you make your request.",
+        "key_phrase": "You're probably going to think we're being completely unreasonable...",
+        "when": "When asking for price increases, tight deadlines, or big concessions.",
+        "why": "It drains the emotional charge from their arguments before they even speak them aloud.",
+        "example": "Before I share our proposed scope, you're probably going to feel this rate is way above your original budget and that we're asking for too much.",
+        "mistake": "Waiting for them to object first and then getting defensive."
+      },
+      "ar": {
+        "title": "نزّل دفاعاتهم قبل ما يترددوا",
+        "hook": "قبل ما تطلب سعر عالٍ أو شرط صعب، ارمي الكروت الخسرانة بنفسك الأول.",
+        "action": "اذكر كل النقط السلبية اللي هم ممكن يفكروا فيها عن عرضك قبل ما تقول طلبك المباشر.",
+        "key_phrase": "غالباً هتشوفوا إننا بنبالغ أو بنطلب حاجة مش منطقية...",
+        "when": "لما بتتفاوض على زيادة سعر أو بتطلب تنازل كبير من الطرف التاني.",
+        "why": "التفريغ المسبق بيمتص الصدمة وبيسحب السلاح من إيدهم قبل ما يهاجموك بيه.",
+        "example": "قبل ما أقول السعر، غالباً هتحسوا إن الرقم ده معدي الميزانية وإننا بنطلب كتير، بس خلوني أوضح التفاصيل...",
+        "mistake": "تستنى لما يعترضوا وبعدين تقعد تدافع عن موقفك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You need to ask a client to extend a project deadline by two weeks. How should you open the conversation using an Accusation Audit?",
+          "options": [
+            "We hit some unexpected delay issues, so we need two more weeks.",
+            "Can you give us two extra weeks? We promise to deliver high quality.",
+            "You're going to think we are disorganized and unreliable for asking this, but we need two extra weeks.",
+            "If you don't extend the deadline, the final launch will have bugs."
+          ],
+          "explanation": "Option 3 pre-empts their exact potential anger, disarming their emotional reaction before they voice it."
+        },
+        "ar": {
+          "question": "محتاج تطلب من عميل تمديد ميعاد تسليم المشروع أسبوعين. تفتح الكلام إزاي باستخدام أسلوب تفريغ الاعتراضات؟",
+          "options": [
+            "حصلت شوية مشاكل مش متوقعة عشان كده محتاجين أسبوعين كمان.",
+            "ممكن تدونا أسبوعين إضافيين؟ وبنوعدك التسليم هيكون بـ أعلى جودة.",
+            "غالباً هتشوفوا إننا مش منظمين ومش قد الكلمة لما أطلب الطلب ده، بس محتاجين أسبوعين زيارة.",
+            "لو ممديتش الميعاد، المشورع هينزل وفيه أخطاء كتير."
+          ],
+          "explanation": "الخيار التالت بيتوقع غضبهم وينطوقه الأول، فبيسحب الشحنة السلبية قبل ما يعبروا عنها."
+        }
+      }
+    },
+    {
+      "id": "2026-12-06_meetings_silent-brainwriting",
+      "created_at": "2026-12-06T15:27:40.469583+00:00",
+      "topic": "meetings",
+      "tags": [
+        "meetings",
+        "collaboration",
+        "leadership"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Silence Boss Bias with 3-Minute Silent Writing",
+        "hook": "The moment the highest-paid person speaks in a brainstorm, 80% of the room nods along.",
+        "action": "Start problem-solving meetings with 3 minutes of total silence where everyone writes ideas independently.",
+        "key_phrase": "Let's all write down two solutions in total silence for three minutes before opening discussion.",
+        "when": "Starting brainstorming sessions or critical decision meetings.",
+        "why": "It prevents groupthink and guarantees introverts get their best ideas recorded before loud voices dominate.",
+        "example": "Before we talk aloud, everyone take 3 minutes to type your top solution into this shared doc without reading others' answers.",
+        "mistake": "Asking 'Does anyone have any ideas?' out loud right after stating the problem."
+      },
+      "ar": {
+        "title": "اكسر هيمنة المدير بكتابة صامتة لمدة 3 دقائق",
+        "hook": "أول ما صاحب أعلى مرتب يتكلم في الاجتماع، 80% من القعدة بيهزوا راسهم وموافقين وخلاص.",
+        "action": "ابدأ اجتماع حل المشاكل بـ 3 دقايق صمت تام، كل واحد يكتب أفكاره على ورقة لحده.",
+        "key_phrase": "يلا كلنا نكتب حلين في صمت تام لمدة 3 دقايق قبل ما نفتح أي كلام.",
+        "when": "بداية جلسات العصف الذهني أو اتخاذ القرارات المهمة.",
+        "why": "بتمنع الانجراف وراء رأي الأقوى وتدي فرصة للهاديين ينزلوا أفكارهم القوية.",
+        "example": "قبل ما نتناقش، قدامنا 3 دقايق كل واحد يكتب أفكاره في الملف ده من غير ما يقرأ أفكار غيره.",
+        "mistake": "تفتح المجال فوراً وتسأل 'حد عنده أفكار يا جماعة؟' فالمسيطر هو اللي يتكلم بس."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Your team tends to copy whatever the senior manager suggests in meetings. What is the best practical change?",
+          "options": [
+            "Have everyone write 2 ideas silently on paper before anyone speaks.",
+            "Ask the senior manager to speak last in every meeting.",
+            "Send an email before the meeting telling people to be braver.",
+            "Divide the team into pairs to debate each other out loud."
+          ],
+          "explanation": "Silent individual writing ensures unbiased idea generation from every participant regardless of rank."
+        },
+        "ar": {
+          "question": "فريقك دايماً بيكرر نفس كلام المدير الكبير في الاجتماعات. إيه أفضل تغيير عملي تطبقه؟",
+          "options": [
+            "خلي كل واحد يكتب فكرتين في صمت على ورقة قبل ما حد ينطق.",
+            "اطلب من المدير الكبير يتكلم آخر واحد في كل اجتماع.",
+            "ابعت إيميل قبل الاجتماع تطلب فيه من الناس تكون أشجع في الرأي.",
+            "قسّم الفريق لأزواج يتناقشوا بصوت عالٍ مع بعض."
+          ],
+          "explanation": "الكتابة الفردية الصامتة بتضمن توليد أفكار حقيقية من غير تأثر برأي الشخص الأقوى في القاعة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-06_productivity_hemingway-bridge",
+      "created_at": "2026-12-06T15:27:40.469583+00:00",
+      "topic": "productivity",
+      "tags": [
+        "productivity",
+        "focus",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Stop Mid-Task to Kill Next-Morning Friction",
+        "hook": "Starting work tomorrow morning feels like pushing a car uphill unless you paved the entry today.",
+        "action": "End your work day right in the middle of an easy, half-finished task and leave the immediate next micro-step written down.",
+        "key_phrase": "Tomorrow morning: Finish line 3 of this document.",
+        "when": "Wrapping up your work day or completing a deep work session.",
+        "why": "The brain hates unfinished tasks and will naturally want to resume and close the loop quickly.",
+        "example": "Instead of polishing your report completely, stop right after creating the header for section 3 and leave a sticky note: 'Fill in metric X'.",
+        "mistake": "Clearing your workspace completely after completing a big milestone, leaving a daunting blank page tomorrow."
+      },
+      "ar": {
+        "title": "سيب شغلك ناقص نص خطوة عشان تبدأ بكرة طيارة",
+        "hook": "البدء الصبح بيبقى شبه زق عربية عطلانة، إلا لو سبت الباب مفتوح من امبارح.",
+        "action": "أنهِ يومك في نص مهمة سهلة مش مكتملة، واكتب أول خطوة صغيرة جداً هتعملها لما تقعد بكرة.",
+        "key_phrase": "بكرة الصبح: هكمل كتابة السطر التالت في الملف ده.",
+        "when": "قبل ما تقفل شغلك في نهاية اليوم أو نهاية جلسة التركيز.",
+        "why": "المخ بيكره الحاجات النصف مكتملة، فبيكون متحمس يدخل يخلصها بسرعة بدون تسويف.",
+        "example": "بدل ما تقفل التقرير خالص، سيب العنوان بتاع الجزء الأخير مكتوب بس، وحط نوت: 'أكتب رقم المبيعات هنا'.",
+        "mistake": "تنهي التاسك على الآخر وتقفل كل حاجة وتصحى بكرة تلاقي قدامك ورقة بيضا."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You struggle with morning procrastination when starting complex writing projects. How should you apply the Hemingway Bridge?",
+          "options": [
+            "Finish the entire first draft today so tomorrow is easy.",
+            "Stop writing mid-paragraph today and outline the exact sentence to finish tomorrow.",
+            "Plan your calendar into 15-minute blocks starting at 8 AM sharp.",
+            "Leave a reminder alarm to wake up 30 minutes earlier."
+          ],
+          "explanation": "Stopping mid-paragraph creates an immediate low-friction entry point for the next morning."
+        },
+        "ar": {
+          "question": "بتعاني من التسويف الصبح لما بتيجي تبدأ في مشروع كتابة معقد. تطبق أسلوب 'جسر هيمنجواي' إزاي؟",
+          "options": [
+            "تخلص المسودة الأولى كاملة النهارده عشان بكرة يبقى سهل.",
+            "تقف عن الكتابة في نص الباراجراف النهارده وتحدد الجملة السهلة اللي هتبدأ بيها بكرة.",
+            "تقسّم جدولك لفترات 15 دقيقة تبدأ الساعة 8 صباحاً بالظبط.",
+            "تظبط منبه إضافي عشان تصحى بدري 30 دقيقة."
+          ],
+          "explanation": "التوقف في منتصف الجملة بيدي نقطة دخول سهلة جداً تمنع مقاومة الدماغ الصبح."
+        }
+      }
+    },
+    {
+      "id": "2026-12-06_sales_label-the-hesitation",
+      "created_at": "2026-12-06T15:27:40.469583+00:00",
+      "topic": "sales",
+      "tags": [
+        "sales",
+        "persuasion",
+        "communication"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Label Hesitation Instead of Pushing Features",
+        "hook": "When a prospect goes silent, bombarding them with feature updates just pushes them away.",
+        "action": "State the underlying fear or friction they seem to be experiencing using neutral, non-judgmental language.",
+        "key_phrase": "It sounds like you're concerned about implementation breaking your current workflow.",
+        "when": "A interested lead suddenly stalls or says 'We need time to think about it'.",
+        "why": "Naming hidden fears makes the prospect feel understood and encourages them to clarify the true dealbreaker.",
+        "example": "Prospect: 'Send us the proposal, we'll think it over.' You: 'It sounds like you're hesitant about the onboarding timeline taking up too much team bandwidth?'",
+        "mistake": "Immediately offering a price discount or sending more feature brochures."
+      },
+      "ar": {
+        "title": "سمّي الخوف المخفي بدل ما تزن بالمميزات",
+        "hook": "لما العميل يسكت فجأة، كلامك الزيادة عن مميزات المنتج بيخليه يهرب أكتر.",
+        "action": "اوصف التخوف المخفي اللي محير العميل بأسلوب محايد ومن غير ما تهاجمه.",
+        "key_phrase": "شكلك قلقان إن عملية التطبيق تلخبط نظام الشغل الحالي...",
+        "when": "لما العميل يتردد فجأة أو يقولك 'سيبنا نفكر في الموضوع'.",
+        "why": "لما بتسمي الخوف المخفي، العميل بيحس بالفهم وبيكشف السبب الحقيقي لتردده.",
+        "example": "العميل: 'ابعتلنا العرض وهنفكر.' انت: 'شكلك قلقان إن وقت التدريب ياخد من وقت شغل الفريق المعتاد؟'",
+        "mistake": "تعرض خصم سعر فوري أو تبعت ملفات شرح جديدة لمميزات المنتج."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A prospect hesitates right before signing a software deal, saying 'We just need more time.' What is the best sales response?",
+          "options": [
+            "If you sign today, I can give you a 15% discount.",
+            "What features do you feel are missing from our platform?",
+            "Take all the time you need, I'll follow up next month.",
+            "It sounds like you are worried our software will be difficult for your team to adopt."
+          ],
+          "explanation": "Option 4 labels the probable unspoken anxiety, allowing the prospect to address the real blocker."
+        },
+        "ar": {
+          "question": "عميل تردد فجأة قبل ما يوقع عقد البرنامج وقال: 'محتاجين وقت نفكر.' إيه أفضل رد منك؟",
+          "options": [
+            "لو وقعنا النهارده، هقدر أدي لك خصم 15%.",
+            "إيه المميزات اللي حاسس إنها ناقصة في البرنامج بتاعنا؟",
+            "خد وقتك خالص، وهتكلم معاك الشهر الجاي.",
+            "شكلك قلقان إن البرنامج يكون صعب في الاستخدام على فريقك."
+          ],
+          "explanation": "الخيار الرابع بيسمي القلق المخفي المتوقع، وده بيخلي العميل يتكلم عن السبب الحقيقي لتردده."
+        }
+      }
+    },
+    {
+      "id": "2026-12-06_business_pre-mortem-planning",
+      "created_at": "2026-12-06T15:27:40.469583+00:00",
+      "topic": "business",
+      "tags": [
+        "business",
+        "strategy",
+        "risk_management"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Run a Pre-Mortem to Spot Project Disasters Early",
+        "hook": "Teams often celebrate project launches, only to spend months putting out preventable fires.",
+        "action": "Before launching, assume your project failed completely 6 months in the future, and have the team list all reasons why.",
+        "key_phrase": "Imagine it's 6 months from today and we failed miserably. What caused the crash?",
+        "when": "Before starting any major business project or strategic launch.",
+        "why": "Prospective hindsight breaks optimism bias and makes it socially acceptable to voice doubts.",
+        "example": "Before launching our new delivery service, let's pretend it crashed on week 1. Write down 3 structural reasons why our logistics broke down.",
+        "mistake": "Asking 'Does anyone see potential risks?' in a normal kickoff meeting."
+      },
+      "ar": {
+        "title": "اعمل \"تشريح ما قبل الفشل\" عشان تكشف البلاوي بدري",
+        "hook": "الفرق بتحتفل بإطلاق المشروع، وبعدها يفضلوا شهور يطفوا في حرايق كان ممكن تفاديها.",
+        "action": "قبل ما تبدأ، افترض إن المشروع فشل تماماً بعد 6 شهور، وخلي الفريق يكتب أسباب الفشل ده.",
+        "key_phrase": "تخيلوا إننا بعد 6 شهور والمشروع يفشل تماماً.. إيه اللي بوظه؟",
+        "when": "قبل البدء في أي مشروع كبير أو خطة استراتيجية جديدة.",
+        "why": "الافتراض العكسي بيهدم التفاؤل الأعمى وبيسمح للناس تقول عيوب الخطة بدون إحراج.",
+        "example": "قبل ما نطلق خدمة التوصيل، تعالوا نتخيل إن السيستم وقع أول أسبوع. اكتبوا 3 أسباب خلت اللوجستيات تنهار.",
+        "mistake": "إنك تسأل بالسؤال العادي 'حد شايف أي مخاطر؟' فالكل يسكت عشان ما يبانوش سلبيين."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You are leading a new product launch meeting. How do you trigger effective risk detection using a Pre-Mortem?",
+          "options": [
+            "Ask every team member to rate their optimism from 1 to 10.",
+            "Present a backup budget plan in case sales are slow.",
+            "Ask the team to assume the launch failed 6 months later and write down why.",
+            "Hire an external consultant to audit the project plan."
+          ],
+          "explanation": "Assuming failure in the future liberates team members to point out vulnerabilities without appearing negative."
+        },
+        "ar": {
+          "question": "بتقود اجتماع إطلاق منتج جديد. إيه الطريقة الصح لكشف المخاطر باستخدام أسلوب 'ما قبل الفشل'؟",
+          "options": [
+            "تطلب من كل فرد يحدد نسبة تفاؤله من 1 لـ 10.",
+            "تعرض خطة ميزانية بديلة في حالة إن المبيعات كانت بطيئة.",
+            "تطلب من الفريق يفترض إن إطلاق المنتج فشل تماماً بعد 6 شهور ويكتبوا الأسباب.",
+            "تأجر استشاري خارجي يراجع خطة المشروع."
+          ],
+          "explanation": "افتراض الفشل المستقبلي بيدي حرية لأعضاء الفريق ينبهوا للنقاط الضعيفة من غير ما يبانوا مشجعين سلبيين."
+        }
+      }
+    }
+  ]
+}
