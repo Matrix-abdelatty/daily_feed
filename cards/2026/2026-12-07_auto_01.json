@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-07_auto_01",
+  "created_at": "2026-12-07T18:35:17.228832+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-07_money_twenty-four-hour-rule",
+      "created_at": "2026-12-07T18:35:17.228832+00:00",
+      "topic": "money",
+      "tags": [
+        "spending",
+        "budgeting",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Delay Online Buys by 24 Hours",
+        "hook": "You spot a gadget at midnight, feel instant excitement, and buy it. Two days later, it sits unopened.",
+        "action": "Add impulse items to your cart, close the tab, and set a 24-hour timer. Only buy if you still want it tomorrow.",
+        "key_phrase": "If I still want this tomorrow at midnight, I will buy it.",
+        "when": "Browsing online stores late at night or during sudden emotional sales.",
+        "why": "Dopamine peaks during anticipation, not ownership. A 24-hour buffer lets emotional arousal clear so logic takes over.",
+        "example": "You see a $150 smart mug on sale. Instead of one-click buy, you save it to your cart. The next evening, you realize your standard ceramic mug works just fine.",
+        "mistake": "Purchasing instantly to sustain a temporary rush of excitement."
+      },
+      "ar": {
+        "title": "أخر أي شراء أونلاين ٢٤ ساعة",
+        "hook": "بتلاقي حاجة عجباك نص الليل، تطلبها فجأة، وبعد يومين العلبة تفضل مقفولة على الترابيزة.",
+        "action": "حط المنتج في السلة، اقفل الأبلكيشن، واظبط تايمر ٢٤ ساعة. لو لسه شايف إنها مستاهلة بكرة، اشترِها.",
+        "key_phrase": "لو لسه عايزها بكرة نفس الوقت، هشتريها.",
+        "when": "لما تكون بتتسوق أونلاين ومتحمس فجأة تشتري حاجة مش محتاجها بالظبط.",
+        "why": "إفراز الدوبامين بيزيد وأنت بتتفرج مش لما تملك الحتة، فلما تستنى، الاندفاع العاطفي بيهدى وعقلك بيحسبها صح.",
+        "example": "شفت مج حراري بـ ١٥٠٠ جنيه وعاجبك. بدل ما تدوس شراء، قفلت الأبلكيشن. تاني يوم حسيت إن المج العادي شغال وزي الفل وموفر فلوسك.",
+        "mistake": "الشراء اللحظي لمجرد إحساس الحماس المؤقت."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You are browsing online at 11 PM and see an expensive gadget you didn't plan to buy. What is the best action?",
+          "options": [
+            "Buy it immediately before the limited-time discount ends.",
+            "Ask three friends right now if they think it looks cool.",
+            "Add it to the cart and wait 24 hours to re-evaluate your purchase.",
+            "Delete all your shopping applications permanently."
+          ],
+          "explanation": "Waiting 24 hours allows impulse-driven dopamine levels to reset, ensuring purchase decisions are based on utility rather than temporary excitement."
+        },
+        "ar": {
+          "question": "بتتسوق أونلاين الساعة ١١ بالليل وشفت جهاز غالي مكنتش مخصص له ميزانية. إيه أفضل تصرف؟",
+          "options": [
+            "تشتريه فوراً قبل ما الخصم المؤقت يخلص.",
+            "تسأل تلاتة من صحابك حالاً إيه رأيهم فيه.",
+            "تحطه في السلة وتستنى ٢٤ ساعة وبعدها تقرر تشتري ولا لأ.",
+            "تمسح كل تطبيقات التسوق من موبايلك نهائياً."
+          ],
+          "explanation": "الانتظار ٢٤ ساعة بيدي فرصة لإندفاع الدوبامين إنه يهدى، فتأخد قرار الشراء بعقلك ومش بمشاعرك اللحظية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-07_pricing_anchor-bracket-pricing",
+      "created_at": "2026-12-07T18:35:17.228832+00:00",
+      "topic": "pricing",
+      "tags": [
+        "proposals",
+        "sales",
+        "freelancing"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Present Three Tiers to Stop Price Debates",
+        "hook": "Send a client a single price quote, and their immediate instinct is to negotiate you down.",
+        "action": "Always present three options: a high premium anchor, a target option, and a basic budget tier. Put the high anchor first.",
+        "key_phrase": "Option A covers full service; Option B is our recommended target setup.",
+        "when": "Sending project proposals or quotes to prospective clients.",
+        "why": "Humans evaluate value relatively. A high anchor makes the target price feel reasonable while granting control.",
+        "example": "Instead of quoting $3,000 flat, offer $7,000 (VIP full package), $3,200 (Core recommended), and $1,800 (Basic audit). Clients usually choose the $3,200 standard.",
+        "mistake": "Offering a single flat figure that turns negotiations into a binary yes-or-no on your rate."
+      },
+      "ar": {
+        "title": "اعرض ٣ باقات عشان تمنع الفصال",
+        "hook": "لما تبعت للعميل سعر واحد بس، أول حاجة هيفكر فيها إنه يفاضل أو يفصل معاك.",
+        "action": "دايماً اعرض ٣ باقات: باقة عالية غالية جداً، باقة أساسية (اللي انت عايز تبيعها)، وباقة اقتصادية. حط الباقة الغالية الأول.",
+        "key_phrase": "اختيار (أ) شامل كل حاجة، واختيار (ب) هو الحل القياسي الموصى بيه.",
+        "when": "وانت بتبعت عروض الأسعار أو البروبوزال للعملاء.",
+        "why": "الناس بتقيم السعر بالمقارنة. لما تشوف سعر عالي الأول، السعر الوسطاني بيبان إنه صفقة ممتازة وبيديهم إحساس بالسيطرة.",
+        "example": "بدل ما تقول العرض بـ ٣٠ ألف، اعرض: ٧٠ ألف (شامل كل حاجة)، ٣٢ ألف (الباقة الأساسية)، و١٨ ألف (الخدمة البسيطة). معظم العملاء هيختاروا ٣٢ ألف.",
+        "mistake": "تقديم سعر واحد مفيش غيره، فيبقى القرار يا اه يا لأ على سعرك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Why should you present a high-priced premium package first in your sales proposal?",
+          "options": [
+            "To trick the client into spending more money than they have.",
+            "It anchors their value perception, making the middle option feel like a great deal.",
+            "To discourage budget clients from contacting you ever again.",
+            "Because most clients will always purchase the most expensive tier."
+          ],
+          "explanation": "High price anchors reframe psychological reference points, causing the secondary target price to appear reasonable and attractive."
+        },
+        "ar": {
+          "question": "ليه الأفضل تبدأ بباقة عالية ومكلفة في أول عرض السعر بتاعك؟",
+          "options": [
+            "عشان تخدع العميل وتخليه يصرف فلوس أكتر من إمكانياته.",
+            "عشان بتثبت سقف السعر عندهم، فالباقة الوسطانية تبان صفقة ممتازة.",
+            "عشان تطفش العملاء اللي ميزانيتهم صغيرة وما يكلموكش تاني.",
+            "عشان أغلب العملاء بيشتروا أغلى باقة دايماً."
+          ],
+          "explanation": "تثبيت السعر العالي في الأول بيغير المنظور النفسي للعميل، فيشوف السعر المطلوب بعد كده منطقي وجذاب."
+        }
+      }
+    },
+    {
+      "id": "2026-12-07_communication_labeling-negative-emotions",
+      "created_at": "2026-12-07T18:35:17.228832+00:00",
+      "topic": "communication",
+      "tags": [
+        "conflict",
+        "active-listening",
+        "de-escalation"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Label Emotions to Disarm Defensive People",
+        "hook": "Telling an angry client to 'calm down' is like throwing gasoline on a flaming grill.",
+        "action": "Name their underlying feeling using neutral phrases like 'It sounds like you're feeling...' Avoid saying 'I understand'.",
+        "key_phrase": "It sounds like you feel completely overlooked in this process.",
+        "when": "Dealing with an upset customer, colleague, or partner during a heated confrontation.",
+        "why": "Verbalizing another person's negative emotion reduces amygdala activity, forcing their brain to lower defensive barriers.",
+        "example": "Client: 'This delivery is late again!' You: 'It sounds like you're worried this delay will ruin your launch schedule.' Client: 'Exactly!' (tension lowers).",
+        "mistake": "Telling people how they should feel or defending yourself immediately."
+      },
+      "ar": {
+        "title": "سمّي المشاعر عشان تهدّي الليلة",
+        "hook": "لما تقول لواحد غضبان 'اهدى بس'، كأنك بترم بنزين على النار.",
+        "action": "أوصف إحساسه من غير ما تحكم عليه بجمل زي 'شكلك حاسس إن...' وإياك تقول 'أنا فاهمك'.",
+        "key_phrase": "شكلك حاسس إن جهودك في المشروع ده اتنست تماماً.",
+        "when": "لما تتعامل مع زميل أو عميل متضايق ومشحون في أي مناقشة.",
+        "why": "الدماغ لما بتسمع وصف مشاعرها بصوت عالي، حدة التوتر في مركز الخوف بتقل فوراً والراجل يبدأ يفكر بعقلانية.",
+        "example": "العميل: 'التسليم اتأخر تاني وهتخربوا الدنيا!' أنت: 'شكلك قلقان إن التأخير ده يعطل ميعاد الإطلاق بتاعكم.' العميل: 'بالظبط كدة!' وتلاقيه بدأ يهدى.",
+        "mistake": "إنك تقول للقدامك 'اهدى' أو تدافع عن نفسك فوراً."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A client shouts, 'This report is missing half the key figures!' What is the most effective response?",
+          "options": [
+            "\"It sounds like you're frustrated that this gap puts your presentation at risk.\"",
+            "\"Please calm down, we followed the exact instructions you provided.\"",
+            "\"I understand your frustration, but let me explain why that happened.\"",
+            "\"You are mistaken, page 4 contains all the required numbers.\""
+          ],
+          "explanation": "Labeling their emotion without defending yourself calms their emotional center and signals that you comprehend their concern."
+        },
+        "ar": {
+          "question": "عميل بيزعق ويقول 'التقرير ده ناقص نص الأرقام المهمة!' إيه أفضل رد عليه؟",
+          "options": [
+            "\"شكلك قلقان ومضغوط إن النقص ده يعطل العرض بتاعك قدام الإدارة.\"",
+            "\"لو سمحت اهدى، إحنا نفذنا التعليمات اللي حضرتك بعتها بالظبط.\"",
+            "\"أنا فاهم موقفك، بس سيبني أشرحلك ليه ده حصل.\"",
+            "\"حضرتك غلطان، صفحة ٤ فيها كل الأرقام المطلوبة.\""
+          ],
+          "explanation": "تسمية المشاعر بشكل محايد ومن غير دفاع عن النفس بتهدي التوتر في مخ اللي قدامك وتخليه يحس إنك فاهمه."
+        }
+      }
+    },
+    {
+      "id": "2026-12-07_learning_feynman-technique-simplification",
+      "created_at": "2026-12-07T18:35:17.228832+00:00",
+      "topic": "learning",
+      "tags": [
+        "comprehension",
+        "memory",
+        "study-skills"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Explain Concepts Simply to Expose Gaps",
+        "hook": "You read a complex business chapter and feel smart—until someone asks you to explain it in plain English.",
+        "action": "Take a topic you just learned, grab a paper, and write an explanation as if teaching a 10-year-old child. Note where you use jargon.",
+        "key_phrase": "If I can't explain this without buzzwords, I don't master it yet.",
+        "when": "Studying new technical frameworks, strategies, or complex subjects.",
+        "why": "Jargon masks weak comprehension. Forcing simple language exposes hidden gaps and reinforces clear mental models.",
+        "example": "Instead of saying 'We use asynchronous protocol for data consistency,' say 'We drop messages in a mailbox so the receiver reads them whenever they're free.'",
+        "mistake": "Rereading notes passively and mistaking recognition for true understanding."
+      },
+      "ar": {
+        "title": "اشرح الفكرة لطفل عشان تتأكد إنك فاهم",
+        "hook": "تقرأ فكرة معقدة وتحس إنك العبقري الفذ، لحد ما حد يطلب منك تشرحها بأسلوبك فتعطل.",
+        "action": "هات الحاجة اللي اتعلمتها، اكتب شرح ليها على ورقة كأنك بتشرحها لطفل عنده ١٠ سنين. افيش لنفسك لما تستخدم مصطلحات معقدة.",
+        "key_phrase": "لو مش عارف أشرحها ببساطة من غير مصطلحات مجعلاقة، يبقى أنا لسه مش فاهمها.",
+        "when": "لما تكون بتذاكر حاجة جديدة أو بتفهم مفهوم تقني أو إداري معقد.",
+        "why": "المصطلحات الصعبة بتستخبى وراها الفجوات. لما تبسط، دماغك بتضطر تبني نظام فكري واضح ومترابط.",
+        "example": "بدل ما تقول 'إحنا بنعتمد على الاتصال غير المتزامن لمعالجة البيانات'، قول 'إحنا بنسيب الرسالة في البوسطة واللي قدامنا بيقراها وقت ما يفضي'.",
+        "mistake": "إعادة قراءة النوتس وتوهم إن مجرد معرفة الشكل معناه الفهم الحقيقي."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "How do you know you have truly mastered a complex new work concept?",
+          "options": [
+            "You can highlight every key definition in the textbook.",
+            "You can quote technical definitions word-for-word from memory.",
+            "You have re-read the chapter three times without getting confused.",
+            "You can explain it clearly using simple language to a 10-year-old."
+          ],
+          "explanation": "Explaining concepts simply without technical buzzwords forces your brain to clarify gaps, proving genuine understanding."
+        },
+        "ar": {
+          "question": "إزاي تتأكد إنك استوعبت مفهوم جديد ومعقد في الشغل بنسبة ١٠٠٪؟",
+          "options": [
+            "إنك تكون معلم بالهايلايتر على كل التعريفات المهمة في الكتاب.",
+            "إنك تسمّع المصطلحات المعقدة بالنص زي ما هي مكتوبة.",
+            "إنك تكون قريت الفصل ٥ مرات من غير ما تتلخبط.",
+            "إنك تقدر تشرح المفهوم ده ببساطة لطفل عنده ١٠ سنين من غير مصطلحات صعبة."
+          ],
+          "explanation": "الشرح البسيط من غير مصطلحات مكلكعة بيكشف أي فجوات في الفهم وبيأكد إن الفكرة ثبتت في دماغك صح."
+        }
+      }
+    },
+    {
+      "id": "2026-12-07_meetings_pre-meeting-decision-alignment",
+      "created_at": "2026-12-07T18:35:17.228832+00:00",
+      "topic": "meetings",
+      "tags": [
+        "alignment",
+        "productivity",
+        "office-politics"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Secure Approvals Before the Meeting Starts",
+        "hook": "You present a ambitious idea in a 10-person meeting, only for two vocal peers to shoot it down immediately.",
+        "action": "Pitch key decision-makers individually in brief 5-minute pre-meetings before the main presentation. Incorporate their feedback early.",
+        "key_phrase": "Before our group meeting tomorrow, I wanted to get your quick take on this piece.",
+        "when": "Proposing big budget changes, strategic pivots, or major initiative approvals.",
+        "why": "Group settings spark public posture and resistance. One-on-one chats offer safety, turning potential opponents into co-authors.",
+        "example": "Before pitching a $50k tools upgrade, meet the Finance Manager and Tech Lead privately. Solve their concerns beforehand so they back you during the live call.",
+        "mistake": "Surprising stakeholders with bold new proposals for the first time in a group meeting."
+      },
+      "ar": {
+        "title": "خد الموافقة قبل ما الاجتماع يبدأ",
+        "hook": "تدخل اجتماع فيه ١٠ أفراد تعرض فكرة خطيرة، تلاقي اتنين هجموا عليك وموتوا الفكرة في ثواني.",
+        "action": "اتكلم مع متخذي القرار المهمين فردي في دردشة ٥ دقايق قبل ميعاد الاجتماع الكبير. وظبط الفكرة بناءً على ملاحظاتهم مسبقاً.",
+        "key_phrase": "قبل اجتماع بكرة، كنت حابب أخد رأيك سريعاً في الجزء ده بالذات.",
+        "when": "لما تكون داخل تعرض فكرة فيها تغيير ميزانية أو قرار استراتيجي كبير.",
+        "why": "الاجتماعات الجماعية بتخلي الناس تحب تظهر أو تقاوم قدام الكل. الكلام الفردي بيدي أمان نفسي وبيخلي المعارض شريك في الفكرة.",
+        "example": "قبل ما تعرض تغيير نظام الشغل، اتقابل مع مدير الفنيين ومدير الحسابات كل واحد لوحده، حل قلقهم، وفي الاجتماع هتلاقيهم بيأيدوك.",
+        "mistake": "إنك تفاجئ الكل بفكرة جديدة وتطلب موافقة في وسط الزحمة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "What is the best way to ensure a major strategic pitch gets approved in a key meeting?",
+          "options": [
+            "Keep the proposal completely secret until the live meeting to create excitement.",
+            "Meet key stakeholders individually before the meeting to address their concerns.",
+            "Prepare a 60-slide presentation so no one can question your research.",
+            "Challenge any objectors publicly during the presentation to win the argument."
+          ],
+          "explanation": "Socializing proposals in private pre-meetings eliminates unexpected public resistance and turns potential critics into supporters."
+        },
+        "ar": {
+          "question": "إيه أفضل طريقة تضمن بيها إن فكرتك المهمة تتاخد عليها موافقة في الاجتماع؟",
+          "options": [
+            "تكتم على الفكرة تماماً ومتقولهاش غير في الاجتماع عشان تعمل مفاجأة.",
+            "تتكلم مع أصحاب القرار المهمين فردي قبل الاجتماع وتحل نقط قلقهم.",
+            "تعمل بريزنتيشن ٦٠ شريحة عشان محدش يقدر يشكك في معلوماتك.",
+            "ترد بقوة وتهاجم أي حد يعترض عليك قدام الناس في الاجتماع."
+          ],
+          "explanation": "الدردشة الفردية قبل الاجتماع بتشيل عنصر المفاجأة والمقاومة، وبتخلي أصحاب القرار يدعموك قدام الكل."
+        }
+      }
+    }
+  ]
+}

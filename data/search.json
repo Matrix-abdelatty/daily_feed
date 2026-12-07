@@ -1,5 +1,365 @@
 [
   {
+    "id": "2026-12-07_sales_labeling-client-hesitation",
+    "number": 314,
+    "patch_number": 67,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "negotiation",
+      "psychology"
+    ],
+    "created_at": "2026-12-07T18:41:04.019199+00:00",
+    "file": "cards/2026/2026-12-07_auto_03.json",
+    "en": {
+      "title": "Label the Unspoken Fear to Close the Deal",
+      "hook": "A prospect falls silent right after hearing your price. Pushing harder now will kill the deal completely.",
+      "key_phrase": "It seems like you're worried about how much effort onboarding will take."
+    },
+    "ar": {
+      "title": "سمّ الخوف المستخبي عشان تقفل البيعة",
+      "hook": "الزبون سكت فجأة أول ما سمع السعر.. لو ضغطت عليه دلوقتي البيعة هتروح منك تماماً.",
+      "key_phrase": "شكلك قلقان من الوقت والمجهود اللي هتاخده عشان تدرب تيمك على النظام."
+    }
+  },
+  {
+    "id": "2026-12-07_decision_making_10-10-10-rule",
+    "number": 313,
+    "patch_number": 67,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "decision_making",
+      "psychology",
+      "mental-models"
+    ],
+    "created_at": "2026-12-07T18:41:04.019199+00:00",
+    "file": "cards/2026/2026-12-07_auto_03.json",
+    "en": {
+      "title": "Use the 10/10/10 Rule to Beat Decision Paralysis",
+      "hook": "You're paralyzed by a high-stakes decision because immediate emotional anxiety is blinding your perspective.",
+      "key_phrase": "How will I feel about this choice in 10 years?"
+    },
+    "ar": {
+      "title": "طبق قاعدة 10/10/10 عشان تخلص من التردد",
+      "hook": "أنت متسمر مش عارف تاخد قرار عشان القلق والتوتر بتاع اللحظة الحالية عمي عينك عن الصورة الكبيرة.",
+      "key_phrase": "هكون شايف القرار ده إزاي كمان 10 سنين؟"
+    }
+  },
+  {
+    "id": "2026-12-07_communication_no-oriented-questions",
+    "number": 312,
+    "patch_number": 67,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "communication",
+      "persuasion",
+      "outreach"
+    ],
+    "created_at": "2026-12-07T18:41:04.019199+00:00",
+    "file": "cards/2026/2026-12-07_auto_03.json",
+    "en": {
+      "title": "Ask Questions That Invite a No to Reduce Friction",
+      "hook": "Pushing people for a 'Yes' makes them feel cornered. Giving them permission to say 'No' makes them feel safe.",
+      "key_phrase": "Have you given up on this project?"
+    },
+    "ar": {
+      "title": "اسأل أسئلة إجابتها لا عشان تكسر الحواجز",
+      "hook": "لما تضغط على القدامك عشان يقول 'أيوة'، بيحس إنه زنق. لما تديله مساحة يقول 'لأ'، بيحس بأمان ويسيطر.",
+      "key_phrase": "هل صرفت نظر تماماً عن المشروع ده؟"
+    }
+  },
+  {
+    "id": "2026-12-07_career_weekly-impact-log",
+    "number": 311,
+    "patch_number": 67,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "career",
+      "productivity",
+      "promotion"
+    ],
+    "created_at": "2026-12-07T18:41:04.019199+00:00",
+    "file": "cards/2026/2026-12-07_auto_03.json",
+    "en": {
+      "title": "Keep a Weekly Impact Log for Easy Promotions",
+      "hook": "When performance review season comes, your boss only remembers what you did last week, not six months ago.",
+      "key_phrase": "Saved 4 hours weekly for the team by updating process X."
+    },
+    "ar": {
+      "title": "سجل إنجازاتك أسبوعياً عشان الترقية تتضمن",
+      "hook": "وقت التقييم السنوي، مديرك بيفتكر بس أنت عملت إيه الأسبوع اللي فات، وبينسى كل تعب السنة.",
+      "key_phrase": "وفرت 4 ساعات أسبوعياً للتيم بعد ما عدلت طريقة تقارير المبيعات."
+    }
+  },
+  {
+    "id": "2026-12-07_business_pre-mortem-strategy",
+    "number": 310,
+    "patch_number": 67,
+    "topic": "business",
+    "level": "advanced",
+    "tags": [
+      "business",
+      "strategy",
+      "risk-management"
+    ],
+    "created_at": "2026-12-07T18:41:04.019199+00:00",
+    "file": "cards/2026/2026-12-07_auto_03.json",
+    "en": {
+      "title": "Run a Pre-Mortem Before Launching Any Project",
+      "hook": "Most expensive project failures aren't surprises. Your team saw them coming but were too polite to speak up.",
+      "key_phrase": "Imagine it's 6 months from now and this project failed miserably. What went wrong?"
+    },
+    "ar": {
+      "title": "اعمل Pre-Mortem للمشروع قبل ما تبدأه",
+      "hook": "أغلب المشاريع اللي بتفشل مش بتكون مفاجأة.. التيم بتاعك كان عارف الخطر بس خايف يتكلم عشان ما يبانش محبط.",
+      "key_phrase": "تخيلوا إننا بعد 6 شهور والمشروع بتاعنا فشل ذريع.. إيه اللي بوظه؟"
+    }
+  },
+  {
+    "id": "2026-12-07_psychology_peak-end-rule",
+    "number": 309,
+    "patch_number": 66,
+    "topic": "psychology",
+    "level": "advanced",
+    "tags": [
+      "memory",
+      "customer-experience",
+      "perception"
+    ],
+    "created_at": "2026-12-07T18:38:16.141853+00:00",
+    "file": "cards/2026/2026-12-07_auto_02.json",
+    "en": {
+      "title": "Engineer Unforgettable Experiences using the Peak-End Rule",
+      "hook": "People don't remember the average of an experience; they only remember the peak moment and how it ended.",
+      "key_phrase": "Before we close, I prepared a custom bonus tool to solve the exact bottleneck we discussed."
+    },
+    "ar": {
+      "title": "سيب انطباع مبيتنساش بتطبيق قاعدة الذروة والنهاية",
+      "hook": "الناس مش بتفتكر المتوسط بتاع أي تجربة مرت بيها.. بيفتكروا أعلى لحظة انفعال (الذروة) واللحظة الأخيرة (النهاية).",
+      "key_phrase": "قبل ما نختم اجتماعنا، أنا جهزت لكم أداة إضافية هدية هتحل المشكلة اللي اتكلمنا فيها."
+    }
+  },
+  {
+    "id": "2026-12-07_productivity_two-minute-entry-ramp",
+    "number": 308,
+    "patch_number": 66,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "procrastination",
+      "habits",
+      "focus"
+    ],
+    "created_at": "2026-12-07T18:38:16.141853+00:00",
+    "file": "cards/2026/2026-12-07_auto_02.json",
+    "en": {
+      "title": "Crush Procrastination with the 2-Minute Entry Ramp",
+      "hook": "You have a massive 20-page report to write, so you clean your desk, check social media, and do anything to avoid starting.",
+      "key_phrase": "I don't have to write the whole report; I just have to open a blank document and write one paragraph."
+    },
+    "ar": {
+      "title": "اكسر التسويف بقاعدة الدقيقتين للبداية",
+      "hook": "وراك تقرير 20 صفحة لازم يخلص، فتقوم تنظف المكتب، تفتح فيسبوك، وتعمل أي حاجة في الحياة عشان تهرب من البداية.",
+      "key_phrase": "أنا مش هكتب التقرير كله دلوقتي، أنا هفتح الملف وهكتب أول فقرة بس."
+    }
+  },
+  {
+    "id": "2026-12-07_pricing_the-decoy-effect",
+    "number": 307,
+    "patch_number": 66,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "anchoring",
+      "sales-strategy",
+      "value"
+    ],
+    "created_at": "2026-12-07T18:38:16.141853+00:00",
+    "file": "cards/2026/2026-12-07_auto_02.json",
+    "en": {
+      "title": "Steer Customers to Your Target Plan with a Decoy Option",
+      "hook": "Ever wondered why small popcorn is $6, medium is $8.50, and large is $9? The medium exists only to make large a steal.",
+      "key_phrase": "Basic: $50/mo. Pro: $90/mo (Includes X). Premium: $100/mo (Includes X, Y, Z)."
+    },
+    "ar": {
+      "title": "وجه العميل للباقة اللي عايز تبيعها باستخدام خيار الطُعم",
+      "hook": "عمرك اتساءلت ليه الفشار الصغير بـ 30 جنيه، والمتوسط بـ 45، والكبير بـ 50؟ المتوسط ده محطوط طُعم عشان يخلي الكبير لقطة!",
+      "key_phrase": "الباقة الأساسية: 500 جنيه. باقة المحترفين: 900 جنيه. الباقة الشاملة: 1000 جنيه (مع كل المزايا)."
+    }
+  },
+  {
+    "id": "2026-12-07_persuasion_labeling-their-fear",
+    "number": 306,
+    "patch_number": 66,
+    "topic": "persuasion",
+    "level": "intermediate",
+    "tags": [
+      "influence",
+      "communication",
+      "tactical-empathy"
+    ],
+    "created_at": "2026-12-07T18:38:16.141853+00:00",
+    "file": "cards/2026/2026-12-07_auto_02.json",
+    "en": {
+      "title": "Disarm Resistance by Labeling Their Unspoken Fear",
+      "hook": "When proposing a big change, arguing logically against hesitation makes people push back even harder.",
+      "key_phrase": "It seems like you're worried this decision might blow your budget if things go wrong."
+    },
+    "ar": {
+      "title": "اقضي على الاعتراض بتسمية الخوف المستخبي بصوت عالي",
+      "hook": "لما تقترح فكرة جديدة والطرف التاني متردد، كل ما تبان منطقي وتدافع عن فكرتك هو بيقفل منك أكتر.",
+      "key_phrase": "شكلك قلقان إن القرار ده ممكن يفرتك الميزانية لو الأمور ممشيتش صح."
+    }
+  },
+  {
+    "id": "2026-12-07_money_24-hour-cooling-off-rule",
+    "number": 305,
+    "patch_number": 66,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "spending",
+      "budgeting",
+      "impulse"
+    ],
+    "created_at": "2026-12-07T18:38:16.141853+00:00",
+    "file": "cards/2026/2026-12-07_auto_02.json",
+    "en": {
+      "title": "Use the 24-Hour Cooling Off Rule for Non-Essential Buys",
+      "hook": "You add a gadget to your online cart late at night and hit buy. Two days later, you feel buyer's remorse.",
+      "key_phrase": "I'll leave it in the cart for 24 hours. If I still need it tomorrow, I'll buy it."
+    },
+    "ar": {
+      "title": "طبق قاعدة الـ 24 ساعة قبل أي شراء غير ضروري",
+      "hook": "بتشوف حاجة عجبتك أونلاين بالليل وتشتريها فجأة، وبعد يومين تقعد تندم وتقول: أنا إيه اللي خلاني أصرف المبلغ ده؟",
+      "key_phrase": "هسيبها في السلة 24 ساعة.. لو لسة عايزها بكرة هشتريها."
+    }
+  },
+  {
+    "id": "2026-12-07_pricing_anchor-bracket-pricing",
+    "number": 304,
+    "patch_number": 65,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "proposals",
+      "sales",
+      "freelancing"
+    ],
+    "created_at": "2026-12-07T18:35:17.228832+00:00",
+    "file": "cards/2026/2026-12-07_auto_01.json",
+    "en": {
+      "title": "Present Three Tiers to Stop Price Debates",
+      "hook": "Send a client a single price quote, and their immediate instinct is to negotiate you down.",
+      "key_phrase": "Option A covers full service; Option B is our recommended target setup."
+    },
+    "ar": {
+      "title": "اعرض ٣ باقات عشان تمنع الفصال",
+      "hook": "لما تبعت للعميل سعر واحد بس، أول حاجة هيفكر فيها إنه يفاضل أو يفصل معاك.",
+      "key_phrase": "اختيار (أ) شامل كل حاجة، واختيار (ب) هو الحل القياسي الموصى بيه."
+    }
+  },
+  {
+    "id": "2026-12-07_money_twenty-four-hour-rule",
+    "number": 303,
+    "patch_number": 65,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "spending",
+      "budgeting",
+      "habits"
+    ],
+    "created_at": "2026-12-07T18:35:17.228832+00:00",
+    "file": "cards/2026/2026-12-07_auto_01.json",
+    "en": {
+      "title": "Delay Online Buys by 24 Hours",
+      "hook": "You spot a gadget at midnight, feel instant excitement, and buy it. Two days later, it sits unopened.",
+      "key_phrase": "If I still want this tomorrow at midnight, I will buy it."
+    },
+    "ar": {
+      "title": "أخر أي شراء أونلاين ٢٤ ساعة",
+      "hook": "بتلاقي حاجة عجباك نص الليل، تطلبها فجأة، وبعد يومين العلبة تفضل مقفولة على الترابيزة.",
+      "key_phrase": "لو لسه عايزها بكرة نفس الوقت، هشتريها."
+    }
+  },
+  {
+    "id": "2026-12-07_meetings_pre-meeting-decision-alignment",
+    "number": 302,
+    "patch_number": 65,
+    "topic": "meetings",
+    "level": "advanced",
+    "tags": [
+      "alignment",
+      "productivity",
+      "office-politics"
+    ],
+    "created_at": "2026-12-07T18:35:17.228832+00:00",
+    "file": "cards/2026/2026-12-07_auto_01.json",
+    "en": {
+      "title": "Secure Approvals Before the Meeting Starts",
+      "hook": "You present a ambitious idea in a 10-person meeting, only for two vocal peers to shoot it down immediately.",
+      "key_phrase": "Before our group meeting tomorrow, I wanted to get your quick take on this piece."
+    },
+    "ar": {
+      "title": "خد الموافقة قبل ما الاجتماع يبدأ",
+      "hook": "تدخل اجتماع فيه ١٠ أفراد تعرض فكرة خطيرة، تلاقي اتنين هجموا عليك وموتوا الفكرة في ثواني.",
+      "key_phrase": "قبل اجتماع بكرة، كنت حابب أخد رأيك سريعاً في الجزء ده بالذات."
+    }
+  },
+  {
+    "id": "2026-12-07_learning_feynman-technique-simplification",
+    "number": 301,
+    "patch_number": 65,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "comprehension",
+      "memory",
+      "study-skills"
+    ],
+    "created_at": "2026-12-07T18:35:17.228832+00:00",
+    "file": "cards/2026/2026-12-07_auto_01.json",
+    "en": {
+      "title": "Explain Concepts Simply to Expose Gaps",
+      "hook": "You read a complex business chapter and feel smart—until someone asks you to explain it in plain English.",
+      "key_phrase": "If I can't explain this without buzzwords, I don't master it yet."
+    },
+    "ar": {
+      "title": "اشرح الفكرة لطفل عشان تتأكد إنك فاهم",
+      "hook": "تقرأ فكرة معقدة وتحس إنك العبقري الفذ، لحد ما حد يطلب منك تشرحها بأسلوبك فتعطل.",
+      "key_phrase": "لو مش عارف أشرحها ببساطة من غير مصطلحات مجعلاقة، يبقى أنا لسه مش فاهمها."
+    }
+  },
+  {
+    "id": "2026-12-07_communication_labeling-negative-emotions",
+    "number": 300,
+    "patch_number": 65,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "conflict",
+      "active-listening",
+      "de-escalation"
+    ],
+    "created_at": "2026-12-07T18:35:17.228832+00:00",
+    "file": "cards/2026/2026-12-07_auto_01.json",
+    "en": {
+      "title": "Label Emotions to Disarm Defensive People",
+      "hook": "Telling an angry client to 'calm down' is like throwing gasoline on a flaming grill.",
+      "key_phrase": "It sounds like you feel completely overlooked in this process."
+    },
+    "ar": {
+      "title": "سمّي المشاعر عشان تهدّي الليلة",
+      "hook": "لما تقول لواحد غضبان 'اهدى بس'، كأنك بترم بنزين على النار.",
+      "key_phrase": "شكلك حاسس إن جهودك في المشروع ده اتنست تماماً."
+    }
+  },
+  {
     "id": "2026-12-06_negotiation_never-concede-free",
     "number": 299,
     "patch_number": 64,

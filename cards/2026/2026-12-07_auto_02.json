@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-07_auto_02",
+  "created_at": "2026-12-07T18:38:16.141853+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-07_money_24-hour-cooling-off-rule",
+      "created_at": "2026-12-07T18:38:16.141853+00:00",
+      "topic": "money",
+      "tags": [
+        "spending",
+        "budgeting",
+        "impulse"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 24-Hour Cooling Off Rule for Non-Essential Buys",
+        "hook": "You add a gadget to your online cart late at night and hit buy. Two days later, you feel buyer's remorse.",
+        "action": "Whenever you feel an urge to buy an impulse item over $30, bookmark it and close the tab. Wait exactly 24 hours before deciding.",
+        "key_phrase": "I'll leave it in the cart for 24 hours. If I still need it tomorrow, I'll buy it.",
+        "when": "When shopping online or browsing deals late at night.",
+        "why": "Dopamine spikes during the search for products, causing impulse buys. Delaying breaks the emotional brain-hijack so your rational brain decides.",
+        "example": "Scenario: You see a smartwatch on sale for $150.\nInstead of checking out, you set a 24-hour timer. Next day, the hype fades, and you realize your current watch works fine. You saved $150.",
+        "mistake": "Buying immediately because of fake urgency or temporary excitement."
+      },
+      "ar": {
+        "title": "طبق قاعدة الـ 24 ساعة قبل أي شراء غير ضروري",
+        "hook": "بتشوف حاجة عجبتك أونلاين بالليل وتشتريها فجأة، وبعد يومين تقعد تندم وتقول: أنا إيه اللي خلاني أصرف المبلغ ده؟",
+        "action": "أول ما تلاقي نفسك هترمي فلوس في حاجة مش أساسية، قفل الصفحة وسيبها 24 ساعة بالظبط قبل ما تاخد قرار الشرا.",
+        "key_phrase": "هسيبها في السلة 24 ساعة.. لو لسة عايزها بكرة هشتريها.",
+        "when": "وأنت بتتسوق أونلاين أو بياكلك فضول تخش تشتري عروض مش محتاجها بالظبط دلوقتي.",
+        "why": "هرمون الدوبامين بيعلى وأنت بتتفرج على الحاجة فبيخليك تاخد قرار عاطفي سريع. الانتظار بيرجع العقل المنطقي يشتغل تاني.",
+        "example": "موقف: شفت ساعة سمارت عليها خصم بـ 2000 جنيه.\nبدل ما تدفع، استنيت لثاني يوم بنفس الوقت. لما الحماس قل، اكتشفت إن ساعتك القديمة شغال وزي الفل ووفرت الفلوس.",
+        "mistake": "الشراء في نفس اللحظة تحت تأثير حماس الموقف أو إحساس إن العرض هيفوتك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You find a trendy jacket online that is on discount. What should you do to protect your budget?",
+          "options": [
+            "Buy it immediately before the discount ends.",
+            "Save it and wait 24 hours to see if you still actually want it.",
+            "Ask three friends if it looks good on you.",
+            "Buy two colors to get free shipping."
+          ],
+          "explanation": "Waiting 24 hours clears the dopamine high and lets your rational brain judge if the purchase is actually worth your hard-earned money."
+        },
+        "ar": {
+          "question": "شفت جاكيت شكله حلو أونلاين وعليه خصم، تعمل إيه عشان تحافظ على ميزانيتك؟",
+          "options": [
+            "تشتريه فوراً قبل ما الخصم يخلص.",
+            "تسيبه في السلة وتستنى 24 ساعة تشوف هل لسة عايزه بجد ولا كان حماس مؤقت.",
+            "تسأل تلاتة من صحابك هل شكله لايق عليك ولا لأ.",
+            "تشتري منه لونين عشان تاخد شحن مجاني."
+          ],
+          "explanation": "الانتظار 24 ساعة بيهدي حماس اللحظة وبيخليك تفكر بعقلك هل المنتج يستاهل فلوسك فعلاً ولا مجرد رغبة مؤقتة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-07_persuasion_labeling-their-fear",
+      "created_at": "2026-12-07T18:38:16.141853+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "influence",
+        "communication",
+        "tactical-empathy"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Disarm Resistance by Labeling Their Unspoken Fear",
+        "hook": "When proposing a big change, arguing logically against hesitation makes people push back even harder.",
+        "action": "Call out their worst underlying concern before they even say it. Use 'It seems like you're worried about...' followed by their exact fear.",
+        "key_phrase": "It seems like you're worried this decision might blow your budget if things go wrong.",
+        "when": "When a client, boss, or colleague hesitates to commit to your proposal.",
+        "why": "Naming a negative emotion neutralizes it. When people feel completely understood, their defensive guard drops immediately.",
+        "example": "You: 'It seems like you're hesitant because moving to this system feels like it might delay current client deadlines.'\nClient: 'Exactly! We can't afford delays.'\nYou: 'Makes sense. Here is how we guarantee zero downtime.'",
+        "mistake": "Ignoring their obvious fear and repeating your sales pitches or logical arguments faster."
+      },
+      "ar": {
+        "title": "اقضي على الاعتراض بتسمية الخوف المستخبي بصوت عالي",
+        "hook": "لما تقترح فكرة جديدة والطرف التاني متردد، كل ما تبان منطقي وتدافع عن فكرتك هو بيقفل منك أكتر.",
+        "action": "قول الخوف اللي في دماغه بصوت عالي قبل ما هو ينطقه. استخدم صيغة: 'شكلك قلقان من...' وقول سر تخوفه بالظبط.",
+        "key_phrase": "شكلك قلقان إن القرار ده ممكن يفرتك الميزانية لو الأمور ممشيتش صح.",
+        "when": "لما عميل أو مديرك يبدأ يتردد في الموافقة على اقتراحك.",
+        "why": "تسمية المشاعر السلبية بتهدي المخ وبتشيل الدفاعات النفسية لأن الشخص بيحس إنك فاهمه بجد مش داخل تبيعله وخلاص.",
+        "example": "انت: 'شكلك قلقان إن التغيير للنظام الجديد ده يتعطلنا عن تسليمات العملاء اليومين دول.'\nالعميل: 'بالظبط! مش هينفع نتعطل يوم واحد.'\nانت: 'فاهمك جداً، وعشان كده عملنا خطة ضمان للحد من أي تعطيل.'",
+        "mistake": "تطنيش قلقه الحقيقي والإصرار على رص مميزات اقتراحك كأنك بتسمّع كلام."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A client looks nervous about signing your proposal. How do you apply 'labeling'?",
+          "options": [
+            "Re-read the contract features louder to reassure them.",
+            "Offer an immediate 10% discount so they sign fast.",
+            "Say: 'It feels like you're worried this project will take more internal time than your team has right now.'",
+            "Tell them: 'There is nothing to worry about, trust me!'"
+          ],
+          "explanation": "Stating their exact concern without being defensive builds safety and makes them eager to address the real blocker."
+        },
+        "ar": {
+          "question": "عميل قلقان ومتردد يمضي عقده معاك. تطبق أسلوب 'تسمية المخاوف' إزاي؟",
+          "options": [
+            "تعيد قراءة مميزات العقد بصوت عالي عشان تطمنه.",
+            "تعرض عليه خصم 10% فوراً عشان يخلص ويمضي بسرعة.",
+            "تقوله: 'شكلك حاسس إن المشروع ده هياخد وقت ومجهود أكتر من قدرة تيمك حالياً.'",
+            "تقوله: 'مفيش داعي للقلق خالص، ثق فيا!'"
+          ],
+          "explanation": "لما بتقول تخوفه بالظبط بنبرة هادية، دفاعاته بتقع وبيحس إنك فاهم معاناته الحقيقية فبيبدأ يتكلم بصراحة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-07_pricing_the-decoy-effect",
+      "created_at": "2026-12-07T18:38:16.141853+00:00",
+      "topic": "pricing",
+      "tags": [
+        "anchoring",
+        "sales-strategy",
+        "value"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Steer Customers to Your Target Plan with a Decoy Option",
+        "hook": "Ever wondered why small popcorn is $6, medium is $8.50, and large is $9? The medium exists only to make large a steal.",
+        "action": "Add an asymmetric third option (the decoy) priced close to your premium offer but with clearly inferior value to make the premium option look obvious.",
+        "key_phrase": "Basic: $50/mo. Pro: $90/mo (Includes X). Premium: $100/mo (Includes X, Y, Z).",
+        "when": "Designing price tiers for your services, courses, or SaaS products.",
+        "why": "Humans struggle to evaluate absolute value; we compare options. A targeted decoy makes your target option feel like an unquestionable bargain.",
+        "example": "Digital Marketing Packages:\nOption A: Basic Management - $500\nOption B: Full Management (No Ads) - $900 (Decoy)\nOption C: Full Management + Ads Strategy - $950 (Target)\nResult: 80% choose Option C.",
+        "mistake": "Offering only two prices (cheap vs. expensive), making the expensive one look overpriced."
+      },
+      "ar": {
+        "title": "وجه العميل للباقة اللي عايز تبيعها باستخدام خيار الطُعم",
+        "hook": "عمرك اتساءلت ليه الفشار الصغير بـ 30 جنيه، والمتوسط بـ 45، والكبير بـ 50؟ المتوسط ده محطوط طُعم عشان يخلي الكبير لقطة!",
+        "action": "حط باقة تالتة (طُعم) سعرها قريب جداً من الباقة العالية بس إمكانياتها أقل، فيبان السعر الغالي إنه أذكى خيار ممكن ينقيه العميل.",
+        "key_phrase": "الباقة الأساسية: 500 جنيه. باقة المحترفين: 900 جنيه. الباقة الشاملة: 1000 جنيه (مع كل المزايا).",
+        "when": "وأنت بتحدد أسعار خدماتك أو كورساتك أو خطط اشتراكات عملائك.",
+        "why": "العقل البشري مبيعرفش يحدد القيمة المطلقة، بيقارن المتاح بس. فلما تشوه الخيار الأوسط، الخيار الأعلى يبان لقطة ومش محتاج تفكير.",
+        "example": "باقات التصميم:\nباقة 1: لوجو بس = 2000 جنيه\nباقة 2: لوجو + كروت شخصية = 3800 جنيه (الطُعم)\nباقة 3: الهوية الكاملة + لوجو + كروت + سوشيال ميديا = 4000 جنيه\nالنتيجة: معظم العملاء هيختاروا باقة 3 فوراً.",
+        "mistake": "إنك تعرض سعرين بس (غالي ورخيص)، فتبان الباقة الغالية إنها مبالغ فيها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You want to sell your $100 complete online course. How should you format your pricing page?",
+          "options": [
+            "Offer E-Book for $40, Video-Only Course for $90, and Complete Course + Mentorship for $100.",
+            "Offer Complete Course for $100 and discount it to $50 if they leave the page.",
+            "Offer only the $100 course with no other options to avoid confusing buyers.",
+            "Set the price at $200 and run a permanent 50% off banner."
+          ],
+          "explanation": "The $90 Video-Only option acts as a decoy. For just $10 more, getting Mentorship makes the $100 deal irresistible."
+        },
+        "ar": {
+          "question": "عايز تبيع كورس أونلاين سعره Target بـ 1000 جنيه. أنهي تقسيمة أسعار هتخلي العميل يختاره فوراً؟",
+          "options": [
+            "كتاب فقط بـ 400، فيديو فقط بـ 900، الكورس الكامل + متابعة بـ 1000 جنيه.",
+            "تعرض الكورس بـ 1000 وتسيب العميل، ولو هيخرج تعمل خصم لـ 500.",
+            "تعرض خيار واحد بس بـ 1000 جنيه عشان تمنع تشتيت العميل.",
+            "تحط السعر 2000 وتعمل لافتة خصم 50% طول السنة."
+          ],
+          "explanation": "خيار الفيديو فقط بـ 900 جنيه بيشتغل كطُعم؛ العميل هيشوف إن دفع 100 جنيه إضافية عشان ياخد الكورس والمتابعة صفقة رابحة جداً."
+        }
+      }
+    },
+    {
+      "id": "2026-12-07_productivity_two-minute-entry-ramp",
+      "created_at": "2026-12-07T18:38:16.141853+00:00",
+      "topic": "productivity",
+      "tags": [
+        "procrastination",
+        "habits",
+        "focus"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Crush Procrastination with the 2-Minute Entry Ramp",
+        "hook": "You have a massive 20-page report to write, so you clean your desk, check social media, and do anything to avoid starting.",
+        "action": "Scale down the intimidating task to a version that takes under 2 minutes. Give yourself full permission to stop once the 2 minutes are up.",
+        "key_phrase": "I don't have to write the whole report; I just have to open a blank document and write one paragraph.",
+        "when": "When struggling to start a heavy or overwhelming work task.",
+        "why": "Friction is highest at the starting point. Once momentum kicks in, physics and cognitive focus take over to keep you going.",
+        "example": "Instead of saying 'I must study for 3 hours,' tell yourself 'I will open Chapter 4 and read the first 3 lines.' 90% of the time, once you start, you keep going.",
+        "mistake": "Focusing on the massive total workload instead of shrinking the starting effort."
+      },
+      "ar": {
+        "title": "اكسر التسويف بقاعدة الدقيقتين للبداية",
+        "hook": "وراك تقرير 20 صفحة لازم يخلص، فتقوم تنظف المكتب، تفتح فيسبوك، وتعمل أي حاجة في الحياة عشان تهرب من البداية.",
+        "action": "قزم المهمة الكبيرة لجزء صغير جداً ياخد دقيقتين بس، وادي لنفسك حرية كاملة إنك تقوم وتقفل بعد الدقيقتين دول.",
+        "key_phrase": "أنا مش هكتب التقرير كله دلوقتي، أنا هفتح الملف وهكتب أول فقرة بس.",
+        "when": "لما تلاقي نفسك عمال تؤجل مهمة تقيلة ورخمة مش قادر تبدأ فيها.",
+        "why": "أكبر مقاولة نفسية بتكون في أول خطوة. أول ما تتحرك وتبدأ، الزخم والعقل بيستلموا الشغل والمقاومة بتقل جداً.",
+        "example": "بدل ما تقول 'أنا هقعد أذاكر 3 ساعات'، قول 'أنا هفتح الصفحة دي وأقرا أول تلات سطور بس'. 90% من المرات بتكمل الشغل عادي بعد ما تتخطى عقبة البداية.",
+        "mistake": "إنك تفكر في حجم المهمة الكلية المرعب بدل ما تصغر خطوة البداية لأقل حد ممكن."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You need to tidy a extremely chaotic room but feel zero motivation. How do you start?",
+          "options": [
+            "Wait until the weekend when you have a free 4-hour block.",
+            "Drink an energy drink and force yourself to finish the whole room tonight.",
+            "Hire a professional cleaner so you don't have to do it.",
+            "Set a timer for 2 minutes, pick up clothes off the floor, and allow yourself to stop when the timer rings."
+          ],
+          "explanation": "Lowering the entry barrier to 2 minutes eliminates psychological friction. Starting creates the momentum needed to finish."
+        },
+        "ar": {
+          "question": "وراك تنظيف أو ترتيب أوضة مكركبة جداً ومش طايق تبدأ، أنهي أسلوب هيخليك تبدأ فوراً؟",
+          "options": [
+            "تستنى لإجازة أسبوع يكون عندك 4 ساعات فاضية تماماً.",
+            "تشرب مشروب طاقة وتغصب نفسك تخلص الأوضة كلها الليلة دي.",
+            "تأجر حد ينضفهالك وتريح دماغك من الموضوع.",
+            "تظبط تايمر دقيقتين بس لم الهدوم من على الأرض، وسمح لنفسك تقف أول ما التايمر يرن."
+          ],
+          "explanation": "تقليل مجهود البداية لدقيقتين بيشيل الخوف والمقاومة من دماغك، ومجرد ما تبدأ الزخم بياخدك وتكمل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-07_psychology_peak-end-rule",
+      "created_at": "2026-12-07T18:38:16.141853+00:00",
+      "topic": "psychology",
+      "tags": [
+        "memory",
+        "customer-experience",
+        "perception"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Engineer Unforgettable Experiences using the Peak-End Rule",
+        "hook": "People don't remember the average of an experience; they only remember the peak moment and how it ended.",
+        "action": "In any presentation, meeting, or client interaction, intentionally design one high-delight peak moment and a memorable finish.",
+        "key_phrase": "Before we close, I prepared a custom bonus tool to solve the exact bottleneck we discussed.",
+        "when": "Designing client onboarding, wrapping up key meetings, or presenting project deliverables.",
+        "why": "Human memory is efficient, not accurate. We store snapshots based on emotional intensity (peaks) and final impressions (ends).",
+        "example": "A hotel might have average rooms, but offers free popsicles by the pool (Peak) and gives a warm custom gift at checkout (End). Guests leave 5-star reviews.",
+        "mistake": "Focusing evenly on routine details while letting meetings or interactions drift to a boring, sudden end."
+      },
+      "ar": {
+        "title": "سيب انطباع مبيتنساش بتطبيق قاعدة الذروة والنهاية",
+        "hook": "الناس مش بتفتكر المتوسط بتاع أي تجربة مرت بيها.. بيفتكروا أعلى لحظة انفعال (الذروة) واللحظة الأخيرة (النهاية).",
+        "action": "في أي اجتماع أو مع أي عميل، خطط مسبقاً للحظة فيها إبهاج أو فائدة غير متوقعة (قمة)، وأنهي اللقاء بلفتة ممتازة.",
+        "key_phrase": "قبل ما نختم اجتماعنا، أنا جهزت لكم أداة إضافية هدية هتحل المشكلة اللي اتكلمنا فيها.",
+        "when": "وأنت بتقدم مشروع لعميل، بتنهي اجتماع مهم، أو بتصمم تجربة العميل معاك.",
+        "why": "الذاكرة البشرية مش بتسجل تسجيل فيديو، دي بتاخد لقطات! أقوى لقطتين هما أعلى نقطة عاطفية، ونقطة الخروج.",
+        "example": "فندق أثاثه عادي جداً، بس بيوزع آيس كريم مجاني على الحمام الشمس (ذروة)، ويديك هدية حلوة وأنت بتعمل Check-out (نهاية). الزبون يخرج يديهم تقييم 5 نجوم!",
+        "mistake": "إنك تهتم بالروتين كله بالتساوي وتصرف مجهودك، وتفركش الاجتماع أو التعامل بشكل بارد ومن غير ختام قوي."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You are delivering a complex project presentation to a client. How do you leverage the Peak-End Rule?",
+          "options": [
+            "Extend the slide deck to cover every minor operational detail evenly.",
+            "Include a surprising prototype demo in the middle (Peak) and end with a personalized action checklist for them (End).",
+            "Give them a huge discount at the very beginning of the meeting.",
+            "Send them the presentation slides via email after the meeting with no summary."
+          ],
+          "explanation": "A high-impact moment in the middle combined with a strong, useful ending creates a lasting positive memory of your whole presentation."
+        },
+        "ar": {
+          "question": "بتعرض مشروع جديد على عميل في اجتماع مهم. تطبق قاعدة 'الذروة والنهاية' إزاي؟",
+          "options": [
+            "تطوّل السلايدات وتشرح كل التفاصيل الملموسة بالتساوي عشان تغطي كل حاجة.",
+            "تعمل نموذج تفاعلي مفاجئ في وسط العرض (ذروة)، وتختم بقائمة خطوات عملية متفصلة ليهم (نهاية).",
+            "تديهم خصم كبير أول ما تقعدوا في الاجتماع.",
+            "تبعتبلهم ملف العرض في ايميل بعد الاجتماع من غير ما تراجع معاهم الختام."
+          ],
+          "explanation": "لحظة الإبهاج في النص مع نهاية مفيدة ومنظمة بتسيب انطباع ممتاز وبتثبت في ذاكرة العميل إن المشروع ناجح جداً."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-07_auto_03",
+  "created_at": "2026-12-07T18:41:04.019199+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-07_sales_labeling-client-hesitation",
+      "created_at": "2026-12-07T18:41:04.019199+00:00",
+      "topic": "sales",
+      "tags": [
+        "sales",
+        "negotiation",
+        "psychology"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Label the Unspoken Fear to Close the Deal",
+        "hook": "A prospect falls silent right after hearing your price. Pushing harder now will kill the deal completely.",
+        "action": "Name the exact hidden fear or hesitation you sense without being defensive. Start your sentence with 'It seems like...' or 'It feels like...'.",
+        "key_phrase": "It seems like you're worried about how much effort onboarding will take.",
+        "when": "When a prospect becomes silent, hesitant, or pulls back during a sales conversation.",
+        "why": "Labeling negative emotions neutralizes brain threat responses and forces the client to open up about real objections.",
+        "example": "Client: 'Thanks, we need to think about this.' You: 'It seems like you're concerned about team bandwidth for implementation.' Client: 'Honestly, yes, we're short-staffed right now.'",
+        "mistake": "Offering immediate discounts or listing more features before knowing what's actually holding them back."
+      },
+      "ar": {
+        "title": "سمّ الخوف المستخبي عشان تقفل البيعة",
+        "hook": "الزبون سكت فجأة أول ما سمع السعر.. لو ضغطت عليه دلوقتي البيعة هتروح منك تماماً.",
+        "action": "سمّي الخوف أو التردد اللي حاسس بيه بصوت عالي ومن غير ما تدافع عن نفسك. ابدأ كلامك بـ 'شكلك قلقان من...' أو 'حاسس إنك خايف من...'.",
+        "key_phrase": "شكلك قلقان من الوقت والمجهود اللي هتاخده عشان تدرب تيمك على النظام.",
+        "when": "أول ما تلاقي العميل سكت فجأة، تردد، أو بدأ ينسحب بهدوء في وسط الكلام.",
+        "why": "لما بتسمي المشاعر السلبية للعميل، مخه بيبطل يحس بالتهديد وبيخليه يفتح قلبه ويقول السبب الحقيقي للرفض.",
+        "example": "العميل: 'تمام، محتاجين نفكر.' أنت: 'شكلك قلقان إن التيم عندك مش هيلاقي وقت يطبق ده.' العميل: 'صراحة اه، إحنا مضغوطين جداً الأيام دي.'",
+        "mistake": "إنك تجري تعمل خصم أو تقعد ترص مميزات زيادة من غير ما تعرف العائق الحقيقي إيه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A potential client says, 'We like it, but we need time to consider.' What is the best response?",
+          "options": [
+            "If you sign today, I can give you a 15% discount.",
+            "What is there to consider? Our software is the best in the market.",
+            "It seems like you're concerned about how this fits into your current budget.",
+            "Alright, take your time and email me when you decide."
+          ],
+          "explanation": "Option 3 labels the potential unspoken fear (budget/fit), encouraging the client to explain their true concern instead of walking away."
+        },
+        "ar": {
+          "question": "العميل قالك: 'الموضوع عاجبنا بس محتاجين وقت نفكر.' إيه أفضل رد عليه؟",
+          "options": [
+            "لو ماضيت النهاردة هعملك خصم 15%.",
+            "تفكروا في إيه؟ منتجنا هو الأحسن في السوق كله.",
+            "شكلك قلقان من فكرة هل الميزانية الحالية تستوعب ده ولا لأ.",
+            "تمام براحتكم خالص، ابعتلي ميل لما تقرروا."
+          ],
+          "explanation": "الخيار الثالث بيسمي الخوف المستخبي (الميزانية)، وده بيخلي العميل يفتح معاك حوار حقيقي عن السبب الفعلي للتردد."
+        }
+      }
+    },
+    {
+      "id": "2026-12-07_business_pre-mortem-strategy",
+      "created_at": "2026-12-07T18:41:04.019199+00:00",
+      "topic": "business",
+      "tags": [
+        "business",
+        "strategy",
+        "risk-management"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Run a Pre-Mortem Before Launching Any Project",
+        "hook": "Most expensive project failures aren't surprises. Your team saw them coming but were too polite to speak up.",
+        "action": "Gather your team before kickoff and ask them to write down prospective reasons why the project completely failed 6 months into the future.",
+        "key_phrase": "Imagine it's 6 months from now and this project failed miserably. What went wrong?",
+        "when": "Before locking in budget or launching a new product, initiative, or campaign.",
+        "why": "It removes social friction by legitimizing criticism, transforming team members from cheerleaders into proactive flaw detectors.",
+        "example": "Manager: 'Imagine it's Q4 and our product launch bombed. Take 5 minutes to write why.' Engineer: 'We didn't test for high server traffic.' Result: Fixed early.",
+        "mistake": "Asking 'Does anyone see any risks?' which triggers polite silence and groupthink."
+      },
+      "ar": {
+        "title": "اعمل Pre-Mortem للمشروع قبل ما تبدأه",
+        "hook": "أغلب المشاريع اللي بتفشل مش بتكون مفاجأة.. التيم بتاعك كان عارف الخطر بس خايف يتكلم عشان ما يبانش محبط.",
+        "action": "جمع التيم قبل البداية وقولهم تخيلوا إننا بعد 6 شهور والمشروع فشل تماماً. اطلب من كل واحد يكتب أسباب الفشل ده.",
+        "key_phrase": "تخيلوا إننا بعد 6 شهور والمشروع بتاعنا فشل ذريع.. إيه اللي بوظه؟",
+        "when": "قبل ما ترصد الميزانية أو تعتمد خطة مشروع جديد أو منتج جديد.",
+        "why": "ده بيشيل الحرج الاجتماعي وبيخلي الناس بدل ما تنافق المشروع، يدوروا بذكاء على الثغرات القاتلة قبل ما تكلف فلوس.",
+        "example": "المدير: 'تخيلوا إننا في آخر السنة والمنتج فشل. كل واحد يكتب الأسباب.' المهندس: 'السيستم هيقع لو عدد المستخدمين زاد.' النتيجة: اتصلحت قبل ما يبدأوا.",
+        "mistake": "إنك تسأل 'حد شايف أي مخاطر؟' وده بسؤال عام بيخلي الكبار يسكتوا وتسمع مجاملات."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Why is running a 'Pre-Mortem' better than asking 'Does anyone have concerns?' during kickoff?",
+          "options": [
+            "It gives permission to find flaws without looking unsupportive.",
+            "It guarantees that no technical bugs will happen after launch.",
+            "It shortens the overall kickoff meeting time significantly.",
+            "It lets the project manager blame others if things fail."
+          ],
+          "explanation": "Option 1 is correct because framing failure as a past certainty lowers social pressure, making people comfortable pointing out realistic risks."
+        },
+        "ar": {
+          "question": "ليه فكرة الـ Pre-Mortem أفضل من إنك تسأل 'حد عنده أي تخوفات؟' في بداية المشروع؟",
+          "options": [
+            "بتدي شرعية للتيم يكتشف الأخطاء من غير ما يبان إنه محبط أو معترض.",
+            "بتضمن إن ما يحصلش أي مشاكل تقنية تماماً بعد الإطلاق.",
+            "بتقلل وقت الاجتماع وتخليه يخلص بسرعة.",
+            "بتخلي مدير المشروع يرمي اللوم على غيره لو حصلت مشكلة."
+          ],
+          "explanation": "الخيار الأول صح لأن لما بتفترض الفشل حصل خلاص، بتشيل الخجل المجتمعي وتخلي التيم يتكلم بصراحة عن العيوب المستخبية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-07_career_weekly-impact-log",
+      "created_at": "2026-12-07T18:41:04.019199+00:00",
+      "topic": "career",
+      "tags": [
+        "career",
+        "productivity",
+        "promotion"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Keep a Weekly Impact Log for Easy Promotions",
+        "hook": "When performance review season comes, your boss only remembers what you did last week, not six months ago.",
+        "action": "Spend 3 minutes every Friday logging your key wins with specific metrics, links, or client feedback in a personal document.",
+        "key_phrase": "Saved 4 hours weekly for the team by updating process X.",
+        "when": "Every Friday before closing your work laptop for the weekend.",
+        "why": "Managers suffer from recency bias; hard evidence of year-round business value makes promotion requests effortless to justify.",
+        "example": "Boss: 'Tell me about your year.' You: 'Here is a list of 12 key achievements, including reducing support tickets by 20% in Q2.' Boss: 'Impressive.'",
+        "mistake": "Relying on memory or expecting your manager to track all your daily accomplishments for you."
+      },
+      "ar": {
+        "title": "سجل إنجازاتك أسبوعياً عشان الترقية تتضمن",
+        "hook": "وقت التقييم السنوي، مديرك بيفتكر بس أنت عملت إيه الأسبوع اللي فات، وبينسى كل تعب السنة.",
+        "action": "خد 3 دقايق كل يوم جمعة وسجل أهم إنجازاتك بالأرقام، اللينكات، أو ريفيو العملاء في فايل خاص بيك.",
+        "key_phrase": "وفرت 4 ساعات أسبوعياً للتيم بعد ما عدلت طريقة تقارير المبيعات.",
+        "when": "كل يوم جمعة قبل ما تقفل الكمبيوتر وتطلع إجازة نهاية الأسبوع.",
+        "why": "المديرين بيتأثروا بالأحداث القريبة (Recency Bias)، فوجود سجل بأرقام حقيقية بيسهل عليك جداً تطلب ترقية أو زيادة مرتب.",
+        "example": "المدير: 'إيه اللي عملته السنة دي؟' أنت: 'ده ملخص فيه 12 إنجاز محدد، منهم تقليل شكاوى العملاء بـ 20% في كوارتر 2.' المدير: 'ممتاز جداً.'",
+        "mistake": "إنك تعتمد على الذاكرة أو تفترض إن مديرك متابع مركز في كل حاجة صغيرة بتعملها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "What is the primary psychological reason to keep a weekly impact log for annual appraisals?",
+          "options": [
+            "It prevents your coworkers from taking credit for your work.",
+            "It counteracts recency bias by giving hard data across the full year.",
+            "It shows your boss that you work overtime every single week.",
+            "It forces human resources to approve your raise instantly."
+          ],
+          "explanation": "Option 2 is correct. Recency bias causes managers to evaluate you based on recent weeks. A documented log provides objective data for the whole year."
+        },
+        "ar": {
+          "question": "إيه السبب النفسي الرئيسي اللي يخليك تحتفظ بسجل إنجازات أسبوعي للتقييم السنوي؟",
+          "options": [
+            "بيمنع زمايلك في العمل إنهم يسرقوا أفكارك أو مجهودك.",
+            "بيعالج انحياز الأحداث القريبة عند المدير وبيقدم دليل رقمي طول السنة.",
+            "بيثبت لمديرك إنك بتشتغل ساعات إضافية كل أسبوع.",
+            "بيجبر إدارة الموارد البشرية تسلمك الترقية فورا."
+          ],
+          "explanation": "الخيار الثاني صح. المديرين بطبعهم بيفتكروا الأيام الأخيرة بس، فلما تقدم سجل موثق للتقييم بتحمي نفسك وتثبت قيمتك طول السنة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-07_communication_no-oriented-questions",
+      "correct_at": "2026-12-07T18:41:04.019199+00:00",
+      "topic": "communication",
+      "tags": [
+        "communication",
+        "persuasion",
+        "outreach"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask Questions That Invite a No to Reduce Friction",
+        "hook": "Pushing people for a 'Yes' makes them feel cornered. Giving them permission to say 'No' makes them feel safe.",
+        "action": "Reframe your outreach or follow-up questions so that saying 'No' means agreement with your request.",
+        "key_phrase": "Have you given up on this project?",
+        "when": "When following up on ignored emails, scheduling meetings, or checking on delayed proposals.",
+        "why": "Saying 'No' provides a psychological sense of safety and control, making people far more willing to engage further.",
+        "example": "Instead of: 'Do you have 5 minutes to talk?' Ask: 'Is now a bad time for a quick chat?' Reply: 'No, go ahead!'",
+        "mistake": "Asking cornering 'Yes-oriented' questions like 'Would you like to save money today?' which trigger defensive instincts."
+      },
+      "ar": {
+        "title": "اسأل أسئلة إجابتها لا عشان تكسر الحواجز",
+        "hook": "لما تضغط على القدامك عشان يقول 'أيوة'، بيحس إنه زنق. لما تديله مساحة يقول 'لأ'، بيحس بأمان ويسيطر.",
+        "action": "غير طريقة صياغة سؤالك في المتابعة أو الإيميلات بحيث تكون كلمة 'لأ' هي الإجابة اللي بتخدم هدفك.",
+        "key_phrase": "هل صرفت نظر تماماً عن المشروع ده؟",
+        "when": "لما تبعت متابعة لإيميل اتطنش، أو بتحدد ميعاد مع حد مشغول.",
+        "why": "قول كلمة 'لأ' بيدي للشخص شعور بالحماية والسيطرة، فبيكون مستعد يسمعك ويتجاوب معاك أكتر.",
+        "example": "بدل ما تقول: 'عندك 5 دقايق نتكلم؟' اسأل: 'هل ده وقت سيئ نتكلم فيه سريعاً؟' الإجابة: 'لأ، اتفضل سامعك!'",
+        "mistake": "إنك تسأل أسئلة زنقة زي 'تحب توفر فلوس النهاردة؟' اللي بتخلي القدامك يقفل منك فورا."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A client stopped replying to your emails for two weeks. Which subject line is most likely to get a quick response?",
+          "options": [
+            "Are you still interested in our services?",
+            "Following up on our last conversation",
+            "Do you have 5 minutes for a quick update call?",
+            "Have you given up on this project?"
+          ],
+          "explanation": "Option 4 uses a No-oriented question. Saying 'No, I haven't given up' restores their control and prompts an immediate reply."
+        },
+        "ar": {
+          "question": "عميل طنش إيميلاتك بقاله أسبوعين. إيه عنوان الإيميل الأقوى اللي يخليه يرد فوراً؟",
+          "options": [
+            "هل لسة مهتم بالخدمات بتاعتنا؟",
+            "متابعة للحديث السابق بينا",
+            "هل عندك 5 دقايق نعمل مكالمة سريعة؟",
+            "هل صرفت نظر تماماً عن المشروع ده؟"
+          ],
+          "explanation": "الخيار الرابع بيعتمد على صياغة 'لا'. العميل عشان يثبت إنه ما استسلمش هيرد بـ 'لأ طبعاً، بس كنت مشغول' ويبدأ الحوار تاني."
+        }
+      },
+      "created_at": "2026-12-07T18:41:04.019199+00:00"
+    },
+    {
+      "id": "2026-12-07_decision_making_10-10-10-rule",
+      "created_at": "2026-12-07T18:41:04.019199+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "decision_making",
+        "psychology",
+        "mental-models"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 10/10/10 Rule to Beat Decision Paralysis",
+        "hook": "You're paralyzed by a high-stakes decision because immediate emotional anxiety is blinding your perspective.",
+        "action": "Evaluate how you will feel about your choice across three time horizons: 10 minutes, 10 months, and 10 years from now.",
+        "key_phrase": "How will I feel about this choice in 10 years?",
+        "when": "When struggling with uncomfortable decisions like tough feedback, job offers, or risky business pivots.",
+        "why": "It forces the brain to distance itself from immediate emotional discomfort and align choices with long-term priorities.",
+        "example": "Scared to quit a secure job for a startup? 10 mins: Anxious. 10 months: Learning fast. 10 years: Proud you took the leap regardless of outcome.",
+        "mistake": "Making long-term career choices based purely on avoiding short-term discomfort or awkwardness."
+      },
+      "ar": {
+        "title": "طبق قاعدة 10/10/10 عشان تخلص من التردد",
+        "hook": "أنت متسمر مش عارف تاخد قرار عشان القلق والتوتر بتاع اللحظة الحالية عمي عينك عن الصورة الكبيرة.",
+        "action": "قيم مشاعرك تجاه الاختيار ده على 3 أزمنة مختلفة: بعد 10 دقايق، بعد 10 شهور، وبعد 10 سنين.",
+        "key_phrase": "هكون شايف القرار ده إزاي كمان 10 سنين؟",
+        "when": "لما تكون محتار في قرار مصيري زي تغيير شغل، مواجهة حد بمشكلة، أو الاستثمار في فكرة جديدة.",
+        "why": "القاعدة دي بتجبر مخك يبعد عن الخوف اللحظي، ويركز على القيمة والنتيجة الحقيقية على المدى الطويل.",
+        "example": "خايف تواجه زميلك بأخطائه؟ 10 دقايق: توتر واحراج. 10 شهور: الشغل ماشى بسلاسة. 10 سنين: قرار عادي جداً ومحدش فاكره.",
+        "mistake": "إنك تاخد قرارات مصيرية بناءً على رغبتك في هروبك من كسوف أو أحراج لحظي."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "How does the 10/10/10 rule help overcome short-term anxiety during decision making?",
+          "options": [
+            "It forces you to take 10 minutes of deep breathing before acting.",
+            "It guarantees that every long-term decision yields financial profit.",
+            "It shifts mental focus from temporary discomfort to long-term impact.",
+            "It delegates the final decision to three different colleagues."
+          ],
+          "explanation": "Option 3 is correct. Looking at 10 months and 10 years removes the emotional power of short-term embarrassment or fear."
+        },
+        "ar": {
+          "question": "إزاي قاعدة 10/10/10 بتساعدك تتغلب على القلق اللحظي وأنت بتاخد قرار؟",
+          "options": [
+            "بتجبرك تاخد نفس عميق لمدة 10 دقايق قبل ما تتكلم.",
+            "بتضمنلك إن أي قرار طويل الأجل هيجيب أرباح مضمونة.",
+            "بتنقل تركيزك العقلي من الإحراج الفوري للنتائج الحقيقية بعيدة المدى.",
+            "بتخليك تشارك القرار مع 3 من زمايلك عشان يشيلوا عنك المسئولية."
+          ],
+          "explanation": "الخيار الثالث صح. التفكير في مدايات زمنية بعيدة (10 شهور و10 سنين) بيكسر سلطة الخوف والإحراج اللحظي على قراراتك."
+        }
+      }
+    }
+  ]
+}
