@@ -1,5 +1,375 @@
 [
   {
+    "id": "2026-12-08_leadership_bring-two-solutions",
+    "number": 329,
+    "patch_number": 70,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "delegation",
+      "problem-solving",
+      "coaching",
+      "empowerment"
+    ],
+    "created_at": "2026-12-08T17:53:51.352819+00:00",
+    "file": "cards/2026/2026-12-08_auto_03.json",
+    "en": {
+      "title": "Enforce the 'Bring Two Solutions' Rule to Stop Micromanaging",
+      "hook": "If your desk is a revolving door for daily complaints, you aren't leading—you're babysitting.",
+      "key_phrase": "What are two potential ways we can resolve this before we pick one?"
+    },
+    "ar": {
+      "title": "طبق قاعدة 'حلّين مع كل مشكلة' عشان تبطل ميكرومانجمنت",
+      "hook": "لو مكتبك شغال صندوق شكاوى طول اليوم، يبقى انت مش مدير... انت شغال في حضانة.",
+      "key_phrase": "إيه حلّين ممكن نفكر فيهم للمشكلة دي قبل ما نختار الأنسب؟"
+    }
+  },
+  {
+    "id": "2026-12-08_decision_making_10-10-10-rule-34",
+    "number": 328,
+    "patch_number": 70,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "clarity",
+      "emotional-control",
+      "bias",
+      "strategy"
+    ],
+    "created_at": "2026-12-08T17:53:51.352819+00:00",
+    "file": "cards/2026/2026-12-08_auto_03.json",
+    "en": {
+      "title": "Apply the 10/10/10 Rule to Stop Emotionally-Driven Choices",
+      "hook": "Acute stress tricks your brain into mistaking short-term discomfort for long-term disaster.",
+      "key_phrase": "How will I feel about this choice 10 months from now?"
+    },
+    "ar": {
+      "title": "طبق قاعدة 10/10/10 عشان تمنع القرارات المتسرعة",
+      "hook": "التوتر بيخدع المخ ويخليه يفكر إن الضيق المؤقت اللي حاسس بيه دلوقتي هيفضل دمار دائم.",
+      "key_phrase": "هو القرار ده هيفرق معايا إيه فعلاً بعد 10 شهور من دلوقتي؟"
+    }
+  },
+  {
+    "id": "2026-12-08_communication_labeling-resistance",
+    "number": 327,
+    "patch_number": 70,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "empathy",
+      "deescalation",
+      "conflict",
+      "dialogue"
+    ],
+    "created_at": "2026-12-08T17:53:51.352819+00:00",
+    "file": "cards/2026/2026-12-08_auto_03.json",
+    "en": {
+      "title": "Use 'It Seems Like' to Softly Disarm Defensive People",
+      "hook": "Pushing back against defensive colleagues raises their walls. Calling out their emotion softly lowers them.",
+      "key_phrase": "It seems like you feel this timeline puts unnecessary stress on your team."
+    },
+    "ar": {
+      "title": "استخدم طريقة 'شكلك كده' عشان تمتص غضب المقاومين",
+      "hook": "لما حد يدافع عن نفسه، الجدال بيزود الطين بلة. سمّي إحساسه بهدوء وهتلاقيه هدي وشال دفاعاته.",
+      "key_phrase": "شكل الموضوع ده حسسك إن الجدول الزمني يضغط فريقك زيادة عن اللزوم."
+    }
+  },
+  {
+    "id": "2026-12-08_career_weekly-impact-updates",
+    "number": 326,
+    "patch_number": 70,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "visibility",
+      "promotion",
+      "management",
+      "communication"
+    ],
+    "created_at": "2026-12-08T17:53:51.352819+00:00",
+    "file": "cards/2026/2026-12-08_auto_03.json",
+    "en": {
+      "title": "Send a Weekly 3-Bullet Progress Email to Your Manager",
+      "hook": "Your boss forgets 80% of your wins by review season. Stop relying on memory for your promotion.",
+      "key_phrase": "Here is a 30-second snapshot of wins from this week and focus for next week."
+    },
+    "ar": {
+      "title": "ابعت ميل الجمعة السريع لمديرك لإبراز إنجازاتك",
+      "hook": "مديرك بينسى 80% من إنجازاتك وقت التقييم السنوي. متسيبش ترقيتك للظروف والذاكرة.",
+      "key_phrase": "ملخص سريع في 30 ثانية لأهم إنجازات الأسبوع ده وخطتنا للأسبوع الجاي."
+    }
+  },
+  {
+    "id": "2026-12-08_business_conditional-guarantee",
+    "number": 325,
+    "patch_number": 70,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "pricing",
+      "guarantee",
+      "conversion"
+    ],
+    "created_at": "2026-12-08T17:53:51.352819+00:00",
+    "file": "cards/2026/2026-12-08_auto_03.json",
+    "en": {
+      "title": "Offer a Conditional Guarantee to Kill Buying Hesitation",
+      "hook": "Most clients don't buy because they fear looking foolish if it fails. Remove that fear, and sales double.",
+      "key_phrase": "If you follow these 3 steps for 30 days and don't get X result, we refund every penny."
+    },
+    "ar": {
+      "title": "استخدم الضمان المشروط عشان تلغي تردد العميل في الشراء",
+      "hook": "معظم الناس مبتشتريش عشان خايفين شكلهم يبان وحش لو الموضوع مانجحش. شيل الخوف ده، والمبيعات هتزيد.",
+      "key_phrase": "لو مشيت على 3 خطوات دول لمدة 30 يوم وماوصلتش للنتيجة، نرجعلك كل جنيه."
+    }
+  },
+  {
+    "id": "2026-12-08_sales_the-isolation-question",
+    "number": 324,
+    "patch_number": 69,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "closing",
+      "objections",
+      "persuasion"
+    ],
+    "created_at": "2026-12-08T17:47:45.765106+00:00",
+    "file": "cards/2026/2026-12-08_auto_02.json",
+    "en": {
+      "title": "Isolate objections before offering any price concessions",
+      "hook": "You cut your price by 20% to save a deal, only for the client to say: 'Great! But we still need board approval.'",
+      "key_phrase": "If we can solve this budget constraint, is there any other reason we wouldn't start today?"
+    },
+    "ar": {
+      "title": "اعزل الاعتراض الأول قبل ما تقدم أي تنازل",
+      "hook": "تنزل في السعر 20% عشان تضمن البيعة، تلاقي العميل بيقولك: 'تمام! بس لسه محتاجين موافقة مجلس الإدارة.'",
+      "key_phrase": "لو قدرنا نحل مشكلة الميزانية دي، هل في أي سبب تاني يمنعنا نبدأ النهاردة؟"
+    }
+  },
+  {
+    "id": "2026-12-08_psychology_peak-end-rule",
+    "number": 323,
+    "patch_number": 69,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "psychology",
+      "memory",
+      "communication",
+      "meetings"
+    ],
+    "created_at": "2026-12-08T17:47:45.765106+00:00",
+    "file": "cards/2026/2026-12-08_auto_02.json",
+    "en": {
+      "title": "Craft the final moment to control how your work is remembered",
+      "hook": "A flawless 2-hour client workshop gets ruined because the final 5 minutes devolved into chaotic logistics.",
+      "key_phrase": "Before we wrap up, here is the single most valuable insight we unlocked today."
+    },
+    "ar": {
+      "title": "صمم اللحظة الأخيرة عشان تضمن النتيجة في ذهن اللي قدامك",
+      "hook": "ورشة عمل ممتازة مدتها ساعتين تتنسي وتبوظ عشان آخر 5 دقائق كانوا مكركبين ومليانين لخبطة.",
+      "key_phrase": "قبل ما نقفل، دي أهم نقطة نجحنا نطلع بيها من اجتماع النهاردة."
+    }
+  },
+  {
+    "id": "2026-12-08_productivity_implementation-intentions",
+    "number": 322,
+    "patch_number": 69,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "habits",
+      "focus",
+      "execution"
+    ],
+    "created_at": "2026-12-08T17:47:45.765106+00:00",
+    "file": "cards/2026/2026-12-08_auto_02.json",
+    "en": {
+      "title": "Lock your tasks into specific triggers using 'If-Then' rules",
+      "hook": "Your to-do list says 'Write quarterly report,' so you spend 4 hours scrolling social media instead.",
+      "key_phrase": "If it is 9 AM and I finish my morning coffee, then I will open the document and write 3 sentences."
+    },
+    "ar": {
+      "title": "اعدل مهامك بقاعدة 'لو حصل كذا.. هعمل كذا'",
+      "hook": "قائمة مهامك مكتوب فيها 'اكتب التقرير'، فتكتشف إنك بقالك 4 ساعات بتفر في الفيسبوك وتأجل.",
+      "key_phrase": "أول ما الساعة تيجى 9 وأخلص القهوة، هفتح الفايل وأكتب 3 سطور فوراً."
+    }
+  },
+  {
+    "id": "2026-12-08_persuasion_choice-architecture",
+    "number": 321,
+    "patch_number": 69,
+    "topic": "persuasion",
+    "level": "beginner",
+    "tags": [
+      "persuasion",
+      "productivity",
+      "communication",
+      "influence"
+    ],
+    "created_at": "2026-12-08T17:47:45.765106+00:00",
+    "file": "cards/2026/2026-12-08_auto_02.json",
+    "en": {
+      "title": "Offer two curated choices to eliminate decision fatigue",
+      "hook": "Ask a coworker 'When can we meet?' and watch them ignore your email for three days.",
+      "key_phrase": "Does Tuesday at 2 PM or Thursday at 10 AM work better for you?"
+    },
+    "ar": {
+      "title": "اعرض اختيارين محددين بدل ما تسأل سؤال مفتوح",
+      "hook": "اسأل زميلك 'نحضر الاجتماع إمتى؟' وشوفه وهو بيطنش إيميلك 3 أيام متواصلة.",
+      "key_phrase": "يناسبك أكتر الثلاثاء الساعة 2 ولا الخميس الساعة 10 الصبح؟"
+    }
+  },
+  {
+    "id": "2026-12-08_negotiation_label-the-feeling",
+    "number": 320,
+    "patch_number": 69,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "communication",
+      "empathy",
+      "psychology"
+    ],
+    "created_at": "2026-12-08T17:47:45.765106+00:00",
+    "file": "cards/2026/2026-12-08_auto_02.json",
+    "en": {
+      "title": "Label their underlying fear before presenting your solution",
+      "hook": "You present a great deal, but they suddenly freeze or get defensive. They aren't angry—they are afraid of making a mistake.",
+      "key_phrase": "It seems like you're worried about getting blamed if this project fails."
+    },
+    "ar": {
+      "title": "سمّي الخوف المستخبي قبل ما تعرض حلك",
+      "hook": "تعرض عرض ممتاز، وفجأة تلاقي العميل قفل أو اتنرفز. هو مش زعلان، هو خايف يغلط وتيجي على دماغه.",
+      "key_phrase": "يبدو إنك خايف تشيل الشيلة لو المشروع ده مانجحش؟"
+    }
+  },
+  {
+    "id": "2026-12-08_sales_labeling-emotions",
+    "number": 319,
+    "patch_number": 68,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "negotiation",
+      "communication"
+    ],
+    "created_at": "2026-12-08T17:43:57.612915+00:00",
+    "file": "cards/2026/2026-12-08_auto_01.json",
+    "en": {
+      "title": "Disarm Objections by Labeling the Client's Fear",
+      "hook": "When a client hesitates, pushing benefits makes them defensive. Instead, name their unspoken fear out loud.",
+      "key_phrase": "It seems like you're worried we won't deliver on time."
+    },
+    "ar": {
+      "title": "فكك اعتراض العميل بأنك تسمي خوفه بصوت عالي",
+      "hook": "لما العميل يتردد، لو قعدت تعدّد له المزايا هيقفل منك. الحل؟ سمي الخوف اللي كاتمه جوا نفسه بصوت عالي.",
+      "key_phrase": "يبدو إنك قلقان إننا متلتزمش بالمواعيد."
+    }
+  },
+  {
+    "id": "2026-12-08_psychology_door-in-the-face",
+    "number": 318,
+    "patch_number": 68,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "psychology",
+      "influence",
+      "persuasion"
+    ],
+    "created_at": "2026-12-08T17:43:57.612915+00:00",
+    "file": "cards/2026/2026-12-08_auto_01.json",
+    "en": {
+      "title": "Ask for a Huge Favor First to Get a Yes on a Small One",
+      "hook": "Want someone to agree to a 10-minute task? Ask them for a 3-hour commitment first and watch them jump at the 10-minute offer.",
+      "key_phrase": "Since you can't do that, could you at least help me with this small part?"
+    },
+    "ar": {
+      "title": "اطلب طلب كبير قوي الأول عشان تاخد موافقة على الطلب الصغير",
+      "hook": "عايز حد يوافق يساعدك في حاجة تاخد 10 دقايق؟ اطلب منه الأول طلب ياخد 3 ساعات وشوفه وهو بيجري يوافق على الـ 10 دقايق!",
+      "key_phrase": "طالما مش هتقدر على ده، طب ممكن على الأقل تساعدني في الحتة الصغيرة دي؟"
+    }
+  },
+  {
+    "id": "2026-12-08_money_pay-yourself-first",
+    "number": 317,
+    "patch_number": 68,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "money",
+      "personal-finance",
+      "habits"
+    ],
+    "created_at": "2026-12-08T17:43:57.612915+00:00",
+    "file": "cards/2026/2026-12-08_auto_01.json",
+    "en": {
+      "title": "Automate Savings by Paying Yourself First on Payday",
+      "hook": "If you save whatever is left at the end of the month, the answer will always be zero. Flip the formula.",
+      "key_phrase": "Income minus Savings equals Spending (not Income minus Spending equals Savings)."
+    },
+    "ar": {
+      "title": "ادفع لنفسك الأول أول ما تقبض عشان تحوش صح",
+      "hook": "لو بتستنى تحوش اللي يتبقى منك آخر الشهر، فغالباً المبلغ هيبقى صفر! اقلب المعادلة دي تماماً.",
+      "key_phrase": "المرتب ناقص التحويش يساوي المصاريف (مش المرتب ناقص المصاريف يساوي التحويش)."
+    }
+  },
+  {
+    "id": "2026-12-08_decision_making_10-10-10-rule",
+    "number": 316,
+    "patch_number": 68,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "decision_making",
+      "clarity",
+      "productivity"
+    ],
+    "created_at": "2026-12-08T17:43:57.612915+00:00",
+    "file": "cards/2026/2026-12-08_auto_01.json",
+    "en": {
+      "title": "Use the 10-10-10 Rule to Stop Overthinking Short-Term Pain",
+      "hook": "Stuck on an agonizing decision? Evaluate how you will feel about the outcome across three different time horizons.",
+      "key_phrase": "How much will this matter in 10 months or 10 years?"
+    },
+    "ar": {
+      "title": "استخدم قاعدة 10-10-10 عشان تخلص من الحيرة والتردد",
+      "hook": "محتار ومش عارف تاخد قرار ومزنوق في التفكير؟ قيم القرار ده على 3 أزمنة مختلفة وهتشوف الرؤية وضحت.",
+      "key_phrase": "الموضوع ده هيهمني قد إيه بعد 10 شهور أو 10 سنين؟"
+    }
+  },
+  {
+    "id": "2026-12-08_business_pre-mortem-analysis",
+    "number": 315,
+    "patch_number": 68,
+    "topic": "business",
+    "level": "advanced",
+    "tags": [
+      "business",
+      "strategy",
+      "risk-management"
+    ],
+    "created_at": "2026-12-08T17:43:57.612915+00:00",
+    "file": "cards/2026/2026-12-08_auto_01.json",
+    "en": {
+      "title": "Run a Pre-Mortem to Spot Catastrophes Before Launch",
+      "hook": "Instead of asking 'What could go wrong?', assume your project completely failed today and write the history of its disaster.",
+      "key_phrase": "Assume we failed completely. What caused the disaster?"
+    },
+    "ar": {
+      "title": "اعمل تحليل 'قبل الوفاة' عشان تكتشف الكوارث قبل ما تبدأ",
+      "hook": "بدل ما تسأل 'إيه ممكن يبوظ؟'، افترض إن المشروع فشل كلياً النهاردة واكتب سيناريو الجنازة بتاعته!",
+      "key_phrase": "افترضوا إننا فشلنا تماماً. إيه اللي دمر المشروع؟"
+    }
+  },
+  {
     "id": "2026-12-07_sales_labeling-client-hesitation",
     "number": 314,
     "patch_number": 67,

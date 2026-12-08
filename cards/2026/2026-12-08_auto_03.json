@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-08_auto_03",
+  "created_at": "2026-12-08T17:53:51.352819+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-08_business_conditional-guarantee",
+      "created_at": "2026-12-08T17:53:51.352819+00:00",
+      "topic": "business",
+      "tags": [
+        "sales",
+        "pricing",
+        "guarantee",
+        "conversion"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Offer a Conditional Guarantee to Kill Buying Hesitation",
+        "hook": "Most clients don't buy because they fear looking foolish if it fails. Remove that fear, and sales double.",
+        "action": "Replace vague money-back promises with a guarantee tied to a specific action the client must perform.",
+        "key_phrase": "If you follow these 3 steps for 30 days and don't get X result, we refund every penny.",
+        "when": "When pitch prospects are interested but hesitant to sign a deal.",
+        "why": "Unconditional guarantees feel scammy, but conditional guarantees show confidence and filter for committed buyers.",
+        "example": "Client: 'Looks good, but what if it fails?' You: 'If you complete the 4 weekly check-ins and don't get 20 qualified leads, we refund 100%.'",
+        "mistake": "Offering generic 'no questions asked' refunds that attract lazy, low-commitment clients."
+      },
+      "ar": {
+        "title": "استخدم الضمان المشروط عشان تلغي تردد العميل في الشراء",
+        "hook": "معظم الناس مبتشتريش عشان خايفين شكلهم يبان وحش لو الموضوع مانجحش. شيل الخوف ده، والمبيعات هتزيد.",
+        "action": "متطلعش تقول ضمان استرجاع فلوس وخلاص، قدم ضمان مرتبط بخطوة محددة العميل نفسه لازم يلتزم بيها.",
+        "key_phrase": "لو مشيت على 3 خطوات دول لمدة 30 يوم وماوصلتش للنتيجة، نرجعلك كل جنيه.",
+        "when": "لما العميل يكون مهتم بالخدمة بس خايف يخد قرار الشراء أو يوقع العقد.",
+        "why": "الضمان العادي بيبان مش جاد وبيجيب كسلانين، لكن الضمان المشروط بيبين ثقتك وبيفلتر العملاء الجادين بس.",
+        "example": "العميل: 'الفكرة عجباني، بس فرضاً مانجحتش؟' انت: 'لو حضرت الـ4 اجتماعات وعملت التاسكات وماجالكش 20 عميل، فلوسك هترجعلك كاملة.'",
+        "mistake": "إنك تدي ضمان عام بدون أي شروط يخلي العميل ميكملش شغل ويطلب فلوسه وخلاص."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A prospect hesitates on a high-ticket service. Which offer builds the highest trust?",
+          "options": [
+            "100% money-back guarantee, no questions asked ever.",
+            "No refunds under any circumstances because our work is top quality.",
+            "Full refund if you complete all baseline actions and fail to reach target metrics.",
+            "50% discount if you pay the full amount upfront right now."
+          ],
+          "explanation": "A conditional guarantee tied to client effort proves quality control, removes risk, and filters out non-serious buyers."
+        },
+        "ar": {
+          "question": "عميل متردد يشتري خدمة سعرها غالي. إيه أفضل عرض يبني ثقة من غير ما يضرك؟",
+          "options": [
+            "استرجاع كامل للفلوس بدون أي أسئلة في أي وقت.",
+            "مفيش استرجاع للفلوس نهائياً عشان شغلنا عالي الجودة.",
+            "استرجاع كامل لو طبقت الخطوات المطلوبة وماوصلتش للنتيجة المتفق عليها.",
+            "خصم 50% لو دفعت المبلغ كامل كاش دلوقتي."
+          ],
+          "explanation": "الضمان المشروط بالتزام العميل بيثبت جودة شغلك ويشيل الخوف من عنده وبيضمن إن العميل الجاد بس هو اللي يشترك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08_career_weekly-impact-updates",
+      "created_at": "2026-12-08T17:53:51.352819+00:00",
+      "topic": "career",
+      "tags": [
+        "visibility",
+        "promotion",
+        "management",
+        "communication"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Send a Weekly 3-Bullet Progress Email to Your Manager",
+        "hook": "Your boss forgets 80% of your wins by review season. Stop relying on memory for your promotion.",
+        "action": "Send a 60-second email every Friday: 3 wins this week, top priority for next week, and any blockers.",
+        "key_phrase": "Here is a 30-second snapshot of wins from this week and focus for next week.",
+        "when": "Every Friday afternoon 30 minutes before ending your work week.",
+        "why": "Managers appreciate low-friction visibility, and it builds a permanent paper trail for your raise negotiations.",
+        "example": "Friday 4 PM update: 'Hi Alex—Quick update: 1) Closed Vendor X ($4k saved). 2) Shipped beta feature. 3) Blocker: awaiting Legal sign-off.'",
+        "mistake": "Assuming your hard work speaks for itself without actively documenting it for your boss."
+      },
+      "ar": {
+        "title": "ابعت ميل الجمعة السريع لمديرك لإبراز إنجازاتك",
+        "hook": "مديرك بينسى 80% من إنجازاتك وقت التقييم السنوي. متسيبش ترقيتك للظروف والذاكرة.",
+        "action": "ابعت إيميل سريع في دقيقة كل جمعة: 3 إنجازات خلصتها، أولويتك الأسبوع الجاي، وإيه اللي معطلك.",
+        "key_phrase": "ملخص سريع في 30 ثانية لأهم إنجازات الأسبوع ده وخطتنا للأسبوع الجاي.",
+        "when": "كل جمعة قبل ما تقفل شغلك بنص ساعة.",
+        "why": "المديرين بيحبوا المتابعة السريعة بدون وجع دماغ، وبكده بتعمل سجل لإنجازاتك يثبت حقك في الترقية.",
+        "example": "الجمعة الساعة 4: 'يا فندم، ملخص سريع: 1) قفلت اتفاقية المورد (وفرنا 4 آلاف). 2) نزلت النسخة التجريبية. 3) معطلني بس موافقة الشؤون القانونية.'",
+        "mistake": "إنك تفتكر إن شغلكم العالي هيتكلم عن نفسه من غير ما تفكر مديرك بيه أول بأول."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "What is the primary career advantage of sending weekly 3-bullet updates?",
+          "options": [
+            "It creates an undeniable record of value created when asking for a promotion.",
+            "It forces your manager to respond to every detail of your job immediately.",
+            "It allows you to blame other teams for delays in written form.",
+            "It guarantees an instant bonus at the end of the month."
+          ],
+          "explanation": "Weekly updates build a long-term paper trail of accomplishments so performance reviews are backed by hard facts, not forgotten memories."
+        },
+        "ar": {
+          "question": "إيه الفايدة الأساسية لمهنتك لما تبعت ميل الملخص السريع كل أسبوع؟",
+          "options": [
+            "بيعمل إثبات ومستند قوي لإنجازاتك لما تجيب سيرة الترقية أو زيادة المرتب.",
+            "بيجبر مديرك إنه يرد على كل تفصيلة في شغلك فوراً.",
+            "بيخليك ترمي اللوم على الفرق التانية في التأخير بشكل رسمي.",
+            "بيضمنلك مكافأة فورية في آخر الشهر."
+          ],
+          "explanation": "الملخص الأسبوعي بيعمل سجل موثق لإنجازاتك، فتكون تقييماتك مبنية على أرقام وحقائق مش على ذاكرة المدير."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08_communication_labeling-resistance",
+      "created_at": "2026-12-08T17:53:51.352819+00:00",
+      "topic": "communication",
+      "tags": [
+        "empathy",
+        "deescalation",
+        "conflict",
+        "dialogue"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use 'It Seems Like' to Softly Disarm Defensive People",
+        "hook": "Pushing back against defensive colleagues raises their walls. Calling out their emotion softly lowers them.",
+        "action": "Name their unstated emotional dynamic using 'It seems like...' or 'It sounds like...' without placing blame.",
+        "key_phrase": "It seems like you feel this timeline puts unnecessary stress on your team.",
+        "when": "When someone gets quiet, passive-aggressive, or keeps offering vague excuses.",
+        "why": "Labeling negative emotions disarms the brain's survival instincts, shifting the interaction from defensive to collaborative.",
+        "example": "Colleague: 'Sure, whatever, we'll try to get it done...' You: 'It sounds like you're concerned we don't have enough bandwidth for this.'",
+        "mistake": "Asking directly 'Why are you being defensive?' which escalates conflict instantly."
+      },
+      "ar": {
+        "title": "استخدم طريقة 'شكلك كده' عشان تمتص غضب المقاومين",
+        "hook": "لما حد يدافع عن نفسه، الجدال بيزود الطين بلة. سمّي إحساسه بهدوء وهتلاقيه هدي وشال دفاعاته.",
+        "action": "نوّه عن المشاعر المستخبية بلطف من غير ما تلومه، وتكون البداية 'شكل الموضوع...' أو 'حاسس إنك...'",
+        "key_phrase": "شكل الموضوع ده حسسك إن الجدول الزمني يضغط فريقك زيادة عن اللزوم.",
+        "when": "لما الطرف التاني يسكت فجأة، أو يدافع عن نفسه، أو يدي حجج مش واضحة.",
+        "why": "تسمية المشاعر السلبية بتهدي مركز التوتر في المخ وتخليه يتحول من حالة الهجوم لحالة التفاهم.",
+        "example": "زميلك: 'تمام ماشي، هنحاول نخلصها وخلاص...' انت: 'شكل الموضوع حسسك إننا بنطلب زيادة عن طاقة الفريق؟'",
+        "mistake": "إنك تسأله بنبرة اتهام 'انت متضايق ليه؟' فتخليه يدافع عن نفسه ويقفل أكتر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A team member responds passively to a new assignment. What is the most effective tactical response?",
+          "options": [
+            "Ignore their attitude and re-emphasize the firm deadline.",
+            "Ask: 'Why are you always complaining about new projects?'",
+            "Offer to do their work for them to avoid any team conflict.",
+            "Say: 'It seems like you feel this project overlaps heavily with your current workload.'"
+          ],
+          "explanation": "Using neutral observation ('It seems like...') labels the unstated concern without triggering a defensive argument."
+        },
+        "ar": {
+          "question": "زميلك رد بسلبية على مشروع جديد اتطلب منه. إيه أفضل رد تكتيكي للتعامل مع الموقف؟",
+          "options": [
+            "تطنش رد فعله وتأكد عليه تاني في الميعاد النهائي وصافينا لبن.",
+            "تسأله: 'هو انت ليه على طول بتشتكي من أي مشروع جديد؟'",
+            "تعرض إنك تعمل الشغل مكانه عشان تشتري دماغك وتمنع الخلاف.",
+            "تقول له: 'شكل الموضوع حسسك إن المشروع ده جاي فوق الضغط اللي عندك أصلاً.'"
+          ],
+          "explanation": "استخدام عبارات محايدة زي ('شكل الموضوع...') بيوضح المشاعر المستخبية من غير ما يخليه يدافع عن نفسه أو يتنرفز."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08_decision_making_10-10-10-rule-34",
+      "created_at": "2026-12-08T17:53:51.352819+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "clarity",
+        "emotional-control",
+        "bias",
+        "strategy"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Apply the 10/10/10 Rule to Stop Emotionally-Driven Choices",
+        "hook": "Acute stress tricks your brain into mistaking short-term discomfort for long-term disaster.",
+        "action": "Before making an emotional decision, evaluate consequences in 3 timeframes: 10 minutes, 10 months, and 10 years.",
+        "key_phrase": "How will I feel about this choice 10 months from now?",
+        "when": "When you feel intense panic or eagerness to execute a hasty reaction (e.g., sending a rage email).",
+        "why": "Extending the timeframe forces your brain to shift control from emotional centers to the prefrontal cortex.",
+        "example": "You want to reply angrily to a rude email. 10 mins: Great relief. 10 months: Damaged reputation. 10 years: Irrelevant. Decision: Sleep on it.",
+        "mistake": "Making permanent life or business choices based on temporary emotional spikes."
+      },
+      "ar": {
+        "title": "طبق قاعدة 10/10/10 عشان تمنع القرارات المتسرعة",
+        "hook": "التوتر بيخدع المخ ويخليه يفكر إن الضيق المؤقت اللي حاسس بيه دلوقتي هيفضل دمار دائم.",
+        "action": "قبل ما تاخد أي قرار انفعالي، اسأل نفسك: هحس بإيه بعد 10 دقائق؟ 10 شهور؟ 10 سنين؟",
+        "key_phrase": "هو القرار ده هيفرق معايا إيه فعلاً بعد 10 شهور من دلوقتي؟",
+        "when": "لما تحس بانفعال شديد ورغبة متهورة في رد فعل سريع (زي إيميل غاضب أو استقالة فجائية).",
+        "why": "توسيع النظرة الزمانية بيجبر المخ يخرج من الانفعال اللحظي ويشغل التفكير العقلاني المنظم.",
+        "example": "عايز ترد بإيميل شديد على عميل مستفز. 10 دقائق؟ راحة مؤقتة. 10 شهور؟ خسرت شغل وسمعة. 10 سنين؟ ملهاش أي قيمة. القرار: أجر الرد للصبح.",
+        "mistake": "إنك تاخد قرار دايم ومصيري لمجرد إنك تهرب من إحساس غضب مؤقت مدته ساعات."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You feel furious about a client's demand and want to terminate the contract immediately. What is the 10/10/10 step?",
+          "options": [
+            "Terminate immediately, then wait 10 minutes to see if you regret it.",
+            "Ask how this termination impacts your career in 10 minutes, 10 months, and 10 years.",
+            "Give the client 10 chances before making any decision.",
+            "Count to 10 in your head before hitting the send button."
+          ],
+          "explanation": "Evaluating decisions across 10 minutes, 10 months, and 10 years detaches your logic from short-term anger."
+        },
+        "ar": {
+          "question": "انت متعصب جداً من طلب عميل وعايز تلغي العقد فوراً. إيه التطبيق الصح لقاعدة 10/10/10؟",
+          "options": [
+            "الغي العقد فوراً، وبعدها استنى 10 دقائق وشوف هتقلق ولا لأ.",
+            "اسأل نفسك إلغاء العقد ده هيأثر على شغلك إزاي بعد 10 دقائق، 10 شهور، و10 سنين.",
+            "ادي العميل 10 فرص قبل ما تاخد أي قرار نهائي.",
+            "عد من 1 لـ 10 في سرك قبل ما تدوس ابعت."
+          ],
+          "explanation": "تقييم أثر القرار بعد 10 دقائق، 10 شهور، و10 سنين بيخليك تتخطى لحظة الغضب وتفكر بمنطق وحكمة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08_leadership_bring-two-solutions",
+      "created_at": "2026-12-08T17:53:51.352819+00:00",
+      "topic": "leadership",
+      "tags": [
+        "delegation",
+        "problem-solving",
+        "coaching",
+        "empowerment"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Enforce the 'Bring Two Solutions' Rule to Stop Micromanaging",
+        "hook": "If your desk is a revolving door for daily complaints, you aren't leading—you're babysitting.",
+        "action": "Establish a team policy: No one brings a problem to your desk without pitching at least two viable solutions.",
+        "key_phrase": "What are two potential ways we can resolve this before we pick one?",
+        "when": "When team members frequently ask 'What should I do about X?' for routine challenges.",
+        "why": "It forces employees to switch from passive reporting to analytical thinking, preserving your bandwidth.",
+        "example": "Employee: 'The client rejected the proposal!' You: 'Got it. What are two alternative options we can present them by tomorrow?'",
+        "mistake": "Handing out immediate solutions yourself, training your team to turn off their brains."
+      },
+      "ar": {
+        "title": "طبق قاعدة 'حلّين مع كل مشكلة' عشان تبطل ميكرومانجمنت",
+        "hook": "لو مكتبك شغال صندوق شكاوى طول اليوم، يبقى انت مش مدير... انت شغال في حضانة.",
+        "action": "اتفق مع فريقك: مفيش حد يدخل بمشكلة غير وهو جايب معاها حلّين مقترحين على الأقل.",
+        "key_phrase": "إيه حلّين ممكن نفكر فيهم للمشكلة دي قبل ما نختار الأنسب؟",
+        "when": "لما تلاقي أعضاء فريقك كل شوية يجوا يسألوك: 'نعمل إيه في المشكلة الفلانية؟'",
+        "why": "الطريقة دي بتبدل تفكيرهم من سلبية العرض للتحليل، وبتعلمهم المسؤولية وتوفر وقتك.",
+        "example": "الموظف: 'العميل رفض العرض!' انت: 'تمام، قول لي إيه حلّين ممكن نجهزهم ونعرضهم عليه بكرة؟'",
+        "mistake": "إنك تندفع وتديهم الحل بنفسك على طول، فتخليهم يتعودوا يوقفوا تفكير ويعتمدوا عليك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A staff member runs into your office stating a supplier missed a deadline. How should a strategic leader respond?",
+          "options": [
+            "Call the supplier immediately and fix the issue for the staff member.",
+            "Tell the staff member to handle it themselves without asking any further questions.",
+            "Ask: 'What are two workable options you see for handling this delay right now?'",
+            "Reprimand the staff member for allowing the supplier to miss the deadline."
+          ],
+          "explanation": "Asking for options prompts critical thinking and ownership, shifting the employee from problem-reporter to problem-solver."
+        },
+        "ar": {
+          "question": "موظف دخل عليك المكتب بيقول إن المورد اتأخر عن الميعاد. إيه التصرف الصح من قائد شاطر؟",
+          "options": [
+            "تكلم المورد فوراً بنفسك وتحل المشكلة للموظف وتريح دماغك.",
+            "تقول للموظف اتصرف انت ومليش دعوة بالتفاصيل دي.",
+            "تسأله: 'إيه حلّين قدامنا دلوقتي نتعامل بيهم مع التأخير ده؟'",
+            "تزعق للموظف وتلومه إنه سمح للمورد يتأخر."
+          ],
+          "explanation": "سؤال الموظف عن اختيارات بيخليه يفكر بعمق وياخد مسؤولية، بدل ما يتعود يعتمد عليك في كل صغيرة وكبيرة."
+        }
+      }
+    }
+  ]
+}

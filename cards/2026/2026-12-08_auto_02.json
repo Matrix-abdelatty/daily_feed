@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-08_auto_02",
+  "created_at": "2026-12-08T17:47:45.765106+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-08_negotiation_label-the-feeling",
+      "created_at": "2026-12-08T17:47:45.765106+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "communication",
+        "empathy",
+        "psychology"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Label their underlying fear before presenting your solution",
+        "hook": "You present a great deal, but they suddenly freeze or get defensive. They aren't angry—they are afraid of making a mistake.",
+        "action": "Call out their unstated emotion directly using 'It seems like...' or 'It sounds like...'. Let them confirm or correct you.",
+        "key_phrase": "It seems like you're worried about getting blamed if this project fails.",
+        "when": "When the other party pushes back unexpectedly or stalls without giving a clear reason.",
+        "why": "Naming a negative emotion neutralizes it; ignoring it forces them to build higher emotional walls.",
+        "example": "Client: 'We need more time to think.' You: 'It seems like you feel burned by previous vendors.' Client: 'Exactly! The last agency left us stranded.'",
+        "mistake": "Arguing with logic or offering a discount right away when they hesitate."
+      },
+      "ar": {
+        "title": "سمّي الخوف المستخبي قبل ما تعرض حلك",
+        "hook": "تعرض عرض ممتاز، وفجأة تلاقي العميل قفل أو اتنرفز. هو مش زعلان، هو خايف يغلط وتيجي على دماغه.",
+        "action": "نوّه عن المشاعر المستخبية بصراحة واستخدم 'شكلك تقصد...' أو 'يبدو إنك قلقان من...'. سيبهم يوافقوك أو يصلحوا المعلومة.",
+        "key_phrase": "يبدو إنك خايف تشيل الشيلة لو المشروع ده مانجحش؟",
+        "when": "لما الطرف التاني يماطل فجأة أو يرفض من غير سبب واضح.",
+        "why": "لما بتسمي المشاعر السلبية بالاسم بتطفيها، لكن لو طنشتها بتخليهم يبنوا حيطة قدامك.",
+        "example": "العميل: 'محتاجين وقت نفكر.' أنت: 'شكلكم اتقرصتم من شركات قبل كده؟' العميل: 'أيوة بالظبط! الشركة اللي فاتت سحلتنا معاها.'",
+        "mistake": "تقعد تجادل بالمنطق أو تدي خصم فوراً أول ما يترددوا."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A prospect suddenly goes quiet and says, 'We need to delay this contract.' What is the best practical response?",
+          "options": [
+            "Offer a 10% discount immediately to secure the deal today.",
+            "Explain again why your product's ROI justifies signing now.",
+            "Say: 'It seems like you're feeling cautious about taking on this risk right now.'",
+            "Ask: 'Why are you backing out when we agreed on terms yesterday?'"
+          ],
+          "explanation": "Labeling their emotion ('It seems like you're feeling cautious...') validates their hidden fear without being aggressive, encouraging them to open up about the real blocker."
+        },
+        "ar": {
+          "question": "العميل سكت فجأة وقال: 'محتاجين نأجل توقيع العقد شوية.' تصرف إيه الأفضل هنا؟",
+          "options": [
+            "تعرض خصم 10% فوراً عشان تقفل البيعة النهاردة.",
+            "تشرح تاني ليه المنتج بتاعك ملوش مثيل ولازم يوقعوا حالا.",
+            "تقول: 'يبدو إن حضرتك متردد أو قلقان تسيل مخاطرة المشروع ده دلوقتي؟'",
+            "تسأله: 'ليه بتراجع كلامك طالما اتفقنا على كل حاجة امبارح؟'"
+          ],
+          "explanation": "تسمية المشاعر ('يبدو إنك متردد...') بتشيل الرهبة وتخلي العميل يفك ويتكلم عن السبب الحقيقي لتردده بدون ما يدخل في موقف دفاعي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08_persuasion_choice-architecture",
+      "created_at": "2026-12-08T17:47:45.765106+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "productivity",
+        "communication",
+        "influence"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Offer two curated choices to eliminate decision fatigue",
+        "hook": "Ask a coworker 'When can we meet?' and watch them ignore your email for three days.",
+        "action": "Give exactly two specific micro-choices that both lead to your desired outcome.",
+        "key_phrase": "Does Tuesday at 2 PM or Thursday at 10 AM work better for you?",
+        "when": "Scheduling meetings, getting quick sign-offs, or pitching project options.",
+        "why": "Open-ended questions strain cognitive energy; binary choices make deciding effortless.",
+        "example": "Instead of 'What should we do next?', say: 'Should we run the security audit first, or jump straight into redesigning the onboarding flow?'",
+        "mistake": "Asking wide-open questions like 'What do you want to do?' or listing 5+ options."
+      },
+      "ar": {
+        "title": "اعرض اختيارين محددين بدل ما تسأل سؤال مفتوح",
+        "hook": "اسأل زميلك 'نحضر الاجتماع إمتى؟' وشوفه وهو بيطنش إيميلك 3 أيام متواصلة.",
+        "action": "اديلهم اختيارين بالظبط محددين، والاتنين يحققوا الهدف اللي أنت عايزه.",
+        "key_phrase": "يناسبك أكتر الثلاثاء الساعة 2 ولا الخميس الساعة 10 الصبح؟",
+        "when": "وأنت بتحدد مواعيد، أو بتاخد موافقة سريعة، أو بتعرض بدائل لمشروع.",
+        "why": "الأسئلة المفتوحة بتسحل المخ في التفكير، لكن الاختيار بين حاجتين بيسهل على العقل التحديد بسرعة.",
+        "example": "بدل ما تقول 'نعمل إيه الخطوة الجاية؟'، قول: 'نبدأ بمراجعة الأمان الأول، ولا ندخل على طول في إعادة تصميم شكل التسجيل؟'",
+        "mistake": "تسأل 'تحب نعمل إيه؟' أو تفرش قدامهم 5 اختيارات مرة واحدة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You need your boss to review a draft proposal today. How should you frame your message?",
+          "options": [
+            "When do you have time to read the proposal today?",
+            "Can I drop by with the draft at 11 AM, or would 3 PM work better?",
+            "Here is the draft. Let me know all your feedback whenever you are free.",
+            "I have 4 different versions ready, which one do you want to see?"
+          ],
+          "explanation": "Giving two distinct times makes it easy for the busy recipient to compare their calendar and pick one immediately."
+        },
+        "ar": {
+          "question": "محتاج مدائك يراجع مسودة المشروع النهاردة. تبعتله تقول إيه؟",
+          "options": [
+            "فضتك إمتى النهاردة عشان تقرأ مسودة المشروع؟",
+            "أعدي على حضرتك بالمسودة الساعة 11 الصبح ولا 3 بعد الظهر يناسبك أكتر؟",
+            "دي المسودة، قولي رأيك وإيميلاتك لما تفضى خالص.",
+            "معايا 4 نسخ مختلفة، تحب تشوف أنهي واحدة فيهم الأول؟"
+          ],
+          "explanation": "تقديم ميعادين محددين بيسهل على المدير المزدحم يفتح النتيجة ويختار واحدة فوراً بدل التأجيل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08_productivity_implementation-intentions",
+      "created_at": "2026-12-08T17:47:45.765106+00:00",
+      "topic": "productivity",
+      "tags": [
+        "productivity",
+        "habits",
+        "focus",
+        "execution"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Lock your tasks into specific triggers using 'If-Then' rules",
+        "hook": "Your to-do list says 'Write quarterly report,' so you spend 4 hours scrolling social media instead.",
+        "action": "Define the exact external trigger and micro-action before starting any task.",
+        "key_phrase": "If it is 9 AM and I finish my morning coffee, then I will open the document and write 3 sentences.",
+        "when": "Planning your daily workflow or overcoming procrastination on heavy tasks.",
+        "why": "Vague intentions demand high willpower; environment-linked triggers automate action.",
+        "example": "If I close the 2 PM team call, then I will immediately spend 15 minutes organizing my inbox zero queue.",
+        "mistake": "Writing abstract goals like 'Work on presentation today' without a clear trigger."
+      },
+      "ar": {
+        "title": "اعدل مهامك بقاعدة 'لو حصل كذا.. هعمل كذا'",
+        "hook": "قائمة مهامك مكتوب فيها 'اكتب التقرير'، فتكتشف إنك بقالك 4 ساعات بتفر في الفيسبوك وتأجل.",
+        "action": "حدد المنبه الخارجي والمكان والحدث بالظبط قبل ما تبدأ أي مهمة ثقيلة.",
+        "key_phrase": "أول ما الساعة تيجى 9 وأخلص القهوة، هفتح الفايل وأكتب 3 سطور فوراً.",
+        "when": "وأنت بتخطط ليومك أو لما تلاقي نفسك بتأجل شغل تقيل عليك.",
+        "why": "الأهداف العامة بتحتاج قوة إرادة جبارة، لكن التريجر المحدد بيخلي العقل يبدأ تلقائياً.",
+        "example": "أول ما أقفل اجتماع الساعة 2، هفتح شيت الميزانية على طول وأراجع أول 5 بنود.",
+        "mistake": "تكتب أهداف عائمة زي 'هشتغل على البريزنتيشن النهاردة' من غير محفز واضح."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Which task statement is most likely to overcome initial procrastination?",
+          "options": [
+            "When I shut down my 10 AM status meeting, I will draft the first 2 slides.",
+            "I need to make significant progress on the presentation this morning.",
+            "I will focus deeply on my report today after getting inspired.",
+            "Try to complete all client emails before the end of the day."
+          ],
+          "explanation": "Linking the action to a clear, unavoidable event ('shut down my 10 AM meeting') removes the friction of deciding when to start."
+        },
+        "ar": {
+          "question": "أنهي صيغة للمهمة هتساعدك تغلب على المماطلة وتخليك تبدأ فعلياً؟",
+          "options": [
+            "أول ما أقفل اجتماع الساعة 10، هقعد أكتب أول سلايدين في البريزنتيشن.",
+            "لازم أنجز جزء كبير من البريزنتيشن النهاردة الصبح.",
+            "هحاول أركز جامد في التقرير النهاردة لما يجيلي مزاج.",
+            "هحاول أخلص كل إيميلات العملاء قبل ما اليوم يخلص."
+          ],
+          "explanation": "ربط الفعل بحدث محدد لا مفر منه ('أول ما أقفل اجتماع الساعة 10') بيشيل الحيرة وتردد التفكير وبيخلي البداية تلقائية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08_psychology_peak-end-rule",
+      "created_at": "2026-12-08T17:47:45.765106+00:00",
+      "topic": "psychology",
+      "tags": [
+        "psychology",
+        "memory",
+        "communication",
+        "meetings"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Craft the final moment to control how your work is remembered",
+        "hook": "A flawless 2-hour client workshop gets ruined because the final 5 minutes devolved into chaotic logistics.",
+        "action": "Intentionally script the peak emotional highlight and the absolute final 60 seconds of any interaction.",
+        "key_phrase": "Before we wrap up, here is the single most valuable insight we unlocked today.",
+        "when": "Wrapping up client presentations, job interviews, or performance reviews.",
+        "why": "Human memory evaluates an experience primarily by its emotional peak and its ending, not the average.",
+        "example": "End a tough project update with a concise recap slide and a confident high-note sentence, rather than awkwardly fading out.",
+        "mistake": "Ending meetings abruptly with 'So yeah, I guess that's pretty much everything.'"
+      },
+      "ar": {
+        "title": "صمم اللحظة الأخيرة عشان تضمن النتيجة في ذهن اللي قدامك",
+        "hook": "ورشة عمل ممتازة مدتها ساعتين تتنسي وتبوظ عشان آخر 5 دقائق كانوا مكركبين ومليانين لخبطة.",
+        "action": "خطط للقمة العاطفية ولآخر 60 ثانية في أي اجتماع أو تعامل بذكاء وقصد.",
+        "key_phrase": "قبل ما نقفل، دي أهم نقطة نجحنا نطلع بيها من اجتماع النهاردة.",
+        "when": "وأنت بتقفل اجتماعات العملاء، أو المقابلات الشخصية، أو التقييمات.",
+        "why": "الذاكرة البشرية مش بتحسب متوسط التجربة كله، بتفتكر بس أعلى لحظة تأثر والقفلة كانت عاملة إزاي.",
+        "example": "أنهي اجتماع صعب بإنك تلخص خطوة إيجابية واضحة وتقول جملة قوية بدل ما الميتنج يسرح وينتهي بالسكوت.",
+        "mistake": "تسيب الاجتماع يخلص بعشوائية وتقول 'بس كده.. هو ده كل اللي عندنا.'"
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You just finished presenting a complex project to stakeholders. How should you end the meeting?",
+          "options": [
+            "Ask: 'Does anyone have any minor complaints before we sign off?'",
+            "Stop talking abruptly and wait for someone else to leave.",
+            "List every detail you discussed over the last 90 minutes.",
+            "Deliver a 30-second inspiring summary of the main win and clear next step."
+          ],
+          "explanation": "Ending with a crisp, positive summary leverages the Peak-End rule, ensuring stakeholders remember the outcome as organized and successful."
+        },
+        "ar": {
+          "question": "خلصت عرض مشروع معقد قدام الإدارة والعملاء. تنهي الاجتماع إزاي؟",
+          "options": [
+            "تسأل: 'حد عنده أي شكاوى صغيرة قبل ما نقفل؟'",
+            "تسكت فجأة وتستنى أي حد هو اللي يطلع الأول.",
+            "تعيد كل التفاصيل الصغيرة اللي اتكالمتوا فيها طول الـ 90 دقيقة.",
+            "تقول تلخيص في 30 ثانية لأهم مكسب والخطوة الجاية بكل ثقة."
+          ],
+          "explanation": "إنهاء الاجتماع بتلخيص سريع وإيجابي بيستغل قاعدة (Peak-End Rule)، وبيخلي الحاضرين يفتكروا العرض كإنجاز ناجح ومُنظم."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08_sales_the-isolation-question",
+      "created_at": "2026-12-08T17:47:45.765106+00:00",
+      "topic": "sales",
+      "tags": [
+        "sales",
+        "closing",
+        "objections",
+        "persuasion"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Isolate objections before offering any price concessions",
+        "hook": "You cut your price by 20% to save a deal, only for the client to say: 'Great! But we still need board approval.'",
+        "action": "Ask if the stated issue is the ONLY barrier preventing them from moving forward right now.",
+        "key_phrase": "If we can solve this budget constraint, is there any other reason we wouldn't start today?",
+        "when": "A prospect raises a sudden objection (price, timing, feature) right before closing.",
+        "why": "Prospects often hide their real hesitation behind generic excuses; isolating prevents endless goalpost moving.",
+        "example": "Prospect: 'It's too expensive.' You: 'If budget weren't an issue, are you fully confident in this solution?' Prospect: 'Well, actually we also need API integration.'",
+        "mistake": "Caving immediately and granting discounts at the very first complaint."
+      },
+      "ar": {
+        "title": "اعزل الاعتراض الأول قبل ما تقدم أي تنازل",
+        "hook": "تنزل في السعر 20% عشان تضمن البيعة، تلاقي العميل بيقولك: 'تمام! بس لسه محتاجين موافقة مجلس الإدارة.'",
+        "action": "اسأل العميل الأول لو كان ده العائق الوحيد فعلاً قبل ما تدي أي خصم أو تنازل.",
+        "key_phrase": "لو قدرنا نحل مشكلة الميزانية دي، هل في أي سبب تاني يمنعنا نبدأ النهاردة؟",
+        "when": "لما المشتري يطرح عقبة فجأة (السعر، الوقت، المميزات) وأنت خلاص بتقفل العقد.",
+        "why": "الزباين أوقات بيستخبوا ورا حجج سهلة؛ لما بتعزل الاعتراض بتمنع إنه يقعد يغير رأيه ويطلعلك حجج جديدة كل شوية.",
+        "example": "العميل: 'السعر غالي أوي.' أنت: 'لو الميزانية تمام، هل حضرتك راضي 100% عن الخدمة نفسها؟' العميل: 'بصراحة، إحنا محتاجين كمان ربط الـ API.'",
+        "mistake": "إنك تنهار وتقدم خصم فوراً أول ما العميل يشتكي من السعر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A buyer says: 'Your implementation fee is out of our budget.' What is your best response?",
+          "options": [
+            "We can waive the implementation fee completely if you sign right now.",
+            "Besides the implementation fee, is there any other obstacle stopping us from moving forward?",
+            "Our competitors charge double for implementation, so our fee is actually fair.",
+            "I understand, let me talk to my manager and call you back next week."
+          ],
+          "explanation": "Isolating the objection ensures you don't discount your price only to find out they have three other hidden objections."
+        },
+        "ar": {
+          "question": "العميل قالك: 'رسوم التركيب والتشغيل بتاعتكم برة الميزانية تماماً.' ترد عليه تقول إيه؟",
+          "options": [
+            "ممكن نشيل رسوم التركيب خالص لو وقّعت معانا حالا.",
+            "بعيداً عن رسوم التركيب، هل في أي حاجة تانية مانعاك نبدأ الشغل سوا؟",
+            "منافسينا بياخدوا ضعف المبلغ ده في التركيب، فالسعر بتاعنا عادل جداً.",
+            "أنا فاهمك، هكلم المدير بتاعي وأرجعلك الأسبوع الجاي."
+          ],
+          "explanation": "عزل الاعتراض بيضمن إنك ما تقدمش خصم فوراً وتتفاجأ بعد كده إن العميل عنده 3 مشاكل تانيين مستخبيين."
+        }
+      }
+    }
+  ]
+}

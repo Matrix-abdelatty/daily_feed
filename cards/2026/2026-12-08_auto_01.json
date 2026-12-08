@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-08_auto_01",
+  "created_at": "2026-12-08T17:43:57.612915+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-08_psychology_door-in-the-face",
+      "created_at": "2026-12-08T17:43:57.612915+00:00",
+      "topic": "psychology",
+      "tags": [
+        "psychology",
+        "influence",
+        "persuasion"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask for a Huge Favor First to Get a Yes on a Small One",
+        "hook": "Want someone to agree to a 10-minute task? Ask them for a 3-hour commitment first and watch them jump at the 10-minute offer.",
+        "action": "Make a high-friction request that you expect to be rejected. When they say no, immediately follow up with your actual, smaller request.",
+        "key_phrase": "Since you can't do that, could you at least help me with this small part?",
+        "when": "When asking colleagues or friends for help with a task they might usually decline.",
+        "why": "Perceptual contrast makes the second request look tiny, and social reciprocity makes them feel inclined to concede after rejecting your first offer.",
+        "example": "'Hey, can you cover my entire weekend shift?' 'No way, I'm busy.' 'Fair enough! Could you cover just the last two hours on Sunday?' 'Yeah, I can do that.'",
+        "mistake": "Asking for the small favor directly, making it seem like an annoying extra chore."
+      },
+      "ar": {
+        "title": "اطلب طلب كبير قوي الأول عشان تاخد موافقة على الطلب الصغير",
+        "hook": "عايز حد يوافق يساعدك في حاجة تاخد 10 دقايق؟ اطلب منه الأول طلب ياخد 3 ساعات وشوفه وهو بيجري يوافق على الـ 10 دقايق!",
+        "action": "اطلب طلب كبير ومستحيل يوافق عليه. أول ما يرفض، اطلب الطلب الأصلي الصغير بتاعك على طول.",
+        "key_phrase": "طالما مش هتقدر على ده، طب ممكن على الأقل تساعدني في الحتة الصغيرة دي؟",
+        "when": "لما تكون عايز تطلب مساعدة من زميلك في شغلانة ممكن يكبر دماغه منها.",
+        "why": "المقارنة بتخلي الطلب التاني يبان صغير جداً، غير إن التراجع بيخليه يحس بالحرج فيحب يعوضك ويوافق.",
+        "example": "'بقولك إيه، ينفع تشيل عني النبطشية كلها الويك إند ده؟' 'لا يا عم صعب قوي!' 'تمام ولا يهمك، طب ينفع تشيل ساعتين بس يوم الأحد؟' 'قشطة، دي مقدور عليها.'",
+        "mistake": "إنك تطلب الطلب الصغير على طول، فيبان إنه حمل ثقيل ورخاوة منك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You need a coworker to review a 2-page document. How should you apply the 'door-in-the-face' technique?",
+          "options": [
+            "Ask them politely if they have free time to read 2 pages.",
+            "Ask them to review a 50-page report first, then ask for the 2-page review after they decline.",
+            "Offer to pay them cash to read the 2 pages.",
+            "Send the document without asking and demand feedback by EOD."
+          ],
+          "explanation": "Asking for a huge task first makes the smaller actual request feel easy and reasonable by contrast."
+        },
+        "ar": {
+          "question": "عايز زميلك يراجع لك ملف صفحتين. تطبق طريقة 'الباب في الوش' إزاي؟",
+          "options": [
+            "تسأله بكل أدب لو فاضي يقرأ صفحتين.",
+            "تطلب منه الأول يراجع تقرير 50 صفحة، ولما يرفض تطلب منه مراجعة الصفحتين.",
+            "تعرض عليه فلوس عشان يقرأ الصفحتين.",
+            "تبعث الملف من غير ما تسأله وتطلب منه يخلصه قبل آخر اليوم."
+          ],
+          "explanation": "طلب حاجة كبيرة الأول بيخلي الطلب الصغير الحقيقي يبان بسيط وسهل جداً بالمقارنة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08_sales_labeling-emotions",
+      "created_at": "2026-12-08T17:43:57.612915+00:00",
+      "topic": "sales",
+      "tags": [
+        "sales",
+        "negotiation",
+        "communication"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Disarm Objections by Labeling the Client's Fear",
+        "hook": "When a client hesitates, pushing benefits makes them defensive. Instead, name their unspoken fear out loud.",
+        "action": "Start your statement with 'It seems like...' or 'It sounds like...' followed by their emotional concern. Do not defend yourself—just listen.",
+        "key_phrase": "It seems like you're worried we won't deliver on time.",
+        "when": "When a prospect gets quiet, hesitant, or raises price/risk concerns during a sales pitch.",
+        "why": "Verbalizing negative emotions deactivates the brain's fear center (amygdala) and builds immediate trust.",
+        "example": "Client: 'Your price is pretty steep.' You: 'It sounds like you're worried about getting a return on this investment.' Client: 'Exactly, last time we hired an agency we lost money.'",
+        "mistake": "Argumentatively listing product features to prove why the price is justified."
+      },
+      "ar": {
+        "title": "فكك اعتراض العميل بأنك تسمي خوفه بصوت عالي",
+        "hook": "لما العميل يتردد، لو قعدت تعدّد له المزايا هيقفل منك. الحل؟ سمي الخوف اللي كاتمه جوا نفسه بصوت عالي.",
+        "action": "ابدأ كلامك بـ 'شكلك تقلقان من...' أو 'حاسس إنك خايف من...' وسيبه يتكلم. متدافعش عن نفسك خالص.",
+        "key_phrase": "يبدو إنك قلقان إننا متلتزمش بالمواعيد.",
+        "when": "لما الزبون يسكت فجأة، يتردد، أو يبتدي يشتكي من السعر أو المخاطرة.",
+        "why": "أول ما بتسمي المشاعر السلبية بصوت عالي، المخ بيبدأ يهدى والمشاعر الدفاعية بتقل وبيحس إنك فاهوه.",
+        "example": "العميل: 'السعر بتاعكم غالي قوي.' انت: 'شكلك خايف إن الاستثمار ده ميرجعلكش بفايدة.' العميل: 'بالظبط! أصل الشركة اللي فاتت ضيعت فلوسنا.'",
+        "mistake": "إنك تطلع كراسة المزايا وتقعد تقنعه بالسعر بالعافية أول ما يشتكي."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A client says, 'We need to think about it, this is a big commitment.' What is the best labeled response?",
+          "options": [
+            "Why do you need time? Our offer expires today!",
+            "We are the best in the market, you won't regret it.",
+            "It seems like you feel there's a risk we haven't addressed yet.",
+            "Okay, let me give you a 10% discount right now."
+          ],
+          "explanation": "Labeling their emotion ('It seems like you feel...') lowers resistance without being aggressive or discounting prematurely."
+        },
+        "ar": {
+          "question": "عميل قالك: 'محتاجين نفكر، القرار ده كبير علينا'. ردك المظبوط بأسلوب التسمية (Labeling) هيكون إيه؟",
+          "options": [
+            "ليه تفكروا؟ العرض ده هيخلص النهاردة!",
+            "إحنا أحسن ناس في السوق وأضمن لك مش هتندم.",
+            "شكلك حاسس إن في مخاطرة إحنا لسة متكلمناش فيها ومقلقاك.",
+            "طب خلاص، هعملك خصم 10% دلوقتي حالا."
+          ],
+          "explanation": "تسمية شعوره الخفي بتبدد التوتر وتخليه يفتح قلبه ويبوح بالمشكلة الحقيقية من غير ما ترخص شغلك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08_business_pre-mortem-analysis",
+      "created_at": "2026-12-08T17:43:57.612915+00:00",
+      "topic": "business",
+      "tags": [
+        "business",
+        "strategy",
+        "risk-management"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Run a Pre-Mortem to Spot Catastrophes Before Launch",
+        "hook": "Instead of asking 'What could go wrong?', assume your project completely failed today and write the history of its disaster.",
+        "action": "Gather your team before launching. Say: 'Imagine it's one year from today and our project failed miserably. Take 5 minutes to write down why it crashed.'",
+        "key_phrase": "Assume we failed completely. What caused the disaster?",
+        "when": "Before executing any major business initiative, project launch, or feature release.",
+        "why": "Prospective hindsight breaks optimism bias and psychological safety barriers, letting people voice red flags without feeling like pessimists.",
+        "example": "Team leader: 'Assume our app launch failed. Why?' Developer: 'Our database crashed under high traffic because we skipped load testing.' Leader: 'Great, let's fix that now.'",
+        "mistake": "Asking 'Is everyone confident in this plan?', which forces social conformity and silence."
+      },
+      "ar": {
+        "title": "اعمل تحليل 'قبل الوفاة' عشان تكتشف الكوارث قبل ما تبدأ",
+        "hook": "بدل ما تسأل 'إيه ممكن يبوظ؟'، افترض إن المشروع فشل كلياً النهاردة واكتب سيناريو الجنازة بتاعته!",
+        "action": "جمع فريقك قبل الإطلاق وقولهم: 'تخيلوا إحنا بعد سنة من النهاردة والمشروع نجاحه صفر وفشل تماماً. كل واحد يكتب 5 دقايق سبب الكارثة إيه.'",
+        "key_phrase": "افترضوا إننا فشلنا تماماً. إيه اللي دمر المشروع؟",
+        "when": "قبل ما تبدأ أي مشروع جديد، إطلاق منتج، أو خطة شغل كبيرة.",
+        "why": "الافتراض العكسي بيكسر الانحياز للتفاؤل المفرط، وبيخلي الناس تحكي المخاوف الحقيقية من غير ما يبانوا إنهم بوم ومحبطين.",
+        "example": "مدير الفريق: 'تخيلوا الأبلكيشن وقع وفشلنا، إيه السبب؟' المطور: 'السيرفر استحملش الضغط عشان ما عملناش اختبار حمولة.' المدير: 'تمام، نصلح ده دلوقتي.'",
+        "mistake": "إنك تسأل 'حد عنده اعتراض على الخطة؟' فيسكت الكل عشان محدش يبان بيعطل المركب."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "How does a Pre-Mortem differ from traditional risk assessment?",
+          "options": [
+            "It assumes failure has already happened, making team members comfortable revealing flaws.",
+            "It happens after the project finishes to evaluate performance.",
+            "It focuses only on financial risks rather than operational ones.",
+            "It assigns blame to specific individuals before work starts."
+          ],
+          "explanation": "Assuming the project ALREADY failed tricks the brain into finding real vulnerabilities without the pressure to stay positive."
+        },
+        "ar": {
+          "question": "إيه الفرق بين طريقة 'تحليل ما قبل الوفاة' وتقييم المخاطر العادي؟",
+          "options": [
+            "بتفترض إن الفشلحصل بالفعل، فبتخلي الفريق يتجرأ ويقول على العيوب المخبية.",
+            "بتتعمل بعد ما المشروع يخلص عشان نقيم الأداء.",
+            "بتركز بس على المخاطر المالية وبتطنش التشغيل.",
+            "بتحدد مين المقصر وتلومه قبل ما الشغل يبدأ."
+          ],
+          "explanation": "افتراض إن الكارثة حصلت خلاص بيلغي الخوف من النقد وبيخلي الناس تفكر بواقعية وتطلع الثغرات المخبية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08_decision_making_10-10-10-rule",
+      "created_at": "2026-12-08T17:43:57.612915+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "decision_making",
+        "clarity",
+        "productivity"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 10-10-10 Rule to Stop Overthinking Short-Term Pain",
+        "hook": "Stuck on an agonizing decision? Evaluate how you will feel about the outcome across three different time horizons.",
+        "action": "Ask yourself: How will I feel about this decision in 10 minutes? In 10 months? In 10 years?",
+        "key_phrase": "How much will this matter in 10 months or 10 years?",
+        "when": "When facing awkward conversations, career moves, or scary choices that trigger temporary anxiety.",
+        "why": "It puts immediate emotional discomfort into perspective against long-term goals, neutralizing short-term fear.",
+        "example": "Should I quit my toxic job? 10 minutes: Panicked about missing a paycheck. 10 months: Relieved and settled in a new role. 10 years: Best decision ever made for my career.",
+        "mistake": "Deciding based solely on the anxiety felt in the next 10 minutes."
+      },
+      "ar": {
+        "title": "استخدم قاعدة 10-10-10 عشان تخلص من الحيرة والتردد",
+        "hook": "محتار ومش عارف تاخد قرار ومزنوق في التفكير؟ قيم القرار ده على 3 أزمنة مختلفة وهتشوف الرؤية وضحت.",
+        "action": "اسأل نفسك: هحس بإيه ناحية القرار ده بعد 10 دقايق؟ وبعد 10 شهور؟ وبعد 10 سنين؟",
+        "key_phrase": "الموضوع ده هيهمني قد إيه بعد 10 شهور أو 10 سنين؟",
+        "when": "لما تكون خايف تاخد قرار شجاع زي مواجهة حد، تغير شغلك، أو تبدأ حاجة جديدة.",
+        "why": "القاعدة دي بتصغر الخوف والتردد اللحظي لما تقارنه بالتأثير الحقيقي على المدى الطويل.",
+        "example": "أسيب الشغل المجهد ده؟ 10 دقايق: مرعوب من المرتب. 10 شهور: مستريح وشغال في مكان أنضف. 10 سنين: كان أحسن قرار أخدته في حياتي.",
+        "mistake": "إنك تاخد القرار بناءً على القلق والربكة بتوع الـ 10 دقايق الجايين بس."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You are terrified of sending a cold pitch to an investor. Applying 10-10-10, what realization helps you send it?",
+          "options": [
+            "In 10 minutes I will be rich.",
+            "In 10 years the investor will remember me forever.",
+            "In 10 months I will regret not taking any action.",
+            "In 10 minutes I'll feel nervous, but in 10 months/years a 'no' won't matter while a 'yes' changes everything."
+          ],
+          "explanation": "10-10-10 exposes that short-term anxiety (10 minutes) is insignificant compared to the zero long-term damage of rejection."
+        },
+        "ar": {
+          "question": "مرعوب تبعت إيميل تعرض فيه فكرتك على مستثمر كبير. لما تطبق قاعدة 10-10-10، إيه الفكرة اللي هتشجعك تبعت؟",
+          "options": [
+            "بعد 10 دقايق هبقى غني جداً.",
+            "بعد 10 سنين المستثمر هيفضل فاكرني العمر كله.",
+            "بعد 10 شهور هكون ندمان إني مخدتش أي خطوة.",
+            "بعد 10 دقايق هكون متوتر، بس بعد 10 شهور الرفض مش هيأثر في حاجة، بينما الـ 'أيوة' هتغير حياتي."
+          ],
+          "explanation": "القاعدة بتفهمك إن التوتر بتاع الـ 10 دقايق مالوش أي قيمة قصاد المكسب الكبير أو انعدام الضرر على المدى الطويل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08_money_pay-yourself-first",
+      "created_at": "2026-12-08T17:43:57.612915+00:00",
+      "topic": "money",
+      "tags": [
+        "money",
+        "personal-finance",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Automate Savings by Paying Yourself First on Payday",
+        "hook": "If you save whatever is left at the end of the month, the answer will always be zero. Flip the formula.",
+        "action": "Set up an automatic bank transfer to move 10-20% of your income into savings/investments on the exact day your salary hits.",
+        "key_phrase": "Income minus Savings equals Spending (not Income minus Spending equals Savings).",
+        "when": "On payday, before paying bills, buying groceries, or spending on entertainment.",
+        "why": "Parkinson's Law dictates that expenses expand to equal available funds; hiding savings first forces you to adapt your lifestyle to the rest.",
+        "example": "Salary hits: $3,000. Auto-transfer moves $400 immediately to investments. You live comfortably on $2,600 without noticing the missing cash.",
+        "mistake": "Waiting until the 30th of the month to save 'whatever is left over'."
+      },
+      "ar": {
+        "title": "ادفع لنفسك الأول أول ما تقبض عشان تحوش صح",
+        "hook": "لو بتستنى تحوش اللي يتبقى منك آخر الشهر، فغالباً المبلغ هيبقى صفر! اقلب المعادلة دي تماماً.",
+        "action": "اعمل تحويل بنكي أوتوماتيك لـ 10% إلى 20% من مرتبك لحساب توفير أو استثمار في نفس يوم القبض بالظبط.",
+        "key_phrase": "المرتب ناقص التحويش يساوي المصاريف (مش المرتب ناقص المصاريف يساوي التحويش).",
+        "when": "يوم القبض على طول، قبل ما تدفع فواتيرك، تجيب طلبات البيت، أو تصرف في الخروج.",
+        "why": "سلوكياً، مصاريفك دايماً بتتمدد على قد الفلوس المتاحة قدام عينك. لما تشيل التحويش من الأول، عقلك هيتأقلم على المتبقي.",
+        "example": "المرتب ينزل: 10,000 جنيه. أوتوماتيك يطير 1,500 للاستثمار. تمشي حياتك بـ 8,500 عادي جداً ومن غير ما تحس بنقص.",
+        "mistake": "إنك تسيب الفلوس كلها في جيبك وتستنى يوم 30 في الشهر عشان تشوف 'إيه اللي هيتفضل'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Why does 'paying yourself first' work significantly better than traditional saving?",
+          "options": [
+            "It removes willpower from the equation by hiding savings before lifestyle spending happens.",
+            "It earns a higher interest rate from the bank on payday.",
+            "It forces you to cut essential utilities like electricity.",
+            "It stops you from paying your bills on time."
+          ],
+          "explanation": "Automating savings on payday forces spending to adapt to the remaining funds without relying on end-of-month self-control."
+        },
+        "ar": {
+          "question": "ليه فكرة 'ادفع لنفسك الأول' بتنجح أكتر بكتير من التحويش العادي آخر الشهر؟",
+          "options": [
+            "عشان بتلغي الاعتماد على قوة الإرادة بتخبية الفلوس قبل ما تبتدي تصرف على الرفاهيات.",
+            "عشان البنك بيدي فائدة أعلى يوم القبض.",
+            "عشان بتجبرك تقطع الخدمات الأساسية زي الكهربا.",
+            "عشان بتمنعك تدفع فواتيرك في مواعيدها."
+          ],
+          "explanation": "خصم التحويش أوتوماتيك أول ما تقبض بيجبر مصاريفك تتظبط على الباقي من غير ما تحتاج قوة إرادة آخر الشهر."
+        }
+      }
+    }
+  ]
+}

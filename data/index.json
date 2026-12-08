@@ -1,11 +1,86 @@
 {
-  "generated_at": "2026-12-07T18:44:02.079087+00:00",
-  "total_files": 67,
-  "total_patches": 67,
-  "total_cards": 314,
+  "generated_at": "2026-12-08T17:56:59.758843+00:00",
+  "total_files": 70,
+  "total_patches": 70,
+  "total_cards": 329,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-08_auto_03",
+      "path": "cards/2026/2026-12-08_auto_03.json",
+      "date": "2026-12-08",
+      "created_at": "2026-12-08T17:53:51.352819+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-08_business_conditional-guarantee",
+        "2026-12-08_career_weekly-impact-updates",
+        "2026-12-08_communication_labeling-resistance",
+        "2026-12-08_decision_making_10-10-10-rule-34",
+        "2026-12-08_leadership_bring-two-solutions"
+      ],
+      "patch_number": 70,
+      "card_numbers": [
+        325,
+        326,
+        327,
+        328,
+        329
+      ],
+      "min_number": 325,
+      "max_number": 329
+    },
+    {
+      "batch_id": "2026-12-08_auto_02",
+      "path": "cards/2026/2026-12-08_auto_02.json",
+      "date": "2026-12-08",
+      "created_at": "2026-12-08T17:47:45.765106+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-08_negotiation_label-the-feeling",
+        "2026-12-08_persuasion_choice-architecture",
+        "2026-12-08_productivity_implementation-intentions",
+        "2026-12-08_psychology_peak-end-rule",
+        "2026-12-08_sales_the-isolation-question"
+      ],
+      "patch_number": 69,
+      "card_numbers": [
+        320,
+        321,
+        322,
+        323,
+        324
+      ],
+      "min_number": 320,
+      "max_number": 324
+    },
+    {
+      "batch_id": "2026-12-08_auto_01",
+      "path": "cards/2026/2026-12-08_auto_01.json",
+      "date": "2026-12-08",
+      "created_at": "2026-12-08T17:43:57.612915+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-08_psychology_door-in-the-face",
+        "2026-12-08_sales_labeling-emotions",
+        "2026-12-08_business_pre-mortem-analysis",
+        "2026-12-08_decision_making_10-10-10-rule",
+        "2026-12-08_money_pay-yourself-first"
+      ],
+      "patch_number": 68,
+      "card_numbers": [
+        315,
+        316,
+        317,
+        318,
+        319
+      ],
+      "min_number": 315,
+      "max_number": 319
+    },
     {
       "batch_id": "2026-12-07_auto_03",
       "path": "cards/2026/2026-12-07_auto_03.json",
