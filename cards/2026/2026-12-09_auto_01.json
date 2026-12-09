@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-09_auto_01",
+  "created_at": "2026-12-09T20:02:30.026313+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-09_leadership_ask-intent-before-critique",
+      "created_at": "2026-12-09T20:02:30.026313+00:00",
+      "topic": "leadership",
+      "tags": [
+        "management",
+        "feedback",
+        "leadership",
+        "coaching"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask \"What was your goal?\" before correcting a mistake",
+        "hook": "A developer pushed buggy code straight to production. Instead of yelling, the team lead asked one unexpected question.",
+        "action": "When an employee makes a bad call, don't ask why they broke the rule. Ask what specific result they were trying to achieve.",
+        "key_phrase": "What outcome were you trying to get here?",
+        "when": "During 1-on-1 feedback after a major operational mistake.",
+        "why": "It shifts them from defensiveness to problem-solving and reveals process bottlenecks rather than bad intentions.",
+        "example": "Manager: \"I saw you skipped the review step for the report. What outcome were you trying to get?\" Employee: \"The client needed it in 5 minutes, so I panicked.\" Manager: \"Got it. Let's fix the urgent delivery flow.\"",
+        "mistake": "Asking \"Why did you do that?\" which triggers immediate defensiveness and excuses."
+      },
+      "ar": {
+        "title": "اسأل \"كنت عايز توصل لإيه؟\" قبل ما تنتقد الغلطة",
+        "hook": "موظف عندك بعت الإيميل للعميل بالأسعار الغلط.. بدل ما تزعق، اسأله سؤال واحد هيغير طريقة التفكير.",
+        "action": "لما حد يغلط، متسألوش \"ليه عملت كده؟\". اسأله إيه النتيجة اللي كان بيحاول يوصلها لما خاد القرار ده.",
+        "key_phrase": "إيه النتيجة اللي كنت بتحاول توصلها هنا؟",
+        "when": "في اجتماعات المتابعة الفردية بعد ما يحصل غلط كبير في الشغل.",
+        "why": "السؤال ده بيخليه يبطل يدافع عن نفسه ويبدأ يفكر في المشكلة، وبين لك هل المشكلة في السيستم ولا في النية.",
+        "example": "المدير: \"أنا شفتك بعت التقرير من غير ما يترجع.. إيه النتيجة اللي كنت بتحاول توصلها؟\" الموظف: \"العميل كان مستعجل جداً وخفت نتأخر.\" المدير: \"تمام، تعالى نعدل سيستم التسليمات السريعة.\"",
+        "mistake": "الهجوم بسؤال \"ليه عملت كده؟\" اللي بيكبر المشكلة وبيخليه يدور على حجج."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Your team member made a serious operational error. How should you start the feedback session?",
+          "options": [
+            "\"Why did you ignore the established standard procedures?\"",
+            "\"What specific outcome were you trying to achieve when you made that call?\"",
+            "\"Don't worry about it, everyone makes mistakes, let's move on.\"",
+            "\"Here is a list of 5 mistakes you made in this task.\""
+          ],
+          "explanation": "Asking about their target outcome reveals their reasoning without putting them on the defensive, allowing you to fix process flaws."
+        },
+        "ar": {
+          "question": "حد من التيم عمل غلطة كبيرة في الشغل. إزاي تبدأ معاه الكلام في اجتماع المتابعة؟",
+          "options": [
+            "\"ليه تجاهلت الخطوات والسيستم المتفق عليه؟\"",
+            "\"إيه النتيجة المعينة اللي كنت بتحاول توصلها لما خذت القرار ده؟\"",
+            "\"ولا يهمك، كلنا بنغلط، انسى الموضوع وخلاص.\"",
+            "\"دي قائمة بـ ٥ أخطاء انت عملتهم في التاسك ده.\""
+          ],
+          "explanation": "السؤال عن الهدف بيخليه يشرح طريقة تفكيره من غير ما يدافع عن نفسه، وده بيساعدك تصلح الخلل في السيستم نفسه."
+        }
+      }
+    },
+    {
+      "id": "2026-12-09_career_weekly-impact-log",
+      "created_at": "2026-12-09T20:02:30.026313+00:00",
+      "topic": "career",
+      "tags": [
+        "promotion",
+        "career",
+        "productivity",
+        "visibility"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Keep a 3-minute weekly \"Impact Log\" for review season",
+        "hook": "You worked 60-hour weeks all year, but during your annual review, you can only remember last month's tasks.",
+        "action": "Every Thursday at 4 PM, spend 3 minutes writing down 2 concrete numbers or wins from the week in a dedicated document.",
+        "key_phrase": "This quarter, I reduced onboarding time by 15%.",
+        "when": "A weekly ritual to prepare for promotion talks and performance reviews.",
+        "why": "Recency bias makes managers evaluate only your last 30 days. Hard metrics from 8 months ago negotiate raises.",
+        "example": "Instead of saying \"I helped with client support,\" log: \"Resolved 42 escalated tickets with a 98% satisfaction rate in Week 12.\" Read directly from the document during appraisal.",
+        "mistake": "Relying on your memory when self-evaluating at the end of the year."
+      },
+      "ar": {
+        "title": "اعمل ملف \"إنجازات الأسبوع\" لمدة ٣ دقائق كل أسبوع",
+        "hook": "شغال طول السنة ٦٠ ساعة في الأسبوع، ولما ييجي وقت التقييم السنوي بتفتكر بس شغل أخر شهر!",
+        "action": "كل يوم خميس الساعة ٤، خد ٣ دقائق واكتب رقمين أو إنجازين محددين عملتهم الأسبوع ده في ملف خاص بك.",
+        "key_phrase": "الربع ده أنا قللت وقت تدريب الموظفين الجدد بنسبة ١٥٪.",
+        "when": "روتين أسبوعي عشان تجهز لتقييم الزيادة السنوية أو الترقية.",
+        "why": "المديرين عندهم انحياز للحدث الأخير وبيفتكروا بس آخر شهر، الأرقام القديمة هي اللي بتجيب الفلوس.",
+        "example": "بدل ما تقول \"أنا ساعدت في حل مشاكل العملاء\"، اكتب: \"حليت ٤٢ مشكلة معقدة بنسبة رضا ٩٨٪ في أسبوع ١٢\". في التقييم، افتح الملف واقرأ بالأرقام.",
+        "mistake": "الاعتماد على ذاكرتك لما ييجي وقت التقييم آخر السنة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You are preparing for your annual performance evaluation. What is the most effective approach?",
+          "options": [
+            "Rely entirely on your manager's notes since they track your work.",
+            "Summarize your general feelings about your dedication over the year.",
+            "Present a weekly impact log with concrete metrics and specific wins.",
+            "Request a raise based primarily on your tenure at the company."
+          ],
+          "explanation": "Managers suffer from recency bias. Specific weekly data from throughout the entire year gives indisputable proof of your value."
+        },
+        "ar": {
+          "question": "بتجهز لتقييم الأداء السنوي بتاعك. إيه أفضل أسلوب تعتمد عليه؟",
+          "options": [
+            "تعتمد بالكامل على ملاحظات مديرك وهو اللي يفتكر شغل طول السنة.",
+            "تلخص إحساسك العام ومجهودك الكبير اللي بذلته طول السنة.",
+            "تعرض ملف إنجازات أسبوعي فيه أرقام ومواقف محددة طول السنة.",
+            "تطلب ترقية بناءً على عدد السنين اللي قضيتها في الشركة وخلاص."
+          ],
+          "explanation": "المديرين بينسوا الشغل القديم وبيفتكروا آخر كام أسبوع بس، الأرقام الموثقة أسبوعياً بتثبت حقك بدون جدال."
+        }
+      }
+    },
+    {
+      "id": "2026-12-09_communication_headline-first-speaking",
+      "created_at": "2026-12-09T20:02:30.026313+00:00",
+      "topic": "communication",
+      "tags": [
+        "speaking",
+        "clarity",
+        "executive-presence",
+        "communication"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Start answers with your bottom line, not the backstory",
+        "hook": "Your boss asks, \"Is the project on schedule?\" and you spend 4 minutes explaining server migrations before saying \"No.\"",
+        "action": "State your direct answer or takeaway in the very first sentence, pause, then provide details only if requested.",
+        "key_phrase": "No, we need 3 extra days due to QA testing.",
+        "when": "Answering high-stakes questions from leadership or clients.",
+        "why": "Busy stakeholders tune out long setup stories; giving the conclusion first projects confidence and respects time.",
+        "example": "VP: \"Can we launch on Monday?\" You: \"No, we must push to Wednesday to finalize security. Here is why...\" VP: \"Got it, make it Wednesday.\"",
+        "mistake": "Building up a chronological story to justify your answer before stating the answer itself."
+      },
+      "ar": {
+        "title": "ابدأ بالخلاصة على طول قبل ما تحكي قصة الحوار",
+        "hook": "المدير يسألك \"المشروع هيمشي في ميعاده؟\"، تقوم تحكي له قصة السيرفرات والتيم لمدة ٥ دقائق قبل ما تقول \"لا\"!",
+        "action": "ادّي الإجابة المباشرة أو التوصية في أول جملة بالظبط، وبعدين اسكت، وضح التفاصيل لو طلب منك.",
+        "key_phrase": "لا، محتاجين ٣ أيام إضافيين عشان اختبارات الأمان.",
+        "when": "لما تتسأل سؤال مهم من الإدارة أو عميل رئيسي.",
+        "why": "الناس المشغولة بتفصل لما تلاقيك بتحكي تمهيد طويل، لما تدي الخلاصة الأول بتبان واثق ومحترف.",
+        "example": "المدير: \"هنقدر نطلق المنتج يوم الإثنين؟\" انت: \"لا، هنطلق يوم الأربعاء عشان اختبار الجودة. والتفاصيل هي كذا...\" المدير: \"تمام، كمل.\"",
+        "mistake": "حكي التفاصيل من الأول خالص عشان تبرر موقفك قبل ما تقول الإجابة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Your VP asks if the client deliverable will be ready today. What is the most executive response?",
+          "options": [
+            "\"No, we need until tomorrow morning because QA found two high-priority bugs.\"",
+            "\"Well, yesterday the staging server had an outage and then the team had to refactor code...\"",
+            "\"We are working very hard on it right now and doing our absolute best.\"",
+            "\"It depends on whether the testing team finishes their review in time.\""
+          ],
+          "explanation": "Leading with the clear answer ('No, we need until tomorrow') establishes authority instantly, followed by brief context."
+        },
+        "ar": {
+          "question": "نائب الرئيس بيسألك هل شغل العميل هيكون جاهز النهاردة؟ إيه أفضل إجابة احترافية؟",
+          "options": [
+            "\"لا، محتاجين لغاية بكرة الصبح عشان فريق الجودة اكتشف مشكلتين مهمين.\"",
+            "\"هو امبارح السيرفر وقع والتيم اضطر يعيد كتابة الكود من جديد...\"",
+            "\"إحنا شغالين عليه بقوة دلوقتي وبنبذل كل جهدنا عشان يخلص.\"",
+            "\"الموضوع يعتمد على تيم الجودة هيخلص مراجعة ولا لأ.\""
+          ],
+          "explanation": "البداية بالإجابة المباشرة ('لا، محتاجين لبكرة') بتديك هيبة واحترافية، وبعدها بتوضح السبب بختصار."
+        }
+      }
+    },
+    {
+      "id": "2026-12-09_learning_explain-without-jargon",
+      "created_at": "2026-12-09T20:02:30.026313+00:00",
+      "topic": "learning",
+      "tags": [
+        "learning",
+        "memory",
+        "feynman-technique",
+        "comprehension"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Test your understanding by explaining concepts without jargon",
+        "hook": "You read a business book, felt super smart, but couldn't explain its core takeaway over dinner.",
+        "action": "After learning a concept, write down an explanation in plain language a 10-year-old would understand, using zero buzzwords.",
+        "key_phrase": "It works just like a queue at a bakery...",
+        "when": "Right after finishing an article, book chapter, or technical course.",
+        "why": "Complex terms mask gaps in comprehension. Simple translation forces your brain to master core principles.",
+        "example": "Concept: Blockchain. Jargon: \"Decentralized immutable ledger.\" Simple: \"A shared notebook on the internet where once you write a record, nobody can erase it, and everyone has a copy.\"",
+        "mistake": "Confusing familiarity with mastery by just re-reading highlighters."
+      },
+      "ar": {
+        "title": "اختبر فهمك للموضوع عن طريق شرحه من غير مصطلحات صعبة",
+        "hook": "قريت كتاب كامل في إدارة الأعمال وحسيت إنك عبقري، بس لما جيت تشرحه لصاحبك على القهوة مقتدرتش!",
+        "action": "بعد ما تتعلم أي مفهوم جديد، اكتب شرح ليه في سطرين بلغة يفهمها طفل عنده ١٠ سنين، ومن غير مصطلحات معقدة.",
+        "key_phrase": "الموضوع ده شبه طابور المخبز بالظبط...",
+        "when": "فوراً بعد ما تخلص مقال، فصل في كتاب، أو كورس صعب.",
+        "why": "المصطلحات المعقدة بتستخبى وراها الفجوات اللي في فهمك. الشرح البسيط بيجبر عقلك يفهم الجوهر.",
+        "example": "المفهوم: البلوك تشين. الشرح الصعب: \"دفتر أستاذ موزّع غير قابل للتعديل\". الشرح البسيط: \"كشكول مشترك على الإنترنت، لما نكتب فيه حاجة محدش يقدر يمسحها، وكلنا معانا نسخة منه.\"",
+        "mistake": "الخلط بين إنك فاهم الفكرة وبين إنك مجرد متعود على شكل الكلام لما تقراه تاني."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "How can you verify that you truly master a complex professional concept?",
+          "options": [
+            "Re-read the textbook chapter until the phrasing feels familiar.",
+            "Highlight key terms and memorize their formal academic definitions.",
+            "Pass a multiple-choice recognition test right after reading.",
+            "Explain the concept in plain everyday words without using industry jargon."
+          ],
+          "explanation": "If you can't explain it simply without jargon, you don't fully understand it yet. Translating it reveals hidden gaps."
+        },
+        "ar": {
+          "question": "إزاي تتأكد إنك فهمت مفهوم صعب ومعقد بجد مش مجرد حافظه؟",
+          "options": [
+            "تعيد قراءة الفصل في الكتاب لغاية ما تحس إن الكلام بقى مألوف.",
+            "تعلم على الكلمات المهمة وتحفظ التعريفات الأكاديمية نصاً.",
+            "تحل امتحان اختيارات بعد القراءة مباشرة على طول.",
+            "تشرح المفهوم بكلمات بسيطة جداً من غير ما تستخدم مصطلحات مجالك."
+          ],
+          "explanation": "لو مقتدرتش تشرح الفكرة بلغة بسيطة ومن غير مصطلحات معقدة، يبقى لسة مجمعتش الفكرة صح في دماغك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-09_meetings_run-a-premortem",
+      "created_at": "2026-12-09T20:02:30.026313+00:00",
+      "topic": "meetings",
+      "tags": [
+        "meetings",
+        "decision-making",
+        "facilitation",
+        "risk-management"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Run a 5-minute \"Pre-Mortem\" before finalizing major decisions",
+        "hook": "Everyone nodded in agreement during the launch plan. Six weeks later, the project failed for reasons team members foresaw.",
+        "action": "Before approving a plan, ask: \"Assume it's 6 months from now and this project failed disastrously. Take 2 minutes to write down why.\"",
+        "key_phrase": "Assume we failed completely. What caused it?",
+        "when": "At the end of a strategy or project decision meeting before final sign-off.",
+        "why": "It removes the social stigma of being a negative \"naysayer\" by making constructive skepticism mandatory.",
+        "example": "Facilitator: \"Before signing off, fast forward 6 months: this launch bombed. Why?\" Lead Engineer: \"Our servers couldn't handle the traffic spike on Day 1.\" Facilitator: \"Great catch, let's fix server capacity now.\"",
+        "mistake": "Asking standard questions like \"Does anyone have concerns?\" which triggers politeness and silence."
+      },
+      "ar": {
+        "title": "اعمل \"تشريح مسبق\" لمدة ٥ دقائق قبل ما تاخد قرار كبير",
+        "hook": "كل الناس هزت رأسها بالموافقة في الاجتماع.. وبعد ٦ أسابيع المشروع فشل لنفس الأسباب اللي كان مفروض عارفينها!",
+        "action": "قبل ما تعتمد أي خطة، قول للتيم: \"تخيلوا إننا بعد ٦ شهور من دلوقتي والمشروع ده فشل تماماً. خدوا دقيقتين واكتبوا السبب.\"",
+        "key_phrase": "افترضوا إن المشروع فشل على الآخر.. إيه اللي بوظه؟",
+        "when": "في آخر اجتماع اتخاذ القرارات وقبل الاعتماد النهائي.",
+        "why": "الحركة دي بتشيل الأحراج عن اللي عايز ينتقد، وبتخلي الانتقاد تمرين جماعي مطلوب مش رخامة.",
+        "example": "مدير الاجتماع: \"قبل ما نوقع الخطة، اتخيلوا إننا بعد ٦ شهور والحملة فشلت ذريعاً. ليه؟\" مهندس: \"عشان السيرفر وقع أول يوم من الضغط.\" المدير: \"ملاحظة ممتازة، نصلح ده الأول.\"",
+        "mistake": "السؤال التقليدي \"حد عنده أي اعتراض؟\" اللي ما حدش بيرد عليه بسبب الكسوف والضغط الاجتماعي."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You want to uncover hidden risks in a project plan before sign-off. What is the best question to ask?",
+          "options": [
+            "\"Does anyone have any objections or concerns with this plan?\"",
+            "\"Assume it is 6 months from now and this project failed completely. What caused it?\"",
+            "\"Are we all 100% confident that this strategy will succeed?\"",
+            "\"Who is going to take full responsibility if something goes wrong?\""
+          ],
+          "explanation": "Framing failure as a hypothetical certainty gives team members permission to voice doubts without feeling uncomfortable."
+        },
+        "ar": {
+          "question": "عايز تكتشف المخاطر المستخبية في خطة المشروع قبل ما تعتمدها. إيه أحسن سؤال تسأله؟",
+          "options": [
+            "\"حد عنده أي اعتراض أو تخوف من الخطة دي يا جماعة؟\"",
+            "\"تخيلوا إننا بعد ٦ شهور والمشروع ده فشل تماماً. إيه السبب اللي بوظه؟\"",
+            "\"هل كلنا واثقين ١٠٠٪ إن الاستراتيجية دي هتنجح؟\"",
+            "\"مين اللي هيشيل المسؤولية لو حاجة باظت في الشغل؟\""
+          ],
+          "explanation": "افتراض الفشل كواقع بيخلي التيم يعبر عن مخاوفه بحرية ومن غير كسوف أو هجوم على الخطة."
+        }
+      }
+    }
+  ]
+}

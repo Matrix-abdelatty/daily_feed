@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-09_auto_02",
+  "created_at": "2026-12-09T20:10:43.348581+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-09_leadership_first-draft-permission",
+      "created_at": "2026-12-09T20:10:43.348581+00:00",
+      "topic": "leadership",
+      "tags": [
+        "management",
+        "productivity",
+        "delegation"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Give 'First-Draft' Permission to Unstick Teams",
+        "hook": "Your top engineer has spent four days polishing a proposal because they are terrified of looking bad.",
+        "action": "Tell them explicitly to submit a messy, imperfect initial version by a short deadline.",
+        "key_phrase": "Give me a messy v0.1 draft by 3 PM today; it is supposed to look rough.",
+        "when": "When someone is procrastinating or paralyzed by perfectionism on a new initiative.",
+        "why": "Lowering the initial bar removes ego threat and cognitive friction, letting momentum take over.",
+        "example": "Manager: 'Don't polish the pitch deck yet. Send me an ugly 3-slide outline by noon.' Employee: 'Oh, cool, I can definitely do that in 10 minutes.'",
+        "mistake": "Demanding polished perfection from day one, which causes hidden delays and anxiety."
+      },
+      "ar": {
+        "title": "اديهم إذن بالمسودة الأولى عشان تفك الشلل",
+        "hook": "أشطر مهندس عندك بقاله أربع أيام بيظبط في بروبوزال صفحتين عشان خايف يطلع شكله مش تمام.",
+        "action": "قول له بوضوح يبعت لك نسخة كركوبة ومش متظبطة خالص في وقت قريب جداً.",
+        "key_phrase": "هات لي أول نسخة كركوبة على الساعة 3 النهارده، العادي إنها تطلع مش تمام.",
+        "when": "لما تلاقي حد معطل نفسه وخايف يبدأ عشان عايز كل حاجة تطلع مثالية.",
+        "why": "خفض سقف التوقعات في الأول بيشيل الخوف والتفكير الزيادة وبيخلي الشخص يبدأ يتحرك بسرعة.",
+        "example": "المدير: 'متقعدش تظبط البريزنتيشن دلوقتي، ابعتلي بس 3 سلايدز شخبطة قبل الضهر.' الموظف: 'تمام جداً، دي أقدر أخلصها في 10 دقائق.'",
+        "mistake": "إنك تطلب حاجة متقفلة ومثالية من أول دقيقة، فتعطل العمل وتعمل ضغط مالوش لازمة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Your designer is taking too long on a mockup because they fear it isn't ready. What should you say?",
+          "options": [
+            "Take your time, perfection takes patience.",
+            "Send me your roughest draft right now; we just need a starting point.",
+            "Why isn't this finished yet? You had three days.",
+            "I will assign this task to someone faster."
+          ],
+          "explanation": "Asking for a rough draft lowers psychological pressure and breaks task paralysis immediately."
+        },
+        "ar": {
+          "question": "الديزاينر بتاعك متأخر جداً في شغلانة عشان خايف متبقاش طالعة مظبوطة. تقول له إيه؟",
+          "options": [
+            "خد وقتك براحتك، الإتقان بياخد وقت.",
+            "ابعتلي أسوأ نسخة عندك دلوقتي، إحنا بس محتاجين نقطة نبدأ منها.",
+            "هو ليه الشغل ده مخلصش لحد دلوقتي؟ كان معاك 3 أيام.",
+            "أنا هدي الشغلانة دي لحد تاني أسرع."
+          ],
+          "explanation": "طلب مسودة مش متظبطة بيقلل الضغط النفسي وبيدخله في المود ويبدأ شغل فوراً."
+        }
+      }
+    },
+    {
+      "id": "2026-12-09_money_72-hour-splurge-buffer",
+      "created_at": "2026-12-09T20:10:43.348581+00:00",
+      "topic": "money",
+      "tags": [
+        "spending",
+        "habits",
+        "budgeting"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 72-Hour Rule to Kill Impulse Purchases",
+        "hook": "You are online late at night, convinced that a $150 gadget will completely change your life.",
+        "action": "Add the item to a temporary wishlist note with today's date and force a 72-hour delay before buying.",
+        "key_phrase": "If I still care in 3 days, I will buy it guilt-free.",
+        "when": "Anytime you feel an intense, sudden urge to buy a non-essential item.",
+        "why": "It gives dopamine time to cool down so your rational mind can evaluate true utility.",
+        "example": "You see high-end headphones on sale. Instead of clicking 'Buy', you schedule a calendar reminder for 72 hours later. By Friday, you realize you don't even want them.",
+        "mistake": "Buying immediately during an emotional impulse high, leading to buyer's remorse."
+      },
+      "ar": {
+        "title": "قاعدة الـ 72 ساعة لمنع الشراء الاندفاعي",
+        "hook": "قاعد بالليل على نون أو أمازون واقتنعت إن مكنة القهوة دي هي اللي هتغير حياتك.",
+        "action": "حط المنتج في نوتس عندك واكتب تاريخ النهارده، واجبر نفسك تستنى 72 ساعة قبل ما تشتري.",
+        "key_phrase": "لو لسه عايزه بعد 3 أيام، هعزم نفسي عليه وأنا مرتاح.",
+        "when": "كل ما تلاقيك متحمس تشتري حاجة مش أساسية أونلاين أو من المحل.",
+        "why": "الحركة دي بتهدي هرمون الدوبامين، وبتسيب عقلك العقلاني يفكر هل الحاجة دي مستاهلة ولا مجرد نزوة.",
+        "example": "شفت سماعة شكلها خطير وعليها خصم. بدل ما تدوس 'شراء الآن'، خد اللينك وحطه في النوتس واكتب 'أراجعها يوم السبت الساعة 5'. هيجي السبت وتكتشف إنك نسيتها أصلاً.",
+        "mistake": "الشراء السريع في لحظة اندفاع، وتكتشف بعد أسبوع إن الحاجة مركونة مالهاش لازمة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You see a gadget online for $200 that you suddenly feel you desperately need. What is the smartest financial move?",
+          "options": [
+            "Buy it immediately before the flash sale ends.",
+            "Ask a friend if they think it looks cool.",
+            "Put it on a 72-hour hold list to see if the desire lasts.",
+            "Buy it on credit so your bank account stays full."
+          ],
+          "explanation": "Pausing 72 hours filters out emotional dopamine spikes, saving money on impulse purchases."
+        },
+        "ar": {
+          "question": "شفت جادجيت أونلاين بـ 2000 جنيه وحاسس فجأة إنك محتاجه جداً. إيه أذكى تصرف مالي تعمله؟",
+          "options": [
+            "تشتري فوراً قبل ما الخصم يخلص.",
+            "تسأل صاحبك لو شايف إنها كول ولا لا.",
+            "تحطها في قائمة انتظار 72 ساعة وتشوف هل لسه عايزها ولا نسيتها.",
+            "تشتريها بالتقسيط عشان متصرفش كاش."
+          ],
+          "explanation": "التأجيل 72 ساعة بيصفّي الاندفاع العاطفي ويخليك توفر فلوسك في حاجات فعلاً محتاجها."
+        }
+      }
+    },
+    {
+      "id": "2026-12-09_persuasion_because-reasoning-trigger",
+      "created_at": "2026-12-09T20:10:43.348581+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "influence",
+        "communication",
+        "psychology"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use 'Because' to Double Small Compliance Rates",
+        "hook": "A line of five people at the office printer stands between you and a 2-minute deadline.",
+        "action": "State your request, immediately append the word 'because', and add a brief, clear reason.",
+        "key_phrase": "May I skip ahead because I have a meeting starting in two minutes?",
+        "when": "When making small requests to peers, clients, or strangers where quick agreement is needed.",
+        "why": "The word 'because' acts as a cognitive trigger that makes the request sound rational automatically.",
+        "example": "You: 'Can I jump in front of you because I need to hand these papers to the boss right now?' Colleague: 'Oh sure, go ahead!'",
+        "mistake": "Making bare requests like 'Can I go first?' without providing an explanatory bridge word."
+      },
+      "ar": {
+        "title": "استخدم كلمة 'عشان' عشان تقنع اللي قدامك بسرعة",
+        "hook": "واقف في طابور طويل قدام الطباعة في الشركة ومعاك دقيقتين بس وتسلم الورق.",
+        "action": "اطلب تسبق الدور واستخدم كلمة 'عشان' وراها أي سبب منطقي وواضح.",
+        "key_phrase": "ممكن أطبع قبلك عشان معايا 3 ورق بس ومستعجل عليهم؟",
+        "when": "لما تكون بتطلب طلب صغير من زمايلك أو حد غريب ومحتاج موافقة سريعة.",
+        "why": "مخ البني آدم مبرمج يتعامل مع كلمة 'عشان' كإشارة إن فيه سبب منطقي، فبيوافق تلقائياً.",
+        "example": "انت: 'ينفع أعدي قبلك عشان محتاج أدخل الورق ده للمدير دلوقتي؟' زميلك: 'أكيد يا باشا، اتفضل!'",
+        "mistake": "إنك تطلب الطلب حاف كدة 'ممكن أعدي؟' من غير ما تدي عقله السبب اللي يقنعه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You need a co-worker to hand off their report early. Which phrasing is most persuasive?",
+          "options": [
+            "Can you send the report early because I need to format it before the 4 PM meeting?",
+            "Can you send the report early? Thanks.",
+            "I really need that report right now.",
+            "Everyone else already sent theirs, why haven't you?"
+          ],
+          "explanation": "Using 'because' followed by a practical reason triggers automatic cooperative behavior."
+        },
+        "ar": {
+          "question": "محتاج زميلك يبعت لك التقرير بدري شوية. أنهي طريقة هي الأكتر إقناعاً؟",
+          "options": [
+            "ممكن تبعت التقرير بدري عشان محتاج أظبط التنسيق بتاعه قبل اجتماع الساعة 4؟",
+            "ممكن تبعت التقرير بدري؟ شكراً.",
+            "أنا محتاج التقرير ده ضروري دلوقتي.",
+            "كل الناس بعتت التقرير بتاعها، أنت متأخر ليه؟"
+          ],
+          "explanation": "استخدام كلمة 'عشان' مع سبب محدد بيحرك استجابة التعاون التلقائية عند الشخص اللي قدامك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-09_pricing_micro-daily-reframing",
+      "created_at": "2026-12-09T20:10:43.348581+00:00",
+      "topic": "pricing",
+      "tags": [
+        "sales",
+        "pricing",
+        "value-framing"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Reframe Annual Prices into Trivial Daily Costs",
+        "hook": "Your client gasps and freezes when they hear your software service costs $1,200 per year.",
+        "action": "Divide the total price down to its daily equivalent and compare it to a trivial daily routine expense.",
+        "key_phrase": "That breaks down to less than $3.30 a day—roughly the cost of one coffee.",
+        "when": "Presenting large annual subscriptions, retainers, or high-value project pricing.",
+        "why": "Large numbers activate price-pain centers in the brain, while daily micro-costs feel painless.",
+        "example": "Freelancer: 'It is $360 for the year.' Client: 'That feels steep.' Freelancer: 'It breaks down to $1 a day for full data backups—less than a bottle of water.' Client: 'Put like that, let's do it.'",
+        "mistake": "Leaving high lump-sum quotes unanchored without breaking down the perceived daily impact."
+      },
+      "ar": {
+        "title": "قسّم السعر الكبير لكام جنيه في اليوم",
+        "hook": "العميل شهق أول ما سمع إن الاشتراك السنوي في خدمتك بـ 12 ألف جنيه في السنة.",
+        "action": "قسّم الرقم الكبير على أيام السنة، وقارنه بمصاريف صغيرة يومية بيصرفها عادي.",
+        "key_phrase": "دي تقف عليك بـ 30 جنيه في اليوم.. يعني أقل من ثمن كوباية قهوة.",
+        "when": "لما تكون بتبيع اشتراك أو خدمة بسعر إجمالي يبان كبير لعميل بيدقق في الميزانية.",
+        "why": "الأرقام الكبيرة بتبعت إشارات ألم للمخ، لكن لما تتقسم لأرقام يومية صغيرة بتبان تافهة ومقدور عليها.",
+        "example": "الفريلانسر: 'الخدمة دي بـ 3600 في السنة.' العميل: 'غالية شوية!' الفريلانسر: 'دي بـ 10 جنيه في اليوم، أقل من ثمن أزازه مية، ومريحة بالك تماماً.' العميل: 'لما تحسبها كده تبقى كلام فاضي فعلاً.'",
+        "mistake": "إنك تكتفي بالرقم الإجمالي السنوي وتسيب العميل متخض من الرقم."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A prospect says your $600/year service is too expensive. How should you frame it?",
+          "options": [
+            "Offer an immediate 50% discount.",
+            "Explain how high your company operating costs are.",
+            "Tell them premium quality always costs more money.",
+            "Break it down to $1.60 a day, less than their daily commute expense."
+          ],
+          "explanation": "Reframing total costs into micro-daily amounts eliminates price shock by comparing it to trivial daily spending."
+        },
+        "ar": {
+          "question": "عميل محتمل قال لك إن خدمتك اللي بـ 6000 جنيه في السنة غالية أوي. تقنعه إزاي؟",
+          "options": [
+            "تعرض عليه خصم 50% فوراً.",
+            "تشرح له شركتك بتصرف كام ومصاريفك إيه.",
+            "تقول له إن الحاجة النظيفة لازم تبقى غالية.",
+            "تقسمها لـ 16 جنيه في اليوم، أقل من تكلفة المواصلات اليومية."
+          ],
+          "explanation": "إعادة تقسيط السعر ذهنياً لأرقام يومية تافهة بيشيل الخضة من الرقم الكلي ويخليه يبان منطقي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-09_psychology_peak-end-experience",
+      "created_at": "2026-12-09T20:10:43.348581+00:00",
+      "topic": "psychology",
+      "tags": [
+        "customer-experience",
+        "memory",
+        "client-relations"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Engineer the Peak and End for Unforgettable Loyalty",
+        "hook": "A client had a decent project result, but six months later they completely forgot your agency's name.",
+        "action": "Create one unexpected high-delight moment midway, and deliver a memorable, polished final Handoff.",
+        "key_phrase": "We saved our best bonus insights for this final handover presentation.",
+        "when": "Designing client service journeys, project handoffs, or event experiences.",
+        "why": "Human memory evaluates experiences almost entirely based on the peak intensity moment and the final ending.",
+        "example": "A boutique hotel offers a good stay, but adds a free luxury dessert surprise (peak) and a personalized handwritten note at checkout (end). The guest leaves a glowing review.",
+        "mistake": "Letting a good project quietly fade out over boring back-and-forth emails without a strong closing event."
+      },
+      "ar": {
+        "title": "قاعدة القمة والنهاية لترك انطباع ما يتنسيش",
+        "hook": "عميل أخد منك خدمة كويسة، بس بعد 6 شهور مش فاكر اسم شركتك أصلاً.",
+        "action": "اصنع لحظة مفاجأة ممتازة في نص المشروع، واختم التسليم النهائي بحاجة قيمة ومبهرة.",
+        "key_phrase": "أنا شلت لك الأحسن للنهاية، ودي هدية إضافية فوق الاتفاق.",
+        "when": "وأنت بتصمم تجربة العميل أو بتسلم مشروع في نهايته.",
+        "why": "ذاكرة البني آدم بتفتكر التجربة بناءً على أعلى نقطة مشاعر (القمة) ولحظة ختام الموقف (النهاية) وبتنسى التفاصيل اللي في النص.",
+        "example": "فندق إمكانياته عادية، بس قدم حلو فخم مجاني وسط الإقامة (قمة)، وعند المغادرة قدم هدية تذكارية باسم العميل (نهاية).. العميل يكتب ريفيو 5 نجوم.",
+        "mistake": "إنك تنهي مشروع جامد بإيميلات بائتة ومفيهاش أي تقفيلة تترك أثر حلو."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "According to the Peak-End Rule, how can a freelancer ensure a client remembers a project fondly?",
+          "options": [
+            "Send weekly updates of equal length every single week.",
+            "Create one standout climax moment and a memorable, generous final delivery.",
+            "Offer the lowest price in the market from day one.",
+            "Avoid all contact after the invoice is paid."
+          ],
+          "explanation": "Memory prioritizes the peak emotional moment and the ending over the average experience across time."
+        },
+        "ar": {
+          "question": "بناءً على قاعدة (القمة والنهاية)، إزاي الفريلانسر يخلي العميل يفتكر الشغل معاه بإنطباع ممتاز؟",
+          "options": [
+            "يبعت تقارير أسبوعية بنفس الطول والشكل بالظبط.",
+            "يعمل لحظة متميزة جداً في النص وينهي تسليم المشروع بهدية أو شكل مبهر.",
+            "يقدم أرخص سعر في السوق من أول يوم.",
+            "يقطع اتصاله بالعميل تماماً بعد ما الفاتورة تتطبع."
+          ],
+          "explanation": "الذاكرة بتتسجل بناءً على أعلى نقطة إيجابية ونهاية التجربة، مش على متوسط كل الأيام."
+        }
+      }
+    }
+  ]
+}

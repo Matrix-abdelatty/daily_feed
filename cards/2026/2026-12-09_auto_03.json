@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-09_auto_03",
+  "created_at": "2026-12-09T20:19:01.832846+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-09_business_charge-for-discovery",
+      "created_at": "2026-12-09T20:19:01.832846+00:00",
+      "topic": "business",
+      "tags": [
+        "consulting",
+        "pricing",
+        "sales"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Charge for the discovery phase before quoting the project",
+        "hook": "You spend 10 hours writing a 20-page proposal for free, only for the client to hire someone else using your exact blueprint.",
+        "action": "Package your initial requirements gathering into a paid 'Discovery Sprint'. Offer a small paid project to map the work before committing to full execution.",
+        "key_phrase": "Before we quote the full build, we run a $500 Discovery Sprint to map the exact roadmap.",
+        "when": "A prospect asks for a complex proposal or custom project estimate.",
+        "why": "Paid discovery filters bad clients, establishes expertise, and prevents unpaid strategy consulting.",
+        "example": "Client: 'Send us a detailed technical proposal.' You: 'To give an accurate quote, we start with a paid $500 Discovery Sprint. You get the full blueprint regardless.' Client: 'Makes sense, let's start.'",
+        "mistake": "Giving away hours of high-value strategy work for free in a proposal."
+      },
+      "ar": {
+        "title": "اطلب فلوس على مرحلة الدراسة قبل ما تسعر المشروع كله",
+        "hook": "تقعد 10 ساعات تكتب بروبوزال مفصل ومجاني، وفي الآخر العميل ياخد فكرتك وينفذها مع حد تاني!",
+        "action": "اعرض مرحلة الاستكشاف وتحليل المتطلبات كخدمة مدفوعة منفصلة بسعر بسيط قبل ما تدي سعر المشروع الكلي.",
+        "key_phrase": "قبل ما نسعر المشروع الكامل، بنعمل ورشة استكشاف مدفوعة بنحط فيها الخطة بالتفصيل.",
+        "when": "لما عميل يطلب منك بروبوزال معقد أو خطة لشغل مخصص.",
+        "why": "الاستكشاف المدفوع بيكشف العميل الجاد من البياع وبيخليك استشاري مش مجرد حد بيقدم عرض سعر.",
+        "example": "العميل: 'ابعتلنا بروبوزال كامل للتطبيق.' أنت: 'عشان نديك رقم دقيق، بنبدأ بـ Discovery Sprint مدفوع، وتاخد الخطة كاملة تستفيد بيها حتى لو ما كملتش معانا.' العميل: 'تمام، يلا بينا.'",
+        "mistake": "إنك تعمل شغل استشاري مجاني بالساعات على أمل إن العميل يوافق."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A prospect asks for a free, highly detailed 30-page implementation strategy before hiring you. What is the best response?",
+          "options": [
+            "Write the proposal immediately to show your enthusiasm.",
+            "Offer a paid, smaller discovery phase to build the technical roadmap first.",
+            "Refuse to talk to them unless they sign a full 1-year contract.",
+            "Send them a generic template and hope they don't notice."
+          ],
+          "explanation": "Paid discovery establishes value and filters non-serious buyers, while free detailed proposals invite clients to steal your strategy."
+        },
+        "ar": {
+          "question": "عميل محتمل طلب منك استراتيجية مفصلة مجانية في 30 صفحة قبل ما يقرر يشغلك. اتصرف إزاي؟",
+          "options": [
+            "اكتب الاستراتيجية فوراً عشان توريه إنك مهتم بالظفر والناب.",
+            "اعرض عليه مرحلة استكشاف مدفوعة بسعر محدد لرسم الخطة بالتفصيل الأول.",
+            " ارفض تتكلم معاه إلا لو مضى عقد سنة كاملة فوراً.",
+            "ابعتله نموذج جاهز ومكرر وأتمنى ما ياخدش باله."
+          ],
+          "explanation": "الاستكشاف المدفوع بيثبت قيمتك وبيكشف العميل الجاد، إنما البروبوزال المجاني التفصيلي بيخلي العميل ياخد فكرتك ببلاش."
+        }
+      }
+    },
+    {
+      "id": "2026-12-09_career_brag-document",
+      "created_at": "2026-12-09T20:19:01.832846+00:00",
+      "topic": "career",
+      "tags": [
+        "promotion",
+        "career-growth",
+        "documentation"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Keep a weekly Brag Document for performance reviews",
+        "hook": "Performance review day arrives. Your manager asks what you achieved this year, and your mind goes completely blank.",
+        "action": "Maintain a private document. Every Friday afternoon, spend 3 minutes logging wins, solved issues, and positive client feedback.",
+        "key_phrase": "Here is the summarized list of key outcomes and feedback I documented over the last two quarters.",
+        "when": "Preparing for 1-on-1s, annual performance reviews, or compensation discussions.",
+        "why": "Recency bias causes managers to forget old work; documented impact makes promotion cases undeniable.",
+        "example": "Manager: 'What were your main contributions this quarter?' You: 'I tracked them weekly—here are 5 features delivered ahead of deadline with positive customer feedback.' Manager: 'This makes my review job so easy.'",
+        "mistake": "Relying on memory or expecting your manager to track your daily achievements."
+      },
+      "ar": {
+        "title": "اعمل ملف إنجازات أسبوعي عشان التقييم السنوي",
+        "hook": "ييجي وقت الـ Performance Review ومديرك يسألك عملت إيه السنة دي، تلاقي دماغك بقت بيضا ومش فاكر أي حاجة!",
+        "action": "افتح ملف خاص بيك، وكل يوم جمعة اكتب نقطتين عن أي نجاح، مشكلة حليتها، أو كلمة شكر أخدتها.",
+        "key_phrase": "دي قائمة فيها أهم الإنجازات والنتائج اللي وثقتها على مدار الست شهور اللي فاتوا.",
+        "when": "وأنت بتحضر لاجتماع التقييم السنوي أو اجتماعات المتابعة مع مديرك.",
+        "why": "الذاكرة بتنسى الشغل القديم، ولما تقدم أرقام وبيانات موثقة، طلب الترقية أو الزيادة بيبقى حاسم ومحدش يقدر يجادل فيه.",
+        "example": "المدير: 'إيه أهم حاجة عملتها الكوارتر ده؟' أنت: 'أنا مجمع كل حاجة أسبوعياً.. اتفضل 5 مشاريع اتسلمت في وقتها ومعاهم إشادات العملاء.' المدير: 'ممتاز، ده بيسهل عليا التقييم جداً.'",
+        "mistake": "إنك تعتمد على ذاكرتك أو تفترض إن مديرك فاكر كل تفصيلة عملتها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "Why is keeping a weekly 'Brag Document' effective for promotion reviews?",
+          "options": [
+            "It allows you to exaggerate your contributions without proof.",
+            "It forces your manager to write your review for you.",
+            "It overcomes recency bias with concrete, documented evidence of your value.",
+            "It replaces the need to deliver actual work during the last month."
+          ],
+          "explanation": "Managers naturally suffer from recency bias. Having a documented log of full-year wins gives indisputable evidence of impact."
+        },
+        "ar": {
+          "question": "ليه توثيق الإنجازات أسبوعياً بيساعدك جداً في الترقية والتقييم السنوي؟",
+          "options": [
+            "عشان بيخليك تبالغ في شغلك من غير ما حد يكفشك.",
+            "عشان بيجبر مديرك إنه يكتب التقييم بدالك.",
+            "عشان بيتغلب على نسيان المدير وبيقدم أدلة واضحة على قيمتك طول السنة.",
+            "عشان بيخليك ما تشتغلش خالص في أخر شهرين قبل التقييم."
+          ],
+          "explanation": "المديرين غصب عنهم بينسوا الشغل القديم وبيفتكروا آخر كام أسبوع بس. التوثيق الأسبوعي بيديك حجة قوية بالأدلة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-09_communication_labeling-emotions",
+      "created_at": "2026-12-09T20:19:01.832846+00:00",
+      "topic": "communication",
+      "tags": [
+        "empathy",
+        "de-escalation",
+        "active-listening"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Neutralize tension using emotional labeling",
+        "hook": "An angry teammate vents in a meeting: 'This deadline is impossible and nobody is listening to us!'",
+        "action": "Do not defend or give immediate advice. Label their core emotion starting with 'It seems like...' or 'It sounds like...'",
+        "key_phrase": "It seems like you feel frustrated that the scope expanded without extending the deadline.",
+        "when": "Handling angry colleagues, complaining clients, or tense negotiation moments.",
+        "why": "Naming an emotion deactivates defensive brain triggers, making the speaker feel understood.",
+        "example": "Colleague: 'We are understaffed and overloaded!' You: 'It sounds like you feel unsupported right now.' Colleague: 'Exactly! I'm glad someone gets it.'",
+        "mistake": "Telling an upset person to 'calm down' or immediately explaining why they shouldn't feel that way."
+      },
+      "ar": {
+        "title": "امتص غضب اللي قدامك بإنك تسمي مشاعره",
+        "hook": "زميلك في الفريق منفعل وبيزعق في الاجتماع: 'المعاد ده مستحيل ومحدش سامعنا خالص!'",
+        "action": "ما تدافعش وما تديش حلول فورية. سمي الشعور اللي هو حاسس بيه باستخدام جملة زي: 'يظهر إنك حاسس بـ...'",
+        "key_phrase": "شكلك حاسس بالإحباط عشان المهام زادت من غير ما نمد الميعاد.",
+        "when": "لما تتعامل مع حد متعصب، عميل متضايق، أو نقاش مشحون.",
+        "why": "لما بتسمي المشاعر، المخ بيهدأ فوراً والشخص بيحس إنك فاهمه، فالهجوم بيقل.",
+        "example": "زميلك: 'الشغل كتير ومحدش مهتم بالضغط اللي علينا!' أنت: 'شكل المنظر مخليك حاسس إنك لوحدك في الضغط ده.' زميلك: 'بالظبط! كويس إن حد حاسس بالموضوع.'",
+        "mistake": "إنك تقول له 'اهدأ بس' أو تبدأ تبرر وتدافع فوراً."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A client is shouting that your service failed them. What is the best initial response?",
+          "options": [
+            "It seems like you feel frustrated that this delay impacted your launch.",
+            "Please calm down so we can talk like professionals.",
+            "It wasn't our fault, the third-party API crashed.",
+            "Let me explain why our policy handles this correctly."
+          ],
+          "explanation": "Labeling the emotion ('It seems like...') validates their feeling and de-escalates tension without taking blame."
+        },
+        "ar": {
+          "question": "عميل بيزعق ومضايق جداً وبيقول إن الخدمة بتاعتكم بوظتله الشغل. أفضل رد تبدأ بيه إيه؟",
+          "options": [
+            "يظهر إنك حاسس بالإحباط شديد عشان التعطيل ده أثر على مواعيدك.",
+            "لو سمحت اهدأ عشان نعرف نتكلم بأسلوب احترافي.",
+            "الموضوع مش غلطتنا، السيرفر هو اللي وقع.",
+            "خليني أشرحلك السياسة بتاعتنا بتتعامل إزاي مع الحالات دي."
+          ],
+          "explanation": "تسمية المشاعر ('يظهر إنك حاسس بـ...') بيمتص الغضب فوراً وبيخلي العميل يهدأ لأنه حس إنك فهمته."
+        }
+      }
+    },
+    {
+      "id": "2026-12-09_decision_making_10-10-10-rule",
+      "created_at": "2026-12-09T20:19:01.832846+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "productivity",
+        "clarity",
+        "perspective"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Apply the 10-10-10 rule to break decision paralysis",
+        "hook": "You spend hours agonizing over whether to send an uncomfortable email saying 'no' to a partner.",
+        "action": "Evaluate how you will feel about the consequences in 10 minutes, 10 months, and 10 years.",
+        "key_phrase": "How much will this decision actually matter to me in 10 months?",
+        "when": "Stuck in anxiety over difficult operational or interpersonal choices.",
+        "why": "It forces your brain out of immediate emotional fear and grounds you in long-term reality.",
+        "example": "Stuck on rejecting a client's scope request? 10 minutes: Awkward. 10 months: Completely forgotten. 10 years: Zero impact. Action: Send the rejection now.",
+        "mistake": "Treating short-term emotional discomfort as a long-term catastrophic risk."
+      },
+      "ar": {
+        "title": "طبق قاعدة 10-10-10 عشان تخلص من التردد",
+        "hook": "عمال تفكر وتحسب بالساعات قبل ما تبعت إيميل اعتذار لعميل وخايف من رد فعله!",
+        "action": "اسأل نفسك سؤال واحد: القرار ده هتحس بإيه ناحيته بعد 10 دقائق؟ وبعد 10 شهور؟ وبعد 10 سنين؟",
+        "key_phrase": "تفتكر الموضوع ده هيبقى فارق معايا في إيه بعد 10 شهور؟",
+        "when": "لما تحس إنك محتار وخايف من خطوة أو قرار محرج على المدى القريب.",
+        "why": "القاعدة دي بتبعدك عن قلق اللحظة وتخليك تشوف الصورة الكبيرة وحجم الموضوع الحقيقي.",
+        "example": "أنت: 'خايف ارفض طلب العميل الإضافي.' التفكير: 'بعد 10 دقائق؟ إحراج بسيط. بعد 10 شهور؟ موضوع اتنسى. بعد 10 سنين؟ ولا له أي قيمة.' القرار: ارفض بشياكة.",
+        "mistake": "إنك تعامل كسوف أو إحراج اللحظة على إنه كوارث مستمرة للأبد."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "How does the 10-10-10 framework help resolve decision paralysis?",
+          "options": [
+            "It delays decisions for 10 months to get more data.",
+            "It calculates financial profit across three decades.",
+            "It helps you flip a coin 10 times to decide unbiasedly.",
+            "It puts short-term discomfort into perspective against long-term outcomes."
+          ],
+          "explanation": "The 10-10-10 rule breaks anxiety by highlighting that most uncomfortable short-term choices have zero long-term impact."
+        },
+        "ar": {
+          "question": "إزاي قاعدة 10-10-10 بتساعدك تتغلب على الخوف والتردد في القرارات؟",
+          "options": [
+            "بتخليك تأجل القرار 10 شهور لحد ما تجمع معلومات أكتر.",
+            "بتطلعلك الحسبة المالية الدقيقة على مدار 3 عقود.",
+            "بتخليك ترمي عملة معدنية 10 مرات عشان تختار بإنصاف.",
+            "بتخليك تشوف إحراج اللحظة بحجمه الطبيعي مقارنة بالمدى الطويل."
+          ],
+          "explanation": "قاعدة 10-10-10 بتقلل الخوف بتوضيح إن معظم القرارات المحرجة دلوقتي، مش هيبقالها أي تأثير سلبي بعد كام شهر."
+        }
+      }
+    },
+    {
+      "id": "2026-12-09_leadership_intent-based-delegation",
+      "created_at": "2026-12-09T20:19:01.832846+00:00",
+      "topic": "leadership",
+      "tags": [
+        "management",
+        "delegation",
+        "autonomy"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Shift team reporting from asking permission to stating intent",
+        "hook": "Your phone buzzes every 10 minutes with team members asking: 'Boss, what should I do about X?'",
+        "action": "Require team members to stop asking 'What should I do?' and start stating 'I intend to [Action] because [Reason]'.",
+        "key_phrase": "Don't ask me for the solution; tell me what you intend to do and why.",
+        "when": "Team members constantly rely on you for minor operational decisions.",
+        "why": "It forces employees to think critically and shifts them from order-takers to autonomous problem solvers.",
+        "example": "Employee: 'The customer wants a refund, what do I do?' You: 'Reframe that as intent.' Employee: 'I intend to offer a 20% credit because retaining them is key.' You: 'Approved.'",
+        "mistake": "Answering questions immediately, creating micro-management dependency."
+      },
+      "ar": {
+        "title": "غير طريقة طلب التوجيه من 'أعمل إيه؟' لـ 'أنا ناوي أعمل كذا'",
+        "hook": "موبايلك مش بيبطل رن كل 10 دقائق من فريقك: 'يا فندم، نعمل إيه في المشكلة دي؟'",
+        "action": "علم فريقك يبطلوا سؤال 'أعمل إيه؟'، وافرض عليهم يقولوا: 'أنا ناوي أعمل (القرار) عشان (السبب)'.",
+        "key_phrase": "ما تسألنيش أعمل إيه، قولي إنت ناوي تعمل إيه وسبب قرارك.",
+        "when": "لما تلاقي فريقك بيعتمد عليك في كل صغيرة وكبيرة وبيستناك تاخد القرار.",
+        "why": "الحركة دي بتخليهم يفكروا كأصحاب مكان وبتحولهم من مجرد منفذين لأناس بياخدوا مسؤولية.",
+        "example": "الموظف: 'العميل طالب يعوض، أعمل إيه؟' أنت: 'قولي إنت ناوي تعمل إيه.' الموظف: 'أنا ناوي أديله خصم 20% عشان نحافظ عليه.' أنت: 'توكل على الله، اعتمد.'",
+        "mistake": "إنك تدي إجابات وقرارات فورية لكل سؤال، فتعودهم على الاتكالية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A team member asks: 'Boss, the client rejected the design, what should I do?' How should an intent-based leader reply?",
+          "options": [
+            "Here is step-by-step what you should say to them.",
+            "Tell me what you intend to do to resolve it, and your reasoning.",
+            "Let me take over the client communication myself.",
+            "Why did you let the client reject it in the first place?"
+          ],
+          "explanation": "Asking for intent prompts the employee to formulate a solution and rationale, building autonomy while leaving final approval to the leader."
+        },
+        "ar": {
+          "question": "موظف في فريقك بيسألك: 'يا فندم العميل رفض الديزاين، أعمل إيه؟' القائد الشاطر يرد إزاي؟",
+          "options": [
+            "خد الخطة دي 1-2-3 وروح قولها للعميل بالظبط.",
+            "قولي إنت ناوي تعمل إيه عشان تحل المشكلة، وإيه أسبابك؟",
+            "سيب العميل ده خالص وأنا هتعامل معاه بنفسي.",
+            "إنت إزاي تسيب العميل يرفض الديزاين من الأول؟"
+          ],
+          "explanation": "السؤال عن 'النية والسبب' بيجبر الموظف يفكر في الحل بنفسه ويتحمل المسؤولية بدل ما يستنى الأوامر."
+        }
+      }
+    }
+  ]
+}

@@ -1,5 +1,346 @@
 [
   {
+    "id": "2026-12-09_leadership_intent-based-delegation",
+    "number": 343,
+    "patch_number": 73,
+    "topic": "leadership",
+    "level": "advanced",
+    "tags": [
+      "management",
+      "delegation",
+      "autonomy"
+    ],
+    "created_at": "2026-12-09T20:19:01.832846+00:00",
+    "file": "cards/2026/2026-12-09_auto_03.json",
+    "en": {
+      "title": "Shift team reporting from asking permission to stating intent",
+      "hook": "Your phone buzzes every 10 minutes with team members asking: 'Boss, what should I do about X?'",
+      "key_phrase": "Don't ask me for the solution; tell me what you intend to do and why."
+    },
+    "ar": {
+      "title": "غير طريقة طلب التوجيه من 'أعمل إيه؟' لـ 'أنا ناوي أعمل كذا'",
+      "hook": "موبايلك مش بيبطل رن كل 10 دقائق من فريقك: 'يا فندم، نعمل إيه في المشكلة دي؟'",
+      "key_phrase": "ما تسألنيش أعمل إيه، قولي إنت ناوي تعمل إيه وسبب قرارك."
+    }
+  },
+  {
+    "id": "2026-12-09_communication_labeling-emotions",
+    "number": 342,
+    "patch_number": 73,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "empathy",
+      "de-escalation",
+      "active-listening"
+    ],
+    "created_at": "2026-12-09T20:19:01.832846+00:00",
+    "file": "cards/2026/2026-12-09_auto_03.json",
+    "en": {
+      "title": "Neutralize tension using emotional labeling",
+      "hook": "An angry teammate vents in a meeting: 'This deadline is impossible and nobody is listening to us!'",
+      "key_phrase": "It seems like you feel frustrated that the scope expanded without extending the deadline."
+    },
+    "ar": {
+      "title": "امتص غضب اللي قدامك بإنك تسمي مشاعره",
+      "hook": "زميلك في الفريق منفعل وبيزعق في الاجتماع: 'المعاد ده مستحيل ومحدش سامعنا خالص!'",
+      "key_phrase": "شكلك حاسس بالإحباط عشان المهام زادت من غير ما نمد الميعاد."
+    }
+  },
+  {
+    "id": "2026-12-09_career_brag-document",
+    "number": 341,
+    "patch_number": 73,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "promotion",
+      "career-growth",
+      "documentation"
+    ],
+    "created_at": "2026-12-09T20:19:01.832846+00:00",
+    "file": "cards/2026/2026-12-09_auto_03.json",
+    "en": {
+      "title": "Keep a weekly Brag Document for performance reviews",
+      "hook": "Performance review day arrives. Your manager asks what you achieved this year, and your mind goes completely blank.",
+      "key_phrase": "Here is the summarized list of key outcomes and feedback I documented over the last two quarters."
+    },
+    "ar": {
+      "title": "اعمل ملف إنجازات أسبوعي عشان التقييم السنوي",
+      "hook": "ييجي وقت الـ Performance Review ومديرك يسألك عملت إيه السنة دي، تلاقي دماغك بقت بيضا ومش فاكر أي حاجة!",
+      "key_phrase": "دي قائمة فيها أهم الإنجازات والنتائج اللي وثقتها على مدار الست شهور اللي فاتوا."
+    }
+  },
+  {
+    "id": "2026-12-09_business_charge-for-discovery",
+    "number": 340,
+    "patch_number": 73,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "consulting",
+      "pricing",
+      "sales"
+    ],
+    "created_at": "2026-12-09T20:19:01.832846+00:00",
+    "file": "cards/2026/2026-12-09_auto_03.json",
+    "en": {
+      "title": "Charge for the discovery phase before quoting the project",
+      "hook": "You spend 10 hours writing a 20-page proposal for free, only for the client to hire someone else using your exact blueprint.",
+      "key_phrase": "Before we quote the full build, we run a $500 Discovery Sprint to map the exact roadmap."
+    },
+    "ar": {
+      "title": "اطلب فلوس على مرحلة الدراسة قبل ما تسعر المشروع كله",
+      "hook": "تقعد 10 ساعات تكتب بروبوزال مفصل ومجاني، وفي الآخر العميل ياخد فكرتك وينفذها مع حد تاني!",
+      "key_phrase": "قبل ما نسعر المشروع الكامل، بنعمل ورشة استكشاف مدفوعة بنحط فيها الخطة بالتفصيل."
+    }
+  },
+  {
+    "id": "2026-12-09_psychology_peak-end-experience",
+    "number": 339,
+    "patch_number": 72,
+    "topic": "psychology",
+    "level": "advanced",
+    "tags": [
+      "customer-experience",
+      "memory",
+      "client-relations"
+    ],
+    "created_at": "2026-12-09T20:10:43.348581+00:00",
+    "file": "cards/2026/2026-12-09_auto_02.json",
+    "en": {
+      "title": "Engineer the Peak and End for Unforgettable Loyalty",
+      "hook": "A client had a decent project result, but six months later they completely forgot your agency's name.",
+      "key_phrase": "We saved our best bonus insights for this final handover presentation."
+    },
+    "ar": {
+      "title": "قاعدة القمة والنهاية لترك انطباع ما يتنسيش",
+      "hook": "عميل أخد منك خدمة كويسة، بس بعد 6 شهور مش فاكر اسم شركتك أصلاً.",
+      "key_phrase": "أنا شلت لك الأحسن للنهاية، ودي هدية إضافية فوق الاتفاق."
+    }
+  },
+  {
+    "id": "2026-12-09_pricing_micro-daily-reframing",
+    "number": 338,
+    "patch_number": 72,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "pricing",
+      "value-framing"
+    ],
+    "created_at": "2026-12-09T20:10:43.348581+00:00",
+    "file": "cards/2026/2026-12-09_auto_02.json",
+    "en": {
+      "title": "Reframe Annual Prices into Trivial Daily Costs",
+      "hook": "Your client gasps and freezes when they hear your software service costs $1,200 per year.",
+      "key_phrase": "That breaks down to less than $3.30 a day—roughly the cost of one coffee."
+    },
+    "ar": {
+      "title": "قسّم السعر الكبير لكام جنيه في اليوم",
+      "hook": "العميل شهق أول ما سمع إن الاشتراك السنوي في خدمتك بـ 12 ألف جنيه في السنة.",
+      "key_phrase": "دي تقف عليك بـ 30 جنيه في اليوم.. يعني أقل من ثمن كوباية قهوة."
+    }
+  },
+  {
+    "id": "2026-12-09_persuasion_because-reasoning-trigger",
+    "number": 337,
+    "patch_number": 72,
+    "topic": "persuasion",
+    "level": "intermediate",
+    "tags": [
+      "influence",
+      "communication",
+      "psychology"
+    ],
+    "created_at": "2026-12-09T20:10:43.348581+00:00",
+    "file": "cards/2026/2026-12-09_auto_02.json",
+    "en": {
+      "title": "Use 'Because' to Double Small Compliance Rates",
+      "hook": "A line of five people at the office printer stands between you and a 2-minute deadline.",
+      "key_phrase": "May I skip ahead because I have a meeting starting in two minutes?"
+    },
+    "ar": {
+      "title": "استخدم كلمة 'عشان' عشان تقنع اللي قدامك بسرعة",
+      "hook": "واقف في طابور طويل قدام الطباعة في الشركة ومعاك دقيقتين بس وتسلم الورق.",
+      "key_phrase": "ممكن أطبع قبلك عشان معايا 3 ورق بس ومستعجل عليهم؟"
+    }
+  },
+  {
+    "id": "2026-12-09_money_72-hour-splurge-buffer",
+    "number": 336,
+    "patch_number": 72,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "spending",
+      "habits",
+      "budgeting"
+    ],
+    "created_at": "2026-12-09T20:10:43.348581+00:00",
+    "file": "cards/2026/2026-12-09_auto_02.json",
+    "en": {
+      "title": "Use the 72-Hour Rule to Kill Impulse Purchases",
+      "hook": "You are online late at night, convinced that a $150 gadget will completely change your life.",
+      "key_phrase": "If I still care in 3 days, I will buy it guilt-free."
+    },
+    "ar": {
+      "title": "قاعدة الـ 72 ساعة لمنع الشراء الاندفاعي",
+      "hook": "قاعد بالليل على نون أو أمازون واقتنعت إن مكنة القهوة دي هي اللي هتغير حياتك.",
+      "key_phrase": "لو لسه عايزه بعد 3 أيام، هعزم نفسي عليه وأنا مرتاح."
+    }
+  },
+  {
+    "id": "2026-12-09_leadership_first-draft-permission",
+    "number": 335,
+    "patch_number": 72,
+    "topic": "leadership",
+    "level": "beginner",
+    "tags": [
+      "management",
+      "productivity",
+      "delegation"
+    ],
+    "created_at": "2026-12-09T20:10:43.348581+00:00",
+    "file": "cards/2026/2026-12-09_auto_02.json",
+    "en": {
+      "title": "Give 'First-Draft' Permission to Unstick Teams",
+      "hook": "Your top engineer has spent four days polishing a proposal because they are terrified of looking bad.",
+      "key_phrase": "Give me a messy v0.1 draft by 3 PM today; it is supposed to look rough."
+    },
+    "ar": {
+      "title": "اديهم إذن بالمسودة الأولى عشان تفك الشلل",
+      "hook": "أشطر مهندس عندك بقاله أربع أيام بيظبط في بروبوزال صفحتين عشان خايف يطلع شكله مش تمام.",
+      "key_phrase": "هات لي أول نسخة كركوبة على الساعة 3 النهارده، العادي إنها تطلع مش تمام."
+    }
+  },
+  {
+    "id": "2026-12-09_meetings_run-a-premortem",
+    "number": 334,
+    "patch_number": 71,
+    "topic": "meetings",
+    "level": "advanced",
+    "tags": [
+      "meetings",
+      "decision-making",
+      "facilitation",
+      "risk-management"
+    ],
+    "created_at": "2026-12-09T20:02:30.026313+00:00",
+    "file": "cards/2026/2026-12-09_auto_01.json",
+    "en": {
+      "title": "Run a 5-minute \"Pre-Mortem\" before finalizing major decisions",
+      "hook": "Everyone nodded in agreement during the launch plan. Six weeks later, the project failed for reasons team members foresaw.",
+      "key_phrase": "Assume we failed completely. What caused it?"
+    },
+    "ar": {
+      "title": "اعمل \"تشريح مسبق\" لمدة ٥ دقائق قبل ما تاخد قرار كبير",
+      "hook": "كل الناس هزت رأسها بالموافقة في الاجتماع.. وبعد ٦ أسابيع المشروع فشل لنفس الأسباب اللي كان مفروض عارفينها!",
+      "key_phrase": "افترضوا إن المشروع فشل على الآخر.. إيه اللي بوظه؟"
+    }
+  },
+  {
+    "id": "2026-12-09_learning_explain-without-jargon",
+    "number": 333,
+    "patch_number": 71,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "learning",
+      "memory",
+      "feynman-technique",
+      "comprehension"
+    ],
+    "created_at": "2026-12-09T20:02:30.026313+00:00",
+    "file": "cards/2026/2026-12-09_auto_01.json",
+    "en": {
+      "title": "Test your understanding by explaining concepts without jargon",
+      "hook": "You read a business book, felt super smart, but couldn't explain its core takeaway over dinner.",
+      "key_phrase": "It works just like a queue at a bakery..."
+    },
+    "ar": {
+      "title": "اختبر فهمك للموضوع عن طريق شرحه من غير مصطلحات صعبة",
+      "hook": "قريت كتاب كامل في إدارة الأعمال وحسيت إنك عبقري، بس لما جيت تشرحه لصاحبك على القهوة مقتدرتش!",
+      "key_phrase": "الموضوع ده شبه طابور المخبز بالظبط..."
+    }
+  },
+  {
+    "id": "2026-12-09_leadership_ask-intent-before-critique",
+    "number": 332,
+    "patch_number": 71,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "management",
+      "feedback",
+      "leadership",
+      "coaching"
+    ],
+    "created_at": "2026-12-09T20:02:30.026313+00:00",
+    "file": "cards/2026/2026-12-09_auto_01.json",
+    "en": {
+      "title": "Ask \"What was your goal?\" before correcting a mistake",
+      "hook": "A developer pushed buggy code straight to production. Instead of yelling, the team lead asked one unexpected question.",
+      "key_phrase": "What outcome were you trying to get here?"
+    },
+    "ar": {
+      "title": "اسأل \"كنت عايز توصل لإيه؟\" قبل ما تنتقد الغلطة",
+      "hook": "موظف عندك بعت الإيميل للعميل بالأسعار الغلط.. بدل ما تزعق، اسأله سؤال واحد هيغير طريقة التفكير.",
+      "key_phrase": "إيه النتيجة اللي كنت بتحاول توصلها هنا؟"
+    }
+  },
+  {
+    "id": "2026-12-09_communication_headline-first-speaking",
+    "number": 331,
+    "patch_number": 71,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "speaking",
+      "clarity",
+      "executive-presence",
+      "communication"
+    ],
+    "created_at": "2026-12-09T20:02:30.026313+00:00",
+    "file": "cards/2026/2026-12-09_auto_01.json",
+    "en": {
+      "title": "Start answers with your bottom line, not the backstory",
+      "hook": "Your boss asks, \"Is the project on schedule?\" and you spend 4 minutes explaining server migrations before saying \"No.\"",
+      "key_phrase": "No, we need 3 extra days due to QA testing."
+    },
+    "ar": {
+      "title": "ابدأ بالخلاصة على طول قبل ما تحكي قصة الحوار",
+      "hook": "المدير يسألك \"المشروع هيمشي في ميعاده؟\"، تقوم تحكي له قصة السيرفرات والتيم لمدة ٥ دقائق قبل ما تقول \"لا\"!",
+      "key_phrase": "لا، محتاجين ٣ أيام إضافيين عشان اختبارات الأمان."
+    }
+  },
+  {
+    "id": "2026-12-09_career_weekly-impact-log",
+    "number": 330,
+    "patch_number": 71,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "promotion",
+      "career",
+      "productivity",
+      "visibility"
+    ],
+    "created_at": "2026-12-09T20:02:30.026313+00:00",
+    "file": "cards/2026/2026-12-09_auto_01.json",
+    "en": {
+      "title": "Keep a 3-minute weekly \"Impact Log\" for review season",
+      "hook": "You worked 60-hour weeks all year, but during your annual review, you can only remember last month's tasks.",
+      "key_phrase": "This quarter, I reduced onboarding time by 15%."
+    },
+    "ar": {
+      "title": "اعمل ملف \"إنجازات الأسبوع\" لمدة ٣ دقائق كل أسبوع",
+      "hook": "شغال طول السنة ٦٠ ساعة في الأسبوع، ولما ييجي وقت التقييم السنوي بتفتكر بس شغل أخر شهر!",
+      "key_phrase": "الربع ده أنا قللت وقت تدريب الموظفين الجدد بنسبة ١٥٪."
+    }
+  },
+  {
     "id": "2026-12-08_leadership_bring-two-solutions",
     "number": 329,
     "patch_number": 70,
