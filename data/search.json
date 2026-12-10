@@ -1,5 +1,365 @@
 [
   {
+    "id": "2026-12-10_psychology_preempt-defensiveness-labeling",
+    "number": 358,
+    "patch_number": 76,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "communication",
+      "conflict",
+      "emotional-intelligence"
+    ],
+    "created_at": "2026-12-10T22:03:16.817897+00:00",
+    "file": "cards/2026/2026-12-10_auto_03.json",
+    "en": {
+      "title": "Name the worst assumption about you before delivering bad news",
+      "hook": "Ever walked into a tough talk feeling like the bad guy? Naming their unspoken frustration first disarms their fight-or-flight response immediately.",
+      "key_phrase": "You are probably going to think I am completely irresponsible, and you have every right to be frustrated..."
+    },
+    "ar": {
+      "title": "انطق أسوأ فكرة في بال اللي قدامك قبل ما تقول الخبر البايخ",
+      "hook": "دخلت ميتنج قبل كده وعارف إنك لابس في الحيط؟ لو نطقت اللي هما شايلينه في سرهم الأول، هتمتص غضبهم في ثانية.",
+      "key_phrase": "أنت غالباً هتشوف إني مهمل تماماً وما احترمتش الميعاد، وعندك كل الحق تضايق..."
+    }
+  },
+  {
+    "id": "2026-12-10_leadership_what-do-you-recommend-redirect",
+    "number": 357,
+    "patch_number": 76,
+    "topic": "leadership",
+    "level": "beginner",
+    "tags": [
+      "coaching",
+      "delegation",
+      "teamwork"
+    ],
+    "created_at": "2026-12-10T22:03:16.817897+00:00",
+    "file": "cards/2026/2026-12-10_auto_03.json",
+    "en": {
+      "title": "Kill micromanagement by asking 'What do you recommend?'",
+      "hook": "When you solve every team member's problem instantly, you train them to stop thinking. One five-word question breaks the cycle of dependence.",
+      "key_phrase": "That is an important challenge. What do you recommend we do here?"
+    },
+    "ar": {
+      "title": "بطّل تجاوب على كل حاجة واسألهم: 'أنت شايف نعمل إيه؟'",
+      "hook": "لو كل ما حد يجيلك بمشكلة تطلعله الحل فوراً، أنت كده بتعوّدهم ميفكروش. سؤال واحد من 4 كلمات هيخليهم يتحملوا المسؤولية.",
+      "key_phrase": "نقطة مهمة فعلاً. تفتكر أنت إيه أفضل تصرف في الموقف ده؟"
+    }
+  },
+  {
+    "id": "2026-12-10_decision_making_two-way-door-heuristic",
+    "number": 356,
+    "patch_number": 76,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "mental-models",
+      "speed",
+      "productivity"
+    ],
+    "created_at": "2026-12-10T22:03:16.817897+00:00",
+    "file": "cards/2026/2026-12-10_auto_03.json",
+    "en": {
+      "title": "Use the Two-Way Door test to kill analysis paralysis",
+      "hook": "Most decisions keeping you awake at 2 AM are completely reversible. Treat them like two-way doors, and pick a lane in 5 minutes.",
+      "key_phrase": "This is a two-way door decision; we can revert within 48 hours if the metrics drop, so let us ship now."
+    },
+    "ar": {
+      "title": "طبق قاعدة 'الباب اللي بيتفتح ويرجع' عشان تخلص ترددك",
+      "hook": "أغلب القرارات اللي مطيرة النوم من عينك قرارات رجوعك فيها سهل جداً. عاملها زي باب خروج ودخول وقرر في 5 دقايق.",
+      "key_phrase": "ده قرار رجوعنا فيه سهل وببلاش؛ لو النتايج معجبتناش هنرجع في 24 ساعة، يلا ننفذ فوراً."
+    }
+  },
+  {
+    "id": "2026-12-10_career_the-i-intend-to-update",
+    "number": 355,
+    "patch_number": 76,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "managing-up",
+      "autonomy",
+      "workplace"
+    ],
+    "created_at": "2026-12-10T22:03:16.817897+00:00",
+    "file": "cards/2026/2026-12-10_auto_03.json",
+    "en": {
+      "title": "Replace 'What should I do?' with 'I intend to...'",
+      "hook": "Managers hate answering a dozen tiny questions daily. Frame your plan as an intention, and you instantly look like a leader.",
+      "key_phrase": "I intend to ship the patch to staging by 3 PM unless you see any blocker."
+    },
+    "ar": {
+      "title": "بدّل جملة 'أعمل إيه يا فندم؟' بـ 'أنا ناوي أنفذ كذا'",
+      "hook": "المديرين بيكرهوا الأسئلة الصغيرة الكتير كل يوم. لما تقدم خطة وتقول نيتك للتنفيذ، بتبان ليدر من غير مجهود.",
+      "key_phrase": "أنا ناوي أبعت النسخة دي للعميل على الساعة 3 العصر، إلا لو لحضرتك أي تعديل."
+    }
+  },
+  {
+    "id": "2026-12-10_business_calculate-cost-of-inaction",
+    "number": 354,
+    "patch_number": 76,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "pricing",
+      "strategy"
+    ],
+    "created_at": "2026-12-10T22:03:16.817897+00:00",
+    "file": "cards/2026/2026-12-10_auto_03.json",
+    "en": {
+      "title": "Anchor price against the Cost of Doing Nothing",
+      "hook": "When a prospect says 'That is too expensive,' they are comparing your price to zero dollars. Show them that staying still is actually bleeding cash.",
+      "key_phrase": "Our implementation is $5,000, but keeping this manual workflow is quietly costing you roughly $2,200 every single month."
+    },
+    "ar": {
+      "title": "قارن سعرك بتكلفة الخسارة لو مخدوش أي قرار",
+      "hook": "لما العميل يقولك 'سعرك غالي'، هو بيقارن السعر بـ 'صفر جنيه'. وضّح له إن الوقفة مكانه بتخسّره فلوس كل شهر.",
+      "key_phrase": "السيستم تكلفته 20 ألف، بس الشغل المانيوال اللي شغالين بيه دلوقتي بيكلّف الشركة هدر حوالي 8 آلاف جنيه كل شهر."
+    }
+  },
+  {
+    "id": "2026-12-10_productivity_sticky-note-starting-line",
+    "number": 353,
+    "patch_number": 75,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "habits",
+      "focus",
+      "work"
+    ],
+    "created_at": "2026-12-10T22:01:37.786813+00:00",
+    "file": "cards/2026/2026-12-10_auto_02.json",
+    "en": {
+      "title": "Stick Tomorrow's First Action to Your Keyboard Tonight",
+      "hook": "Your morning momentum dies during the 20 minutes spent staring at a chaotic desktop, asking yourself: 'What should I do first?'",
+      "key_phrase": "Open spreadsheet X and update row 14."
+    },
+    "ar": {
+      "title": "الزق أول خطوة لصبح بكرة على الكيبورد من بالليل",
+      "hook": "طاقتك الصبح بتضيع في أول تلت ساعة وأنت قاعد قدام الشاشة مشتت وبتسأل نفسك: 'أبدأ منين النهاردة؟'",
+      "key_phrase": "افتح فايل إكسل مبيعات وحدث العمود رقم ٤."
+    }
+  },
+  {
+    "id": "2026-12-10_pricing_range-bracketing",
+    "number": 352,
+    "patch_number": 75,
+    "topic": "pricing",
+    "level": "advanced",
+    "tags": [
+      "pricing",
+      "sales",
+      "consulting"
+    ],
+    "created_at": "2026-12-10T22:01:37.786813+00:00",
+    "file": "cards/2026/2026-12-10_auto_02.json",
+    "en": {
+      "title": "Quote a Wide Bracket Before Giving a Single Price",
+      "hook": "A prospect asks 'How much will this cost?' Blurt out a single flat rate, and you get instant sticker shock or leave thousands behind.",
+      "key_phrase": "Typical builds range between $6,000 for bare essentials and $15,000 for full custom integrations. Where does your priority sit?"
+    },
+    "ar": {
+      "title": "ارمي رينج واسع قبل ما تدب رقم محدد",
+      "hook": "العميل يسألك فجأة: 'المشروع ده هيكلفني كام؟' لو دبّيت رقم واحد، يا إما هيتخض ويهرب، يا إما هتضيع على نفسك مكسب كبير.",
+      "key_phrase": "المشاريع اللي شبه دي بتتحرك بين ٤٠ ألف للشغل الأساسي وتوصل لـ ٩٠ ألف بالتفاصيل الكاملة.. أولوياتكم رايحة فين في المساحة دي؟"
+    }
+  },
+  {
+    "id": "2026-12-10_persuasion_autonomy-opt-out",
+    "number": 351,
+    "patch_number": 75,
+    "topic": "persuasion",
+    "level": "intermediate",
+    "tags": [
+      "persuasion",
+      "influence",
+      "communication"
+    ],
+    "created_at": "2026-12-10T22:01:37.786813+00:00",
+    "file": "cards/2026/2026-12-10_auto_02.json",
+    "en": {
+      "title": "Add 'You're Free to Say No' to Dissolve Pushback",
+      "hook": "People rarely reject reasonable proposals because of facts; they reject them because humans despise feeling forced.",
+      "key_phrase": "Please feel completely free to decline if the timing is off, but would you be open to..."
+    },
+    "ar": {
+      "title": "قول 'براحتك تماماً ترفض' عشان تكسر المقاومة",
+      "hook": "الناس مبترفضش الطلبات المعقولة عشان مش منطقية، بيرفضوها عشان أي إنسان بيكره يحس إنه محشور ومجبور يوافق.",
+      "key_phrase": "براحتك تماماً ترفض لو وقتك مش سامح، بس هل يناسبك..."
+    }
+  },
+  {
+    "id": "2026-12-10_negotiation_labeling-unspoken-fears",
+    "number": 350,
+    "patch_number": 75,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "deals",
+      "communication"
+    ],
+    "created_at": "2026-12-10T22:01:37.786813+00:00",
+    "file": "cards/2026/2026-12-10_auto_02.json",
+    "en": {
+      "title": "Name Their Quiet Hesitation Before They Object",
+      "hook": "When a prospect suddenly pauses and squints at your proposal, pitching harder makes them defensive. Naming their fear disarms them.",
+      "key_phrase": "It feels like you are worried this rollout might disrupt your team's day-to-day work."
+    },
+    "ar": {
+      "title": "سمّي تخوّفهم المستخبي قبل ما ينطقوا بيه",
+      "hook": "أول ما العميل يسكت فجأة بعد ما سمع تفاصيل الشغل، محاولتك إنك تبرر وتدافع بتخليه يعاند ويقفل منك أكتر.",
+      "key_phrase": "شكلك قلقان إن طريقة الشغل دي تربك الموظفين وتعطلهم عن شغلهم اليومي."
+    }
+  },
+  {
+    "id": "2026-12-10_learning_immediate-recall-dump",
+    "number": 349,
+    "patch_number": 75,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "memory",
+      "focus",
+      "study"
+    ],
+    "created_at": "2026-12-10T22:01:37.786813+00:00",
+    "file": "cards/2026/2026-12-10_auto_02.json",
+    "en": {
+      "title": "Close the Tab and Write 3 Bullets from Memory",
+      "hook": "You just spent 30 minutes reading an insightful article, and by tomorrow morning, you will remember zero percent of it.",
+      "key_phrase": "Do not reread; reconstruct."
+    },
+    "ar": {
+      "title": "اقفل الصفحة واكتب ٣ نقط من الذاكرة علطول",
+      "hook": "بتقعد تقرأ في مقال أو كتاب نص ساعة كاملة، وتاني يوم الصبح بتكون ناسي ٩٠٪ من اللي قريته كأنك ما فتحتوش.",
+      "key_phrase": "بلاش تعيد قراءة.. استرجع من دماغك"
+    }
+  },
+  {
+    "id": "2026-12-10_productivity_landing-strip-setup",
+    "number": 348,
+    "patch_number": 74,
+    "topic": "productivity",
+    "level": "intermediate",
+    "tags": [
+      "productivity",
+      "focus",
+      "work-habits"
+    ],
+    "created_at": "2026-12-10T22:00:05.088239+00:00",
+    "file": "cards/2026/2026-12-10_auto_01.json",
+    "en": {
+      "title": "Set a 2-minute runway before shutting your laptop",
+      "hook": "Starting work at 9:00 AM usually means staring blankly at your desktop for 20 minutes wondering what to touch first.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "جهّز مدرج الهبوط لدقيقة بكرة الأولى",
+      "hook": "أول ما بتفتح لابتوبك الساعة 9 الصبح، بتفضل مبلم قدام الشاشة تلت ساعة ومش عارف تبدأ بإيه ولا منين.",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2026-12-10_money_cart-cooldown-log",
+    "number": 347,
+    "patch_number": 74,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "money",
+      "budgeting",
+      "spending"
+    ],
+    "created_at": "2026-12-10T22:00:05.088239+00:00",
+    "file": "cards/2026/2026-12-10_auto_01.json",
+    "en": {
+      "title": "Move online impulse buys to a 72-hour wishlist",
+      "hook": "It's midnight, you see a gadget that promises to change your life, and one click later your paycheck is gone.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "انقل أي مشتريات عاطفية لفولدر انتظار 72 ساعة",
+      "hook": "الساعة 12 بالليل، طلعلك إعلان أداة 'هتغير حياتك'، وبضغطة واحدة على الشاشة تلاقي ربع المرتب طار.",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2026-12-10_meetings_silent-three-minute-write",
+    "number": 346,
+    "patch_number": 74,
+    "topic": "meetings",
+    "level": "beginner",
+    "tags": [
+      "meetings",
+      "collaboration",
+      "leadership"
+    ],
+    "created_at": "2026-12-10T22:00:05.088239+00:00",
+    "file": "cards/2026/2026-12-10_auto_01.json",
+    "en": {
+      "title": "Start brainstorming with 3 minutes of absolute silence",
+      "hook": "You ask: 'Any ideas on how to fix this drop in sales?' The loudest extrovert shouts first, and everyone else just nods along.",
+      "key_phrase": "We'll take 3 minutes of quiet time to write down ideas before anyone speaks."
+    },
+    "ar": {
+      "title": "ابدأ أي عصف ذهني بـ 3 دقايق سكوت تام",
+      "hook": "أول ما تقول في الاجتماع: 'حد عنده أفكار نصلح بيها المشكلة؟'، أعلى صوت في القاعة بيهبد أول فكرة، والباقي كله بيهز راسه وخلاص.",
+      "key_phrase": "هناخد 3 دقايق سكوت تام نكتب فيها أفكارنا قبل ما حد يفتح بقه."
+    }
+  },
+  {
+    "id": "2026-12-10_learning_retrieval-blank-sheet",
+    "number": 345,
+    "patch_number": 74,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "learning",
+      "retention",
+      "study-skills"
+    ],
+    "created_at": "2026-12-10T22:00:05.088239+00:00",
+    "file": "cards/2026/2026-12-10_auto_01.json",
+    "en": {
+      "title": "Close the tab and write two bullet points from memory",
+      "hook": "You highlight an entire article, feel like a genius, and forget 90% of it by tomorrow morning.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "اقفل الصفحة واكتب نقطتين بس من ذاكرتك",
+      "hook": "بتفضل تظلل بالأصفر في المقال أو الكتاب وتحس إنك فهمت كل حاجة، وتاني يوم الصبح تكتشف إنك ناسي 90% منه.",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2026-12-10_decision_making_vanishing-options-test",
+    "number": 344,
+    "patch_number": 74,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "decision-making",
+      "problem-solving",
+      "clarity"
+    ],
+    "created_at": "2026-12-10T22:00:05.088239+00:00",
+    "file": "cards/2026/2026-12-10_auto_01.json",
+    "en": {
+      "title": "Use the Vanishing Options Test when stuck between A and B",
+      "hook": "We waste days agonizing over whether to accept Job Offer A or stay at Job B, trapped in false binary thinking.",
+      "key_phrase": "If neither option was on the table, what else could I do?"
+    },
+    "ar": {
+      "title": "طبق اختبار 'اختفاء الاختيارات' لما تحتار بين أ وب",
+      "hook": "بنضيع أيام وأسابيع بنقارن بين خيارين اتنين بس: 'أقبل العرض ده ولا أفضل في شركتي؟' وحابسين نفسنا في سجن الاختيار الثنائي.",
+      "key_phrase": "لو الخيارين دول اتمسحوا من الوجود، إيه الحل التالت اللي هفكر فيه؟"
+    }
+  },
+  {
     "id": "2026-12-09_leadership_intent-based-delegation",
     "number": 343,
     "patch_number": 73,

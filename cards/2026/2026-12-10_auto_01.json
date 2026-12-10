@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-10_auto_01",
+  "created_at": "2026-12-10T22:00:05.088239+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-10_learning_retrieval-blank-sheet",
+      "created_at": "2026-12-10T22:00:05.088239+00:00",
+      "topic": "learning",
+      "tags": [
+        "learning",
+        "retention",
+        "study-skills"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Close the tab and write two bullet points from memory",
+        "hook": "You highlight an entire article, feel like a genius, and forget 90% of it by tomorrow morning.",
+        "action": "The second you finish reading a section, close your screen or book. Force yourself to write down the core takeaway in two sentences purely from memory before checking again.",
+        "key_phrase": "",
+        "when": "Right after reading an article, book chapter, or finishing a tutorial.",
+        "why": "Recognition feels like mastery, but recall builds actual neural pathways. The slight struggle to remember forces long-term storage.",
+        "example": "Finished reading an article on team feedback? Don't bookmark it and leave. Minimize the browser, open your notes, and type: 'Feedback must address the deliverable, not the trait. Deliver it within 24 hours.'",
+        "mistake": "Re-reading and highlighting sentences multiple times, mistaking familiarity with actual comprehension."
+      },
+      "ar": {
+        "title": "اقفل الصفحة واكتب نقطتين بس من ذاكرتك",
+        "hook": "بتفضل تظلل بالأصفر في المقال أو الكتاب وتحس إنك فهمت كل حاجة، وتاني يوم الصبح تكتشف إنك ناسي 90% منه.",
+        "action": "أول ما تخلص قراية فقرة أو جزء، اقفل الشاشة أو الكتاب فوراً. اعصر مخك واكتب الخلاصة في سطرين من ذاكرتك من غير ما تبص.",
+        "key_phrase": "",
+        "when": "أول ما تخلص مقال، فصل من كتاب، أو فيديو تعليمي.",
+        "why": "عينك لما بتشوف الكلام بتحس إنه مألوف وتفتكر إنك حفظته، لكن المجهود اللي مخك بيعمله عشان يسترجع المعلومة هو اللي بيثبتها بجد.",
+        "example": "لسه مخلص مقال عن إزاي تدي ملاحظات للشغل؟ بدل ما تحفظ اللينك وتجري، صغّر المتصفح واكتب في نوت: 'الملاحظة تكون على الشغل مش على شخصية اللي عمله، ولازم تتقال خلال 24 ساعة.'",
+        "mistake": "إنك تعيد قراية وتظليل الكلام كذا مرة، فاكر إن العين لما تشوف الكلام كتير يبقى كدة دخل دماغك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You just finished an insightful 15-minute business case study. What is the most effective way to retain it?",
+          "options": [
+            "Re-read the entire case study slowly with a yellow highlighter.",
+            "Close the document and write the core lesson in your own words from memory.",
+            "Save the URL in your bookmarks folder to reference whenever needed.",
+            "Copy and paste the executive summary into your digital notes folder."
+          ],
+          "explanation": "Active recall forces the brain to retrieve information without visual cues, cementing neural connections. Passive re-reading creates an illusion of competence."
+        },
+        "ar": {
+          "question": "لسه مخلص قراءة دراسة حالة مهمة في 15 دقيقة. إيه أضمن طريقة تخلي المعلومة تثبت في دماغك؟",
+          "options": [
+            "تعيد قراءة الحالة كلها بالراحة ومعاك قلم تظليل أصفر.",
+            "تقفل الملف خالص وتكتب الدرس الأساسي بأسلوبك ومن ذاكرتك.",
+            "تحفظ رابط المقال في المفضلة عشان ترجع له وقت ما تحتاجه.",
+            "تنسخ الملخص التنفيذي اللي في أول المقال وتحطه في ملف الملاحظات."
+          ],
+          "explanation": "الاسترجاع النشط بيجبر المخ إنه يدور على المعلومة ويطلعها بنفسه من غير غش، وده اللي بيبني الذاكرة الحقيقية بعكس القراءة السلبية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-10_productivity_landing-strip-setup",
+      "created_at": "2026-12-10T22:00:05.088239+00:00",
+      "topic": "productivity",
+      "tags": [
+        "productivity",
+        "focus",
+        "work-habits"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Set a 2-minute runway before shutting your laptop",
+        "hook": "Starting work at 9:00 AM usually means staring blankly at your desktop for 20 minutes wondering what to touch first.",
+        "action": "At the end of your workday, open the exact file you need for tomorrow morning, write the first sentence or bullet, and leave it maximized on screen.",
+        "key_phrase": "",
+        "when": "During the final 5 minutes of your workday.",
+        "why": "Starting friction is always highest when you must decide where to begin. Eliminating the first decision lets you enter flow immediately.",
+        "example": "Tomorrow you need to draft a budget proposal. At 5:58 PM today, open the spreadsheet, write 'Section 1: Q3 Software Subscriptions' in cell A1, and leave your laptop. Tomorrow at 9:00 AM, you simply continue typing.",
+        "mistake": "Closing every app and relying on tomorrow morning's willpower to decide what task deserves your energy."
+      },
+      "ar": {
+        "title": "جهّز مدرج الهبوط لدقيقة بكرة الأولى",
+        "hook": "أول ما بتفتح لابتوبك الساعة 9 الصبح، بتفضل مبلم قدام الشاشة تلت ساعة ومش عارف تبدأ بإيه ولا منين.",
+        "action": "في آخر دقيقتين من يوم شغل النهاردة، افتح الملف بالظبط اللي ناوي تبدأ بيه بكرة، واكتب فيه أول سطر أو كلمة، وسيبه مفتوح في وشك.",
+        "key_phrase": "",
+        "when": "في آخر خمس دقايق قبل ما تقفل جهازك وتمشي.",
+        "why": "أصعب طاقة بتستهلكها هي طاقة اتخاذ قرار 'أبدأ بإيه؟'. لما بتلغي القرار ده من أول اليوم، بتدخل في التركيز على طول بدون مقاومة.",
+        "example": "بكرة وراك كتابة تقرير للمدير. الساعة 4:58 النهاردة، افتح ملف الوورد، اكتب عنوان 'تقرير مبيعات شهر مايو'، وسيب الشاشة كدة. بكرة الساعة 9 هتدخل تكمل كتابة فوراً.",
+        "mistake": "إنك تقفل كل البرامج وتسيب سطح المكتب فاضي، معتمد إنك الصبح هيكون عندك نشاط تقرر هتعمل إيه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "It is 5:30 PM and you are wrapping up work. What shutdown action best protects your focus tomorrow morning?",
+          "options": [
+            "Write a 15-item to-do list covering every task for the rest of the week.",
+            "Close all tabs so your computer is completely clean and fresh tomorrow.",
+            "Open the exact file for tomorrow's primary task and type the opening line.",
+            "Check your email one last time to make sure nothing came in during the last 10 minutes."
+          ],
+          "explanation": "Leaving the immediate next step primed removes startup friction and bypasses morning decision fatigue."
+        },
+        "ar": {
+          "question": "الساعة 5:30 وبتفنش يومك في الشغل. إيه أحسن حركة تعملها تحمي تركيزك لتاني يوم الصبح؟",
+          "options": [
+            "تكتب لستة طويلة فيها 15 مهمة لازم تخلصهم باقي الأسبوع.",
+            "تقفل كل الصفحات والبرامج عشان تبدأ على نظافة الصبح.",
+            "تفتح الملف بتاع أهم مهمة لبكرة وتكتب فيه أول سطر وتسيبه جاهز.",
+            "تبص بصة أخيرة على الإيميلات عشان تتأكد إن مفيش إيميل جه في آخر عشر دقايق."
+          ],
+          "explanation": "تجهيز أول خطوة عملية بيشيل المقاومة النفسية الصبح ويخليك تبدأ فوراً من غير ما تضيع وقت وطاقة في الحيرة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-10_decision_making_vanishing-options-test",
+      "created_at": "2026-12-10T22:00:05.088239+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "decision-making",
+        "problem-solving",
+        "clarity"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the Vanishing Options Test when stuck between A and B",
+        "hook": "We waste days agonizing over whether to accept Job Offer A or stay at Job B, trapped in false binary thinking.",
+        "action": "Pretend both of your current options vanished overnight. Ask yourself: 'If neither of these existed, what would I do next?'",
+        "key_phrase": "If neither option was on the table, what else could I do?",
+        "when": "When you are paralyzed between two mediocre or equally stressful choices.",
+        "why": "Human brains narrow down to binary fights ('Option A vs Option B') to save mental effort, hiding creative alternatives that are often superior.",
+        "example": "'Should I hire an expensive agency or keep struggling alone?' Vanishing test: Assume the agency went bankrupt and you can't do it alone. The breakthrough: hire a freelance consultant for 4 hours a month to guide you.",
+        "mistake": "Endlessly weighing pros and cons between two flawed choices without searching for Option C."
+      },
+      "ar": {
+        "title": "طبق اختبار 'اختفاء الاختيارات' لما تحتار بين أ وب",
+        "hook": "بنضيع أيام وأسابيع بنقارن بين خيارين اتنين بس: 'أقبل العرض ده ولا أفضل في شركتي؟' وحابسين نفسنا في سجن الاختيار الثنائي.",
+        "action": "اتخيل إن الحلين اللي قدامك دول اختفوا تماماً فجأة ومن المستحيل تختارهم. اسأل نفسك: 'لو الاتنين دول مش متاحين نهائياً، كنت هعمل إيه؟'",
+        "key_phrase": "لو الخيارين دول اتمسحوا من الوجود، إيه الحل التالت اللي هفكر فيه؟",
+        "when": "لما تلاقي نفسك محتار ومزنوق بين اختيارين ومش مرتاح لأي واحد فيهم بنسبة 100%.",
+        "why": "المخ بيستسهل ويقفل المسألة على 'ده أو ده' عشان يوفر طاقة، وده بيعميك عن حلول تالتة بتكون أذكى وأوفر بكتير.",
+        "example": "'أجيب شركة تسويق غالية ولا أفضل أعمل الإعلانات بنفسي وأتعطل؟' تخيل الاتنين مش موجودين: الحل التالت طلع استشارة ساعتين أسبوعياً مع خبير يعلمك التريكات ويوجهك.",
+        "mistake": "إنك تقعد تعمل جداول مميزات وعيوب ليل نهار بين حلين فيهم مشاكل، بدل ما تفكر في حل تالت مبتكر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A manager is torn between firing an underperforming lead or keeping them and suffering missed deadlines. How can they break the deadlock?",
+          "options": [
+            "Assume both firing and keeping them in that role are impossible, and brainstorm alternatives.",
+            "Flip a coin and observe their gut reaction during the flip.",
+            "Make an extensive pro/con spreadsheet weighing every past project mistake.",
+            "Ask their team to vote anonymously on whether the lead should stay."
+          ],
+          "explanation": "Assuming both existing choices are banned forces you to discover alternatives, such as moving the lead to an individual contributor role."
+        },
+        "ar": {
+          "question": "مدير محتار بقاله أسبوع: يمشّي قائد الفريق عشان أدائه ضعيف، ولا يسيبه ويتحمل التأخير في التسليمات. إيه أصح تصرف عشان يكسر الحيرة دي؟",
+          "options": [
+            "يفترض إن الخيارين دول مستحيلين (لا هيمشيه ولا هيسيبه في نفس المنصب) ويدور على بديل تالت.",
+            "يرمي عملة في الهوا ويشوف قلبه هيميل لأي اختيار قبل ما العملة تنزل.",
+            "يعمل جدول مقارنة طويل جداً يكتب فيه كل غلطة وتأخير حصل قبل كدة.",
+            "يعمل تصويت سري للفريق ويسألهم لو عايزين الشخص ده يفضل ولا يمشي."
+          ],
+          "explanation": "افتراض إن الحلين مش متاحين بيجبر العقل يخترع حلول بديلة، زي إنه ينقله لدور فني متخصص من غير إدارة ناس."
+        }
+      }
+    },
+    {
+      "id": "2026-12-10_meetings_silent-three-minute-write",
+      "created_at": "2026-12-10T22:00:05.088239+00:00",
+      "topic": "meetings",
+      "tags": [
+        "meetings",
+        "collaboration",
+        "leadership"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Start brainstorming with 3 minutes of absolute silence",
+        "hook": "You ask: 'Any ideas on how to fix this drop in sales?' The loudest extrovert shouts first, and everyone else just nods along.",
+        "action": "Before opening the floor, instruct everyone to spend 3 minutes writing down their best 3 ideas on sticky notes or a blank doc in complete silence.",
+        "key_phrase": "We'll take 3 minutes of quiet time to write down ideas before anyone speaks.",
+        "when": "At the start of any creative brainstorming or root-cause problem-solving meeting.",
+        "why": "The first voiced opinion anchors the entire room. Silent writing prevents groupthink and gives quieter, analytical thinkers equal airtime.",
+        "example": "Team lead: 'Before we discuss Q4 targets, timer starts now: 3 minutes, no talking, write your top 2 priorities on the digital whiteboard.' Result: 12 diverse ideas instead of just the manager's favorite.",
+        "mistake": "Asking for immediate open discussion, which guarantees the loudest or most senior voice dictates the outcome."
+      },
+      "ar": {
+        "title": "ابدأ أي عصف ذهني بـ 3 دقايق سكوت تام",
+        "hook": "أول ما تقول في الاجتماع: 'حد عنده أفكار نصلح بيها المشكلة؟'، أعلى صوت في القاعة بيهبد أول فكرة، والباقي كله بيهز راسه وخلاص.",
+        "action": "قبل ما تفتح باب الكلام لأي حد، اطلب من كل الموجودين 3 دقايق صمت يكتبوا فيها أفضل 3 أفكار في ورقة أو شيت مشترك بدون أي مقاطعة.",
+        "key_phrase": "هناخد 3 دقايق سكوت تام نكتب فيها أفكارنا قبل ما حد يفتح بقه.",
+        "when": "في أول أي اجتماع لحل مشكلة معقدة أو توليد أفكار جديدة.",
+        "why": "أول فكرة بتتقال بصوت عالي بتشد تفكير كل الناس وراها (Anchoring). الكتابة في صمت بتمنع القطيع وبتطلع أفكار الناس الهادية والذكية.",
+        "example": "المدير: 'قبل ما نتكلم عن الحملة الجديدة، التايمر هيبدأ حالا: 3 دقايق صمت، كل واحد يكتب فكرتين في النوت عنده'. النتيجة: طلعوا بـ 10 أفكار مختلفة بدل ما يكرروا فكرة المدير.",
+        "mistake": "إنك تسيب النقاش مفتوح بالصوت من أول ثانية، وده بيخلي أعلى صوت أو أقدم موظف هو اللي يفرض رأيه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You are hosting a product strategy meeting and want fresh, unbiased ideas from junior and senior teammates alike. What should you do first?",
+          "options": [
+            "Ask the most senior engineer to present their vision so juniors know the baseline.",
+            "Go around the circle clockwise and force each person to pitch an idea out loud.",
+            "Open the floor to whoever raises their hand first to build early energy.",
+            "Give everyone 3 minutes of silence to write their thoughts before speaking."
+          ],
+          "explanation": "Silent writing strips away social hierarchy and vocal dominance, allowing everyone to think independently without being anchored by others."
+        },
+        "ar": {
+          "question": "بتدير اجتماع عشان تطلعوا بأفكار لمنتج جديد، وعايز تسمع أفكار جريئة وغير متوقعة من المبتدئين والخبراء في الفريق. إيه أحسن خطوة تبدأ بيها؟",
+          "options": [
+            "تخلي أقدم مهندس يتكلم الأول عشان يرسم خط الأساس للشباب الصغير.",
+            "تلف عليهم بالدور في دايرة وكل واحد لازم يقف ويقول فكرته بصوت عالي فوراً.",
+            "تفتح الباب للي يرفع إيده الأول عشان تسخن الاجتماع وتعمل حماس.",
+            "تديهم 3 دقايق سكوت تام كل واحد يكتب أفكاره على ورقة قبل ما أي حد يتكلم."
+          ],
+          "explanation": "الكتابة في صمت بتلغي هيبة المناصب وضغط الأصوات العالية، وبتخلي كل واحد يعبر عن رأيه المستقل قبل ما يتأثر بكلام زمايله."
+        }
+      }
+    },
+    {
+      "id": "2026-12-10_money_cart-cooldown-log",
+      "created_at": "2026-12-10T22:00:05.088239+00:00",
+      "topic": "money",
+      "tags": [
+        "money",
+        "budgeting",
+        "spending"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Move online impulse buys to a 72-hour wishlist",
+        "hook": "It's midnight, you see a gadget that promises to change your life, and one click later your paycheck is gone.",
+        "action": "Whenever you feel the urge to buy a non-essential item online, bookmark it in a '72-Hour Cooldown' folder instead of adding to cart. Delete it if you still don't care after three days.",
+        "key_phrase": "",
+        "when": "The exact moment you are about to tap 'Buy Now' on an unbudgeted item.",
+        "why": "Online checkout funnels are designed to exploit dopamine spikes. A 72-hour delay lets your neurochemistry reset so logic regains control.",
+        "example": "You see a $70 ergonomic mouse on sale. Don't check out. Put it in your 'Cooldown' folder with the date: 'Oct 14'. On Oct 17, you look at it and realize your current mouse works fine. Instant $70 saved.",
+        "mistake": "Relying on sheer willpower in the middle of a checkout screen while high on dopamine."
+      },
+      "ar": {
+        "title": "انقل أي مشتريات عاطفية لفولدر انتظار 72 ساعة",
+        "hook": "الساعة 12 بالليل، طلعلك إعلان أداة 'هتغير حياتك'، وبضغطة واحدة على الشاشة تلاقي ربع المرتب طار.",
+        "action": "أول ما تجيلك رغبة تشتري حاجة مش أساسية أونلاين، اوعى تدوس 'شراء الآن'. احفظها في فولدر اسمه 'انتظار 72 ساعة' وماتلمسهاش غير بعد 3 أيام.",
+        "key_phrase": "",
+        "when": "اللحظة اللي صباعك رايح فيها يدوس إتمام الشراء لحاجة مكنتش مخطط ليها.",
+        "why": "مواقع التسوق مصممة تستغل فورة الدوبامين اللحظية في دماغك. مهلة الـ 72 ساعة بتخلي كيميا مخك تهدى والمنطق يرجع يحكم.",
+        "example": "شوفت كوتشي عليه خصم جامد بـ 2500 جنيه. بلاش تدفع. حطه في المفضلة واكتب تاريخ النهاردة. بعد 3 أيام لما ترجع تبص، هتلاقي نفسك مش محتاجه وكنت هتجيبه لمجرد الحماس. مبروك وفرت 2500 جنيه.",
+        "mistake": "إنك تعتمد على قوة إرادتك وإنت ماسك الموبايل في عز ما الإعلان مشعلل رغبتك في الشراء."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You see an ad for a discounted smartwatch at 11:30 PM and feel an intense urge to buy it. What is the most financially disciplined move?",
+          "options": [
+            "Buy it immediately because the flash sale might expire by morning.",
+            "Save the item link in a 72-hour cooling folder and close the shopping app.",
+            "Text a friend right now to ask whether you deserve a reward this month.",
+            "Tell yourself you will skip buying coffee all next month to balance it out."
+          ],
+          "explanation": "Adding a mandatory time delay deflates impulse dopamine spikes, enabling you to evaluate actual utility rather than emotional cravings."
+        },
+        "ar": {
+          "question": "الساعة 11:30 بالليل وطلعلك إعلان ساعة ذكية عليها عرض مغري جداً وحسيت برغبة قوية إنك تشتريها حالا. إيه أذكى تصرف مالي تعمله؟",
+          "options": [
+            "تشتريها فوراً عشان العرض ميروحش عليك وممكن يخلص الصبح.",
+            "تحفظ اللينك في فولدر انتظار 72 ساعة وتقفل التطبيق تماماً.",
+            "تبعت لصاحبك تسأله هل إنت تستاهل تكافئ نفسك بالحاجة دي الشهر ده ولا لأ.",
+            "تشتريها وتوعد نفسك إنك مش هتشرب قهوة برة البيت الشهر الجاي عشان تعوض تمنها."
+          ],
+          "explanation": "إدخال مسافة زمنية إجبارية بيكسر فورة الدوبامين اللحظية، وبيخليك تقيم المنفعة الحقيقية للحاجة بعيداً عن حماس اللحظة."
+        }
+      }
+    }
+  ]
+}

@@ -1,11 +1,86 @@
 {
-  "generated_at": "2026-12-09T20:25:27.086481+00:00",
-  "total_files": 73,
-  "total_patches": 73,
-  "total_cards": 343,
+  "generated_at": "2026-12-10T22:07:04.696098+00:00",
+  "total_files": 76,
+  "total_patches": 76,
+  "total_cards": 358,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-10_auto_03",
+      "path": "cards/2026/2026-12-10_auto_03.json",
+      "date": "2026-12-10",
+      "created_at": "2026-12-10T22:03:16.817897+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-10_psychology_preempt-defensiveness-labeling",
+        "2026-12-10_business_calculate-cost-of-inaction",
+        "2026-12-10_career_the-i-intend-to-update",
+        "2026-12-10_decision_making_two-way-door-heuristic",
+        "2026-12-10_leadership_what-do-you-recommend-redirect"
+      ],
+      "patch_number": 76,
+      "card_numbers": [
+        354,
+        355,
+        356,
+        357,
+        358
+      ],
+      "min_number": 354,
+      "max_number": 358
+    },
+    {
+      "batch_id": "2026-12-10_auto_02",
+      "path": "cards/2026/2026-12-10_auto_02.json",
+      "date": "2026-12-10",
+      "created_at": "2026-12-10T22:01:37.786813+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-10_learning_immediate-recall-dump",
+        "2026-12-10_negotiation_labeling-unspoken-fears",
+        "2026-12-10_persuasion_autonomy-opt-out",
+        "2026-12-10_pricing_range-bracketing",
+        "2026-12-10_productivity_sticky-note-starting-line"
+      ],
+      "patch_number": 75,
+      "card_numbers": [
+        349,
+        350,
+        351,
+        352,
+        353
+      ],
+      "min_number": 349,
+      "max_number": 353
+    },
+    {
+      "batch_id": "2026-12-10_auto_01",
+      "path": "cards/2026/2026-12-10_auto_01.json",
+      "date": "2026-12-10",
+      "created_at": "2026-12-10T22:00:05.088239+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-10_learning_retrieval-blank-sheet",
+        "2026-12-10_productivity_landing-strip-setup",
+        "2026-12-10_decision_making_vanishing-options-test",
+        "2026-12-10_meetings_silent-three-minute-write",
+        "2026-12-10_money_cart-cooldown-log"
+      ],
+      "patch_number": 74,
+      "card_numbers": [
+        344,
+        345,
+        346,
+        347,
+        348
+      ],
+      "min_number": 344,
+      "max_number": 348
+    },
     {
       "batch_id": "2026-12-09_auto_03",
       "path": "cards/2026/2026-12-09_auto_03.json",

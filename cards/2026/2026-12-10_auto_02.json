@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-10_auto_02",
+  "created_at": "2026-12-10T22:01:37.786813+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-10_learning_immediate-recall-dump",
+      "created_at": "2026-12-10T22:01:37.786813+00:00",
+      "topic": "learning",
+      "tags": [
+        "memory",
+        "focus",
+        "study"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Close the Tab and Write 3 Bullets from Memory",
+        "hook": "You just spent 30 minutes reading an insightful article, and by tomorrow morning, you will remember zero percent of it.",
+        "action": "The second you finish an article or chapter, hide it completely. Write 3 bullet points summarizing the core insight strictly from memory before doing anything else.",
+        "key_phrase": "Do not reread; reconstruct.",
+        "when": "Right after finishing any book chapter, long-form post, or tutorial video.",
+        "why": "Recognition creates an illusion of competence; pulling information out of your brain under friction is what builds physical neural pathways.",
+        "example": "Instead of highlighting half a PDF, Sarah closed her browser and typed 3 messy sentences summarizing the framework. Two weeks later, she still used it in client calls.",
+        "mistake": "Highlighting text and assuming passive rereading equals retention."
+      },
+      "ar": {
+        "title": "اقفل الصفحة واكتب ٣ نقط من الذاكرة علطول",
+        "hook": "بتقعد تقرأ في مقال أو كتاب نص ساعة كاملة، وتاني يوم الصبح بتكون ناسي ٩٠٪ من اللي قريته كأنك ما فتحتوش.",
+        "action": "أول ما تخلص فيديو أو فصل في كتاب، اقفله تماماً واجبر نفسك تكتب ٣ نقط سريعة باللي فاكره من غير ما تبص في المصدر قبل ما تنقل على حاجة تانية.",
+        "key_phrase": "بلاش تعيد قراءة.. استرجع من دماغك",
+        "when": "أول ما تخلص أي مقال طويل، فصل في كتاب، أو فيديو تعليمي.",
+        "why": "عينك لما بتشوف الكلام تاني بتخدعك إنك فاهمه، لكن المجهود اللي مخك بيبذله عشان يعصر نفسه ويفتكر هو اللي بيثبت المعلومة بجد.",
+        "example": "بدل ما سارة تقعد تلوّن بالماركر على نص الـ PDF، قفلت اللابتوب وكتبت ٣ سطور سريعة من الذاكرة. بعد أسبوعين كانت لسه بتشرح الفكرة لعميل من غير تردد.",
+        "mistake": "تظليل الكلام بالماركر وإعادة قراءته وتخيل إنك كدة حفظته وفهمته."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You just finished a 20-minute video explaining a new software tool. What is the most effective next step to retain it?",
+          "options": [
+            "Rewatch the video at 1.5x speed to reinforce the visuals.",
+            "Close the video and immediately write down the main workflow steps from memory.",
+            "Screenshot the summary slides and save them into a desktop folder.",
+            "Highlight the auto-generated transcript while listening to background music."
+          ],
+          "explanation": "Active recall with zero cues forces synaptic retrieval, creating durable memory, whereas rewatching or saving screenshots produces a false sense of mastery."
+        },
+        "ar": {
+          "question": "لسه مخلص فيديو مدته ٢٠ دقيقة بيشرح أداة جديدة للشغل. إيه أحسن خطوة تعملها حالا عشان متنساش؟",
+          "options": [
+            "تعيد الفيديو بسرعة 1.5x عشان تأكد على الصور اللي شفتها.",
+            "تقفل الفيديو فوراً وتكتب الخطوات الأساسية من ذاكرتك من غير ما تبص.",
+            "تاخد سكرين شوت للسلايدات الملخصة وتحفظها في فولدر على الديسك توب.",
+            "تظلل على التفريغ النصي للفيديو وأنت مشغل مزيكا هادية في الخلفية."
+          ],
+          "explanation": "إنك تجبر مخك يسترجع الخطوات من غير أي مساعدة هو اللي بيبني الذاكرة، إنما السكرين شوتس وإعادة المشاهدة بتديك وهم إنك فاهم وخلاص."
+        }
+      }
+    },
+    {
+      "id": "2026-12-10_negotiation_labeling-unspoken-fears",
+      "created_at": "2026-12-10T22:01:37.786813+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "deals",
+        "communication"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Name Their Quiet Hesitation Before They Object",
+        "hook": "When a prospect suddenly pauses and squints at your proposal, pitching harder makes them defensive. Naming their fear disarms them.",
+        "action": "Spot their non-verbal hesitation and articulate their unspoken concern out loud using an observational starter.",
+        "key_phrase": "It feels like you are worried this rollout might disrupt your team's day-to-day work.",
+        "when": "When the other party suddenly goes quiet, leans back, or shows visible resistance to a proposal.",
+        "why": "Labeling negative emotions diminishes amygdala activity; people relax once they realize they do not need to fight to be understood.",
+        "example": "Buyer leaned back looking tense. Ali didn't discount; he said, 'It seems like you're concerned we won't hit the launch date.' The buyer sighed in relief: 'Exactly, last vendor burned us.'",
+        "mistake": "Rushing to justify your price or offer features when you sense awkward hesitation."
+      },
+      "ar": {
+        "title": "سمّي تخوّفهم المستخبي قبل ما ينطقوا بيه",
+        "hook": "أول ما العميل يسكت فجأة بعد ما سمع تفاصيل الشغل، محاولتك إنك تبرر وتدافع بتخليه يعاند ويقفل منك أكتر.",
+        "action": "لاحظ ترددهم وقول التخوف اللي في بالهم في جملة هادية ومحايدة تبدأ بـ 'شكله كدة...' أو 'حاسس إنك قلقان من...'.",
+        "key_phrase": "شكلك قلقان إن طريقة الشغل دي تربك الموظفين وتعطلهم عن شغلهم اليومي.",
+        "when": "لما الطرف التاني يسكت فجأة، يرجع ضهره لورا، أو يبان عليه التردد من غير ما يتكلم.",
+        "why": "لما بتسمي القلق بصوت عالي، الضغط النفسي اللي عنده بيهدى، لأنه بيحس إنه مش محتاج يدافع عن نفسه لأنك فهمته خلاص.",
+        "example": "العميل كشر وسكت. علي مبررش السعر، قال بهدوء: 'شكلك مقلق منتأخرش في التسليم؟' العميل اتنهد وقاله: 'بالظبط، الشركة اللي فاتت بهدلتنا في المواعيد.'",
+        "mistake": "إنك ترتبك وتبدأ تقدم خصومات أو تبريرات طويلة أول ما تلاحظ صمت الطرف التاني."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You present a new 6-month contract term. The client folds their arms, frowns, and stays silent. What should you say?",
+          "options": [
+            "We can immediately drop the term to 3 months if 6 months is too difficult for you.",
+            "Let me walk you through all the features again so you understand the ROI better.",
+            "It seems like locking into a six-month commitment feels risky for your cash flow right now.",
+            "Silence means consent, so should we move forward with the signature?"
+          ],
+          "explanation": "Labeling their probable unspoken fear directly validates their concern without making unnecessary concessions before uncovering the real root problem."
+        },
+        "ar": {
+          "question": "عرضت عقد مدته ٦ شهور، العميل ربّع إيديه، كشّر، وسكت خالص. إيه أصح رد تقوله؟",
+          "options": [
+            "ممكن ننزل المدة لـ ٣ شهور حالا لو الـ ٦ شهور صعبة عليكم.",
+            "خليني أشرحلك المميزات تاني عشان تتأكد إنك كسبان من العرض ده.",
+            "شكلك حاسس إن الالتزام بـ ٦ شهور مخاطرة على السيولة عندكم دلوقتي.",
+            "السكوت علامة الرضا، يبقى نتوكل على الله ونمضي العقد؟"
+          ],
+          "explanation": "إنك تسمي التخوف المحتمل بهدوء بيخليه يفتح قلبه ويتكلم من غير ما ترمي تنازلات على الفاضي وأنت لسه مش عارف المشكلة فين بالظبط."
+        }
+      }
+    },
+    {
+      "id": "2026-12-10_persuasion_autonomy-opt-out",
+      "created_at": "2026-12-10T22:01:37.786813+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "influence",
+        "communication"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Add 'You're Free to Say No' to Dissolve Pushback",
+        "hook": "People rarely reject reasonable proposals because of facts; they reject them because humans despise feeling forced.",
+        "action": "Right before asking someone for a commitment or favor, explicitly reaffirm that they are completely free to decline.",
+        "key_phrase": "Please feel completely free to decline if the timing is off, but would you be open to...",
+        "when": "When requesting a high-stakes favor, intro meeting, or project sign-off from a busy person.",
+        "why": "Psychological reactance triggers an automatic 'no' when freedom feels threatened. Explicitly granting autonomy restores agency and openness.",
+        "example": "Mona asked a busy VP: 'Feel zero pressure to say yes, but would you be open to a 10-minute critique of this deck?' He agreed in 5 minutes because he didn't feel cornered.",
+        "mistake": "Using pushy urgency phrases like 'You can't afford to miss this opportunity'."
+      },
+      "ar": {
+        "title": "قول 'براحتك تماماً ترفض' عشان تكسر المقاومة",
+        "hook": "الناس مبترفضش الطلبات المعقولة عشان مش منطقية، بيرفضوها عشان أي إنسان بيكره يحس إنه محشور ومجبور يوافق.",
+        "action": "قبل ما تطلب طلب أو خدمة من حد، فكره بشكل صريح ومباشر إنه كامل الحرية يرفض من غير أي إحراج.",
+        "key_phrase": "براحتك تماماً ترفض لو وقتك مش سامح، بس هل يناسبك...",
+        "when": "لما تطلب خدمة كبيرة، مقابلة، أو موافقة من شخص وقته ضيق أو مسؤول.",
+        "why": "طبيعة الإنسان النفسية بترفض فوراً لو حس إن حريته مهددة. لما تديله حق الرفض الأول، دفاعاته بتنزل وبيفكر في الطلب بموضوعية.",
+        "example": "منى طلبت من مدير مشغول: 'براحتك خالص ترفض، بس لو وقتك يسمح بعشر دقايق تبص على البريزنتيشن؟' وافق فوراً عشان محسش إنها بتلوي دراعه.",
+        "mistake": "استخدام أسلوب الضغط والزن زي 'دي فرصة متتفوتش ولازم توافق دلوقتي'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You need a warm introduction from a very busy mentor to a potential investor. How should you frame your ask?",
+          "options": [
+            "Totally understand if you're not comfortable doing this right now, but would you be open to introducing me to Sarah?",
+            "You know how much this means for my career, so please make this introduction today.",
+            "Since I introduced you to a contact last month, it would be fair to connect me to Sarah.",
+            "Can you introduce me to Sarah? It will only take you exactly 30 seconds."
+          ],
+          "explanation": "Explicitly preserving their autonomy removes reactance, making them feel respected and far more likely to grant the favor willingly."
+        },
+        "ar": {
+          "question": "محتاج ترشيح وتوصية من شخص خبير ومشغول جداً لمستثمر، إيه أحسن صياغة تطلب بيها؟",
+          "options": [
+            "متفهم جداً لو شايف الوقت مش مناسب أو مش حابب تعمل ده، بس هل يناسبك تعرّفني على سارة؟",
+            "أنت عارف الخطوة دي مصيرية لمستقبلي إزاي، ياريت تبعتلي إيميل التوصية النهاردة.",
+            "زي ما ظبطلك ميعاد مع العميل الشهر اللي فات، ياريت تردلي الجميل وتوصلني بسارة.",
+            "ممكن تعرفني على سارة؟ الموضوع مش هياخد من وقتك أكتر من ٣٠ ثانية بالظبط."
+          ],
+          "explanation": "لما تديله مساحة كاملة يرفض باحترام، بتشيل عنه عبء الإحراج والإجبار، فبيوافق برغبته ومن غير تردد."
+        }
+      }
+    },
+    {
+      "id": "2026-12-10_pricing_range-bracketing",
+      "created_at": "2026-12-10T22:01:37.786813+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "sales",
+        "consulting"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Quote a Wide Bracket Before Giving a Single Price",
+        "hook": "A prospect asks 'How much will this cost?' Blurt out a single flat rate, and you get instant sticker shock or leave thousands behind.",
+        "action": "Give a realistic low-to-high bracket anchored by the extremes of project complexity, then ask where their expectations land inside that range.",
+        "key_phrase": "Typical builds range between $6,000 for bare essentials and $15,000 for full custom integrations. Where does your priority sit?",
+        "when": "When an unqualified prospect demands an immediate quote before scope is finalized.",
+        "why": "Anchoring the top end makes your middle price look reasonable, while testing their financial seriousness without locking you into a bad contract.",
+        "example": "When a lead asked 'What's your fee?', Kareem replied: 'Engagements typically run from $4,000 to $10,000 depending on integrations.' The client said, 'We're around $7,000.' Deal saved.",
+        "mistake": "Giving one specific number on the spot before understanding scope, boxing yourself into a low margin."
+      },
+      "ar": {
+        "title": "ارمي رينج واسع قبل ما تدب رقم محدد",
+        "hook": "العميل يسألك فجأة: 'المشروع ده هيكلفني كام؟' لو دبّيت رقم واحد، يا إما هيتخض ويهرب، يا إما هتضيع على نفسك مكسب كبير.",
+        "action": "اديله رينج أسعار واقعي من الحد الأدنى للحد الأقصى حسب التعقيد، واسأله ميزانيته أو أولوياته بتميل لأنهي حتة في الرينج ده.",
+        "key_phrase": "المشاريع اللي شبه دي بتتحرك بين ٤٠ ألف للشغل الأساسي وتوصل لـ ٩٠ ألف بالتفاصيل الكاملة.. أولوياتكم رايحة فين في المساحة دي؟",
+        "when": "لما عميل يزنقك في السؤال عن السعر قبل ما تدرسوا تفاصيل ومتطلبات المشروع سوا.",
+        "why": "الرقم العالي بيعمل صدمة إيجابية تخلّي المتوسط يبان معقول جداً، وفي نفس الوقت بتعرف هو جاهز يدفع ولا بيضيع وقتك من غير ما تزنق نفسك برقم تندم عليه.",
+        "example": "عميل قال لكريم: 'بتاخد كام؟' كريم قاله: 'بنتحرك بين ٣٠ لـ ٧٠ ألف حسب حجم السيستم.' العميل رد: 'إحنا مجهزين حوالي ٥٠.' الصفقة مشيت بذكاء.",
+        "mistake": "إنك تتسرع وتقول رقم واحد ثابت في التليفون من غير ما تفهم حجم الشغل فتلبس في مشروع خسران."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "On a discovery call, a lead says: 'Just give me a rough ballpark figure right now.' What is the safest strategic answer?",
+          "options": [
+            "I cannot give you any price until we sign a discovery NDA and complete a 4-hour audit.",
+            "Our flat hourly rate is $120, so just multiply that by whatever hours we end up taking.",
+            "It usually costs exactly $5,000 for everyone we work with.",
+            "Depending on depth, past setups run between $5k for basic setups and $14k for automated systems. Where are you leaning?"
+          ],
+          "explanation": "Giving a defined bracket anchors their expectations, surfaces their real budget ceiling, and preserves your pricing flexibility without stalling the conversation."
+        },
+        "ar": {
+          "question": "في أول مكالمة تعارف، العميل ضغط عليك: 'قولي كدة رينج ع السريع في المتوسط بتكلفوا كام؟' إيه أحسن رد تكتيكي؟",
+          "options": [
+            "مستحيل أديك أي سعر خالص إلا لما نعمل فحص كامل للشغل ياخد ٤ ساعات الأول.",
+            "ساعتنا بـ ٥٠ دولار، شوف المشروع هياخد كام ساعة واضربهم في بعض.",
+            "هو رقم ثابت لكل الناس بنشتغل المشروع ده بـ ٢٠ ألف جنيه بالظبط.",
+            "عادة المشاريع دي بتتحرك بين ٢٠ ألف للباقة الأساسية وتوصل لـ ٥٥ ألف للشغل المتكامل.. أنتم أولوياتكم أقرب لأنهي جنب؟"
+          ],
+          "explanation": "الرينج المزدوج بيحط سقف منطقي ويشوف قدرة العميل المالية من غير ما يورطك في رقم محدد قبل ما تشوف أبعاد الشغل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-10_productivity_sticky-note-starting-line",
+      "created_at": "2026-12-10T22:01:37.786813+00:00",
+      "topic": "productivity",
+      "tags": [
+        "habits",
+        "focus",
+        "work"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Stick Tomorrow's First Action to Your Keyboard Tonight",
+        "hook": "Your morning momentum dies during the 20 minutes spent staring at a chaotic desktop, asking yourself: 'What should I do first?'",
+        "action": "At end-of-day shutdown, write only one concrete micro-action on a sticky note and place it directly over your closed laptop or keyboard.",
+        "key_phrase": "Open spreadsheet X and update row 14.",
+        "when": "During the final 5 minutes of your workday before shutting down your computer.",
+        "why": "Decision fatigue is highest before momentum begins. Pre-deciding the exact entry step eliminates morning task paralysis entirely.",
+        "example": "Tarek stopped keeping a 20-item to-do list open. He stuck a note: 'Write intro paragraph for Client Proposal.' Next morning, he started typing within 30 seconds of sitting down.",
+        "mistake": "Ending your day with 15 open browser tabs hoping tomorrow-you will remember what to do."
+      },
+      "ar": {
+        "title": "الزق أول خطوة لصبح بكرة على الكيبورد من بالليل",
+        "hook": "طاقتك الصبح بتضيع في أول تلت ساعة وأنت قاعد قدام الشاشة مشتت وبتسأل نفسك: 'أبدأ منين النهاردة؟'",
+        "action": "قبل ما تقفل جهازك بالليل، اكتب خطوة واحدة محددة جداً على ورقة نوت صغيرة والزقها على الكيبورد أو فوق اللابتوب المقفول.",
+        "key_phrase": "افتح فايل إكسل مبيعات وحدث العمود رقم ٤.",
+        "when": "في آخر ٥ دقايق في يوم شغلك قبل ما تقوم من على المكتب.",
+        "why": "المخ بيعاني من شلل البدايات لما يصحى يلاقي اختيارات كتير. لما تحسم أول خطوة بالليل، بتلغي حيرة الصبح وبتبدأ جري على طول.",
+        "example": "طارق بطل يسيب ٢٠ تاب مفتوحة في البراوزر، وبقى يلزق ورقة: 'اكتب أول إيميل للمورد'. الصبح، بدأ شغل في أول دقيقة من غير ما يفتح السوشيال ميديا.",
+        "mistake": "إنك تقفل الشغل وتسيب وراك لستة مهام عايمة من غير ما تحدد النقطة اللي هتدوس منها أول ثانية الصبح."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Which of these sticky note instructions best eliminates tomorrow morning's startup friction?",
+          "options": [
+            "Be productive and finish the quarterly marketing strategy.",
+            "Open doc 'Campaign_Draft' and write the headline for slide 3.",
+            "Check all unread emails and catch up on Slack channels.",
+            "Work hard on whatever is most urgent on your project board."
+          ],
+          "explanation": "A hyper-specific micro-action requires zero decision-making energy, allowing you to bypass morning procrastination and build immediate momentum."
+        },
+        "ar": {
+          "question": "أنهي جملة من دول لو اتكتبت على النوت بالليل هتقضي تماماً على تردد الصبح؟",
+          "options": [
+            "شد حيلك وخلص خطة التسويق بتاعة الربع الجديد.",
+            "افتح ملف 'مسودة_الحملة' واكتب عنوان السلايد رقم ٣.",
+            "راجع كل الإيميلات اللي ماردتش عليها ورسايل سلاك.",
+            "ركز واشتغل على أكتر حاجة مهمة في التودو ليست."
+          ],
+          "explanation": "الخطوة الفيزيائية المحددة بالاسم والمكان مابتطلبش أي مجهود في التفكير الصبح، فبتخليك تدخل في مود الشغل في ثواني."
+        }
+      }
+    }
+  ]
+}
