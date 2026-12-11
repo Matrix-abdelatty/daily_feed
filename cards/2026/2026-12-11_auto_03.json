@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-11_auto_03",
+  "created_at": "2026-12-11T23:01:36.343075+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-11_business_kill-dead-features",
+      "created_at": "2026-12-11T23:01:36.343075+00:00",
+      "topic": "business",
+      "tags": [
+        "churn",
+        "product",
+        "growth"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Cut dead features before building new ones",
+        "hook": "Founders think users churn because features are missing. Usually, users leave because they are overwhelmed by clutter.",
+        "action": "Pull a monthly feature-usage report. Identify tools used by under 5% of active users, set a sunset date, and purge them to streamline onboarding.",
+        "key_phrase": "We are sunsetting this tool so we can focus entirely on what you use most.",
+        "when": "When customer churn rises despite shipping every requested upgrade.",
+        "why": "Every unused feature adds cognitive overhead, slows the interface, and bloats support costs without generating revenue.",
+        "example": "Team: 'Users find the dashboard confusing, let's add onboarding tooltips.' Founder: 'No, let's delete the unused analytics tab.' Support tickets dropped 22% in a month.",
+        "mistake": "Adding tutorials and help guides to fix confusion caused by product bloat."
+      },
+      "ar": {
+        "title": "امسح الخصائص الميتة قبل ما تبني جديد",
+        "hook": "فاكر إن العميل بيمشي عشان ناقصه أوبشن جديد؟ في الغالب بيمشي عشان تاه وسط 50 زرار ملهومش لازمة.",
+        "action": "طلع تقرير بالخصائص اللي بيستخدمها أقل من 5% من عملائك. حدد ميعاد توقفها، وامسحها تمامًا عشان تخفف التجربة.",
+        "key_phrase": "هنوقف الخاصية دي عشان نركز كل وقتنا في الحاجات اللي بتفرق معاك بجد.",
+        "when": "لما تلاقي العملاء بيهربوا رغم إنك عمال تضيف خصائص طول الوقت.",
+        "why": "كل زرار زيادة بيشتت عين العميل ويزود ضغط خدمة العملاء من غير ما يدخل لك جنيه واحد.",
+        "example": "التيم: 'العملاء تايهين في الصفحة الرئيسية، تعال نعمل جولة شرح!' المدير: 'لأ، امسحوا تاب التحليلات اللي محدش فتحه بقاله 6 شهور.' الشكاوى قلت 22% علطول.",
+        "mistake": "إنك تعمل فيديوهات شرح عشان تعالج زحمة ودربكة كان حلها إنك تمسح من الأساس."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Your product's new user churn is high, and support says users feel lost. What should you do first?",
+          "options": [
+            "Build a complex multi-step guided tour explaining every button",
+            "Audit feature usage and remove or hide tools barely anyone uses",
+            "Offer a 20% discount coupon to any user about to cancel",
+            "Add three new customization settings to please power users"
+          ],
+          "explanation": "Pruning dead features reduces cognitive load immediately. Adding more tours or settings just adds more friction on top of an already confusing layout."
+        },
+        "ar": {
+          "question": "العملاء الجداد بيهربوا بسرعة وخدمة العملاء بتقول الناس تايهة في السيستم. تعمل إيه أول خطوة؟",
+          "options": [
+            "تعمل جولة تدريبية إجبارية بالخطوات تشرح كل زرار في الشاشة",
+            "تشوف إيه الخصائص اللي محدش بيفتحها وتلغيها أو تخبيها من الواجهة",
+            "تبعت خصم 20% لأي عميل بيقرر يلغي اشتراكه",
+            "تزود إعدادات تخصيص زيادة عشان ترضي العملاء المحترفين"
+          ],
+          "explanation": "شيل الحاجات الزيادة بيقلل تشتيت العميل فورًا. لو عملت جولة أو زودت زراير، أنت بتزود التعقيد فوق التعقيد."
+        }
+      }
+    },
+    {
+      "id": "2026-12-11_career_forwardable-updates",
+      "created_at": "2026-12-11T23:01:36.343075+00:00",
+      "topic": "career",
+      "tags": [
+        "visibility",
+        "promotion",
+        "management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Send forwardable 3-bullet updates to your boss",
+        "hook": "Your boss wants to show off your wins to leadership, but they are too exhausted to rewrite your rambling Slack messages.",
+        "action": "End big milestones with an email formatted so cleanly that your manager can click 'Forward' to the VP without editing a single word.",
+        "key_phrase": "Quick executive recap below if you'd like to pass it up:",
+        "when": "When finishing a cross-functional project or fixing a costly incident.",
+        "why": "Managers advocate for staff who make them look competent and prepared with zero extra effort required.",
+        "example": "'Hey Sara, project is done. Quick executive recap below if you'd like to pass it up: - Cut server costs by 14% ($4k/mo) - Zero downtime migration - Finished 3 days ahead of target.'",
+        "mistake": "Dumping raw technical logs or long conversational paragraphs that require your boss to summarize."
+      },
+      "ar": {
+        "title": "ابعت لمديرك ملخص جاهز يتعمله Forward للقيادات",
+        "hook": "مديرك نفسه يشكر في شغلك قدام المدير الكبير، بس مكسل يعيد صياغة رغيك ورسائلك الطويلة.",
+        "action": "لما تخلص إنجاز كبير، ابعت إيميل منظم في 3 نقط واضحة، بحيث مديرك يدوس 'Forward' للمدير العام من غير ما يعدل حرف.",
+        "key_phrase": "ملخص تنفيذي سريع لو حابب تبعته للإدارة فوق:",
+        "when": "أول ما تقفل مشروع كبير أو تحل مشكلة حرجة وفرت فلوس أو وقت.",
+        "why": "المدير بيدعم ويرقي الموظف اللي بيخليه يظهر بمظهر شاطر قدام الإدارة من غير أي مجهود إضافي منه.",
+        "example": "'يا سارة قفلنا المشروع خلاص، ملخص تنفيذي لو حابة تبعتيه للإدارة: - وفرنا 14% من مصاريف السيرفرات ($4k شهريًا) - النقل تم بدون دقيقة عطل - سلمنا قبل الميعاد بـ 3 أيام.'",
+        "mistake": "إنك تبعت 5 فويس نوتس أو كلام مرصوص ورا بعضه يخلي مديرك محتاج ساعة عشان يفهم أنت عملت إيه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You just cut company checkout drop-offs by 8%. How should you share this with your busy manager?",
+          "options": [
+            "Send an audio note explaining every step of the testing pipeline",
+            "Wait until your annual review in 6 months so it looks like a bigger package",
+            "Send a crisp 3-bullet email formatted so they can forward it straight to the VP",
+            "Post a long celebratory LinkedIn post and tag your manager"
+          ],
+          "explanation": "A forwardable bulleted summary lets your manager immediately broadcast your impact upward with zero effort on their part."
+        },
+        "ar": {
+          "question": "قللت نسبة إلغاء الطلبات في الموقع بنسبة 8%. إزاي تبلّغ مديرك المشغول بالموضوع ده؟",
+          "options": [
+            "تبعتله فويس نوت 4 دقايق تشرح كل تجربة عملتها بالتفصيل",
+            "تستنى تقييمك السنوي كمان 6 شهور عشان تقولها مع باقي الشغل",
+            "تبعت إيميل في 3 نقط بالأرقام يقدر يدوس عليه فورورد للـ VP علطول",
+            "تكتب بوست طويل على لينكد إن وتعمل لمديرك تاج"
+          ],
+          "explanation": "الملخص الجاهز المباشر بيخلي مديرك يقدر يتباهى بنجاحك للإدارة العليا بضغطة زرار واحدة من غير ما يضيع وقته."
+        }
+      }
+    },
+    {
+      "id": "2026-12-11_communication_pre-meeting-alignment",
+      "created_at": "2026-12-11T23:01:36.343075+00:00",
+      "topic": "communication",
+      "tags": [
+        "stakeholders",
+        "meetings",
+        "influence"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Never pitch a controversial idea cold in a big room",
+        "hook": "Boardroom ambushes happen when you surprise leaders. Veteran operators win the vote before stepping into the room.",
+        "action": "Hold 5-minute pre-alignment chats with key dissenters. Ask for their feedback early and incorporate one recommendation into your slide.",
+        "key_phrase": "I wanted to run this draft by you first so we don't blindside your team tomorrow.",
+        "when": "Before presenting major budget shifts, restructuring, or policy changes.",
+        "why": "People attack surprises publicly to protect status; consulting them beforehand transforms them into co-owners of your plan.",
+        "example": "Before proposing a new CRM, Karim showed slide 4 to the Sales Director over coffee: 'What feels risky here?' She flagged training time. Karim added a training budget, and she supported him during the all-hands.",
+        "mistake": "Treating a big meeting as a dramatic reveal rather than a formal ratification of pre-agreed terms."
+      },
+      "ar": {
+        "title": "إوعى تفاجئ الإدارة باقتراح تقيل في اجتماع عام",
+        "hook": "المعارك في قاعات الاجتماعات بتخسرها لو فاجئت الناس. الشاطر بيضمن الموافقة قبل ما يفتح باب القاعة أصلاً.",
+        "action": "قابل المعارضين الأساسيين 5 دقايق قبل الميعاد. اطلب رأيهم في الفكرة مبكرًا، وحط اقتراح منهم في العرض بتاعك.",
+        "key_phrase": "حبيت أفرّجك على المسوّدة دي الأول عشان نتأكد إنها مش هتعمل أي مشاكل لفريقك بكرة.",
+        "when": "قبل ما تعرض فكرة مصيرية زي تغيير سياسة، تغيير ميزانية، أو هيكلة تيم.",
+        "why": "الناس لما بتتفاجئ قدام الكل بتعارض تلقائيًا عشان تحمي مكانتها، لكن لما تاخد رأيهم على انفراد بيبقوا شركاء في القرار.",
+        "example": "قبل ما يقترح سيستم جديد، قعد كريم مع مدير المبيعات: 'إيه اللي مقلقك هنا؟' قاله: 'التدريب هياخد وقت.' كريم حط بند تدريب في السلايد، ومدير المبيعات دعمه في الاجتماع.",
+        "mistake": "إنك تتعامل مع الاجتماع الكبير كأنه مسرحية هتعمل فيها مفاجأة 'إبهار' للجميع."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You want to introduce a mandatory new workflow that Marketing will likely resist. What is your best move?",
+          "options": [
+            "Review the draft 1-on-1 with the Head of Marketing before the broad meeting to gather their concerns",
+            "Present it as a sudden dramatic reveal in the big cross-team meeting so they can't prepare counters",
+            "Send an email with the new policy at 9 PM on a Sunday and skip the meeting entirely",
+            "Ask the CEO to force the policy down everyone's throat without hearing feedback"
+          ],
+          "explanation": "Pre-wiring isolates objections in a low-stakes 1-on-1 and turns potential blockers into collaborators."
+        },
+        "ar": {
+          "question": "عايز تطبق نظام شغل جديد وموظفي التسويق غالبًا هيعترضوا عليه. أحسن تصرف إيه؟",
+          "options": [
+            "تقعد مع مدير التسويق 1-on-1 قبل الاجتماع بيوم وتسمع مخاوفه وتعدل العرض سوا",
+            "تفاجئهم بالفكرة فجأة في الاجتماع العام عشان متديهمش فرصة يجهزوا ردود",
+            "تبعت السياسة في إيميل مفاجئ يوم الجمعة بالليل ومتعملش أي اجتماعات",
+            "تطلب من المدير العام يفرض القرار بالعافية عليهم بدون نقاش"
+          ],
+          "explanation": "إنك تكسب الأطراف الصعبة قبل الاجتماع بيمتص غضبهم ويخليهم يحسوا إنهم جزء من صناعة القرار بدل ما يقفوا ضدك قدام الناس."
+        }
+      }
+    },
+    {
+      "id": "2026-12-11_decision_making_two-way-doors",
+      "created_at": "2026-12-11T23:01:36.343075+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "speed",
+        "risk",
+        "frameworks"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Classify decisions as one-way or two-way doors",
+        "hook": "We waste 80% of our deliberation time arguing over decisions that can be undone in less than 5 minutes.",
+        "action": "Ask: 'If this goes wrong, can we walk back through the door easily?' If yes, decide immediately with 70% data. If no, slow down.",
+        "key_phrase": "This is a two-way door decision—let's ship it today and revert if metrics drop.",
+        "when": "When meetings spin in endless circles over reversible operational choices.",
+        "why": "Speed creates learning. Over-analyzing reversible choices yields diminishing returns while destroying operational velocity.",
+        "example": "Team debates landing page button colors for 40 minutes. Lead steps in: 'This is a two-way door. Green launches at 2 PM. If click-through drops by Friday, we switch back. Next topic.'",
+        "mistake": "Treating low-stakes, reversible choices with the caution of irreversible corporate mergers."
+      },
+      "ar": {
+        "title": "صنف قراراتك: باب خروج ورجوع ولا باب اتجاه واحد؟",
+        "hook": "بنضيع 80% من وقتنا في خناقات وتفكير على قرارات تافهة نقدر نصلحها في 5 دقايق لو طلعت غلط.",
+        "action": "اسأل نفسك: 'لو القرار ده فشل، ينفع نرجع خطوة لورا بسهولة؟' لو ينفع، قرر فورًا بـ 70% معلومات. لو لا، اهدى وادرس كويس.",
+        "key_phrase": "القرار ده باب يودّي ويجيب؛ تعال نجرّبه النهاردة ونرجّعه لو الأرقام نزلت.",
+        "when": "لما تلاقي المناقشات بتلف في دواير مقفولة عشان قرارات تشغيلية عادية ممكن تتعدل.",
+        "why": "السرعة في التنفيذ بتعلمك أكتر من التفكير النظري؛ والتدقيق الزايد في قرارات سهلة الرجوع بيعطل نمو الشغل.",
+        "example": "التيم بقالهم ساعة بيتخانقوا على لون زرار الدفع: أخضر ولا أزرق؟ المدير قالهم: 'ده قرار باب رايح جاي، نزل الأخضر دلوقتي ولو التحويل قل للجمعة نقلبه أزرق، شكراً.'",
+        "mistake": "إنك تعامل القرارات السهلة اللي تتعدل في ثواني بنفس خوف وتردد القرارات المصيرية اللي مفيهاش رجوع."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "Your team has debated for two weeks over whether to test a new weekly newsletter cadence. What is the smartest move?",
+          "options": [
+            "Hire an external agency to run a month-long focus group study",
+            "Cancel the newsletter completely until you have 100% certainty",
+            "Schedule three more brainstorming meetings with the full team",
+            "Treat it as a two-way door: run it for 2 weeks, track unsubscribe rates, and revert if bad"
+          ],
+          "explanation": "Sending a weekly email is a classic two-way door: it takes zero capital and can be reverted immediately if unsubscribes rise."
+        },
+        "ar": {
+          "question": "التيم بقاله أسبوعين بيتخانق هل نبعت الإيميل الأسبوعي للعملاء مرتين في الأسبوع بدل مرة. أذكى تصرف إيه؟",
+          "options": [
+            "تأجر شركة استشارات خارجية تعمل أبحاث سوق لمدة شهر",
+            "تلغي فكرة الإيميل خالص لحد ما تتأكدوا بنسبة 100% من نجاحها",
+            "تعمل 3 اجتماعات عصف ذهني زيادة مع التيم كله للتصويت",
+            "تعتبره قرار رايح-جاي: جرب أسبوعين، وشوف لو الناس لغت الاشتراك ارجع فورًا للنظام القديم"
+          ],
+          "explanation": "إرسال إيميل تجريبي قرار تقدر ترجع فيه في ثانية؛ فالتجربة العملية السريعة أحسن وأرخص بكتير من أسبوعين نقاش."
+        }
+      }
+    },
+    {
+      "id": "2026-12-11_leadership_micro-behavior-praise",
+      "created_at": "2026-12-11T23:01:36.343075+00:00",
+      "topic": "leadership",
+      "tags": [
+        "feedback",
+        "coaching",
+        "recognition"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Praise the micro-behavior, not the outcome",
+        "hook": "Generic praise like 'great presentation' feels fake and teaches nothing. Precision praise builds repeat high performers.",
+        "action": "Name the specific hidden choice they made and explain the chain reaction it caused for the team.",
+        "key_phrase": "When you paused and rephrased their budget question, you defused their defensiveness instantly.",
+        "when": "Immediately after an employee executes a difficult or nuanced task successfully.",
+        "why": "People can't replicate 'be amazing', but they can easily replicate a distinct behavioral tactic you highlighted.",
+        "example": "Bad: 'Awesome demo today!' Good: 'The way you answered their pricing pushback by showing the ROI calculator first instead of defending costs was brilliant. Keep that exact playbook.'",
+        "mistake": "Giving fluffy, one-line praises ('good job team') that sound like automated polite noise."
+      },
+      "ar": {
+        "title": "امدح الحركة الذكية اللي عملها، مش النتيجة بس",
+        "hook": "كلمة 'تسلم إيدك يا وحش' بتدخل من ودن وتخرج من التانية. المدح المفصّل هو اللي بيصنع موظف عبقري.",
+        "action": "شاور على الحركة المحددة اللي عملها في الموقف، واشرح له الحركة دي غيرت مجرى النقاش إزاي.",
+        "key_phrase": "حركتك لما سكت ثانيتين ووضحت سؤاله تاني بدلت توتر العميل وخليته يهدى ويوافق.",
+        "when": "أول ما موظف عندك يتصرف تصرف ذكي في موقف صعب أو معقد.",
+        "why": "الموظف مبيعرفش يكرر كلمة 'خليك جامد'، بس يقدر يكرر نفس التكتيك الحرفي اللي أنت سميته وشكرته عليه.",
+        "example": "بدل ما تقول: 'عاش يا هندسة العرض كان روعة!' قول له: 'حركتك لما فتحت الإكسيل قدامهم أول ما اتكلموا في السعر قفلت النقاش لصالحنا. كررها دايماً.'",
+        "mistake": "إنك ترمي مدح عام عايم وسط الكلام يخلي الموظف يحس إنك بتسلك له وخلاص."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A junior rep just successfully closed a tough, skeptical prospect. Which feedback drives the best long-term growth?",
+          "options": [
+            "'Great job today! You are truly a natural-born salesperson!'",
+            "'The way you validated their timeline concern before quoting the price kept them engaged—repeat that on your next calls.'",
+            "'Glad we got the money, now hurry up and hit your monthly quota.'",
+            "'Not bad, but next time make sure you speak 10% faster so we save time.'"
+          ],
+          "explanation": "Option B reinforces a specific, reproducible psychological tactic rather than vague talent or pressure."
+        },
+        "ar": {
+          "question": "موظف مبيعات جديد قفل ديل مع عميل كان مقرف ومشكك طول القعدة. إيه أفضل طريقة تشكره بيها؟",
+          "options": [
+            "'تسلم إيدك يا بطل، أنت مولود بياع شاطر بالفطرة!'",
+            "'عجبني جدًا إنك طمنته على مواعيد التسليم الأول قبل ما تقول السعر، ده اللي خلاهم يهدوا، ثبت الطريقة دي دايماً.'",
+            "'مبروك الفلوس دخلت، شد حيلك بقى عشان التارجت لسه فاضل فيه كتير.'",
+            "'كويس، بس المرة الجاية اتكلم أسرع شوية عشان نخلص الاجتماع بدري.'"
+          ],
+          "explanation": "الاختيار التاني بيحدد التكنيك الصح اللي اتعمل بالضبط، فالموظف يعرف يكرره تاني في كل مكالمة بيع جاية."
+        }
+      }
+    }
+  ]
+}

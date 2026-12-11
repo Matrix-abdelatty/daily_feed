@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-11_auto_02",
+  "created_at": "2026-12-11T22:57:09.838764+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-11_meetings_prewire-the-room",
+      "created_at": "2026-12-11T22:57:09.838764+00:00",
+      "topic": "meetings",
+      "tags": [
+        "stakeholders",
+        "alignment",
+        "influence"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Pre-wire key decisions before the meeting starts",
+        "hook": "Ever pitched a great proposal only to watch the room tear it apart? The real meeting always happens before the calendar invite.",
+        "action": "Hold 5-minute 1-on-1 chats with key skeptics and decision-makers 24 hours prior. Incorporate their feedback early so they arrive defending your plan.",
+        "key_phrase": "I wanted to run this draft by you privately to get your input before presenting tomorrow.",
+        "when": "Proposing a major strategic shift, budget ask, or controversial policy.",
+        "why": "People resist being surprised in public. Private previews remove defensive posturing and make them co-owners of your idea.",
+        "example": "Sarah stopped by Tom's desk: 'Hey Tom, here is our budget cut draft. What potential landmines do you see for your team?' Tom suggested adjusting timeline milestones. Next day, Tom was the first to speak in favor.",
+        "mistake": "Unveiling a high-stakes proposal to a group all at once and expecting spontaneous alignment."
+      },
+      "ar": {
+        "title": "جس النبض في الدردشة الفردية قبل الاجتماع الكبير",
+        "hook": "دخلت اجتماع بفكرة عبقرية ولقيت الناس بتسلخ فيها؟ القرارات الحقيقية بتتاخد في الطرقة قبل ميعاد الاجتماع.",
+        "action": "خد 5 دقايق مع صناع القرار والناس الصعبة قبل الاجتماع بيوم. اعرض الفكرة وخد ملاحظاتهم، عشان يدخلوا يدافعوا معاك.",
+        "key_phrase": "كنت حابب أسمع رأيك في المسودة دي على انفراد قبل ما نعرضها في ميتنج بكرة.",
+        "when": "لما تكون داخل تقترح ميزانية كبيرة، أو تغيير خطة، أو قرار عليه خلاف.",
+        "why": "الناس بتكره المفاجآت قدام الكل وبتتحفز للدفاع. لما توريهم الفكرة على انفراد، بيحسوا إنهم شركاء فيها مش مفروضة عليهم.",
+        "example": "كريم عدى على مكتب طارق: 'يا طارق دي مسودة تعديل الشفتات، إيه المشاكل اللي شفتها لتيمك؟' طارق عدل نقطة في الجدول. تاني يوم في الميتنج، طارق كان أول واحد شجع القرار.",
+        "mistake": "تفاجئ الناس بقرار أو اقتراح مصيري لأول مرة في ميتنج جماعي ومستني تصفيق."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You have a proposal that reduces another department's headcount. What is the most effective approach?",
+          "options": [
+            "Present it directly in the all-hands meeting so they cannot dodge the numbers publicly.",
+            "Meet their department head one-on-one before the meeting to walk through the logic and hear concerns.",
+            "Send the slide deck 10 minutes before the meeting with no explanation.",
+            "Avoid mentioning their department until someone else brings it up."
+          ],
+          "explanation": "A one-on-one preview diffuses emotional defensiveness and lets you address their objections without an audience watching."
+        },
+        "ar": {
+          "question": "عندك خطة هتقلل أفراد من قسم تاني. إيه أذكى تصرف تعمله قبل الاجتماع؟",
+          "options": [
+            "تعرضها فجأة في الميتنج الكبير عشان يتحرجوا وميعرفوش يتهربوا من الأرقام.",
+            "تقعد مع مدير القسم ده لوحدكم قبل الميتنج وتفهمه المنطق وتسمع تخوفاته بهدوء.",
+            "تبعت البريزنتيشن قبل الميعاد بعشر دقائق على الإيميل وماتتكلمش.",
+            "تتجاهل الكلام عن قسمهم وتسيبهم يلاحظوا لوحدهم في نص الميتنج."
+          ],
+          "explanation": "القعدة الفردية بتكسر حدة الدفاع النفسي وبتديك فرصة تفهم اعتراضاته وتظبط خطتك قبل العرض الرسمي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-11_negotiation_diminishing-precise-concessions",
+      "created_at": "2026-12-11T22:57:09.838764+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "pricing",
+        "counter-offers",
+        "bargaining"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use shrinking, non-round concessions to signal your limit",
+        "hook": "Dropping your price in round chunks ($1,000, then $500) screams: 'I still have plenty of room to cut!'",
+        "action": "Make each counter-offer smaller than the previous one, and end on a precise, non-round number. This proves mathematical exhaustion.",
+        "key_phrase": "I squeezed every margin line. The absolute highest we can go is $14,630.",
+        "when": "The other party keeps pushing for discounts after multiple back-and-forth counter-offers.",
+        "why": "Specific, uneven numbers feel calculated and rigid, while shrinking concession steps signal you have reached your absolute boundary.",
+        "example": "Seller asks $20k. Buyer offers $12k. Seller counters $17k (-$3k drop), then buyer counters $14k. Seller offers $15,400 (-$1.6k drop), then finally $14,850 (-$550 drop). The buyer stopped pushing and accepted.",
+        "mistake": "Giving equal, round reductions repeatedly (like cutting $1,000 three times in a row)."
+      },
+      "ar": {
+        "title": "صغّر تنازلاتك وخلي أرقامك مكسورة عشان تقفل الفصال",
+        "hook": "لما تنزل في السعر بأرقام مقفولة زي ألف جنيه ورا ألف جنيه، العميل بيعرف فوراً إنك لسه بتلعب ومعاك مساحة تنزل تاني.",
+        "action": "خلي كل خطوة تخفيض أصغر من اللي قبلها، واختم دايماً برقم مش مدور وفيه فكة، عشان تحسسه إنك بتحك قاع التكلفة.",
+        "key_phrase": "حسبتها بالمليم بعد خصم المصاريف، أقصى حاجة أقدر أنزلها هي 14,320 جنيه.",
+        "when": "لما تلاقي الطرف التاني مصمم يفاصل ويكرر طلب خصم زيادة بعد جولتين تفاوض.",
+        "why": "الأرقام اللي فيها كسور بتوحي بحسابات دقيقة مش فصال عشوائي، وصغر حجم التنازل بيبعت رسالة نفسية إن البئر نشف.",
+        "example": "بدل ما ينزل من 20 ألف لـ 18 ألف، نزل لـ 17,500، ولما ضغطوا نزل لـ 16,800، وفي الآخر قالهم: 'آخري بالظبط 16,350'. العميل وافق فوراً وبطل ضغط.",
+        "mistake": "التنازل كل مرة بنفس القيمة المقفولة (زي التنازل 1,000 جنيه كل ما العميل يعترض)."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You quoted $10,000. Client offers $7,000. Your first concession was $9,200. Client asks for more. What is your best move?",
+          "options": [
+            "Drop down to $8,400 to show generous willingness to meet in the middle.",
+            "Stay strictly at $9,200 and refuse to speak further.",
+            "Offer $8,870 with an explanation that costs leave no further margin.",
+            "Ask the client: 'What is the absolute lowest you think is fair?'"
+          ],
+          "explanation": "Dropping from $9,200 to $8,870 is a smaller step ($330 vs previous $800) and ends on a precise number, signaling firm limits."
+        },
+        "ar": {
+          "question": "طلبت 10 آلاف. العميل عرض 7 آلاف. أول تخفيض عملته كان 9,200. العميل ضغط تاني وعايز ينزل، تعمل إيه؟",
+          "options": [
+            "تنزل على 8,400 عشان تبان متساهل وتخلص البيعة في النص.",
+            "تثبت على 9,200 وماتردش على أي نقاش تاني.",
+            "تنزل لـ 8,870 وتوضح إن دي آخر حسبة للتكلفة بالمليم.",
+            "تسأله: 'طب إيه أقل رقم انت شايفه يرضيك؟'"
+          ],
+          "explanation": "النزول من 9,200 لـ 8,870 خطوة أصغر بكتير من النزلة الأولى وبرقم مش مدور، فبتوصل رسالة قاطعة إن الهامش خلص."
+        }
+      }
+    },
+    {
+      "id": "2026-12-11_pricing_top-down-anchoring",
+      "created_at": "2026-12-11T22:57:09.838764+00:00",
+      "topic": "pricing",
+      "tags": [
+        "anchoring",
+        "proposals",
+        "tiers"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Anchor from the top down when presenting pricing tiers",
+        "hook": "Show your cheap option first, and your core package looks expensive. Flip the sequence, and your core package looks like a bargain.",
+        "action": "Always pitch your premium comprehensive solution first. Then step down to your mid-tier recommendation as the practical, high-value alternative.",
+        "key_phrase": "Our Enterprise program runs at $8,000, but for what you need right now, our Core package at $3,500 delivers 85% of that impact.",
+        "when": "Presenting multi-tier quotes, service packages, or software subscriptions.",
+        "why": "Human brains evaluate cost comparatively against the first reference point introduced. A high initial anchor resets price tolerance instantly.",
+        "example": "A designer used to say: 'Basic logo is $500, full brand kit is $2,000.' Clients bought $500. She reversed it: 'Full identity kit with collateral is $2,500, or just the logo sprint is $1,200.' Her average ticket doubled.",
+        "mistake": "Leading with your lowest base price in an effort not to scare the prospect away."
+      },
+      "ar": {
+        "title": "ابدأ بالعرض الأغلى الأول عشان اللي بعده يبان لقطة",
+        "hook": "لو بدأت كلامك بالباقة الرخيصة، الباقة المتوسطة هتبان مكلفة جداً. اقلب الترتيب وخلي الغالي يخدمك كمرسى سعري.",
+        "action": "اعرض الحل الكامل الأغلى في الأول، وبعدين انزل على الباقة المتوسطة اللي انت أصلاً عايز تبيعها باعتبارها الخيار العملي.",
+        "key_phrase": "الباقة المتكاملة تكلفتها 20 ألف، بس للحالة بتاعتكم دلوقتي، باقة النمو بـ 9 آلاف هتديكوا 90% من النتايج.",
+        "when": "وقت تقديم عروض الأسعار أو الباقات الخدمية متعددة المستويات.",
+        "why": "المخ بيقيس السعر مقارنة بأول رقم بيسمعه. الرقم العالي الأول بيعمل صدمة مقبولة ويخلي أي رقم بعده يبان توفير ومكسب.",
+        "example": "مصمم كان بيقول: 'اللوجو بـ 2,000 والباقة الكاملة بـ 6,000'، العملاء كانوا بياخدوا اللوجو بس. عكس الترتيب: 'الهوية الكاملة بـ 8,000 وباقة البداية بـ 4,000'، مبيعات باقة الـ 4 آلاف ضربت في السقف.",
+        "mistake": "تبدأ بالرخيص عشان خايف تطير العميل، فتزنق نفسك في أقل هامش ربح."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A prospect asks: 'How much do your services cost?' What is the most effective sequence to present?",
+          "options": [
+            "Introduce the high-end full-service tier first ($10k), then transition to the tailored standard tier ($4k).",
+            "State your $1k starter package to hook them, then try to upsell the $4k package later.",
+            "Ask them what their budget is before sharing any pricing numbers.",
+            "Send an itemized menu of 15 individual hourly tasks so they pick what they want."
+          ],
+          "explanation": "Anchoring high first makes the $4k solution feel reasonable and accessible, whereas starting at $1k makes $4k feel overpriced."
+        },
+        "ar": {
+          "question": "عميل دخل يسألك: 'خدماتكم بتكلف كام؟' إيه أفضل ترتيب لعرض الأسعار؟",
+          "options": [
+            "تبدأ بالخدمة الكاملة الشاملة (10 آلاف)، وبعدين تنزل للباقة المناسبة لاحتياجه (4 آلاف).",
+            "تقوله أقل باقة عندنا بألف جنيه، وبعدين تحاول تقنعه يدفع 4 آلاف في الباقة الأكبر.",
+            "ترفض تقول أي رقم وتسأله ميزانيتك كام الأول.",
+            "تبعتله لستة فيها 15 بند بالقطعة وتقوله نقي اللي يعجبك."
+          ],
+          "explanation": "البداية بالرقم الكبير بترفع سقف التوقع، فتبان باقة الـ 4 آلاف معقولة جداً وتوفر للعميل، عكس لو بدأت بألف جنيه."
+        }
+      }
+    },
+    {
+      "id": "2026-12-11_productivity_next-action-bookmark",
+      "created_at": "2026-12-11T22:57:09.838764+00:00",
+      "topic": "productivity",
+      "tags": [
+        "procrastination",
+        "habits",
+        "deep-work"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Leave a 2-minute physical bookmark for tomorrow morning",
+        "hook": "Morning procrastination isn't laziness. It's friction: your brain dreads figuring out where to start. Fix it the night before.",
+        "action": "End your workday by opening the exact document, positioning the cursor, and writing down the first visible 2-minute action.",
+        "key_phrase": "",
+        "when": "Shutting down work for the day on complex, multi-day projects.",
+        "why": "Starting requires significant cognitive activation energy. A precise, frictionless micro-step creates instant momentum and bypasses dread.",
+        "example": "Instead of writing 'Work on Q3 financial model' on his to-do list, Mark left Excel open on his second screen with a yellow sticky note: 'Type November revenue numbers into cells D14:D20.' At 9:00 AM, he started without hesitation.",
+        "mistake": "Closing all windows and leaving vague task reminders like 'Do client proposal' for tomorrow morning."
+      },
+      "ar": {
+        "title": "سيب لنفسك علامة تافهة تكسر بيها كسل أول اليوم",
+        "hook": "التسويف الصبح مش كسل، ده مخك متشتت ومش عارف يدوس فين بالظبط. الحل بيبدأ قبل ما تقفل اللاب إمبارح.",
+        "action": "قبل ما تخلص شغل النهاردة، افتح الفايل وسيب الماوس في مكانه، واكتب لنفسك خطوة تافهة تاخد دقيقتين بس تعملها أول ما تقعد.",
+        "key_phrase": "",
+        "when": "وقت إنهاء يومك العملي وعندك مشروع كبير ومقلق هيكمل معاك كذا يوم.",
+        "why": "البداية أصعب مرحلة وبتاكل طاقة ذهنية كبيرة. لما تجهز حركة بسيطة جداً، بتسحب رجلك للشغل بدون ما تحس بمقاومة داخلية.",
+        "example": "بدل ما يكتب في التو-دو ليست: 'أشتغل على تقرير المبيعات'، ساب ملف الإكسيل مفتوح وحط ورقة: 'اكتب إيرادات شهر أكتوبر في خانة C15'. جه الصبح كتب الرقم، وكرت السبحة وخلص التقرير كله.",
+        "mistake": "تقفل كل البرامج وتكتب تاسك عام زي 'أخلص البروبوزال' وتتفاجئ بالبلوك والكسل تاني يوم."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "Which of these is the most effective 'next-action bookmark' to end your day with?",
+          "options": [
+            "Write 'Finish quarterly marketing deck' on your whiteboard.",
+            "Close all open tabs to keep your desktop clean and peaceful.",
+            "Set an alarm for 8:00 AM labeled 'Hard work starts now'.",
+            "Leave the slide deck open on slide 4 with the note: 'Write the 3 bullet points for client retention.'"
+          ],
+          "explanation": "Specific physical actions with the workspace pre-loaded eliminate cognitive startup friction and bypass procrastination."
+        },
+        "ar": {
+          "question": "أي من دول يعتبر أفضل 'علامة بداية' تسيبها لنفسك قبل ما تقفل يومك؟",
+          "options": [
+            "تكتب على الوايت بورد: 'أخلص بريزنتيشن التسويق'.",
+            "تقفل كل التابات والبرامج عشان تبدأ بروقان تاني يوم.",
+            "تظبط منبه 8 الصبح مكتوب عليه 'التركيز والجدعنة'.",
+            "تسيب السلايد رقم 4 مفتوحة وعليها نوت: 'اكتب تلات نقط عن أرقام التجديدات الشهرية'."
+          ],
+          "explanation": "تجهيز الشاشة وتحديد خطوة فيزيكال صغيرة بيشيل الحيرة الصباحية وبيخليك تندمج في الشغل في دقيقة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-11_sales_no-oriented-checkin",
+      "created_at": "2026-12-11T22:57:09.838764+00:00",
+      "topic": "sales",
+      "tags": [
+        "follow-up",
+        "ghosting",
+        "prospecting"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Revive ghosted prospects with a No-oriented email",
+        "hook": "Asking 'Are you still interested?' triggers guilt and makes ghosted prospects avoid you. Make it safe for them to say 'No' instead.",
+        "action": "Send a one-line email engineered for a negative answer. People feel safe and in control when saying no, which prompts immediate clarification.",
+        "key_phrase": "Have you completely given up on this project?",
+        "when": "A hot lead stops responding after you send a formal quote or contract.",
+        "why": "Saying 'Yes' feels like a trap or commitment, causing friction. Saying 'No' protects their autonomy and compels them to explain their true status.",
+        "example": "After 2 weeks of silence, Omar sent his prospect: 'Have you walked away from the CRM upgrade?' Within 40 minutes, the client replied: 'No, absolutely not! Our CFO was out sick. Reviewing contract tomorrow.'",
+        "mistake": "Sending needy follow-ups like: 'Just checking in to see if you had a chance to review my email!'"
+      },
+      "ar": {
+        "title": "رجع العميل اللي بيطنشك بسؤال إجابته 'لأ'",
+        "hook": "جملة 'بطمن لو لسه مهتم؟' بتحسس العميل بالذنب والضغط فيهرب أكتر. اسأله سؤال يرتاح وهو بيقول عليه 'لأ'.",
+        "action": "ابعت إيميل أو رسالة واتساب من سطر واحد تخلي رده التلقائي 'لأ'. الناس بتحس بالأمان والسيطرة لما ترفض، فترد بسرعة.",
+        "key_phrase": "هل لغيتوا فكرة المشروع ده تماماً وصرفتوا نظر؟",
+        "when": "لما عميل كان متحمس جداً وفجأة يختفي وميردش بعد ما استلم عرض السعر.",
+        "why": "كلمة 'أيوه' بتخوف العميل لأنها التزام، لكن كلمة 'لأ' بتديه راحة نفسية وتخليه يشرح موقفه الحقيقي من غير إحراج.",
+        "example": "بعد أسبوعين تطنيش، رامي بعت للعميل: 'هل قفلتوا ملف تدريب الموظفين خلاص؟' العميل رد في نص ساعة: 'لأ طبعاً يا رامي، بس كان عندنا جرد سنوي. هكلمك بكرة نمضي العقد.'",
+        "mistake": "تبعت رسائل شحاتة زي: 'بطمن عليك لعل المانع خير، شوفت الإيميل بتاعي؟'"
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A prospect hasn't replied to your proposal in 10 days. Which follow-up message has the highest response rate?",
+          "options": [
+            "Just checking in to see if you have any feedback on our deck?",
+            "Have you decided to shelve this project for now?",
+            "Did you see my previous three emails?",
+            "Can we jump on a quick 5-minute call right now?"
+          ],
+          "explanation": "Asking if they shelved the project triggers an urge to correct you ('No, we didn't!') without feeling pushed into a premature sale."
+        },
+        "ar": {
+          "question": "عميل بقاله 10 أيام ماردش على عرض السعر بتاعك. إيه أنسب رسالة تبعتها تخليه يرد؟",
+          "options": [
+            "حبيت أطمن عليك وأشوف لو عندك أي ملاحظات على العرض؟",
+            "هو حضراتكم قررتوا تأجلوا الموضوع ده خالص الفترة دي؟",
+            "هو الإيميل بتاعي موصلش لحضرتك؟ بعت 3 مرات ومفيش رد.",
+            "ممكن نطلع مكالمة سريعة 5 دقايق دلوقتي نتفق؟"
+          ],
+          "explanation": "السؤال بيخليه يدافع عن نفسه ويقول 'لأ مأجلناش'، وده بيفتح سكة الكلام من غير ضغط بيع رخيص."
+        }
+      }
+    }
+  ]
+}

@@ -1,5 +1,365 @@
 [
   {
+    "id": "2026-12-11_leadership_micro-behavior-praise",
+    "number": 373,
+    "patch_number": 79,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "feedback",
+      "coaching",
+      "recognition"
+    ],
+    "created_at": "2026-12-11T23:01:36.343075+00:00",
+    "file": "cards/2026/2026-12-11_auto_03.json",
+    "en": {
+      "title": "Praise the micro-behavior, not the outcome",
+      "hook": "Generic praise like 'great presentation' feels fake and teaches nothing. Precision praise builds repeat high performers.",
+      "key_phrase": "When you paused and rephrased their budget question, you defused their defensiveness instantly."
+    },
+    "ar": {
+      "title": "امدح الحركة الذكية اللي عملها، مش النتيجة بس",
+      "hook": "كلمة 'تسلم إيدك يا وحش' بتدخل من ودن وتخرج من التانية. المدح المفصّل هو اللي بيصنع موظف عبقري.",
+      "key_phrase": "حركتك لما سكت ثانيتين ووضحت سؤاله تاني بدلت توتر العميل وخليته يهدى ويوافق."
+    }
+  },
+  {
+    "id": "2026-12-11_decision_making_two-way-doors",
+    "number": 372,
+    "patch_number": 79,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "speed",
+      "risk",
+      "frameworks"
+    ],
+    "created_at": "2026-12-11T23:01:36.343075+00:00",
+    "file": "cards/2026/2026-12-11_auto_03.json",
+    "en": {
+      "title": "Classify decisions as one-way or two-way doors",
+      "hook": "We waste 80% of our deliberation time arguing over decisions that can be undone in less than 5 minutes.",
+      "key_phrase": "This is a two-way door decision—let's ship it today and revert if metrics drop."
+    },
+    "ar": {
+      "title": "صنف قراراتك: باب خروج ورجوع ولا باب اتجاه واحد؟",
+      "hook": "بنضيع 80% من وقتنا في خناقات وتفكير على قرارات تافهة نقدر نصلحها في 5 دقايق لو طلعت غلط.",
+      "key_phrase": "القرار ده باب يودّي ويجيب؛ تعال نجرّبه النهاردة ونرجّعه لو الأرقام نزلت."
+    }
+  },
+  {
+    "id": "2026-12-11_communication_pre-meeting-alignment",
+    "number": 371,
+    "patch_number": 79,
+    "topic": "communication",
+    "level": "advanced",
+    "tags": [
+      "stakeholders",
+      "meetings",
+      "influence"
+    ],
+    "created_at": "2026-12-11T23:01:36.343075+00:00",
+    "file": "cards/2026/2026-12-11_auto_03.json",
+    "en": {
+      "title": "Never pitch a controversial idea cold in a big room",
+      "hook": "Boardroom ambushes happen when you surprise leaders. Veteran operators win the vote before stepping into the room.",
+      "key_phrase": "I wanted to run this draft by you first so we don't blindside your team tomorrow."
+    },
+    "ar": {
+      "title": "إوعى تفاجئ الإدارة باقتراح تقيل في اجتماع عام",
+      "hook": "المعارك في قاعات الاجتماعات بتخسرها لو فاجئت الناس. الشاطر بيضمن الموافقة قبل ما يفتح باب القاعة أصلاً.",
+      "key_phrase": "حبيت أفرّجك على المسوّدة دي الأول عشان نتأكد إنها مش هتعمل أي مشاكل لفريقك بكرة."
+    }
+  },
+  {
+    "id": "2026-12-11_career_forwardable-updates",
+    "number": 370,
+    "patch_number": 79,
+    "topic": "career",
+    "level": "intermediate",
+    "tags": [
+      "visibility",
+      "promotion",
+      "management"
+    ],
+    "created_at": "2026-12-11T23:01:36.343075+00:00",
+    "file": "cards/2026/2026-12-11_auto_03.json",
+    "en": {
+      "title": "Send forwardable 3-bullet updates to your boss",
+      "hook": "Your boss wants to show off your wins to leadership, but they are too exhausted to rewrite your rambling Slack messages.",
+      "key_phrase": "Quick executive recap below if you'd like to pass it up:"
+    },
+    "ar": {
+      "title": "ابعت لمديرك ملخص جاهز يتعمله Forward للقيادات",
+      "hook": "مديرك نفسه يشكر في شغلك قدام المدير الكبير، بس مكسل يعيد صياغة رغيك ورسائلك الطويلة.",
+      "key_phrase": "ملخص تنفيذي سريع لو حابب تبعته للإدارة فوق:"
+    }
+  },
+  {
+    "id": "2026-12-11_business_kill-dead-features",
+    "number": 369,
+    "patch_number": 79,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "churn",
+      "product",
+      "growth"
+    ],
+    "created_at": "2026-12-11T23:01:36.343075+00:00",
+    "file": "cards/2026/2026-12-11_auto_03.json",
+    "en": {
+      "title": "Cut dead features before building new ones",
+      "hook": "Founders think users churn because features are missing. Usually, users leave because they are overwhelmed by clutter.",
+      "key_phrase": "We are sunsetting this tool so we can focus entirely on what you use most."
+    },
+    "ar": {
+      "title": "امسح الخصائص الميتة قبل ما تبني جديد",
+      "hook": "فاكر إن العميل بيمشي عشان ناقصه أوبشن جديد؟ في الغالب بيمشي عشان تاه وسط 50 زرار ملهومش لازمة.",
+      "key_phrase": "هنوقف الخاصية دي عشان نركز كل وقتنا في الحاجات اللي بتفرق معاك بجد."
+    }
+  },
+  {
+    "id": "2026-12-11_sales_no-oriented-checkin",
+    "number": 368,
+    "patch_number": 78,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "follow-up",
+      "ghosting",
+      "prospecting"
+    ],
+    "created_at": "2026-12-11T22:57:09.838764+00:00",
+    "file": "cards/2026/2026-12-11_auto_02.json",
+    "en": {
+      "title": "Revive ghosted prospects with a No-oriented email",
+      "hook": "Asking 'Are you still interested?' triggers guilt and makes ghosted prospects avoid you. Make it safe for them to say 'No' instead.",
+      "key_phrase": "Have you completely given up on this project?"
+    },
+    "ar": {
+      "title": "رجع العميل اللي بيطنشك بسؤال إجابته 'لأ'",
+      "hook": "جملة 'بطمن لو لسه مهتم؟' بتحسس العميل بالذنب والضغط فيهرب أكتر. اسأله سؤال يرتاح وهو بيقول عليه 'لأ'.",
+      "key_phrase": "هل لغيتوا فكرة المشروع ده تماماً وصرفتوا نظر؟"
+    }
+  },
+  {
+    "id": "2026-12-11_productivity_next-action-bookmark",
+    "number": 367,
+    "patch_number": 78,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "procrastination",
+      "habits",
+      "deep-work"
+    ],
+    "created_at": "2026-12-11T22:57:09.838764+00:00",
+    "file": "cards/2026/2026-12-11_auto_02.json",
+    "en": {
+      "title": "Leave a 2-minute physical bookmark for tomorrow morning",
+      "hook": "Morning procrastination isn't laziness. It's friction: your brain dreads figuring out where to start. Fix it the night before.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "سيب لنفسك علامة تافهة تكسر بيها كسل أول اليوم",
+      "hook": "التسويف الصبح مش كسل، ده مخك متشتت ومش عارف يدوس فين بالظبط. الحل بيبدأ قبل ما تقفل اللاب إمبارح.",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2026-12-11_pricing_top-down-anchoring",
+    "number": 366,
+    "patch_number": 78,
+    "topic": "pricing",
+    "level": "beginner",
+    "tags": [
+      "anchoring",
+      "proposals",
+      "tiers"
+    ],
+    "created_at": "2026-12-11T22:57:09.838764+00:00",
+    "file": "cards/2026/2026-12-11_auto_02.json",
+    "en": {
+      "title": "Anchor from the top down when presenting pricing tiers",
+      "hook": "Show your cheap option first, and your core package looks expensive. Flip the sequence, and your core package looks like a bargain.",
+      "key_phrase": "Our Enterprise program runs at $8,000, but for what you need right now, our Core package at $3,500 delivers 85% of that impact."
+    },
+    "ar": {
+      "title": "ابدأ بالعرض الأغلى الأول عشان اللي بعده يبان لقطة",
+      "hook": "لو بدأت كلامك بالباقة الرخيصة، الباقة المتوسطة هتبان مكلفة جداً. اقلب الترتيب وخلي الغالي يخدمك كمرسى سعري.",
+      "key_phrase": "الباقة المتكاملة تكلفتها 20 ألف، بس للحالة بتاعتكم دلوقتي، باقة النمو بـ 9 آلاف هتديكوا 90% من النتايج."
+    }
+  },
+  {
+    "id": "2026-12-11_negotiation_diminishing-precise-concessions",
+    "number": 365,
+    "patch_number": 78,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "counter-offers",
+      "bargaining"
+    ],
+    "created_at": "2026-12-11T22:57:09.838764+00:00",
+    "file": "cards/2026/2026-12-11_auto_02.json",
+    "en": {
+      "title": "Use shrinking, non-round concessions to signal your limit",
+      "hook": "Dropping your price in round chunks ($1,000, then $500) screams: 'I still have plenty of room to cut!'",
+      "key_phrase": "I squeezed every margin line. The absolute highest we can go is $14,630."
+    },
+    "ar": {
+      "title": "صغّر تنازلاتك وخلي أرقامك مكسورة عشان تقفل الفصال",
+      "hook": "لما تنزل في السعر بأرقام مقفولة زي ألف جنيه ورا ألف جنيه، العميل بيعرف فوراً إنك لسه بتلعب ومعاك مساحة تنزل تاني.",
+      "key_phrase": "حسبتها بالمليم بعد خصم المصاريف، أقصى حاجة أقدر أنزلها هي 14,320 جنيه."
+    }
+  },
+  {
+    "id": "2026-12-11_meetings_prewire-the-room",
+    "number": 364,
+    "patch_number": 78,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "stakeholders",
+      "alignment",
+      "influence"
+    ],
+    "created_at": "2026-12-11T22:57:09.838764+00:00",
+    "file": "cards/2026/2026-12-11_auto_02.json",
+    "en": {
+      "title": "Pre-wire key decisions before the meeting starts",
+      "hook": "Ever pitched a great proposal only to watch the room tear it apart? The real meeting always happens before the calendar invite.",
+      "key_phrase": "I wanted to run this draft by you privately to get your input before presenting tomorrow."
+    },
+    "ar": {
+      "title": "جس النبض في الدردشة الفردية قبل الاجتماع الكبير",
+      "hook": "دخلت اجتماع بفكرة عبقرية ولقيت الناس بتسلخ فيها؟ القرارات الحقيقية بتتاخد في الطرقة قبل ميعاد الاجتماع.",
+      "key_phrase": "كنت حابب أسمع رأيك في المسودة دي على انفراد قبل ما نعرضها في ميتنج بكرة."
+    }
+  },
+  {
+    "id": "2026-12-11_sales_negative-reverse",
+    "number": 363,
+    "patch_number": 77,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "objections",
+      "closing"
+    ],
+    "created_at": "2026-12-11T22:55:59.855392+00:00",
+    "file": "cards/2026/2026-12-11_auto_01.json",
+    "en": {
+      "title": "Gently push prospects away so they fight to pull you back",
+      "hook": "The more desperately you try to persuade a hesitant buyer, the further they lean back into resistance.",
+      "key_phrase": "Honestly, given your timeline, it sounds like bringing us in might cause more disruption than help."
+    },
+    "ar": {
+      "title": "زق العميل لورا عشان يرجع يطلبك بنفسه",
+      "hook": "كل ما تحاول تقنع عميل متردد بلهفة، كل ما هياخد خطوة لورا ويقفل دماغه منك أكتر.",
+      "key_phrase": "بصراحة، في ظل ظروفكم دي، حاسس إنكم لو اشتغلتوا معانا الموضوع هيعملكم دربكة أكتر ما يفيدكم."
+    }
+  },
+  {
+    "id": "2026-12-11_persuasion_free-to-say-no",
+    "number": 362,
+    "patch_number": 77,
+    "topic": "persuasion",
+    "level": "beginner",
+    "tags": [
+      "persuasion",
+      "influence",
+      "communication"
+    ],
+    "created_at": "2026-12-11T22:55:59.855392+00:00",
+    "file": "cards/2026/2026-12-11_auto_01.json",
+    "en": {
+      "title": "Remind people they are totally free to say no",
+      "hook": "The harder you push people into a corner, the more their brain fights just to protect their independence.",
+      "key_phrase": "Take a look, but you are totally free to say no and it won't change our relationship."
+    },
+    "ar": {
+      "title": "فكر الطرف التاني إنه حر تماماً يرفض",
+      "hook": "كل ما تحاصر اللي قدامك عشان يوافق، غريزته بتخليه يرفض بس علشان يحافظ على استقلاليته وحريته.",
+      "key_phrase": "فكر في الموضوع براحتك، وحقيقي ليك كامل الحرية ترفض وده مش هيأثر على علاقتنا نهائي."
+    }
+  },
+  {
+    "id": "2026-12-11_negotiation_accusation-audit",
+    "number": 361,
+    "patch_number": 77,
+    "topic": "negotiation",
+    "level": "advanced",
+    "tags": [
+      "negotiation",
+      "tactics",
+      "psychology"
+    ],
+    "created_at": "2026-12-11T22:55:59.855392+00:00",
+    "file": "cards/2026/2026-12-11_auto_01.json",
+    "en": {
+      "title": "Voice their worst assumptions about you before they can",
+      "hook": "They are already thinking you are pushy, overpriced, or disorganized. Leaving it unsaid gives it power over you.",
+      "key_phrase": "You are probably thinking we are being inflexible and trying to squeeze you on timelines."
+    },
+    "ar": {
+      "title": "اعترف بأسوأ مخاوفهم قبلهُم",
+      "hook": "الطرف التاني في الغالب بيفكر إنك طماع، أو بتماطل، أو مش ملتزم. السكوت عن ده بيديهم سلاح ضدك.",
+      "key_phrase": "غالباً شايفين إننا مش مرنين وبنحاول نلوي دراعكم في المواعيد."
+    }
+  },
+  {
+    "id": "2026-12-11_meetings_agenda-as-questions",
+    "number": 360,
+    "patch_number": 77,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "meetings",
+      "productivity",
+      "facilitation"
+    ],
+    "created_at": "2026-12-11T22:55:59.855392+00:00",
+    "file": "cards/2026/2026-12-11_auto_01.json",
+    "en": {
+      "title": "Turn every agenda item into a specific question",
+      "hook": "Writing 'Q3 Budget' on the agenda invites an hour of rambling. A sharp question forces an immediate decision.",
+      "key_phrase": "Our only goal for this item is answering: How do we cut 10% from Q3 travel?"
+    },
+    "ar": {
+      "title": "حوّل نقط جدول الاجتماع لأسئلة محددة",
+      "hook": "لما بتكتب في الأجندة 'مناقشة ميزانية الربع التالت'، الاجتماع بيتحول لقعدة دردشة عايمة من غير قرار.",
+      "key_phrase": "هدفنا الوحيد من النقطة دي نجاوب على: إزاي نقلل 10% من مصاريف السفر الربع الجاي؟"
+    }
+  },
+  {
+    "id": "2026-12-11_learning_immediate-dump",
+    "number": 359,
+    "patch_number": 77,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "learning",
+      "memory",
+      "productivity"
+    ],
+    "created_at": "2026-12-11T22:55:59.855392+00:00",
+    "file": "cards/2026/2026-12-11_auto_01.json",
+    "en": {
+      "title": "Close the tab and force a 60-second brain dump",
+      "hook": "Highlighting notes feels productive, but within 48 hours your brain dumps nearly 80% of what you just read.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "اقفل الصفحة واكتب اللي فاكره في 60 ثانية",
+      "hook": "تلوين الكلام وتخطيط السطور بيديك وهم إنك فاهم، بس بعد يومين بالظبط مخك بيمسح 80% من اللي قريته.",
+      "key_phrase": ""
+    }
+  },
+  {
     "id": "2026-12-10_psychology_preempt-defensiveness-labeling",
     "number": 358,
     "patch_number": 76,

@@ -1,11 +1,86 @@
 {
-  "generated_at": "2026-12-10T22:07:04.696098+00:00",
-  "total_files": 76,
-  "total_patches": 76,
-  "total_cards": 358,
+  "generated_at": "2026-12-11T23:05:15.362072+00:00",
+  "total_files": 79,
+  "total_patches": 79,
+  "total_cards": 373,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-11_auto_03",
+      "path": "cards/2026/2026-12-11_auto_03.json",
+      "date": "2026-12-11",
+      "created_at": "2026-12-11T23:01:36.343075+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-11_business_kill-dead-features",
+        "2026-12-11_career_forwardable-updates",
+        "2026-12-11_communication_pre-meeting-alignment",
+        "2026-12-11_decision_making_two-way-doors",
+        "2026-12-11_leadership_micro-behavior-praise"
+      ],
+      "patch_number": 79,
+      "card_numbers": [
+        369,
+        370,
+        371,
+        372,
+        373
+      ],
+      "min_number": 369,
+      "max_number": 373
+    },
+    {
+      "batch_id": "2026-12-11_auto_02",
+      "path": "cards/2026/2026-12-11_auto_02.json",
+      "date": "2026-12-11",
+      "created_at": "2026-12-11T22:57:09.838764+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-11_meetings_prewire-the-room",
+        "2026-12-11_negotiation_diminishing-precise-concessions",
+        "2026-12-11_pricing_top-down-anchoring",
+        "2026-12-11_productivity_next-action-bookmark",
+        "2026-12-11_sales_no-oriented-checkin"
+      ],
+      "patch_number": 78,
+      "card_numbers": [
+        364,
+        365,
+        366,
+        367,
+        368
+      ],
+      "min_number": 364,
+      "max_number": 368
+    },
+    {
+      "batch_id": "2026-12-11_auto_01",
+      "path": "cards/2026/2026-12-11_auto_01.json",
+      "date": "2026-12-11",
+      "created_at": "2026-12-11T22:55:59.855392+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-11_meetings_agenda-as-questions",
+        "2026-12-11_negotiation_accusation-audit",
+        "2026-12-11_sales_negative-reverse",
+        "2026-12-11_learning_immediate-dump",
+        "2026-12-11_persuasion_free-to-say-no"
+      ],
+      "patch_number": 77,
+      "card_numbers": [
+        359,
+        360,
+        361,
+        362,
+        363
+      ],
+      "min_number": 359,
+      "max_number": 363
+    },
     {
       "batch_id": "2026-12-10_auto_03",
       "path": "cards/2026/2026-12-10_auto_03.json",
