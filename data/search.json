@@ -1,5 +1,365 @@
 [
   {
+    "id": "2026-12-12_psychology_label-the-frustration",
+    "number": 388,
+    "patch_number": 82,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "emotional-intelligence",
+      "conflict-resolution",
+      "influence"
+    ],
+    "created_at": "2026-12-12T21:41:52.754057+00:00",
+    "file": "cards/2026/2026-12-12_auto_03.json",
+    "en": {
+      "title": "Label negative emotions to defuse tension",
+      "hook": "Arguing with an angry colleague makes them dig in deeper. Naming their hidden feeling instantly drains their defensiveness.",
+      "key_phrase": "It feels like you're worried this timeline leaves your team holding all the risk."
+    },
+    "ar": {
+      "title": "سمّي المشاعر السلبية عشان تطفي الخناقة",
+      "hook": "لما تعاند مع حد متنرفز، بيعاند أكتر. أول ما تقول الكلمة اللي واجعاه بصوت عالي، غضبه بيتبخر في ثواني.",
+      "key_phrase": "شكلك حاسس إن الخطة دي رمت كل الشغل التقيل والمخاطرة على فريقك لوحده."
+    }
+  },
+  {
+    "id": "2026-12-12_decision_making_ten-minute-premortem",
+    "number": 387,
+    "patch_number": 82,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "risk-management",
+      "critical-thinking",
+      "team-alignment"
+    ],
+    "created_at": "2026-12-12T21:41:52.754057+00:00",
+    "file": "cards/2026/2026-12-12_auto_03.json",
+    "en": {
+      "title": "Run a 10-minute premortem to expose hidden project risks",
+      "hook": "Nobody wants to be the buzzkill who says an exciting plan will fail. A premortem makes finding failure points the goal instead of a taboo.",
+      "key_phrase": "Let's assume our project completely collapsed 6 months in. What killed it?"
+    },
+    "ar": {
+      "title": "اعمل تحليل الوفاة المسبق (Premortem) في 10 دقايق",
+      "hook": "ماحدش بيحب يكون الشخص النكدي اللي يقول إن المشروع الجديد هيفشل. التكنيك ده بيخلي التفكير في الفشل بطولة وذكاء مش تشاؤم.",
+      "key_phrase": "افترضوا إننا بعد 6 شهور والافتتاح فشل فشل ذريع، يا ترى إيه الغلطة الكارثية اللي عملناها وضيعتنا؟"
+    }
+  },
+  {
+    "id": "2026-12-12_communication_replace-does-that-make-sense",
+    "number": 386,
+    "patch_number": 82,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "clarity",
+      "executive-presence",
+      "meetings"
+    ],
+    "created_at": "2026-12-12T21:41:52.754057+00:00",
+    "file": "cards/2026/2026-12-12_auto_03.json",
+    "en": {
+      "title": "Replace 'Does that make sense?' with targeted check-ins",
+      "hook": "Ending your sentences with 'Does that make sense?' subtly implies you doubt your own explanation or doubt the other person's comprehension.",
+      "key_phrase": "How well does this align with your team's current bandwidth?"
+    },
+    "ar": {
+      "title": "بدّل جملة 'كلامي واضح؟' بأسئلة تخلي اللي قدامك يشارك",
+      "hook": "كل ما تخلص كلام وتقول 'فاهم قصدي؟' أو 'كلامي مفهوم؟' بتبيّن إنك مهزوز، أو بتبان كأنك بتشكك في ذكاء واستيعاب اللي قدامك.",
+      "key_phrase": "الكلام ده شايفينه متماشي إزاي مع أولوياتكم وضغط الشغل عندكم الأيام دي؟"
+    }
+  },
+  {
+    "id": "2026-12-12_career_friday-recap-email",
+    "number": 385,
+    "patch_number": 82,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "managing-up",
+      "visibility",
+      "workplace-habits"
+    ],
+    "created_at": "2026-12-12T21:41:52.754057+00:00",
+    "file": "cards/2026/2026-12-12_auto_03.json",
+    "en": {
+      "title": "Send a 3-bullet Friday recap to manage up",
+      "hook": "Your manager forgets 90% of what you do every week. If you don't document your progress consistently, your yearly review will depend on pure luck.",
+      "key_phrase": "Quick Friday update: 1) Shipped client reporting module. 2) Blocked on legal review for vendor agreement. 3) Next week's focus: finalizing Q3 budget."
+    },
+    "ar": {
+      "title": "ابعت إيميل من 3 نقط كل خميس تدير بيه مديرك",
+      "hook": "مديرك بينسى 90% من اللي بتعمله كل أسبوع. لو مش بتوثق إنجازاتك بانتظام، تقييمك السنوي هيكون متروك للصدفة والذاكرة.",
+      "key_phrase": "تحديث سريع لملخص الأسبوع: 1) خلصت وسلمت تقرير الحسابات. 2) مستني موافقة الشؤون القانونية على العقد. 3) تركيز الأسبوع الجاي: تقفيل ميزانية الربع التالت."
+    }
+  },
+  {
+    "id": "2026-12-12_business_paid-discovery-sprint",
+    "number": 384,
+    "patch_number": 82,
+    "topic": "business",
+    "level": "advanced",
+    "tags": [
+      "pricing",
+      "consulting",
+      "sales-strategy"
+    ],
+    "created_at": "2026-12-12T21:41:52.754057+00:00",
+    "file": "cards/2026/2026-12-12_auto_03.json",
+    "en": {
+      "title": "Sell a paid discovery sprint before quoting the full project",
+      "hook": "You spend 10 unpaid hours building a customized 20-page proposal, only for the client to ghost. Stop doing architecture for free.",
+      "key_phrase": "Before we quote the full build, we run a 3-day discovery sprint for $500 so you get an exact blueprint, whether you hire us or not."
+    },
+    "ar": {
+      "title": "بيع ورشة تخطيط مدفوعة قبل ما تديهم السعر النهائي",
+      "hook": "بتقعد يومين تظبط بروبوزال من 20 صفحة ببلاش، وفي الآخر العميل يعملك سين ويختفي. بطل تخطط وتعمل استشارات مجانية.",
+      "key_phrase": "عشان نضمن دقة السعر والتنفيذ، بنبدأ بورشة تخطيط مدتها يومين بمبلغ رمزي، بنسلمك فيها خطة المشروع والمواصفات بالظبط."
+    }
+  },
+  {
+    "id": "2026-12-12_productivity_shutdown-ritual-metric",
+    "number": 383,
+    "patch_number": 81,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "focus",
+      "burnout",
+      "habits"
+    ],
+    "created_at": "2026-12-12T21:40:49.398405+00:00",
+    "file": "cards/2026/2026-12-12_auto_02.json",
+    "en": {
+      "title": "Use a Physical Shutdown Phrase to Stop Work Rumination",
+      "hook": "Closing your laptop lid doesn't close your brain's open tabs. You spend your evening worrying about tomorrow's inbox.",
+      "key_phrase": "Shutdown complete. Nothing left to do today."
+    },
+    "ar": {
+      "title": "اعمل كلمة سر لإنهاء الشغل عشان تفصل دماغك",
+      "hook": "إنك تقفل شاشة اللابتوب مش معناه إن التابات اللي في مخك قفلت. بتفضل قاعد مع عيلتك وبالك شغال في إيميلات بكرة.",
+      "key_phrase": "تم إنهاء يوم العمل. مفيش حاجة تانية تتعمل النهاردة."
+    }
+  },
+  {
+    "id": "2026-12-12_pricing_the-subtraction-frame",
+    "number": 382,
+    "patch_number": 81,
+    "topic": "pricing",
+    "level": "advanced",
+    "tags": [
+      "pricing",
+      "proposals",
+      "sales"
+    ],
+    "created_at": "2026-12-12T21:40:49.398405+00:00",
+    "file": "cards/2026/2026-12-12_auto_02.json",
+    "en": {
+      "title": "Scope by Subtraction to Defend Your Rates",
+      "hook": "A client says your proposal is over budget. If you simply cut your price, you prove you were overcharging in the first place.",
+      "key_phrase": "We can certainly hit that lower budget! Which of these three milestones should we remove?"
+    },
+    "ar": {
+      "title": "قلّل الشغل مع تقليل السعر عشان تحمي قيمتك",
+      "hook": "العميل قالك 'سعرك غالي على ميزانيتي'. لو نزلت في السعر من غير ما تغير حاجة، كأنك بتقوله 'أنا فعلًا كنت بشتغلك وبطلب زيادة'.",
+      "key_phrase": "أكيد نقدر ننزل للميزانية دي! بس تحب نشيل أنهي مرحلة من التلاتة دول عشان نظبط التكلفة؟"
+    }
+  },
+  {
+    "id": "2026-12-12_persuasion_pique-technique",
+    "number": 381,
+    "patch_number": 81,
+    "topic": "persuasion",
+    "level": "intermediate",
+    "tags": [
+      "influence",
+      "psychology",
+      "compliance"
+    ],
+    "created_at": "2026-12-12T21:40:49.398405+00:00",
+    "file": "cards/2026/2026-12-12_auto_02.json",
+    "en": {
+      "title": "Use Unusual Numbers to Disrupt Mindless 'No' Scripts",
+      "hook": "Asking for 'five minutes' or 'a quick dollar' triggers an automatic, robotic refusal. Break the script with an oddity.",
+      "key_phrase": "Do you have exactly 3 minutes before your next meeting to review slide 4?"
+    },
+    "ar": {
+      "title": "اطلب أرقام غريبة عشان تكسر الرفض الأوتوماتيكي",
+      "hook": "أول ما تقول لحد 'ممكن 5 دقايق من وقتك؟'، مخه بيرد أوتوماتيك: 'معلش والله مزحوم جدًا'. اكسر الرد الجاهز برقم مش متوقع.",
+      "key_phrase": "معاك 3 دقايق بالظبط قبل اجتماعك نبص على النقطة دي بس؟"
+    }
+  },
+  {
+    "id": "2026-12-12_negotiation_the-labeled-hesitation",
+    "number": 380,
+    "patch_number": 81,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "tactics",
+      "discovery"
+    ],
+    "created_at": "2026-12-12T21:40:49.398405+00:00",
+    "file": "cards/2026/2026-12-12_auto_02.json",
+    "en": {
+      "title": "Label Their Hesitation Instead of Defending Your Offer",
+      "hook": "When a client pauses awkwardly, rushing to offer a discount kills your leverage instantly. Talk about the pause instead.",
+      "key_phrase": "It feels like there is something about these terms that feels risky for you."
+    },
+    "ar": {
+      "title": "سمّي سكوته وتردده بدل ما تنزل في سعرك",
+      "hook": "أول ما العميل يسكت فجأة بعد ما تقول السعر، جريـك ورا تقديم خصم سريع بيضيع هيبتك وسعرك. اتكلم عن سكوته هو الأول.",
+      "key_phrase": "شكلك حاسس إن في بند في العرض مقلقك شوية بخصوص التنفيذ."
+    }
+  },
+  {
+    "id": "2026-12-12_money_split-direct-deposits",
+    "number": 379,
+    "patch_number": 81,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "savings",
+      "budgeting",
+      "automation"
+    ],
+    "created_at": "2026-12-12T21:40:49.398405+00:00",
+    "file": "cards/2026/2026-12-12_auto_02.json",
+    "en": {
+      "title": "Split Paychecks at the Source to Save Effortlessly",
+      "hook": "If money hits your checking account, your brain treats it as spending fuel. Willpower always loses to easy access.",
+      "key_phrase": "Please split my direct deposit: 15% to Account A and 85% to Account B."
+    },
+    "ar": {
+      "title": "قسّم المرتب من المنبع قبل ما تشوفه عينك",
+      "hook": "أول ما الفلوس بتنزل في حسابك الجاري، مخك بيعتبرها كلها كاش متاح للخروج والتسوق. العزيمة دايمًا بتخسر قصاد رقم كبير في الحساب.",
+      "key_phrase": "ياريت نقسم تحويل المرتب: 15% على حساب التوفير والباقي على الحساب الجاري."
+    }
+  },
+  {
+    "id": "2026-12-12_pricing_bracket-anchoring-options",
+    "number": 378,
+    "patch_number": 80,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "proposals",
+      "anchor-effect",
+      "freelance"
+    ],
+    "created_at": "2026-12-12T21:39:30.759327+00:00",
+    "file": "cards/2026/2026-12-12_auto_01.json",
+    "en": {
+      "title": "Quote Three Tiers to Protect Your True Target Price",
+      "hook": "Give a client one single price, and they argue about it. Give them three, and they argue about which one to choose.",
+      "key_phrase": "Most clients find Option B gives the best ROI, while Option C is there if you want complete turnkey speed."
+    },
+    "ar": {
+      "title": "قدم 3 باقات تسعير عشان تبيع بالسعر اللي أنت عاوزه",
+      "hook": "لو اديت العميل سعر واحد هيفاصل معاك فيه، لو اديته تلات باقات هيفكر يختار أنهي واحدة فيهم.",
+      "key_phrase": "أغلب العملاء بيختاروا الباقة التانية لأنها بتديك أعلى قيمة، ولو حابب نخلص كل حاجة بسرعة البرق فالباقة التالتة هي الأنسب."
+    }
+  },
+  {
+    "id": "2026-12-12_money_the-72-hour-friction-rule",
+    "number": 377,
+    "patch_number": 80,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "budgeting",
+      "habits",
+      "self-control"
+    ],
+    "created_at": "2026-12-12T21:39:30.759327+00:00",
+    "file": "cards/2026/2026-12-12_auto_01.json",
+    "en": {
+      "title": "Use a 72-Hour Wishlist to Kill Impulse Spending",
+      "hook": "You didn't actually want that gadget; your brain just craved an instant dopamine hit from clicking 'Buy Now'.",
+      "key_phrase": "I like this, so I will put it on my 72-hour list."
+    },
+    "ar": {
+      "title": "قاعدة الـ 72 ساعة عشان تبطل تضييع فلوس على الفاضي",
+      "hook": "أنت غالباً مش محتاج السماعة دي أصلاً، مخك بس كان عاوز جرعة دوبامين سريعة من دوسة 'اشتري الآن'.",
+      "key_phrase": "عجباني، هحطها في لستة الـ 72 ساعة ونشوف."
+    }
+  },
+  {
+    "id": "2026-12-12_meetings_the-silent-reading-start",
+    "number": 376,
+    "patch_number": 80,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "facilitation",
+      "productivity",
+      "decision-making"
+    ],
+    "created_at": "2026-12-12T21:39:30.759327+00:00",
+    "file": "cards/2026/2026-12-12_auto_01.json",
+    "en": {
+      "title": "Spend the First 10 Minutes of Meetings Reading Silently",
+      "hook": "Nobody read the document you emailed yesterday. Stop pretending they did, and stop presenting slide decks.",
+      "key_phrase": "We'll take the first 10 minutes to read the brief in silence and drop comments; then we'll dive right into decisions."
+    },
+    "ar": {
+      "title": "ابدأ الاجتماع بـ 10 دقايق قراءة في صمت بدل عرض السلايدز",
+      "hook": "محدش قرأ الملف اللي بعته إمبارح على الإيميل. بطل تخدع نفسك وبطل تضيع نص ساعة في شرح باوربوينت.",
+      "key_phrase": "هناخد أول 10 دقايق نقرأ الملخص ده في صمت ونكتب كومنتاتنا، وبعدها هندخل في القرارات علطول."
+    }
+  },
+  {
+    "id": "2026-12-12_learning_feynman-kid-test",
+    "number": 375,
+    "patch_number": 80,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "feynman-technique",
+      "deep-work",
+      "mental-models"
+    ],
+    "created_at": "2026-12-12T21:39:30.759327+00:00",
+    "file": "cards/2026/2026-12-12_auto_01.json",
+    "en": {
+      "title": "Test What You Learn by Explaining It to an 8-Year-Old",
+      "hook": "Jargon is the disguise we wear when we don't actually understand what we're talking about.",
+      "key_phrase": "Imagine this works like a shared toy box where..."
+    },
+    "ar": {
+      "title": "اشرح الفكرة لطفل عنده 8 سنين عشان تتأكد إنك فهمتها",
+      "hook": "المصطلحات المعقدة هي القناع اللي بنلبسه لما نكون بنردد كلام إحنا نفسنا مش فاهمينه كويس.",
+      "key_phrase": "تخيل الموضوع عامل زي طابور العيش لما..."
+    }
+  },
+  {
+    "id": "2026-12-12_communication_the-tactical-label",
+    "number": 374,
+    "patch_number": 80,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "active-listening",
+      "de-escalation",
+      "conflict"
+    ],
+    "created_at": "2026-12-12T21:39:30.759327+00:00",
+    "file": "cards/2026/2026-12-12_auto_01.json",
+    "en": {
+      "title": "Disarm Defensive People by Naming Their Emotion",
+      "hook": "Telling an upset person 'calm down' has never calmed down anyone in human history.",
+      "key_phrase": "It seems like you feel your team's hard work wasn't recognized here."
+    },
+    "ar": {
+      "title": "سمّي المشاعر السلبية عشان تمتص عصبية اللي قدامك",
+      "hook": "في تاريخ البشرية كله، مفيش بني آدم متنرفز اتقال له 'اهدى بس' وهدي فعلاً.",
+      "key_phrase": "يبدو كدة إنك حاسس إن مجهود تيمك ماتقدرش في المشروع ده."
+    }
+  },
+  {
     "id": "2026-12-11_leadership_micro-behavior-praise",
     "number": 373,
     "patch_number": 79,

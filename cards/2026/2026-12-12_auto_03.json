@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-12_auto_03",
+  "created_at": "2026-12-12T21:41:52.754057+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-12_psychology_label-the-frustration",
+      "created_at": "2026-12-12T21:41:52.754057+00:00",
+      "topic": "psychology",
+      "tags": [
+        "emotional-intelligence",
+        "conflict-resolution",
+        "influence"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Label negative emotions to defuse tension",
+        "hook": "Arguing with an angry colleague makes them dig in deeper. Naming their hidden feeling instantly drains their defensiveness.",
+        "action": "Use neutral observational phrasing like 'It sounds like...' or 'It feels like...' followed by their raw emotion. Avoid saying 'I understand'.",
+        "key_phrase": "It feels like you're worried this timeline leaves your team holding all the risk.",
+        "when": "A stakeholder or coworker pushes back with anger, cynicism, or stubborn silence.",
+        "why": "Brain scans show putting negative feelings into words calms amygdala activity, shifting people from defense to problem-solving.",
+        "example": "Lead: 'We can't accept this deliverable.' You: 'It sounds like you feel we completely bypassed your core feedback and wasted your time.' Lead: 'Exactly! Look, if you just fix the onboarding flow first, we can approve it.'",
+        "mistake": "Telling someone 'Calm down, there's no reason to be upset', which invalidates them and triggers more anger."
+      },
+      "ar": {
+        "title": "سمّي المشاعر السلبية عشان تطفي الخناقة",
+        "hook": "لما تعاند مع حد متنرفز، بيعاند أكتر. أول ما تقول الكلمة اللي واجعاه بصوت عالي، غضبه بيتبخر في ثواني.",
+        "action": "استخدم جملة محايدة زي 'شكلك حاسس إن...' وسمّي الضغط اللي عليه بالظبط. اوعى تقول 'أنا فاهمك' أبداً.",
+        "key_phrase": "شكلك حاسس إن الخطة دي رمت كل الشغل التقيل والمخاطرة على فريقك لوحده.",
+        "when": "لما عميل أو زميل يعترض بعصبية أو يقفل ويسكت بعناد.",
+        "why": "علم النفس بيثبت إنك لما توصف مشاعر الغضب بألفاظ واضحة، المخ بيهدى وبيخرج من وضع الدفاع لوضع التفكير والحلول.",
+        "example": "العميل: 'الشغل ده مستحيل نقبله بالمنظر ده!' أنت: 'شكلك حاسس إننا ضيعنا وقتك وطنشنا الملاحظات الأساسية بتاعتك.' العميل: 'بالظبط! بص، لو ظبطتوا صفحة الدخول الأول، الباقي ممكن نعديه.'",
+        "mistake": "إنك تقول للي قدامك 'اهدى بس مافيش داعي للعصبية'، دي أسرع طريقة تخليه ينفجر أكتر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A team lead says angrily: 'Your deadline is completely unrealistic!' How should you respond?",
+          "options": [
+            "We actually ran the numbers and this timeline is totally doable.",
+            "It sounds like you're feeling pressured and worried quality will drop.",
+            "Please calm down so we can discuss this rationally.",
+            "I completely understand how you feel, but management wants it now."
+          ],
+          "explanation": "Option B uses affect labeling without sounding defensive or condescending. Option C and D trigger resistance by minimizing feelings or sounding robotic."
+        },
+        "ar": {
+          "question": "مدير فريق قالك بعصبية: 'المعاد اللي حاطينه ده مستحيل يتنفذ ومش واقعي!'، ترد بإيه؟",
+          "options": [
+            "على فكرة إحنا حسبناها كويس جداً والمعاد ينفع يتنفذ مرتاح.",
+            "شكلك حاسس بضغط كبير وخايف إن الجودة تقع مننا بسبب الوقت.",
+            "ممكن تهدى بس عشان نعرف نتكلم بشكل احترافي؟",
+            "أنا فاهمك تماماً ومقدر شعورك، بس الإدارة عايزة كدة ولازم نسلمه."
+          ],
+          "explanation": "الإجابة التانية بتسمي القلق الحقيقي اللي عند المدير بدون دفاع، فبتخليه يهدى ويتكلم. الردود التانية يا بتقلل من زعله يا بتستفزه أكتر."
+        }
+      }
+    },
+    {
+      "id": "2026-12-12_business_paid-discovery-sprint",
+      "created_at": "2026-12-12T21:41:52.754057+00:00",
+      "topic": "business",
+      "tags": [
+        "pricing",
+        "consulting",
+        "sales-strategy"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Sell a paid discovery sprint before quoting the full project",
+        "hook": "You spend 10 unpaid hours building a customized 20-page proposal, only for the client to ghost. Stop doing architecture for free.",
+        "action": "Package your initial research and planning into a low-risk, paid standalone workshop that produces a clear roadmap they own.",
+        "key_phrase": "Before we quote the full build, we run a 3-day discovery sprint for $500 so you get an exact blueprint, whether you hire us or not.",
+        "when": "A prospect brings a large, ambiguous project and demands an immediate fixed-price quote.",
+        "why": "Serious buyers gladly pay for clarity to de-risk a large budget; tire-kickers who refuse a small upfront fee will never pay your full rate.",
+        "example": "Client: 'Give us a full quote to rebuild our CRM by tomorrow.' You: 'A complex build without deep scoping leads to surprise overruns. We do a $600 architecture audit first that gives you full tech specs and exact costs.' Client: 'Makes sense, let's start Monday.'",
+        "mistake": "Doing deep requirements-gathering and solution design for free during the sales cycle."
+      },
+      "ar": {
+        "title": "بيع ورشة تخطيط مدفوعة قبل ما تديهم السعر النهائي",
+        "hook": "بتقعد يومين تظبط بروبوزال من 20 صفحة ببلاش، وفي الآخر العميل يعملك سين ويختفي. بطل تخطط وتعمل استشارات مجانية.",
+        "action": "حوّل مرحلة الفحص والتخطيط الأولي لخدمة مصغرة ومدفوعة بتسلمهم فيها خطة عمل واضحة يملكوها حتى لو مكملوش معاك.",
+        "key_phrase": "عشان نضمن دقة السعر والتنفيذ، بنبدأ بورشة تخطيط مدتها يومين بمبلغ رمزي، بنسلمك فيها خطة المشروع والمواصفات بالظبط.",
+        "when": "لما عميل يدخل بمشروع كبير بس تفاصيله عايمة ويطلب منك سعر ثابت ونهائي فوراً.",
+        "why": "العميل الجاد هيدفع مبلغ صغير عشان يضمن وضوح الخطة وميخاطرش، أما اللي بيسأل وخلاص وبيرفض يدفع للتشخيص، عمره ما هيدفع تمن العلاج.",
+        "example": "العميل: 'ابعتلي عرض سعر كامل لتطوير السيستم بكرة.' أنت: 'عشان منلبسش في تكاليف زيادة بعدين، بنعمل أولاً مرحلة استكشاف بـ 3000 جنيه بنسلّمك فيها دراسة فنية كاملة تقدر تنفذ بيها معانا أو مع غيرنا.' العميل: 'عين العقل، نتقابل يوم الأحد.'",
+        "mistake": "إنك تقعد تصمم الحلول الفنية وتكتب خطة المشروع كاملة مجاناً في مرحلة البيع."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A prospect asks for a firm quote on a messy, multi-month app development project. What is your best move?",
+          "options": [
+            "Send an inflated estimate with a large buffer to cover unknown risks.",
+            "Refuse to work with them until they write a complete 50-page spec document.",
+            "Offer a paid one-week discovery sprint to map technical specs and provide a firm scope.",
+            "Provide a lowball price to win the bid and renegotiate change orders later."
+          ],
+          "explanation": "Offering a paid discovery sprint qualifies the client, protects your unpaid time, and produces genuine clarity for accurate pricing."
+        },
+        "ar": {
+          "question": "عميل طلب منك عرض سعر ثابت ونهائي لمشروع سوفت وير معقد وكبير ومليان تفاصيل مش واضحة. تعمل إيه؟",
+          "options": [
+            "تديله رقم كبير ومبالغ فيه عشان تأمن نفسك ضد أي مفاجآت.",
+            "ترفض تشتغل معاه إلا لما يكتب هو ملف مواصفات كامل ومفصل بنفسه.",
+            "تعرض عليه ورشة استكشاف مدفوعة لمدة أسبوع تحددوا فيها المواصفات وبناءً عليها يطلع السعر الدقيق.",
+            "تديله سعر رخيص عشان تكسب البيعة وبعدين تطلب فلوس زيادة في نص الشغل."
+          ],
+          "explanation": "تقديم مرحلة فحص وتخطيط مدفوعة بيثبت جدية العميل، وبيحميك من الشغل ببلاش، وبيطلع مواصفات حقيقية تسعّر عليها وأنت مطمن."
+        }
+      }
+    },
+    {
+      "id": "2026-12-12_career_friday-recap-email",
+      "created_at": "2026-12-12T21:41:52.754057+00:00",
+      "topic": "career",
+      "tags": [
+        "managing-up",
+        "visibility",
+        "workplace-habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Send a 3-bullet Friday recap to manage up",
+        "hook": "Your manager forgets 90% of what you do every week. If you don't document your progress consistently, your yearly review will depend on pure luck.",
+        "action": "Every Friday before signing off, send a short message covering three points: what was shipped, current blockers, and next week's main priority.",
+        "key_phrase": "Quick Friday update: 1) Shipped client reporting module. 2) Blocked on legal review for vendor agreement. 3) Next week's focus: finalizing Q3 budget.",
+        "when": "Every Friday afternoon, directly to your direct manager.",
+        "why": "It reduces your manager's cognitive load, eliminates micromanagement check-ins, and creates a paper trail for promotion cases.",
+        "example": "Manager: 'Hey, did we ever hear back on the design audit?' You: 'Check bullet 2 of Friday's sync—waiting on their lead, following up Tuesday.' Manager: 'Awesome, thanks for staying on top of it.'",
+        "mistake": "Assuming your hard work speaks for itself and letting months pass without written visibility on your achievements."
+      },
+      "ar": {
+        "title": "ابعت إيميل من 3 نقط كل خميس تدير بيه مديرك",
+        "hook": "مديرك بينسى 90% من اللي بتعمله كل أسبوع. لو مش بتوثق إنجازاتك بانتظام، تقييمك السنوي هيكون متروك للصدفة والذاكرة.",
+        "action": "كل خميس قبل ما تقفل، ابعت إيميل سريع جداً فيه 3 نقط: إيه اللي خلصته الأسبوع ده، إيه اللي معطلك، وأهم أولوية للأسبوع الجاي.",
+        "key_phrase": "تحديث سريع لملخص الأسبوع: 1) خلصت وسلمت تقرير الحسابات. 2) مستني موافقة الشؤون القانونية على العقد. 3) تركيز الأسبوع الجاي: تقفيل ميزانية الربع التالت.",
+        "when": "كل خميس بعد الظهر، لمديرك المباشر في دقيقة واحدة.",
+        "why": "الحركة دي بتريّح مديرك من السؤال وراك، بتلغي الميكرومانجمنت، وبتعملك أرشيف رسمي قوي يثبت شطارتك وقت الترقية والزيادة.",
+        "example": "المدير: 'هو إيه اللي تم في ملف التصميمات؟' أنت: 'هتلاقيه في النقطة التانية من إيميل يوم الخميس—مستني ردهم ومتابع معاهم الأحد.' المدير: 'تمام تسلم إيدك يا بطل.'",
+        "mistake": "إنك تفترض إن شغلك بيشهد لنفسه وتسيب شهور تعدي من غير ما تثبت إنجازاتك قدام الإدارة بشكل مكتوب."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "What is the primary benefit of sending a short weekly status email to your manager?",
+          "options": [
+            "It builds a continuous, factual record of your value while cutting micromanagement.",
+            "It gives you an excuse to point out your colleagues' mistakes in writing.",
+            "It forces your manager to reply with detailed feedback every single week.",
+            "It ensures you don't have to attend one-on-one meetings anymore."
+          ],
+          "explanation": "The Friday recap builds trust and a factual log of your work without creating homework for your manager. It does not replace 1-on-1s or serve to blame others."
+        },
+        "ar": {
+          "question": "إيه الفايدة الأساسية من إيميل المتابعة الأسبوعي القصير اللي بتبعته لمديرك؟",
+          "options": [
+            "بيعملك سجل موثق لإنجازاتك وبيمنع المدير من إنه يقعد يراقب ويسأل وراك كل شوية.",
+            "بيديك فرصة قانونية تكتب أخطاء زمايلك في الشغل وتثبتها عليهم.",
+            "بيجبر مديرك إنه يقعد يكتبلك رد طويل ومفصل كل أسبوع.",
+            "بيخليك تلغي اجتماعات الـ 1-on-1 خالص ومتحضرهاش تاني."
+          ],
+          "explanation": "الملخص الأسبوعي بيبني ثقة ويسجل شغلك خطوة بخطوة من غير ما يتقل على المدير بطلبات رد، ومش وسيلة لتصيد أخطاء حد."
+        }
+      }
+    },
+    {
+      "id": "2026-12-12_communication_replace-does-that-make-sense",
+      "created_at": "2026-12-12T21:41:52.754057+00:00",
+      "topic": "communication",
+      "tags": [
+        "clarity",
+        "executive-presence",
+        "meetings"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Replace 'Does that make sense?' with targeted check-ins",
+        "hook": "Ending your sentences with 'Does that make sense?' subtly implies you doubt your own explanation or doubt the other person's comprehension.",
+        "action": "Take full responsibility for clarity by asking what needs more detail, or inviting feedback on how the idea maps to their reality.",
+        "key_phrase": "How well does this align with your team's current bandwidth?",
+        "when": "Wrapping up an explanation, pitch, or strategic overview in a meeting.",
+        "why": "It projects quiet confidence, removes patronizing subtext, and invites constructive collaboration rather than passive head-nodding.",
+        "example": "Consultant: 'We recommend restructuring the sprint cadence into 3-week cycles. What concerns does this bring up regarding your current releases?' Client: 'Honestly, sprint 2 will overlap with our audit, let's adjust the start.'",
+        "mistake": "Repeatedly asking 'Does that make sense?', which prompts people to say 'yes' just to avoid feeling foolish, masking misunderstandings."
+      },
+      "ar": {
+        "title": "بدّل جملة 'كلامي واضح؟' بأسئلة تخلي اللي قدامك يشارك",
+        "hook": "كل ما تخلص كلام وتقول 'فاهم قصدي؟' أو 'كلامي مفهوم؟' بتبيّن إنك مهزوز، أو بتبان كأنك بتشكك في ذكاء واستيعاب اللي قدامك.",
+        "action": "شيل عبء الفهم من على اللي قدامك، واسأل سؤال يخليه يفكر في التطبيق العملي للكلام أو النقطة اللي محتاجة توضيح أكتر.",
+        "key_phrase": "الكلام ده شايفينه متماشي إزاي مع أولوياتكم وضغط الشغل عندكم الأيام دي؟",
+        "when": "لما تخلص شرح فكرة، خطة شغل، أو عرض في اجتماع.",
+        "why": "السؤال ده بيبينك واثق في نفسك ومحترف، وبيشجع الناس تتكلم بصراحة بدل ما يهزوا راسهم بالموافقة وخلاص.",
+        "example": "أنت: 'دي الخطة المقترحة لتوزيع الشغل. إيه أكتر نقطة شايلين همها في التطبيق؟' زميلك: 'بصراحة، النقطة التالتة هتزنقنا جداً مع تسليمات البنك.' أنت: 'كويس إنك نبهتني، نعدلها سوا.'",
+        "mistake": "إنك تسأل 'حد مش فاهم؟' أو 'كلامي مفهوم؟'، فالناس تتكسف وتسكت حتى لو مش فاهمين حاجة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You just finished presenting an operational change to the team. Which closing line best invites real feedback?",
+          "options": [
+            "Does that make sense to everyone?",
+            "Do you guys understand what you need to do?",
+            "Any questions, or are we all good to move forward?",
+            "What part of this rollout looks like it will cause the most friction?"
+          ],
+          "explanation": "Option D specifically invites authentic scrutiny without putting people on the spot about whether they 'understood' the presentation."
+        },
+        "ar": {
+          "question": "خلصت عرض خطة جديدة لتغيير نظام الشغل في الفريق، إيه أحسن سؤال تطلب بيه رأيهم الحقيقي؟",
+          "options": [
+            "كلامي واضح وفاهمين اللي مطلوب ولا أعيد؟",
+            "حد مش فاهم المفروض يعمل إيه الفترة الجاية؟",
+            "حد عنده أي أسئلة ولا تمام نقفل على كدة؟",
+            "إيه أكتر خطوة في الخطة دي حاسين إنها ممكن تعمل دروب أو عطلة؟"
+          ],
+          "explanation": "السؤال الرابع ذكي لأنه بيطلب رصدهم للمشاكل العملية بشكل صريح ومش محرج، عكس باقي الأسئلة اللي بتخلي الناس تسكت وتقول 'كله تمام'."
+        }
+      }
+    },
+    {
+      "id": "2026-12-12_decision_making_ten-minute-premortem",
+      "created_at": "2026-12-12T21:41:52.754057+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "risk-management",
+        "critical-thinking",
+        "team-alignment"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Run a 10-minute premortem to expose hidden project risks",
+        "hook": "Nobody wants to be the buzzkill who says an exciting plan will fail. A premortem makes finding failure points the goal instead of a taboo.",
+        "action": "Tell the team: 'Assume it's 6 months from now and this launch was a complete disaster. Spend 3 minutes writing why.' Then collect everyone's list.",
+        "key_phrase": "Let's assume our project completely collapsed 6 months in. What killed it?",
+        "when": "Just before approving a major budget, signing a new contract, or finalizing an initiative.",
+        "why": "Prospective hindsight frees people from social pressure to conform, transforming pessimistic anxiety into actionable risk mitigation.",
+        "example": "Team was excited about a 1-day feature launch. In the premortem, a quiet engineer wrote: 'Third-party API rate limits throttled us.' The team added caching immediately, saving the launch from crashing on day one.",
+        "mistake": "Asking 'Does anyone see any risks?', which triggers silence due to groupthink and optimism bias."
+      },
+      "ar": {
+        "title": "اعمل تحليل الوفاة المسبق (Premortem) في 10 دقايق",
+        "hook": "ماحدش بيحب يكون الشخص النكدي اللي يقول إن المشروع الجديد هيفشل. التكنيك ده بيخلي التفكير في الفشل بطولة وذكاء مش تشاؤم.",
+        "action": "قول للفريق: 'تخيلوا إننا بعد 6 شهور والمشروع ده فشل تماماً ولبسنا في الحيط. كل واحد يكتب في ورقة إيه اللي موته بالظبط.'",
+        "key_phrase": "افترضوا إننا بعد 6 شهور والافتتاح فشل فشل ذريع، يا ترى إيه الغلطة الكارثية اللي عملناها وضيعتنا؟",
+        "when": "قبل ما تمضوا على عقد كبير، تعتمدوا ميزانية، أو تطلقوا مشروع جديد.",
+        "why": "لما تفترض إن الفشل حصل خلاص في المستقبل، الضغط النفسي بيتشال والناس بتبطل تجامل وتقول المخاوف الحقيقية اللي مخبيينها.",
+        "example": "الفريق كله كان متحمس لإطلاق موقع جديد، في الـ Premortem مبرمج ساكت كتب: 'سيرفر الدفع هيقع لو دخل 1000 عميل في دقيقة'. اكتشفوا إنها نقطة ضعف حقيقية وظبطوها قبل الكارثة.",
+        "mistake": "إنك تسأل 'يا جماعة حد شايف أي مخاطر في المشروع؟'، الكل هيهز راسه ويقول 'لأ كله تمام' بسبب الإحراج والتفاؤل الأعمى."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Why is a premortem significantly more effective than standard risk assessment meetings?",
+          "options": [
+            "It forces the project manager to accept full blame before the work starts.",
+            "It makes identifying failure points socially acceptable by treating failure as an accomplished fact.",
+            "It guarantees that no unexpected problems will arise during execution.",
+            "It replaces the need to do testing and quality assurance before delivery."
+          ],
+          "explanation": "Assuming failure in advance removes the social stigma of being negative, enabling team members to surface genuine hazards without fear."
+        },
+        "ar": {
+          "question": "ليه تكنيك الـ Premortem (تحليل الوفاة المسبق) فعال أكتر بكتير من اجتماعات تقييم المخاطر العادية؟",
+          "options": [
+            "بيخلي مدير المشروع يشيل الليلة والمسؤولية لوحده قبل ما الشغل يبدأ.",
+            "بيكسر الخوف والكسوف الاجتماعي، لأن افتراض وقوع الفشل بيدي مساحة للناس تطلع المشاكل بأمان.",
+            "بيضمن بنسبة 100% إن مفيش أي مشكلة غير متوقعة هتحصل أثناء التنفيذ.",
+            "بيغني الفريق عن الحاجة لاختبار الجودة والتجربة قبل التسليم النهائي."
+          ],
+          "explanation": "افتراض إن الكارثة حصلت بالفعل بيلغي الحرج الاجتماعي وتلميع الواقع، وبيشجع الناس تتكلم بصراحة عن البلاوي المستخبية من غير ما يبانوا محبطين."
+        }
+      }
+    }
+  ]
+}

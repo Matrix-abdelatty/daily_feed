@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-12_auto_02",
+  "created_at": "2026-12-12T21:40:49.398405+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-12_money_split-direct-deposits",
+      "created_at": "2026-12-12T21:40:49.398405+00:00",
+      "topic": "money",
+      "tags": [
+        "savings",
+        "budgeting",
+        "automation"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Split Paychecks at the Source to Save Effortlessly",
+        "hook": "If money hits your checking account, your brain treats it as spending fuel. Willpower always loses to easy access.",
+        "action": "Ask HR or set your payroll app to route 15% directly into a high-yield savings account at a separate bank, and the remaining 85% to checking. Never look at the savings balance on payday.",
+        "key_phrase": "Please split my direct deposit: 15% to Account A and 85% to Account B.",
+        "when": "Whenever setting up direct deposit or receiving a pay raise.",
+        "why": "Eliminates decision fatigue. Out of sight means out of mind, turning savings into an unseen non-negotiable expense.",
+        "example": "Omar used to transfer whatever was left at month-end, usually nothing. He set payroll to send 1,500 EGP straight to a secondary account. He adapted to living on the rest in three weeks.",
+        "mistake": "Relying on manual transfers at the end of the month after all spending occurs."
+      },
+      "ar": {
+        "title": "قسّم المرتب من المنبع قبل ما تشوفه عينك",
+        "hook": "أول ما الفلوس بتنزل في حسابك الجاري، مخك بيعتبرها كلها كاش متاح للخروج والتسوق. العزيمة دايمًا بتخسر قصاد رقم كبير في الحساب.",
+        "action": "اطلب من الـ HR أو رتّب مع البنك إن 15% من مرتبك يتحول أوتوماتيك لحساب توفير في بنك تاني خالص، والباقي يدخل حساب مصاريفك اليومية. انساهم تمامًا.",
+        "key_phrase": "ياريت نقسم تحويل المرتب: 15% على حساب التوفير والباقي على الحساب الجاري.",
+        "when": "أول ما تستلم وظيفة جديدة أو أول ما تاخد أي زيادة في المرتب.",
+        "why": "بتلغي التردد وصراع الإرادة. الفلوس اللي مش قدام عينك بتتصرف وكأنها مش موجودة أصلًا، فبتوفر من غير ما تحس بالحرمان.",
+        "example": "عمر كان دايمًا يقول هوفر اللي يتبقى آخر الشهر، ومكانش بيتبقى مليم. قسّم المرتب بحيث 1500 جنيه يروحوا لحساب بعيد أوتوماتيك؛ بعد 3 أسابيع اتاقلم على المصاريف من غيرهم وعمل قرشين محترمين.",
+        "mistake": "الاعتماد على تحويل الفلوس يدويًا في آخر الشهر بعد ما تكون خلصت اللي وراك واللي قدامك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "What is the primary psychological reason to split direct deposit before money hits your checking account?",
+          "options": [
+            "It yields slightly higher interest on day one.",
+            "It stops your employer from knowing your spending habits.",
+            "It bypasses willpower by treating savings as money that never existed.",
+            "It gives you two separate debit cards for convenience."
+          ],
+          "explanation": "Separating savings at payroll treats it as an automatic withholding, so you never feel ownership of the cash before budgeting your living expenses."
+        },
+        "ar": {
+          "question": "إيه السبب النفسي الأساسي اللي يخليك تقسم المرتب من المنبع قبل ما ينزل حسابك؟",
+          "options": [
+            "عشان تاخد فوائد أكتر في نفس اليوم.",
+            "عشان الشركة متشوفش مصاريفك الشخصية.",
+            "عشان تلغي مجهود الإرادة وتتعامل مع الفلوس المتشالة كأنها ما جاتش أصلًا.",
+            "عشان يكون معاك كارتين بنك بدل كارت واحد."
+          ],
+          "explanation": "لما تشيل التوفير من المنبع، مخك مش بيعتبر المبلغ ده جزء من سيولتك الشهرية أصلًا، فبتوفر بسهولة من غير خناقة مع نفسك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-12_negotiation_the-labeled-hesitation",
+      "created_at": "2026-12-12T21:40:49.398405+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "tactics",
+        "discovery"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Label Their Hesitation Instead of Defending Your Offer",
+        "hook": "When a client pauses awkwardly, rushing to offer a discount kills your leverage instantly. Talk about the pause instead.",
+        "action": "Name their silence neutrally using 'It sounds like...' or 'It feels like...', then stay completely quiet and let them explain their actual reservation.",
+        "key_phrase": "It feels like there is something about these terms that feels risky for you.",
+        "when": "When you state a term or price and the other person goes quiet, sighs, or squints.",
+        "why": "People negotiate over unspoken fears, not stated numbers. Calling out the emotion relieves tension and uncovers the real blocker.",
+        "example": "Vendor: 'Implementation takes 6 weeks.' Client goes dead quiet. Instead of offering 4 weeks, Vendor says: 'It feels like six weeks creates a scheduling conflict on your end.' Client responds: 'Yes, our audit is in week five.' Now they can solve the real issue.",
+        "mistake": "Bidding against yourself by offering concessions the second the other person pauses."
+      },
+      "ar": {
+        "title": "سمّي سكوته وتردده بدل ما تنزل في سعرك",
+        "hook": "أول ما العميل يسكت فجأة بعد ما تقول السعر، جريـك ورا تقديم خصم سريع بيضيع هيبتك وسعرك. اتكلم عن سكوته هو الأول.",
+        "action": "أول ما تلمح تردد أو سكوت، سمّي المشكلة بصوت هادي بأسلوب 'شكلك حاسس إن...'، واسكت تمامًا وسيبه هو اللي ينطق ويفك عقدة لسانه.",
+        "key_phrase": "شكلك حاسس إن في بند في العرض مقلقك شوية بخصوص التنفيذ.",
+        "when": "لما تعرض شروطك أو سعرك وتلاقي الطرف التاني سكت فجأة، اتنهد، أو وشه اتغير.",
+        "why": "الناس غالبًا بتفاوض بسبب مخاوف مستخبية مش عشان الأرقام بس. لما تسمّي قلقه بوضوح، بتشيل التوتر ويطلع السبب الحقيقي على الترابيزة.",
+        "example": "الاستشاري: 'المشروع محتاج شهرين.' العميل سكت تمامًا وبص في السقف. بدل ما الاستشاري يقول 'ممكن نضغطهم'، قال: 'شكلك قلقان إن المدة دي تعطل إطلاق المنتج الجديد؟' العميل قال: 'بالظبط، عندنا معرض مهم الشهر الجاي.' وبكده ركزوا يحلوا المعرض الأول.",
+        "mistake": "إنك تفاوض نفسك وتقلل طلباتك أول ما الطرف التاني يسكت لثانية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A buyer goes quiet for 5 seconds right after you name your project fee. What should you do?",
+          "options": [
+            "Immediately offer a 10% discount to break the tension.",
+            "Label their hesitation neutrally and stay silent until they speak.",
+            "Re-explain all your credentials to justify the number.",
+            "Ask if they want to reschedule the call to think about it."
+          ],
+          "explanation": "Discounting or rambling concedes value. Labeling their unspoken reservation makes them articulate the true objection."
+        },
+        "ar": {
+          "question": "العميل سكت 5 ثواني كاملين أول ما قولتله على تكلفة المشروع. تتصرف إزاي؟",
+          "options": [
+            "ترمي خصم 10% فورًا عشان تكسر السكوت المحرج.",
+            "تسمّي تردده بجملة هادية وتسكت خالص لحد ما هو اللي يرد.",
+            "تعيد سرد الـ CV وخبراتك كلها عشان تبرر الرقم.",
+            "تسأله لو يحب يأجل المكالمة لحد ما يفكر براحته."
+          ],
+          "explanation": "لو رميت خصم فورًا بتخسر احترامهم لسعرك. لما تترجم سكوته في جملة وتستنى، بيعترف بالسبب الحقيقي لقلقه."
+        }
+      }
+    },
+    {
+      "id": "2026-12-12_persuasion_pique-technique",
+      "created_at": "2026-12-12T21:40:49.398405+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "influence",
+        "psychology",
+        "compliance"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use Unusual Numbers to Disrupt Mindless 'No' Scripts",
+        "hook": "Asking for 'five minutes' or 'a quick dollar' triggers an automatic, robotic refusal. Break the script with an oddity.",
+        "action": "Make your initial request using an ultra-specific, unexpected number (like 3 minutes, 37 cents, or a meeting at 2:14 PM).",
+        "key_phrase": "Do you have exactly 3 minutes before your next meeting to review slide 4?",
+        "when": "When cold pitching, asking busy colleagues for quick input, or seeking compliance from distracted people.",
+        "why": "Unusual numbers jolt the prefrontal cortex out of autopilot heuristic responses, forcing conscious engagement with your request.",
+        "example": "Instead of asking an executive 'Can I borrow 5 minutes?', a project lead said: 'Do you have 3 minutes to confirm this launch date?' The executive smiled, glanced at his watch, and said: 'Sure, I have 3.'",
+        "mistake": "Using rounded cliché numbers ('5 mins', 'quick coffee') that trigger habitual rejection reflexes."
+      },
+      "ar": {
+        "title": "اطلب أرقام غريبة عشان تكسر الرفض الأوتوماتيكي",
+        "hook": "أول ما تقول لحد 'ممكن 5 دقايق من وقتك؟'، مخه بيرد أوتوماتيك: 'معلش والله مزحوم جدًا'. اكسر الرد الجاهز برقم مش متوقع.",
+        "action": "اطلب طلبك برقم دقيق وغريب شوية (زي 3 دقايق، أو معاد الساعة 2:10 بالدقيقة) بدل الأرقام المقفولة المعتادة.",
+        "key_phrase": "معاك 3 دقايق بالظبط قبل اجتماعك نبص على النقطة دي بس؟",
+        "when": "لما تيجي تكلم عميل جديد أو مدير مضغوط ومش عايز تسمع الـ 'لا' التلقائية.",
+        "why": "الأرقام الغريبة بتصحّي المخ من وضع الطيار الآلي، وبتخليه يركز مع تفاصيل طلبك بدل ما يديك الرفض المحفوظ.",
+        "example": "بدل ما موظف يقول للمدير 'محتاج 5 دقايق'، قال له: 'محتاج دقيقتين بس عشان أعتمد تاريخ التسليم ده'. المدير بص في ساعته وابتسم وقاله: 'دقيقتين؟ ماشي وريني'.",
+        "mistake": "استخدام كليشيهات محفوظة زي 'خمس دقايق بس' أو 'نشرب قهوة سوا' اللي بتستفز رد الرفض على طول."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Why does asking for '3 minutes' convert better than asking for '5 minutes' when approaching busy people?",
+          "options": [
+            "It breaks their automated rejection habit by forcing conscious attention.",
+            "People calculate that 3 minutes is mathematically 40% shorter.",
+            "It proves you are an exceptionally punctual professional.",
+            "Social etiquette forbids people from refusing requests under four minutes."
+          ],
+          "explanation": "Automated rejections rely on familiar cues like '5 minutes'. An unfamiliar, specific number snaps their mind into conscious processing."
+        },
+        "ar": {
+          "question": "ليه لما تطلب '3 دقايق' من شخص مشغول بتتقبل أكتر بكتير من طلب '5 دقايق'؟",
+          "options": [
+            "عشان بتكسر الرد التلقائي المحفوظ وبتجبر مخه يركز في طلبك.",
+            "عشان الناس بتحسب إن الـ 3 دقايق أقل رياضيًا بنسبة 40%.",
+            "عشان بتثبت للشخص إنك دقيق ومنظم جدًا في مواعيدك.",
+            "عشان الذوق العام بيمنع أي حد يرفض طلب مدته أقل من 4 دقايق."
+          ],
+          "explanation": "المخ بيستخدم ردود سريعة معتادة ضد الحاجات المتكررة زي '5 دقايق'. لما تغير الرقم لرقم محدد وغريب، بتلغي الرد الأوتوماتيكي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-12_pricing_the-subtraction-frame",
+      "created_at": "2026-12-12T21:40:49.398405+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "proposals",
+        "sales"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Scope by Subtraction to Defend Your Rates",
+        "hook": "A client says your proposal is over budget. If you simply cut your price, you prove you were overcharging in the first place.",
+        "action": "Keep your unit rate firm. Agree cheerfully to meet their lower number, but ask them which specific deliverables they want to remove to match it.",
+        "key_phrase": "We can certainly hit that lower budget! Which of these three milestones should we remove?",
+        "when": "When a client loves your pitch but insists your total price is too high.",
+        "why": "Loss aversion makes buyers hate losing features they already mentally own, motivating them to find the original budget.",
+        "example": "Client: 'Your site redesign is $10k, but our cap is $7k.' Agency: 'Understood. We can do $7k by removing the custom mobile layout and checkout tests. Which would you prefer to skip?' Client: 'Wait, we need both. Let me check budget approval.'",
+        "mistake": "Lowering your fee without touching scope, which erodes trust and signals arbitrary pricing."
+      },
+      "ar": {
+        "title": "قلّل الشغل مع تقليل السعر عشان تحمي قيمتك",
+        "hook": "العميل قالك 'سعرك غالي على ميزانيتي'. لو نزلت في السعر من غير ما تغير حاجة، كأنك بتقوله 'أنا فعلًا كنت بشتغلك وبطلب زيادة'.",
+        "action": "اثبت على سعرك بابتسامة، ووافق إنك تتماشى مع ميزانيته القليلة، بس اسأله إيه البنود اللي يحب يحذفها من المشروع عشان السعر ينزل.",
+        "key_phrase": "أكيد نقدر ننزل للميزانية دي! بس تحب نشيل أنهي مرحلة من التلاتة دول عشان نظبط التكلفة؟",
+        "when": "لما العميل يكون معجب بشغلك جدًا لكن بيضغط عليك عشان ينزل التوتال.",
+        "why": "نفسيًا، الإنسان بيكره يخسر حاجة اتخيل إنها خلاص بقت ملكه (Loss Aversion). لما يكتشف إنه هيضحي بمميزات عشان يوفر، هيدور على الميزانية الأصلية.",
+        "example": "عميل: 'العرض بتاعك بـ 50 ألف وإحنا أخرنا 35 ألف'. المصمم: 'تمام جدًا، نقدر نشتغل بـ 35 ألف لو شيلنا نسخة الموبايل واختبارات الدفع. تحب نشيل مين فيهم؟' العميل: 'لا دول أساسيين! طب استنى أشوف الإدارة لو ينفع نعتمد المبلغ كامل'.",
+        "mistake": "إنك توافق على تخفيض السعر لنفس حجم الشغل، وده بيبين إن أسعارك كانت مضروبة وعشوائية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A prospect wants a 20% discount on your consulting package. What is the most commercially sound response?",
+          "options": [
+            "Grant the 20% discount if they sign the contract today.",
+            "Refuse outright and tell them quality work cannot be compromised.",
+            "Meet them halfway with a 10% discount to show goodwill.",
+            "Offer to reduce the price to their number by removing equivalent scope elements."
+          ],
+          "explanation": "Tying price reductions to scope reductions protects your pricing integrity and makes the client weigh the real cost of cutting features."
+        },
+        "ar": {
+          "question": "عميل عايز خصم 20% على باقة الاستشارات بتاعتك. إيه أنسب رد بيزنس محترف؟",
+          "options": [
+            "تديله الخصم الـ 20% بشرط يوقع العقد النهارده.",
+            "ترفض بشكل قاطع وتقوله الشغل النضيف مفيهوش فصال.",
+            "تنزل للنص وتديله خصم 10% عشان تثبت حسن النية.",
+            "توافق تنزل بالسعر للميزانية بتاعته بس قصاد إنك تشيل خدمات موازية للفرق ده."
+          ],
+          "explanation": "ربط السعر بحجم الشغل بيحافظ على قيمتك، وبيخلي العميل يفكر مرتين قبل ما يضحي بمميزات حقيقية عشان يوفر فلوس."
+        }
+      }
+    },
+    {
+      "id": "2026-12-12_productivity_shutdown-ritual-metric",
+      "created_at": "2026-12-12T21:40:49.398405+00:00",
+      "topic": "productivity",
+      "tags": [
+        "focus",
+        "burnout",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use a Physical Shutdown Phrase to Stop Work Rumination",
+        "hook": "Closing your laptop lid doesn't close your brain's open tabs. You spend your evening worrying about tomorrow's inbox.",
+        "action": "Review tomorrow's top 3 priorities, close all browser tabs, and utter an explicit verbal closure phrase while physically standing up from your desk.",
+        "key_phrase": "Shutdown complete. Nothing left to do today.",
+        "when": "The final 5 minutes of your workday.",
+        "why": "The Zeigarnik effect causes intrusive thoughts about incomplete tasks. A clear verbal cue signals the subconscious that open loops are securely parked.",
+        "example": "Sarah used to check Slack at dinner because she felt an ambiguous dread. She instituted a 5:30 PM ritual: update planner, close apps, stand up, and say 'Shutdown complete'. Within a week, evening anxiety dropped to near zero.",
+        "mistake": "Walking away from your computer abruptly while leaving unread messages and incomplete lists unresolved."
+      },
+      "ar": {
+        "title": "اعمل كلمة سر لإنهاء الشغل عشان تفصل دماغك",
+        "hook": "إنك تقفل شاشة اللابتوب مش معناه إن التابات اللي في مخك قفلت. بتفضل قاعد مع عيلتك وبالك شغال في إيميلات بكرة.",
+        "action": "في آخر 5 دقايق، اكتب أهم 3 مهمات لبكرة، اقفل كل التابات المفتوحة، وقوم من على كرسيك وأنت بتقول بصوت مسموع جملة إنهاء محددة.",
+        "key_phrase": "تم إنهاء يوم العمل. مفيش حاجة تانية تتعمل النهاردة.",
+        "when": "آخر 5 دقايق قبل ما تسيب مكتبك أو تقوم من على الشغل.",
+        "why": "تأثير 'زايجرنيك' النفسي بيخلي مخك يفضل يفكر في الحاجات اللي ما كملتش. لما تنطق جملة الإغلاق، بتدي إشارة واضحة لعقلك إن كل حاجة متسجلة ومأمنة ليوم تاني.",
+        "example": "سارة كانت بتفضل تبص في سلاك وهي بتاكل العشا من كتر التوتر. عملت روتين يومي الساعة 5:30: ترتب أولويات بكرة، تقفل البرامج، وتقوم وهي بتقول 'تم إنهاء الشغل'. التفكير في الشغل بالليل اختفى تقريبًا.",
+        "mistake": "إنك تقوم فجأة من قدام الكمبيوتر وتسيب كل الملفات والإيميلات مفتوحة وسايحة في بعضها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "What psychological mechanism explains why a structured shutdown ritual prevents evening work stress?",
+          "options": [
+            "Parkinson's Law: Work expands to fill the time available.",
+            "The Zeigarnik Effect: The brain obsesses over unfinished tasks unless securely organized.",
+            "Cognitive Dissonance: You feel uncomfortable enjoying personal time.",
+            "The Framing Effect: Work seems more stressful in the evening light."
+          ],
+          "explanation": "The Zeigarnik effect states that incomplete loops command mental focus. Formally reviewing and parking them releases that subconscious tension."
+        },
+        "ar": {
+          "question": "إيه التفسير النفسي اللي يخلي روتين إنهاء الشغل يحميك من التفكير والتوتر بالليل؟",
+          "options": [
+            "قانون باركنسون: الشغل بيمط في الوقت المتاح ليه.",
+            "تأثير زايجرنيك: المخ بيفضل يفكر في المهام غير المكتملة إلا لو رتبتها وقفلتها رسميًا.",
+            "التنافر المعرفي: بتحس بذنب لما تستمتع بوقتك الشخصي.",
+            "تأثير التأطير: الشغل بيبان أصعب لما تبصله بالليل."
+          ],
+          "explanation": "تأثير زايجرنيك هو إن عقلك بيفضل متعلق بأي حاجة ناقصة. لما ترتب بكرة وتقفل رسمياً، بتطمن عقلك فيسكت ويرتاح."
+        }
+      }
+    }
+  ]
+}
