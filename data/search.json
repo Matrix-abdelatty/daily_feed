@@ -1,5 +1,365 @@
 [
   {
+    "id": "2026-12-13_sales_no-oriented-question",
+    "number": 403,
+    "patch_number": 85,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "closing",
+      "cold-outreach",
+      "negotiation"
+    ],
+    "created_at": "2026-12-13T21:00:49.305063+00:00",
+    "file": "cards/2026/2026-12-13_auto_03.json",
+    "en": {
+      "title": "Ask for 'No' instead of 'Yes' to eliminate sales resistance",
+      "hook": "Asking 'Do you have 5 minutes?' triggers instant defense. People love saying 'No' because it feels safe.",
+      "key_phrase": "Are you totally opposed to taking a quick look this week?"
+    },
+    "ar": {
+      "title": "خليهم يقولوا 'لأ' بدل 'أه' عشان تكسر مقاومتهم",
+      "hook": "أول ما تقول للعميل 'عندك خمس دقائق؟' بيكش تلقائياً. الناس بتحب كلمة 'لأ' لأنها بتحسسهم بالأمان.",
+      "key_phrase": "عندك أي مانع تبص بصه سريعة في الموضوع ده الأسبوع ده؟"
+    }
+  },
+  {
+    "id": "2026-12-13_decision_making_two-way-door-rule",
+    "number": 402,
+    "patch_number": 85,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "speed",
+      "mental-models",
+      "leadership"
+    ],
+    "created_at": "2026-12-13T21:00:49.305063+00:00",
+    "file": "cards/2026/2026-12-13_auto_03.json",
+    "en": {
+      "title": "Classify decisions as one-way or two-way doors to move 5x faster",
+      "hook": "You're spending 4 days overthinking a website headline that takes 30 seconds to change if it fails.",
+      "key_phrase": "Is this a two-way door? If so, make the call right now with 70% data."
+    },
+    "ar": {
+      "title": "صنّف قراراتك: باب باتجاهين ولا باب باتجاه واحد عشان تنجز أسرع",
+      "hook": "بتفضل محتار بقالك 4 أيام في اختيار عنوان للصفحة، مع إنه بياخد 30 ثانية تعديل لو طلع وحش.",
+      "key_phrase": "هل ده قرار نقدر نرجع فيه؟ لو أه، نفذ دلوقتي بنسبة معلومات 70%."
+    }
+  },
+  {
+    "id": "2026-12-13_communication_tactical-emotional-labeling",
+    "number": 401,
+    "patch_number": 85,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "conflict-resolution",
+      "active-listening",
+      "empathy"
+    ],
+    "created_at": "2026-12-13T21:00:49.305063+00:00",
+    "file": "cards/2026/2026-12-13_auto_03.json",
+    "en": {
+      "title": "Use neutral emotional labels to disarm an angry person",
+      "hook": "Telling an upset colleague 'Calm down, let me explain' is like throwing jet fuel onto a burning kitchen fire.",
+      "key_phrase": "It feels like you're completely overwhelmed by the recent scope changes."
+    },
+    "ar": {
+      "title": "سمّي المشاعر بموضوعية عشان تطفي غضب اللي قدامك",
+      "hook": "لو قلت لشخص متعصب ومولع 'اهدى بس وخليني أفهمك'، كأنك رميت بنزين على نار والعة.",
+      "key_phrase": "شكلك مضغوط جداً وحاسس إن التغييرات الأخيرة جت فوق طاقتك."
+    }
+  },
+  {
+    "id": "2026-12-13_career_friday-three-bullet-update",
+    "number": 400,
+    "patch_number": 85,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "managing-up",
+      "visibility",
+      "promotion"
+    ],
+    "created_at": "2026-12-13T21:00:49.305063+00:00",
+    "file": "cards/2026/2026-12-13_auto_03.json",
+    "en": {
+      "title": "Send a 3-bullet Friday email to manage up automatically",
+      "hook": "Your boss forgets 90% of what you solved this week. When review time comes, only recent blunders stand out.",
+      "key_phrase": "Quick Friday pulse: 1 win completed, 1 focus for Monday, 0 blockers right now."
+    },
+    "ar": {
+      "title": "ابعت إيميل الـ 3 نقط كل جمعة عشان تثبت شغلك لمديرك",
+      "hook": "مديرك بينسى 90% من المشاكل اللي حلتها الأسبوع ده، ووقت التقييم السنوي مش بيفتكر غير الغلطات الأخيرة.",
+      "key_phrase": "ملخص الأسبوع السريع: إنجاز تم تسليمه، أولوية الأسبوع الجاي، ومفيش أي معطلات."
+    }
+  },
+  {
+    "id": "2026-12-13_business_paid-discovery-sprint",
+    "number": 399,
+    "patch_number": 85,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "consulting",
+      "client-management"
+    ],
+    "created_at": "2026-12-13T21:00:49.305063+00:00",
+    "file": "cards/2026/2026-12-13_auto_03.json",
+    "en": {
+      "title": "Sell a paid diagnosis before proposing the expensive surgery",
+      "hook": "You spend 15 hours writing a massive free proposal, only for the client to hand your plan to a cheaper competitor.",
+      "key_phrase": "Before we quote the build, we do a paid 1-week discovery audit to define the exact roadmap."
+    },
+    "ar": {
+      "title": "بيع كشف التشخيص الأول قبل ما تسعر العملية الجراحية",
+      "hook": "بتقعد 15 ساعة تعمل بروبوزال تفصيلي مجاناً، والعميل ياخده بكل بساطة يوديه لمنافس أرخص ينفذه.",
+      "key_phrase": "قبل ما نحدد ميزانية التنفيذ، بنعمل مرحلة فحص واستراتيجية مدفوعة مدتها أسبوع."
+    }
+  },
+  {
+    "id": "2026-12-13_sales_reverse-timeline",
+    "number": 398,
+    "patch_number": 84,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "closing",
+      "urgency",
+      "sales-pipeline"
+    ],
+    "created_at": "2026-12-13T20:59:30.756202+00:00",
+    "file": "cards/2026/2026-12-13_auto_02.json",
+    "en": {
+      "title": "Use a reverse timeline to create natural urgency",
+      "hook": "Pushing prospects to 'sign by Friday' sounds desperate. What if you made them realize they're already running late?",
+      "key_phrase": "If you want this live by November 1st, we need to begin onboarding by October 10th. Can we get the paperwork sorted this week?"
+    },
+    "ar": {
+      "title": "احسب من ورا لقدام عشان العميل يستعجل نفسه",
+      "hook": "كل ما تزن على العميل وتقول له 'محتاجين نمضي قبل آخر الشهر'، بتبان مزنوق في تارجت. طب إيه رأيك تخليه هو اللي يكتشف إنه متأخر؟",
+      "key_phrase": "لو محتاج السيستم شغال أول نوفمبر، يبقى لازم نبدأ تدريب التيم 10 أكتوبر، وده معناه نخلّص العقد الأسبوع ده علشان نلحق."
+    }
+  },
+  {
+    "id": "2026-12-13_psychology_micro-favor",
+    "number": 397,
+    "patch_number": 84,
+    "topic": "psychology",
+    "level": "beginner",
+    "tags": [
+      "rapport",
+      "ben-franklin-effect",
+      "trust"
+    ],
+    "created_at": "2026-12-13T20:59:30.756202+00:00",
+    "file": "cards/2026/2026-12-13_auto_02.json",
+    "en": {
+      "title": "Ask for a trivial favor to build fast rapport",
+      "hook": "We assume people like us after we do them favors. Psychology shows the exact opposite is true.",
+      "key_phrase": "Do you happen to have a spare black pen, or can you recommend a solid coffee place around this building?"
+    },
+    "ar": {
+      "title": "اطلب خدمة عبيطة عشان يحبوك أسرع",
+      "hook": "الناس فاكرة إن عشان حد يرتاحلك لازم إنت اللي تعمله خدمات وتجامله. علم النفس بيقول العكس تماماً.",
+      "key_phrase": "معاك قلم زيادة دقيقة واحدة؟ أو: تنصحني أجيب قهوة كويسة منين قريب من هنا؟"
+    }
+  },
+  {
+    "id": "2026-12-13_productivity_shutdown-bridge",
+    "number": 396,
+    "patch_number": 84,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "deep-work",
+      "focus",
+      "work-life-balance"
+    ],
+    "created_at": "2026-12-13T20:59:30.756202+00:00",
+    "file": "cards/2026/2026-12-13_auto_02.json",
+    "en": {
+      "title": "Leave a runway note at the end of each workday",
+      "hook": "Ever spend the first 45 minutes of your morning staring blankly at your screen trying to figure out where you left off?",
+      "key_phrase": "Tomorrow at 9 AM: Open file 'Pitch_Draft.docx', rewrite paragraph 3 on pricing, then send to Sarah."
+    },
+    "ar": {
+      "title": "اكتب أول خطوة لبكرة قبل ما تقفل لابتوبك",
+      "hook": "بيحصل معاك إنك تبدأ يومك الصبح متنح قدام الشاشة نص ساعة مش عارف تبدأ منين ولا إنت كنت واقف فين؟",
+      "key_phrase": "بكرة الساعة 9: افتح فايل 'عرض_الأسعار'، عدل تالت بند الخاص بالصيانة، وابعته لسارة على الإيميل."
+    }
+  },
+  {
+    "id": "2026-12-13_persuasion_accusation-audit",
+    "number": 395,
+    "patch_number": 84,
+    "topic": "persuasion",
+    "level": "advanced",
+    "tags": [
+      "objections",
+      "influence",
+      "framing"
+    ],
+    "created_at": "2026-12-13T20:59:30.756202+00:00",
+    "file": "cards/2026/2026-12-13_auto_02.json",
+    "en": {
+      "title": "Diffuse resistance before it starts with an accusation audit",
+      "hook": "The fastest way to disarm someone's secret objections is to say them out loud before they can.",
+      "key_phrase": "You're probably going to think this is too aggressive, and that it creates unnecessary extra work for your team..."
+    },
+    "ar": {
+      "title": "قول العيب اللي في دماغهم قبل ما هما يقولوه",
+      "hook": "أسرع طريقة تنزع بيها سلاح اللي قدامك، إنك تقول المخاوف أو الاعتراضات اللي بيفكر فيها بصوت عالي قبل ما ينطق هو بيها.",
+      "key_phrase": "أول ما تسمعني غالباً هتحس إن كلامي فيه مخاطرة، وإن الاقتراح ده هيزود شغل على الفاضي على التيم..."
+    }
+  },
+  {
+    "id": "2026-12-13_negotiation_scope-counter",
+    "number": 394,
+    "patch_number": 84,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "concessions",
+      "scope-creep"
+    ],
+    "created_at": "2026-12-13T20:59:30.756202+00:00",
+    "file": "cards/2026/2026-12-13_auto_02.json",
+    "en": {
+      "title": "Never discount price without removing scope",
+      "hook": "The moment you drop your price without changing the deliverables, you confirm you were overcharging in the first place.",
+      "key_phrase": "We can definitely meet that lower number. Which feature or milestone should we take off the table to make it fit?"
+    },
+    "ar": {
+      "title": "متنزلش في السعر من غير ما تقص من الشغل",
+      "hook": "أول ما توافق تنزل في سعرك والخدمة زي ما هي، إنت بتأكد للعميل إنك كنت بتنصب عليه في الأول وحاطط زيادة ملهاش لازمة.",
+      "key_phrase": "أكيد نقدر نوصل للرقم ده، بس تحب نشيل إيه من الشغل عشان يناسب الميزانية دي؟"
+    }
+  },
+  {
+    "id": "2026-12-13_sales_permission-to-say-no",
+    "number": 393,
+    "patch_number": 83,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "closing",
+      "discovery"
+    ],
+    "created_at": "2026-12-13T20:57:51.879609+00:00",
+    "file": "cards/2026/2026-12-13_auto_01.json",
+    "en": {
+      "title": "Give prospects explicit permission to say no upfront",
+      "hook": "When buyers feel cornered, they throw polite 'maybes' that waste months. Giving them an easy exit makes them lean in.",
+      "key_phrase": "If at any point you feel this isn't a fit, just tell me 'no' and there will be zero hard feelings."
+    },
+    "ar": {
+      "title": "ادّي العميل رخصة يقولك 'لأ' من أول دقيقة",
+      "hook": "لما الزبون بيحس إنك محاصره، بيهرب منك بكلمة 'هفكر وأرد عليك' وتختفي شهور. اديله الأمان يرفض، هتلاقيه بيقرب ويسمعك بجد.",
+      "key_phrase": "لو حسيت في أي وقت إن الخدمة دي مش مناسبة لشركتك، قولي 'لأ' في وشي ومفيش أي زعل خالص."
+    }
+  },
+  {
+    "id": "2026-12-13_psychology_the-accusation-audit",
+    "number": 392,
+    "patch_number": 83,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "psychology",
+      "persuasion",
+      "negotiation"
+    ],
+    "created_at": "2026-12-13T20:57:51.879609+00:00",
+    "file": "cards/2026/2026-12-13_auto_01.json",
+    "en": {
+      "title": "Call out your own flaw before the other person can",
+      "hook": "Trying to hide an obvious weak spot makes the other side search for it like a detective. Stating it first instantly disarms their criticism.",
+      "key_phrase": "You probably think we are too small of an agency to handle a launch of this size, and that makes total sense."
+    },
+    "ar": {
+      "title": "اعترف بعيبك قبل ما اللي قدامك يمسكه عليك",
+      "hook": "لو حاولت تداري نقطة ضعفك الواضحة، اللي قدامك هيفضل ينكش وراك بشك. لما تعترف بيها إنت الأول، بتنزع سلاحه تماماً.",
+      "key_phrase": "حضراتكم أكيد شايفين إن شركتنا صغيرة وممكن منستحملش ضغط مشروع ضخم زي ده، وحقكم تفكروا كده."
+    }
+  },
+  {
+    "id": "2026-12-13_money_the-cost-per-use-filter",
+    "number": 391,
+    "patch_number": 83,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "money",
+      "personal-finance",
+      "spending"
+    ],
+    "created_at": "2026-12-13T20:57:51.879609+00:00",
+    "file": "cards/2026/2026-12-13_auto_01.json",
+    "en": {
+      "title": "Calculate Cost-Per-Use instead of retail price",
+      "hook": "A $300 winter jacket you wear 150 days a year costs $2 a day. A $30 novelty shirt you wear twice costs $15 a day. Stop looking at price tags in isolation.",
+      "key_phrase": "Price divided by real uses equals true cost."
+    },
+    "ar": {
+      "title": "احسب تمن الحاجة بـ 'تكلفة الاستخدام' مش بالسعر ع التيكت",
+      "hook": "جاكيت بـ 3000 جنيه هتلبسه 300 يوم واقف عليك اليوم بـ 10 جنيه. تيشرت رخيص بـ 300 جنيه لبسته مرتين وركنته، كلفك 150 جنيه في اللبسة! بطل تبص للأرقام عمياني.",
+      "key_phrase": "السعر مقسوم على عدد مرات الاستخدام يديك التكلفة الحقيقية."
+    }
+  },
+  {
+    "id": "2026-12-13_decision_making_the-pre-mortem-exercise",
+    "number": 390,
+    "patch_number": 83,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "decision-making",
+      "risk",
+      "strategy"
+    ],
+    "created_at": "2026-12-13T20:57:51.879609+00:00",
+    "file": "cards/2026/2026-12-13_auto_01.json",
+    "en": {
+      "title": "Run a pre-mortem to reveal suppressed red flags",
+      "hook": "Asking 'What could go wrong?' gets polite silence because nobody wants to look negative. Asking 'We failed, why?' opens the floodgates.",
+      "key_phrase": "Assume we crashed and burned 12 months from now. What caused the autopsy report?"
+    },
+    "ar": {
+      "title": "اعمل 'تشريح جثة' للمشروع قبل ما يبدأ أصلاً",
+      "hook": "لما تسأل فريقك: 'إيه ممكن يبوظ؟'، الكل بيسكت مجاملة. بس لما تقولهم: 'المشروع فشل بنسبة 100%، إيه السبب؟'، الأسرار بتطلع علطول.",
+      "key_phrase": "اعتبروا المشروع لبس في الحيطة وفشل تماماً. كل واحد يكتب سبب الكارثة إيه بالظبط."
+    }
+  },
+  {
+    "id": "2026-12-13_business_set-kill-criteria",
+    "number": 389,
+    "patch_number": 83,
+    "topic": "business",
+    "level": "advanced",
+    "tags": [
+      "business",
+      "strategy",
+      "project-management"
+    ],
+    "created_at": "2026-12-13T20:57:51.879609+00:00",
+    "file": "cards/2026/2026-12-13_auto_01.json",
+    "en": {
+      "title": "Set hard kill-criteria before launching any new initiative",
+      "hook": "Failed projects rarely collapse overnight; they bleed capital for years because no one wants to admit defeat. Build the guillotine on day one.",
+      "key_phrase": "If this feature does not retain 15% of trial users by day 45, we scrap it immediately."
+    },
+    "ar": {
+      "title": "حدد 'شرط الإعدام' قبل ما تطلق أي فكرة جديدة",
+      "hook": "المشاريع الفاشلة مش بتموت فجأة، دي بتفضل تنزف فلوس ووقت والكل مستني معجزة. ركّب المقصلة من أول يوم عشان تحمي نفسك.",
+      "key_phrase": "لو الميزة دي مجابتش 100 عميل بيستخدموها بانتظام خلال 60 يوم، هنمسحها فوراً ومن غير نقاش."
+    }
+  },
+  {
     "id": "2026-12-12_psychology_label-the-frustration",
     "number": 388,
     "patch_number": 82,

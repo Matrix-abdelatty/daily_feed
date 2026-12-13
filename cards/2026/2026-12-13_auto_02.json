@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-13_auto_02",
+  "created_at": "2026-12-13T20:59:30.756202+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-13_sales_reverse-timeline",
+      "created_at": "2026-12-13T20:59:30.756202+00:00",
+      "topic": "sales",
+      "tags": [
+        "closing",
+        "urgency",
+        "sales-pipeline"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use a reverse timeline to create natural urgency",
+        "hook": "Pushing prospects to 'sign by Friday' sounds desperate. What if you made them realize they're already running late?",
+        "action": "Ask for their desired go-live or results date, then count backward through onboarding and delivery steps. Show them the start date required to hit their goal.",
+        "key_phrase": "If you want this live by November 1st, we need to begin onboarding by October 10th. Can we get the paperwork sorted this week?",
+        "when": "When a qualified prospect drags their feet on signing a contract or starting a project.",
+        "why": "Urgency feels manufactured when tied to your sales quota, but feels like helpful project management when tied to their deadline.",
+        "example": "Buyer: 'We love this, but we'll probably sign next month.' You: 'Understood. If you need full reporting ready for the Q1 board meeting in January, onboarding takes four weeks and data migration takes two. To avoid rushing, we actually have to start next Monday.'",
+        "mistake": "Creating fake urgency with arbitrary discounts like 'this price is only valid until the end of the month.'"
+      },
+      "ar": {
+        "title": "احسب من ورا لقدام عشان العميل يستعجل نفسه",
+        "hook": "كل ما تزن على العميل وتقول له 'محتاجين نمضي قبل آخر الشهر'، بتبان مزنوق في تارجت. طب إيه رأيك تخليه هو اللي يكتشف إنه متأخر؟",
+        "action": "اسأله هو عايز يشوف النتيجة أو يطلق المشروع امتى بالظبط، وارجع معاه بالزمن خطوة خطوة (التجهيز، التدريب، التسليم). خليه يشوف بنفسه إن ميعاد البداية لازم يبقى النهارده.",
+        "key_phrase": "لو محتاج السيستم شغال أول نوفمبر، يبقى لازم نبدأ تدريب التيم 10 أكتوبر، وده معناه نخلّص العقد الأسبوع ده علشان نلحق.",
+        "when": "لما العميل يكون معجب بالخدمة بس عمال يماطل ومأجل إمضاء العقد أو الدفع.",
+        "why": "الاستعجال بيبان رخيص ومكشوف لما تربطه بالتارجت بتاعك، لكن بيبان احتراف وحرص على مصلحته لما تربطه بميعاد هو اللي طالبه.",
+        "example": "العميل: 'تمام، عاجبنا العرض بس هنمضي الشهر الجاي.' إنت: 'تمام جداً، بس مش إنت محتاج السيستم شغال لاجتماع مجلس الإدارة في يناير؟ تسليم الداتا بياخد أسبوعين والتدريب شهر، فلو مابدأناش الاتنين الجاي مش هنلحق الميعاد.'",
+        "mistake": "إنك تخترع استعجال وهمي مفقوش زي: 'الخصم ده لآخر الأسبوع بس عشان التارجت عندي.'"
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A prospect says they want their new website live by September 1st, but they want to postpone signing the proposal until August. What is the best response?",
+          "options": [
+            "\"If you sign by this Friday, I can offer you a 10% discount on the total budget.\"",
+            "\"Design and testing take six weeks. To launch by September 1st, we actually need to kick off by mid-July. Does that timeline still work for you?\"",
+            "\"We get very busy in August, so there is no guarantee our team will have capacity if you wait.\"",
+            "\"No problem at all! Take your time and ping me whenever you're ready to proceed.\""
+          ],
+          "explanation": "Option B uses the reverse timeline: it ties the start date directly to the prospect's desired outcome without inventing discounts or sounding needy."
+        },
+        "ar": {
+          "question": "عميل قال لك إنه محتاج الويب سايت بتاعه يشتغل أول سبتمبر، بس عايز يأجل إمضاء العرض لشهر أغسطس. ترد بإيه؟",
+          "options": [
+            "\"لو مضيت الجمعة دي ممكن أعملك خصم 10% على السعر الإجمالي.\"",
+            "\"التصميم والتجربة بياخدوا 6 أسابيع، فعشان نطلع أول سبتمبر لازم نبدأ نص يوليو. هل المواعيد دي تناسبك؟\"",
+            "\"شغلنا بيبقى زحمة جداً في أغسطس، فمش هضمنلك إن التيم يلاقي وقت لو استنينا.\"",
+            "\"ولا يهمك خالص، براحتك تماماً وأول ما تجهز كلمني في أي وقت.\""
+          ],
+          "explanation": "الاختيار (ب) بيطبق فكرة الحسبة العكسية: بيربط ميعاد البداية بالهدف النهائي اللي العميل محتاجه، من غير ما يقدم تنازلات في السعر أو يبان مدلوق."
+        }
+      }
+    },
+    {
+      "id": "2026-12-13_negotiation_scope-counter",
+      "created_at": "2026-12-13T20:59:30.756202+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "pricing",
+        "concessions",
+        "scope-creep"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Never discount price without removing scope",
+        "hook": "The moment you drop your price without changing the deliverables, you confirm you were overcharging in the first place.",
+        "action": "When asked for a discount, agree cheerfully, but instantly attach a reduction in scope, speed, or terms. Make every concession cost them something.",
+        "key_phrase": "We can definitely meet that lower number. Which feature or milestone should we take off the table to make it fit?",
+        "when": "When a client pushes hard for a lower price before signing off.",
+        "why": "Unconditional price cuts destroy trust and train clients to negotiate every future invoice. Trading scope preserves your rate's credibility.",
+        "example": "Client: 'Your proposal is $15,000, but our hard cap is $11,000.' You: 'We can make $11,000 work. If we drop the weekend support and the automated reporting module, that fits your budget perfectly. Shall I update the draft?'",
+        "mistake": "Saying 'Let me talk to my manager and see if we can do $11,000 for you.'"
+      },
+      "ar": {
+        "title": "متنزلش في السعر من غير ما تقص من الشغل",
+        "hook": "أول ما توافق تنزل في سعرك والخدمة زي ما هي، إنت بتأكد للعميل إنك كنت بتنصب عليه في الأول وحاطط زيادة ملهاش لازمة.",
+        "action": "لما العميل يطلب خصم، وافق بابتسامة، بس قص قصاده حتة من الشغل، أو سرعة التسليم، أو شروط الدفع. خليه يفهم إن كل نزول في السعر بيقابله نزول في المخرجات.",
+        "key_phrase": "أكيد نقدر نوصل للرقم ده، بس تحب نشيل إيه من الشغل عشان يناسب الميزانية دي؟",
+        "when": "لما العميل يقولك 'السعر عالي نزلنا فيه شوية عشان نمضي'.",
+        "why": "التنازل المجاني بيقلل قيمتك في عينه وبيخليه يفاوضك على كل مليم بعدين. لما تقص قصاد السعر، بتحافظ على هيبة تسعيرك.",
+        "example": "العميل: 'العرض بـ 150 ألف، بس ميزانيتنا آخرها 110 ألف.' إنت: 'نقدر نظبطها على 110 ألف تماماً؛ لو شيلنا الدعم الفني في الويك إند وتقرير المبيعات الأسبوعي هنوصل للرقم ده. أعدل العقد على كده؟'",
+        "mistake": "إنك تقول: 'طب هكلم المدير وأشوف لو نقدر ننزل للرقم ده عشان خاطرك.'"
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A potential client reviews your $8,000 consulting quote and says: 'We only have $6,000. Can you match it?' What is the strongest negotiation move?",
+          "options": [
+            "\"I can do $6,500 if we sign today, but that is my absolute bottom line.\"",
+            "\"No, our pricing is fixed and reflects our premium market standard.\"",
+            "\"Yes, we can hit $6,000 if we eliminate the two onsite workshops and deliver those as recorded guides instead.\"",
+            "\"Let me give you a 25% discount this time since it is our first project together.\""
+          ],
+          "explanation": "Option C protects your unit value. It accepts their budget while trading off scope, proving that lower cost equals fewer deliverables."
+        },
+        "ar": {
+          "question": "عميل باعتلك على عرض استشارات بـ 80 ألف وقال لك: 'ميزانيتنا آخرها 60 ألف، تقدر تخليهالنا بالسعر ده؟'. إيه أحسن رد تكتيكي؟",
+          "options": [
+            "\"ممكن ننزل لـ 65 ألف لو مضينا النهارده، وده آخري خالص ومقدرش أنزل أكتر.\"",
+            "\"لأ للأسف، أسعارنا ثابتة تماماً وده بيعكس جودتنا في السوق.\"",
+            "\"أكيد نقدر نوصل لـ 60 ألف، لو شيلنا ورشتين العمل اللي كان المفروض نحضرهم أوفلاين وخليناهم فيديوهات مسجلة.\"",
+            "\"تمام موافق نخليهم 60 ألف كخصم أول تعامل بيننا عشان نبدأ مع بعض.\""
+          ],
+          "explanation": "الاختيار (ج) هو الصح لأنه بيحافظ على قيمة شغلك: بيوافق على ميزانيتهم بس بيشيل قصادها جزء من الشغل، فيوصل رسالة إن التكلفة مرتبطة بالحجم."
+        }
+      }
+    },
+    {
+      "id": "2026-12-13_persuasion_accusation-audit",
+      "created_at": "2026-12-13T20:59:30.756202+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "objections",
+        "influence",
+        "framing"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Diffuse resistance before it starts with an accusation audit",
+        "hook": "The fastest way to disarm someone's secret objections is to say them out loud before they can.",
+        "action": "List the worst things the other person could possibly think or say about your proposal, and state them upfront before making your pitch.",
+        "key_phrase": "You're probably going to think this is too aggressive, and that it creates unnecessary extra work for your team...",
+        "when": "Before presenting an unpopular change, asking for a big favor, or pitching an unconventional plan.",
+        "why": "When people expect bad news, acknowledging their negative thoughts drains their emotional energy and shifts their brain from defense to empathy.",
+        "example": "Team lead to manager: 'Before I share this proposal, you're probably going to think I'm jumping the gun, ignoring the current budget limits, and trying to complicate our workflow. But hear me out on what happened this week with client retention.'",
+        "mistake": "Pretending the obvious downsides don't exist and waiting for the other person to attack them."
+      },
+      "ar": {
+        "title": "قول العيب اللي في دماغهم قبل ما هما يقولوه",
+        "hook": "أسرع طريقة تنزع بيها سلاح اللي قدامك، إنك تقول المخاوف أو الاعتراضات اللي بيفكر فيها بصوت عالي قبل ما ينطق هو بيها.",
+        "action": "اجمع أسوأ حاجة ممكن الطرف التاني يقولها عليك أو على اقتراحك، وابدأ بيها كلامك بمنتهى الصراحة قبل ما تعرض فكرتك.",
+        "key_phrase": "أول ما تسمعني غالباً هتحس إن كلامي فيه مخاطرة، وإن الاقتراح ده هيزود شغل على الفاضي على التيم...",
+        "when": "قبل ما تقترح تغيير رخم، أو تطلب طلب تقيل، أو تعرض فكرة مش مألوفة للمدير أو العميل.",
+        "why": "لما تنطق المخاوف اللي جواه، بتفرغ الشحنة الهجومية بتاعته، وبدل ما يفكر هيهاجمك إزاي، بيتحول لمود الاستماع والإنصاف.",
+        "example": "موظف لمديره: 'قبل ما أعرض الفكرة، عارف إنك أول ما تسمعها هتقول ده جاي يزود مصاريف ويدوشنا بمشاريع جديدة وإحنا مش ناقصين. بس اسمعني بس في الدقيقتين دول وشوف إزاي ده هيحل مشكلة خدمة العملاء.'",
+        "mistake": "إنك تعمل نفسك مش واخد بالك من العيوب الواضحة، وتستنى لما هما يزنقوك بيها فتبان بتدافع عن نفسك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You have to tell a client that their delivery deadline will slip by one week due to a bug. How should you open the call?",
+          "options": [
+            "\"You're going to feel like we dropped the ball and failed to plan properly, and frankly, you have every right to be frustrated. Here is what happened.\"",
+            "\"Great news! We found a critical bug early so your platform doesn't crash on launch day.\"",
+            "\"It's completely normal for tech projects to face delays, so we need to adjust our timeline by one week.\"",
+            "\"I will get straight to the point: our developers need more time, but we are working overtime to fix it.\""
+          ],
+          "explanation": "Option A uses an Accusation Audit. It states the client's harshest possible feelings upfront, disarming their urge to yell and making room for problem-solving."
+        },
+        "ar": {
+          "question": "لازم تكلم عميل وتقول له إن ميعاد تسليم المشروع هيتأخر أسبوع بسبب مشكلة تقنية. تفتح المكالمة إزاي؟",
+          "options": [
+            "\"عارف إنك هتحس إننا قصرنا ومعرفناش نخطط صح، ولك كل الحق تتضايق. ده اللي حصل بالظبط...\"",
+            "\"عندي خبر حلو! لحقنا مشكلة خطيرة بدري بدري قبل ما السيستم يقع يوم الإطلاق.\"",
+            "\"طبيعي جداً في مشاريع البرمجة يحصل تأخير، فمحتاجين نأخر الميعاد أسبوع.\"",
+            "\"هدخل في الموضوع علطول: المبرمجين محتاجين وقت إضافي وشغالين أوفر تايم عشان نلحق.\""
+          ],
+          "explanation": "الاختيار (أ) بيفرغ الهجوم قبل ما يبدأ (Accusation Audit)؛ لما بتقول للعميل إنت من حقك تتضايق وعارف إنك شايفنا قصرنا، بتهدي عصبيته وبتخليه يركز في الحل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-13_productivity_shutdown-bridge",
+      "created_at": "2026-12-13T20:59:30.756202+00:00",
+      "topic": "productivity",
+      "tags": [
+        "deep-work",
+        "focus",
+        "work-life-balance"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Leave a runway note at the end of each workday",
+        "hook": "Ever spend the first 45 minutes of your morning staring blankly at your screen trying to figure out where you left off?",
+        "action": "Spend the last 5 minutes of your workday writing the exact first action, along with the open tab or file link, for tomorrow morning.",
+        "key_phrase": "Tomorrow at 9 AM: Open file 'Pitch_Draft.docx', rewrite paragraph 3 on pricing, then send to Sarah.",
+        "when": "Right before shutting down your work computer for the day.",
+        "why": "Starting requires high activation energy. Leaving a hyper-specific starting prompt eliminates decision fatigue and bypasses morning procrastination.",
+        "example": "Instead of leaving your desk with messy tabs, write a sticky note: 'Draft 3 bullet points for slide 4 of the Acme deck. File is in Downloads.' The next morning, you don't 'think'—you just execute.",
+        "mistake": "Leaving a vague, intimidating task on tomorrow's to-do list like 'Finish Acme Presentation.'"
+      },
+      "ar": {
+        "title": "اكتب أول خطوة لبكرة قبل ما تقفل لابتوبك",
+        "hook": "بيحصل معاك إنك تبدأ يومك الصبح متنح قدام الشاشة نص ساعة مش عارف تبدأ منين ولا إنت كنت واقف فين؟",
+        "action": "في آخر 5 دقايق من يوم شغلك، اكتب أكشن محدد جداً وسهل تعمله أول ما تقعد بكرة الصبح، وسيب اللينك أو الفايل مفتوح.",
+        "key_phrase": "بكرة الساعة 9: افتح فايل 'عرض_الأسعار'، عدل تالت بند الخاص بالصيانة، وابعته لسارة على الإيميل.",
+        "when": "آخر حاجة بتعملها قبل ما تقفل اللابتوب وتمشي من الشغل.",
+        "why": "البداية دايماً هي أصعب حتة في أي شغلانة. لما تجهز لنفسك الخطوة الأولى بالمللي، بتلغي الحيرة الصباحية وبتدخل في المود من غير تسويف.",
+        "example": "بدل ما تقفل وتمشي ومخك مشتت، سيب نوت واضحة: 'افتح سلايد رقم 4 واكتب النقطتين بتوع خطة التسويق'. الصبح هتقعد تشتغل علطول من غير ما تسأل نفسك 'أنا هعمل إيه النهارده؟'.",
+        "mistake": "إنك تسيب لنفسك مهمة ضخمة وعايمة على ورقة بكرة زي: 'أخلص بريزنتيشن الشركة'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "Which of the following is the most effective end-of-day note to leave for your next morning?",
+          "options": [
+            "\"Work on the annual budget report.\"",
+            "\"Check all unread emails and catch up on Slack messages.\"",
+            "\"Be productive and finish the financial analysis.\"",
+            "\"Open Budget.xlsx on tab 'Q3 Actuals' and input the row 14 marketing expenses from yesterday's invoice.\""
+          ],
+          "explanation": "Option D eliminates all cognitive friction. It tells you the exact tool, screen, and micro-task to execute immediately upon sitting down."
+        },
+        "ar": {
+          "question": "إيه أكتر ملحوظة فعالة تسيبها لنفسك آخر اليوم عشان تبدأ بيها شغل بكرة الصبح؟",
+          "options": [
+            "\"التركيز في تقرير الميزانية السنوية.\"",
+            "\"أرد على الإيميلات اللي ماردتش عليها ورسايل سلاك كلها.\"",
+            "\"أشد حيلي وأخلص التحليل المالي بتاع الشركة.\"",
+            "\"افتح شيت الميزانية على تاب 'مصاريف الربع التالت' واكتب أرقام التسويق من فاتورة امبارح في سطر 14.\""
+          ],
+          "explanation": "الاختيار (د) هو الصح؛ محدد جداً ومفهوش أي مجهود تفكير، بيخليك تبدأ فوراً أول ما تقعد من غير ما تسوف أو تحتار."
+        }
+      }
+    },
+    {
+      "id": "2026-12-13_psychology_micro-favor",
+      "created_at": "2026-12-13T20:59:30.756202+00:00",
+      "topic": "psychology",
+      "tags": [
+        "rapport",
+        "ben-franklin-effect",
+        "trust"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask for a trivial favor to build fast rapport",
+        "hook": "We assume people like us after we do them favors. Psychology shows the exact opposite is true.",
+        "action": "Ask someone you want to warm up to you for a tiny, zero-cost favor, like borrowing a pen or asking for their quick opinion on a non-work topic.",
+        "key_phrase": "Do you happen to have a spare black pen, or can you recommend a solid coffee place around this building?",
+        "when": "Meeting a reserved colleague, a cold prospect, or a strict new manager for the first time.",
+        "why": "Cognitive dissonance: The human brain hates contradiction. If I do a favor for you, my subconscious reasons: 'I wouldn't help someone I dislike, so I must like them.'",
+        "example": "Instead of showering a skeptical client with compliments or free gifts, ask: 'Could you recommend which tea here is actually good?' Once they help you, their defensive walls drop.",
+        "mistake": "Trying to impress people by immediately volunteering to solve all their problems."
+      },
+      "ar": {
+        "title": "اطلب خدمة عبيطة عشان يحبوك أسرع",
+        "hook": "الناس فاكرة إن عشان حد يرتاحلك لازم إنت اللي تعمله خدمات وتجامله. علم النفس بيقول العكس تماماً.",
+        "action": "اطلب من الشخص اللي عايز تقرب منه خدمة بسيطة جداً متكلفوش أي مجهود، زي استعارة قلم أو ترشيح لمكان قهوة قريب.",
+        "key_phrase": "معاك قلم زيادة دقيقة واحدة؟ أو: تنصحني أجيب قهوة كويسة منين قريب من هنا؟",
+        "when": "أول مرة تقابل فيها عميل قافل وشه، أو مدير جديد ناشف، أو زميل مش مريح معاك.",
+        "why": "العقل بيكره التناقض (تأثير بن فرانكلين). لما الشخص يقدملك خدمة، عقله الباطن بيفكر لا إرادياً: 'أنا ساعدته ليه؟ أكيد عشان برتاحله ومش ضده'.",
+        "example": "بدل ما تدخل على عميل مكشر وتفضل تجامله بمبالغة، قول له: 'لو سمحت، تنصحني أطلب شاي إيه من البوفيه هنا بيكون حلو؟'. بمجرد ما يجاوبك ويساعدك، الحواجز النفسية بتبدأ تتكسر.",
+        "mistake": "إنك تفضل تدلق نفسك على الناس وتعملهم خدمات عشان يعجبوا بيك، فتبان شخص مدلوق ومصطنع."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You join a new team and your project partner seems distant, formal, and guarded. What is the most effective psychological tactic to lower their defenses?",
+          "options": [
+            "Buy them an expensive specialty coffee and pastry on your second day.",
+            "Ask if they have an extra whiteboard marker or can recommend a good lunch spot nearby.",
+            "Explain your full background and achievements to prove you are competent.",
+            "Keep your head down and avoid speaking to them until they initiate contact."
+          ],
+          "explanation": "Option B applies the Ben Franklin effect. Asking for a tiny, effortless favor prompts their brain to rationalize warmth toward you, dissolving the initial ice."
+        },
+        "ar": {
+          "question": "دخلت تيم جديد، ولقيت زميلك في المشروع بيتعامل معاك برسمية ناشفة وحاطط حدود كبيرة. إيه أحسن حركة نفسية تكسر بيها الحاجز ده؟",
+          "options": [
+            "تشتري له قهوة غالية وحاجة حلوة في تاني يوم شغل.",
+            "تطلب منه قلم سبورة زيادة، أو تسأله عن مكان كويس بيعمل أكل حلو جنب المكتب.",
+            "تقعد تحكيله عن خبراتك وإنجازاتك القديمة عشان تثبت له إنك شاطر.",
+            "تركز في شاشتك ومتتكلمش معاه خالص لحد ما هو اللي يقرر يبدأ كلام."
+          ],
+          "explanation": "الاختيار (ب) بيعتمد على تأثير بن فرانكلين (Ben Franklin Effect)؛ لما تطلب منه خدمة تافهة ميقدرش يرفضها، عقله الباطن بيرتاحلك ويكسر الجليد اللي بينكم بشكل تلقائي."
+        }
+      }
+    }
+  ]
+}

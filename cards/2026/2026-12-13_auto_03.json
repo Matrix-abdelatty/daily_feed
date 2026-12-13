@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-13_auto_03",
+  "created_at": "2026-12-13T21:00:49.305063+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-13_sales_no-oriented-question",
+      "created_at": "2026-12-13T21:00:49.305063+00:00",
+      "topic": "sales",
+      "tags": [
+        "closing",
+        "cold-outreach",
+        "negotiation"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask for 'No' instead of 'Yes' to eliminate sales resistance",
+        "hook": "Asking 'Do you have 5 minutes?' triggers instant defense. People love saying 'No' because it feels safe.",
+        "action": "Rephrase your calls-to-action so saying 'No' actually gives you permission to proceed.",
+        "key_phrase": "Are you totally opposed to taking a quick look this week?",
+        "when": "Reaching out to cold prospects or restarting stalled email threads.",
+        "why": "Saying 'Yes' feels like a trap or a commitment; saying 'No' protects autonomy and lowers blood pressure.",
+        "example": "Prospect ghosted for 2 weeks. You email: 'Have you completely given up on this project?' Reply in 10 minutes: 'No, sorry! Just had an emergency, let's talk tomorrow.'",
+        "mistake": "Asking 'Are you still interested?' which puts them on the spot and forces silence."
+      },
+      "ar": {
+        "title": "خليهم يقولوا 'لأ' بدل 'أه' عشان تكسر مقاومتهم",
+        "hook": "أول ما تقول للعميل 'عندك خمس دقائق؟' بيكش تلقائياً. الناس بتحب كلمة 'لأ' لأنها بتحسسهم بالأمان.",
+        "action": "شقلب السؤال بحيث لما يقول 'لأ' يبقى إداك الموافقة والضوء الأخضر من غير ما يحس بضغط.",
+        "key_phrase": "عندك أي مانع تبص بصه سريعة في الموضوع ده الأسبوع ده؟",
+        "when": "لما تبعت لعميل لأول مرة أو تحاول ترجع عميل طنّشك ومبيردش.",
+        "why": "كلمة 'أه' بتحسس الواحد بإلزام ومسؤولية، لكن كلمة 'لأ' بتديه إحساس بالسيطرة والراحة النفسية.",
+        "example": "عميل مطنشك بقاله أسبوعين. تبعتله إيميل: 'هو حضرتك صرفت نظر تماماً عن المشروع؟' يرد في ربع ساعة: 'لأ طبعاً، كان عندي ظرف بس، خلينا نتكلم بكرة.'",
+        "mistake": "تسأل 'هل لسه مهتم بالمشروع؟' فترمي عليه حمل ويقرر يطنش وميردش أسهل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A high-value lead stopped responding to your follow-ups 10 days ago. Which subject line is most likely to get an answer?",
+          "options": [
+            "Just checking in: Do you have time for a quick 10-minute catch up?",
+            "Have you given up on this project?",
+            "Are you ready to sign the proposal we discussed?",
+            "Wanted to make sure you saw my last three emails."
+          ],
+          "explanation": "'Have you given up on this project?' triggers the desire to correct you with an easy 'No', while the other options demand energy and create guilt."
+        },
+        "ar": {
+          "question": "عميل مهم جداً طنّش إيميلات المتابعة بتاعتك بقاله 10 أيام. إيه أفضل عنوان لإيميل يخليه يرد فوراً؟",
+          "options": [
+            "بطمن عليك بس: عندك 10 دقايق ندردش فيهم؟",
+            "هو حضرتك صرفت نظر تماماً عن المشروع ده؟",
+            "هل حضرتك جاهز تمضي العقد اللي اتكلمنا فيه؟",
+            "حبيت أتأكد إنك شفت التلات إيميلات اللي فاتوا."
+          ],
+          "explanation": "جملة 'صرفت نظر تماماً؟' بتخليه يستفز وعاوز يصححلك بكلمة 'لأ طبعاً'، بعكس الباقيين اللي بيحطوا عليه ضغط أو إحساس بالذنب."
+        }
+      }
+    },
+    {
+      "id": "2026-12-13_business_paid-discovery-sprint",
+      "created_at": "2026-12-13T21:00:49.305063+00:00",
+      "topic": "business",
+      "tags": [
+        "pricing",
+        "consulting",
+        "client-management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Sell a paid diagnosis before proposing the expensive surgery",
+        "hook": "You spend 15 hours writing a massive free proposal, only for the client to hand your plan to a cheaper competitor.",
+        "action": "Package the initial research, scoping, and roadmap as a standalone paid sprint before quoting the full project.",
+        "key_phrase": "Before we quote the build, we do a paid 1-week discovery audit to define the exact roadmap.",
+        "when": "A prospective client asks for a complex proposal or full project pricing with vague requirements.",
+        "why": "Good doctors never prescribe free surgeries. Charging for discovery filters tire-kickers and positions you as an expert.",
+        "example": "Client: 'Give us a quote to redesign our whole platform.' You: 'A blind quote would be reckless. We first do a paid $1,500 architecture audit. You own the roadmap whether you hire us for the build or not.'",
+        "mistake": "Giving away strategic planning for free in an unpaid RFP just to win the implementation work."
+      },
+      "ar": {
+        "title": "بيع كشف التشخيص الأول قبل ما تسعر العملية الجراحية",
+        "hook": "بتقعد 15 ساعة تعمل بروبوزال تفصيلي مجاناً، والعميل ياخده بكل بساطة يوديه لمنافس أرخص ينفذه.",
+        "action": "حوّل مرحلة البحث وتحديد المتطلبات لخطة عمل مدفوعة منفصلة قبل ما تديهم سعر المشروع الإجمالي.",
+        "key_phrase": "قبل ما نحدد ميزانية التنفيذ، بنعمل مرحلة فحص واستراتيجية مدفوعة مدتها أسبوع.",
+        "when": "لما عميل يطلب منك عرض سعر لمشروع ضخم أو معقد وتفاصيله لسه عايمة ومش واضحة.",
+        "why": "الدكتور الشاطر عمره ما يكتب عملية قبل ما يكشف ويكتب تشخيص مدفوع؛ الحركة دي بتصفي الزباين اللي بتتسلى وترفع قيمتك.",
+        "example": "العميل: 'ادينا سعر لإعادة تصميم المنصة كلها.' إنت: 'تسعير المشروع دلوقتي هيكون تخمين. بنبدأ بورشة تشخيص وتخطيط بـ 5000 جنيه، والخطة دي بتاعتك تنفذها معانا أو مع غيرنا.'",
+        "mistake": "تقديم الاستشارة والتخطيط الاستراتيجي ببلاش في البروبوزال على أمل إنهم يشغلوك معاهم."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A prospect with messy, undefined specs asks: 'Can you just give me a fixed-price proposal by tomorrow?' How do you respond?",
+          "options": [
+            "Work all night to finish a comprehensive proposal with estimated costs.",
+            "Tell them you only bill hourly and cannot give fixed estimates ever.",
+            "Explain that pricing without scoping carries huge risk, and offer a paid 3-day roadmap sprint.",
+            "Decline the client outright because demanding quick quotes is an irredeemable red flag."
+          ],
+          "explanation": "A paid discovery sprint protects your time, reduces project risk for both parties, and tests if the client actually has a budget."
+        },
+        "ar": {
+          "question": "عميل مشروعه مش واضح ومعقد قايلك: 'ممكن تبعتلي عرض سعر نهائي وثابت لبكرة الصبح؟' ترد عليه إزاي؟",
+          "options": [
+            "تسهر طول الليل تفرك بروبوزال كامل وتخمن التكاليف من عندك.",
+            "تقوله إحنا شغالين بالساعة بس وعمرنا ما بنسعر مشاريع كاملة.",
+            "توضحله إن التسعير العمياني فيه مخاطرة كبيرة عليهم، وتعرض عليه مرحلة تخطيط مدفوعة ومحددة كخطوة أولى.",
+            "ترفض الشغل معاه تماماً لأن طلبه مستفز وبيعتبر علامة خطر لا يمكن التعامل معها."
+          ],
+          "explanation": "مرحلة التخطيط المدفوعة بتحمي وقتك من الضياع، وبتقلل مخاطر المشروع للطرفين، وتختبر جدية العميل وميزانيته الحقيقية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-13_career_friday-three-bullet-update",
+      "created_at": "2026-12-13T21:00:49.305063+00:00",
+      "topic": "career",
+      "tags": [
+        "managing-up",
+        "visibility",
+        "promotion"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Send a 3-bullet Friday email to manage up automatically",
+        "hook": "Your boss forgets 90% of what you solved this week. When review time comes, only recent blunders stand out.",
+        "action": "Send a concise email every Friday at 4 PM containing exactly three bullets: Shipped, Next, and Blockers.",
+        "key_phrase": "Quick Friday pulse: 1 win completed, 1 focus for Monday, 0 blockers right now.",
+        "when": "Every Friday afternoon, consistently, without being asked.",
+        "why": "Managers are anxious about progress. Removing their uncertainty turns you into an indispensable, low-maintenance star.",
+        "example": "'Hi Sarah, weekly pulse:\n- Done: Closed the Q3 compliance audit.\n- Next week: Kicking off the client pilot.\n- Blockers: None; awaiting legal signoff by Tuesday.'",
+        "mistake": "Assuming hard work speaks for itself while your manager stays completely in the dark."
+      },
+      "ar": {
+        "title": "ابعت إيميل الـ 3 نقط كل جمعة عشان تثبت شغلك لمديرك",
+        "hook": "مديرك بينسى 90% من المشاكل اللي حلتها الأسبوع ده، ووقت التقييم السنوي مش بيفتكر غير الغلطات الأخيرة.",
+        "action": "ابعت إيميل سريع جداً كل نهاية أسبوع فيه 3 نقط محددين: إيه اللي خلص، إيه أولويات الأسبوع الجاي، وإيه المعطلات.",
+        "key_phrase": "ملخص الأسبوع السريع: إنجاز تم تسليمه، أولوية الأسبوع الجاي، ومفيش أي معطلات.",
+        "when": "كل خميس أو جمعة بعد الظهر بانتظام من غير ما حد يطلب منك.",
+        "why": "المديرين شايلين هم المتابعة؛ لما تريّح بالهم وتشيل قلقهم، بتبقى الموظف الأهدى والأجدر بالترقية من غير زن.",
+        "example": "'يا فندم ملخص سريع:\n- خلصنا مراجعة تقرير الربع التالت.\n- الأسبوع الجاي: هنبدأ تجربة المنصة الجديدة.\n- معطلات: مفيش؛ مستنيين موافقة الشؤون القانونية التلات الجاي.'",
+        "mistake": "إنك تفترض إن شغلك بيتكلم عن نفسه وتسيب مديرك في الباي باي مش عارف إنت بتعمل إيه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "What is the primary reason why sending a brief weekly update to your manager accelerates your career?",
+          "options": [
+            "It eliminates your manager's anxiety and creates an undeniable paper trail of your achievements.",
+            "It forces your manager to reply with detailed praise every single week.",
+            "It allows you to assign your difficult tasks back to your manager.",
+            "It replaces the need to attend regular team sprint meetings."
+          ],
+          "explanation": "Consistent updates eliminate managerial friction, demonstrate proactivity, and document your ongoing value long before performance reviews."
+        },
+        "ar": {
+          "question": "إيه السبب الحقيقي وراء إن إيميل التلخيص الأسبوعي بيسرع ترقيتك وتطورك المهني؟",
+          "options": [
+            "بيطرد القلق من دماغ مديرك ويسيب وراه سجل موثق لإنجازاتك طول السنة.",
+            "بيجبر مديرك إنه يرد عليك بمدح وشكر رسمي كل أسبوع.",
+            "بيخليك تقدر ترمي الشغل الصعب على مديرك بسهولة.",
+            "بيخليك تقدر تغيب عن اجتماعات الفريق الرسمية ومحدش يحاسبك."
+          ],
+          "explanation": "التحديث المستمر بيطمن مديرك، ويظهر إنك منظم ومسؤول، وبيسجل إنجازاتك أول بأول عشان متتنسيش في التقييم السنوي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-13_communication_tactical-emotional-labeling",
+      "created_at": "2026-12-13T21:00:49.305063+00:00",
+      "topic": "communication",
+      "tags": [
+        "conflict-resolution",
+        "active-listening",
+        "empathy"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use neutral emotional labels to disarm an angry person",
+        "hook": "Telling an upset colleague 'Calm down, let me explain' is like throwing jet fuel onto a burning kitchen fire.",
+        "action": "Name their underlying feeling without using 'I' or defending yourself. Use the stem 'It seems like...' and stay quiet.",
+        "key_phrase": "It feels like you're completely overwhelmed by the recent scope changes.",
+        "when": "A client, coworker, or partner confronts you with explosive frustration or anger.",
+        "why": "Labeling an emotion engages the rational prefrontal cortex, deactivating the emotional amygdala. They feel understood instantly.",
+        "example": "Coworker snaps: 'This report is totally useless!' You: 'It sounds like you're under immense pressure to deliver clean numbers today.' Coworker: 'Yes, exactly! Leadership changed the KPI yesterday.'",
+        "mistake": "Saying 'I understand, but...' which immediately invalidates whatever you said before the 'but'."
+      },
+      "ar": {
+        "title": "سمّي المشاعر بموضوعية عشان تطفي غضب اللي قدامك",
+        "hook": "لو قلت لشخص متعصب ومولع 'اهدى بس وخليني أفهمك'، كأنك رميت بنزين على نار والعة.",
+        "action": "اوصف الشعور اللي جواه بحياد تام من غير ما تقول 'أنا' ومن غير ما تبرر لنفسك، واستنى يسمعك في صمت.",
+        "key_phrase": "شكلك مضغوط جداً وحاسس إن التغييرات الأخيرة جت فوق طاقتك.",
+        "when": "لما عميل أو زميل في الشغل يدخل عليك منفعل وعاوز يتخانق.",
+        "why": "مجرد ما بتنطق اسم الشعور اللي مضايقه، مخه بيتحول تلقائياً من وضع الهجوم للتفكير العقلاني لأنه حس إنه مسموع.",
+        "example": "زميلك متعصب: 'التقرير ده مش مظبوط ومفيهوش ولا حاجة مفيدة!' إنت: 'باين إنك واقع تحت ضغط شديد عشان تقدم أرقام سليمة النهاردة.' زميلك: 'أيوه بالظبط، الإدارة غيرت المطلوب فجأة!'",
+        "mistake": "تقوله 'أنا فاهم قصدك بس...'، كلمة 'بس' بتلغي كل حاجة حلوة قلتها وتخليه يقفش أكتر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A stakeholder bursts into your room furious about a delayed delivery date. What is the most disarming response?",
+          "options": [
+            "Please calm down first, shouting won't get the project delivered any faster.",
+            "I understand you're upset, but the engineers were sick all week.",
+            "Let's review the contract terms regarding timeline contingencies right now.",
+            "It sounds like you're feeling blindsided by this delay and worried about leadership's reaction."
+          ],
+          "explanation": "Labeling their emotion without using 'I' or making excuses validates their emotional state immediately and diffuses hostility."
+        },
+        "ar": {
+          "question": "مدير قسم دخل عليك المكتب بيزعق ومتعصب عشان ميعاد تسليم المشروع اتأخر. إيه أهدى وأذكى رد يمتص غضبه؟",
+          "options": [
+            "أرجوك اهدى الأول، الصوت العالي مش هيخلي الشغل يخلص أسرع.",
+            "أنا فاهم إنك زعلان بس التيم التقني كان عيان طول الأسبوع.",
+            "تعال نفتح بنود العقد دلوقتي ونشوف فقرة الشروط والأحكام الخاصة بالمواعيد.",
+            "شكلك اتفاجئت بالتأخير ده وقلقان جداً من رد فعل الإدارة العليا."
+          ],
+          "explanation": "تسمية المشاعر بوصف هادي وبدون مبررات ولا كلمة 'أنا' بتخلي الشخص يحس إنك معاه مش ضده، فبيهدى فوراً ويبدأ يتكلم بهدوء."
+        }
+      }
+    },
+    {
+      "id": "2026-12-13_decision_making_two-way-door-rule",
+      "created_at": "2026-12-13T21:00:49.305063+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "speed",
+        "mental-models",
+        "leadership"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Classify decisions as one-way or two-way doors to move 5x faster",
+        "hook": "You're spending 4 days overthinking a website headline that takes 30 seconds to change if it fails.",
+        "action": "Before analyzing, ask: 'If this goes wrong, can we easily walk back through the door?' If yes, decide immediately.",
+        "key_phrase": "Is this a two-way door? If so, make the call right now with 70% data.",
+        "when": "Paralyzed by low-consequence choices at work or in daily projects.",
+        "why": "Reversible decisions have negligible downside but massive upside from testing speed. Over-analyzing them burns costly momentum.",
+        "example": "Team debates 45 minutes on button colors. Lead: 'Can we change it back tomorrow if conversions drop? Yes. It's a two-way door. Pick option B and ship it today.'",
+        "mistake": "Treating reversible operational choices with the same agonizing bureaucracy as irreversible company sales."
+      },
+      "ar": {
+        "title": "صنّف قراراتك: باب باتجاهين ولا باب باتجاه واحد عشان تنجز أسرع",
+        "hook": "بتفضل محتار بقالك 4 أيام في اختيار عنوان للصفحة، مع إنه بياخد 30 ثانية تعديل لو طلع وحش.",
+        "action": "قبل ما تقعد تفكر اسأل نفسك: 'لو القرار ده طلع غلط، نقدر نرجع فيه بسهولة؟' لو الإجابة أه، خده فوراً.",
+        "key_phrase": "هل ده قرار نقدر نرجع فيه؟ لو أه، نفذ دلوقتي بنسبة معلومات 70%.",
+        "when": "لما تلاقي نفسك أو فريقك عطلانين ومحتارين في قرارات تأثيرها محدود وقابلة للتعديل.",
+        "why": "القرارات القابلة للرجوع خسايرها شبه منعدمة، لكن مكسبها هو السرعة والتجربة؛ كتر التفكير بيضيع طاقتك ع الفاضي.",
+        "example": "الفريق قاعد يتخانق بقاله ساعة على لون الزرار. المدير: 'نقدر نرجعه لأصله بكرة لو محققش نتيجة؟ أه. يبقى ده باب باتجاهين، نفذ الخيار التاني ونزل التحديث حالا.'",
+        "mistake": "إنك تعامل القرارات البسيطة القابلة للتراجع بنفس الخوف والتعطيل بتاع القرارات المصيرية اللي مفيهاش رجوع."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Which of the following business decisions is a classic 'one-way door' that requires thorough deliberation?",
+          "options": [
+            "A/B testing a new headline on a marketing landing page.",
+            "Selling the majority equity stake of your company to an outside investor.",
+            "Testing a flexible work-from-home policy for 30 days.",
+            "Switching your team's internal messaging app to another tool for a pilot run."
+          ],
+          "explanation": "Selling equity is almost impossible to reverse (one-way door). The other options can easily be reverted if the experiment fails (two-way doors)."
+        },
+        "ar": {
+          "question": "أي من القرارات دي بيعتبر 'باب باتجاه واحد' (مستحيل ترجع فيه) ويستاهل دراسة وتفكير طويل؟",
+          "options": [
+            "تجربة عنوانين مختلفين لصفحة إعلانات على السوشيال ميديا.",
+            "بيع حصة الأغلبية في شركتك لمستثمر خارجي.",
+            "تجربة نظام العمل من البيت ليومين في الأسبوع لمدة شهر.",
+            "تجربة أداة شات جديدة بين أفراد الفريق لمدة أسبوعين."
+          ],
+          "explanation": "بيع حصة الشركة قرار مصيري مفيش فيه رجوع (One-way door)، بينما باقي القرارات كلها تجارب تقدر تلغيها وترجع لأصلها بكل سهولة."
+        }
+      }
+    }
+  ]
+}
