@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-15_auto_03",
+  "created_at": "2026-12-15T00:44:40.346203+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-15_leadership_bet-against-plan",
+      "created_at": "2026-12-15T00:44:40.346203+00:00",
+      "topic": "leadership",
+      "tags": [
+        "management",
+        "feedback",
+        "risk"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask what would make someone bet against the plan",
+        "hook": "When you ask 'Any questions or concerns?', everyone stays silent. Then the project blows up two months later.",
+        "action": "Force critical thinking by asking your team to find specific failure points from an outsider's perspective.",
+        "key_phrase": "If you had $10,000 to bet that this project fails, what specific risk would you bet on?",
+        "when": "Right after finalizing an initiative or launch plan with your team.",
+        "why": "Polite employees avoid challenging a leader. Framing doubt as a game gives psychological permission to share harsh truths.",
+        "example": "Leader: 'We roll out in May. Before locking it, if you had to bet 5k that this delays, what kills it?' Tarek: 'Vendor approvals usually take 4 weeks, not 1.' Leader: 'Fixed. We adjust buffer now.'",
+        "mistake": "Asking 'Does everyone agree?' which pressures people into nodding along."
+      },
+      "ar": {
+        "title": "اسأل فريقك: إيه اللي يخليك تراهن إن الخطة دي هتفشل؟",
+        "hook": "بتقول للناس 'حد عنده أي اعتراض؟' كلو يسكت ويهز دماغه، وبعد شهرين المشروع يلبس في الحيط بنفس المشاكل اللي كانوا عارفينها.",
+        "action": "شيل الحرج عن الناس واديهم إذن صريح يتكلموا عن نقط الضعف من غير خوف ولا مجاملة.",
+        "key_phrase": "لو معاك 10 آلاف جنيه هتراهن إن المشروع هيفشل، هتحط فلوسك على أنهي نقطة بالظبط؟",
+        "when": "أول ما تخلص عرض خطة مشروع جديد وعايز تعرف عيوبها المستخبية قبل التنفيذ.",
+        "why": "الناس بتخاف تحرج المدير أو تبان سلبية، لكن لما تقلب الموضوع لتوقع سيناريو فشل كأنه لعبة، بتفك لسانهم بأمان.",
+        "example": "المدير: 'خلاص الخطة جاهزة.. لو هتراهنوا بـ 5000 جنيه إن الإطلاق ده هيتأخر، الرهان هيكون بسبب إيه؟' تامر: 'بصراحة موافقة الموردين بتطول أوي.' المدير: 'حلو، نحسب أسبوعين زيادة من دلوقتي.'",
+        "mistake": "تسأل 'كلنا متفقين؟'.. السؤال ده بيجبر الناس توافق وخلاص عشان يخلصوا الاجتماع."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You present a new strategy and want genuine feedback on hidden risks. What should you ask?",
+          "options": [
+            "Are there any questions or objections before we start?",
+            "If you had to bet money that this flops, what specific problem causes it?",
+            "Who here feels confident that we can hit this aggressive deadline?",
+            "Can everyone write a positive and negative point on a sticky note?"
+          ],
+          "explanation": "Asking what they would 'bet against' removes the fear of sounding disloyal and turns identifying risks into an objective thought experiment."
+        },
+        "ar": {
+          "question": "خلصت عرض خطة جديدة وعايز تعرف المشاكل المستخبية بجد، تسأل إزاي؟",
+          "options": [
+            "حد عنده أي اعتراض أو مشكلة قبل ما نتوكل على الله؟",
+            "لو معاك رهان بفلوس إن الخطة دي هتفركش، هتراهن على أنهي خرم فيها؟",
+            "مين هنا واثق بنسبة مية في المية إننا هنلحق الديدلاين؟",
+            "ممكن كل واحد يكتب نقطة إيجابية ونقطة سلبية في ورقة؟"
+          ],
+          "explanation": "صيغة الرهان بتلغي الإحراج وبتدي الناس رخصة نفسية تطلع المشاكل الحقيقية من غير ما يبانوا إنهم بيعارضوا شخص المدير."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15_business_paid-discovery",
+      "created_at": "2026-12-15T00:44:40.346203+00:00",
+      "topic": "business",
+      "tags": [
+        "pricing",
+        "consulting",
+        "sales"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Sell the diagnostic roadmap before quoting the whole build",
+        "hook": "You spend 12 hours writing a 20-page proposal for a client, only for them to take your strategy and hire someone cheaper.",
+        "action": "Separate diagnosis from execution. Sell a low-friction diagnostic audit before giving a full project estimate.",
+        "key_phrase": "Before we quote the full build, we do a paid 1-week architecture roadmap. You own the spec whether you hire us or not.",
+        "when": "A prospect asks for a comprehensive proposal or strategy on an undefined project.",
+        "why": "Doctors don't write surgery plans for free; they charge for the MRI. Charging for strategy eliminates tire-kickers immediately.",
+        "example": "Client: 'Send us a detailed revamp plan.' Agency: 'To do this right, we start with a paid $800 audit defining the tech debt and exact timeline. If you proceed with us, we deduct that fee from the build.'",
+        "mistake": "Giving away your best strategic insights inside a free pitch proposal."
+      },
+      "ar": {
+        "title": "بطل تعمل خطط ببلاش.. بيع مرحلة التشخيص الأول",
+        "hook": "تقعد يومين تكتب بروبوزال من 20 صفحة مليان خطط وحلول، تلاقي العميل أخد كلامك ونفذه مع فريلانسر أرخص.",
+        "action": "افصل التشخيص عن التنفيذ، وبيع مرحلة التخطيط والتحليل كمنتج مستقل وصغير الأول.",
+        "key_phrase": "عشان نحدد التكلفة بدقة، بنبدأ بمرحلة تشخيص وتحليل مدفوعة، وهتستلم خطة تنفيذية كاملة تنفعك حتى لو منفذتش معانا.",
+        "when": "عميل يطلب منك خطة شغل مفصلة لمشروع كبير لسه ملامحه مش واضحة تماماً.",
+        "why": "الدكتور مش بيعمل كشف وعملية ببلاش؛ بياخد تمن الكشف الأول. بيع التشخيص بيكشف العميل الجاد من اللي بيستغل وقتك.",
+        "example": "العميل: 'ابعتلي بروبوزال فيه خطة السوشيال ميديا كاملة.' الاستشاري: 'عشان نطلع أرقام واقعية، بنعمل أولاً تدقيق شامل للحسابات بـ 2000 جنيه، والخطة دي بتاعتك حتى لو كملت مع غيرنا.'",
+        "mistake": "إنك تقدم استشارات وحلول استراتيجية كاملة جوه عرض سعر مجاني."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A prospect with a vague brief demands a full technical architecture and cost breakdown before paying anything. What do you do?",
+          "options": [
+            "Send a rough one-page quote without details and hope they accept.",
+            "Spend the weekend drafting a complete spec to prove your competence.",
+            "Offer a paid, standalone discovery audit to map out the exact blueprint.",
+            "Refuse to work with them immediately because they are wasting time."
+          ],
+          "explanation": "Offering a paid discovery phase filters out free-loaders while giving real buyers a low-risk way to start working with you."
+        },
+        "ar": {
+          "question": "عميل عنده فكرة مشروع مش واضحة، وطالب منك خطة فنية كاملة وأسعار بالتفصيل قبل ما يدفع مليم. تتصرف إزاي؟",
+          "options": [
+            "تبعته رقم تقريبي سريع في إيميل وخلاص من غير أي تفاصيل.",
+            "تسهر طول الويك إند تكتبله خطة كاملة عشان تثبتله إنك شاطر.",
+            "تعرض عليه مرحلة تشخيص وتخطيط مدفوعة ومستقلة يطلع منها بالخريطة كاملة.",
+            "ترفض الشغل معاه وتقفل السكة عشان ده عميل بيضيع وقت."
+          ],
+          "explanation": "بيع مرحلة التشخيص بيصفي العملاء اللي بيقلبوا في السوق، وبيدي العميل الجاد خطوة مضمونة وتكلفتها قليلة يجربك بيها."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15_career_sponsorship-ask",
+      "created_at": "2026-12-15T00:44:40.346203+00:00",
+      "topic": "career",
+      "tags": [
+        "promotion",
+        "networking",
+        "visibility"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask senior leaders for exposure, not generic advice",
+        "hook": "You have a great coffee chat with a VP, hear generic career advice, and 6 months later, you're in the exact same role.",
+        "action": "Ask for visibility opportunities on high-stakes problems instead of requesting open-ended mentoring sessions.",
+        "key_phrase": "I have capacity to take on a small piece of your Q3 initiative. Can I draft the vendor comparison for you?",
+        "when": "Connecting with a senior leader or executive inside your company.",
+        "why": "Mentors give advice; sponsors speak your name in rooms where decisions are made. You earn a sponsor by solving their chores.",
+        "example": "Employee: 'I noticed your team is consolidating tools next month. Could I spend 3 hours this Friday building the comparison matrix for you?' VP: 'Yes, that saves me a weekend. Send it over.'",
+        "mistake": "Asking 'Can I pick your brain about leadership?' which burdens them with homework."
+      },
+      "ar": {
+        "title": "اطلب من المديرين الكبار فرص ظهور مش مجرد نصايح",
+        "hook": "تقعد تشرب قهوة مع رئيس قطاع في شركتك، يديك نصايح عامة، وتمر 6 شهور وأنت محلك سر في نفس مكانك.",
+        "action": "بدل ما تطلب 'نصيحة'، اعرض تشيل جزء عملي من مشروع تقيل على مكتبه عشان يشوف شغلك بعينه.",
+        "key_phrase": "عندي وقت فاضي الأسبوع ده، تسمحلي أجهزلك مقارنة عروض الشركات لمشروعك الجديد؟",
+        "when": "لما تيجي تتواصل مع حد تقيل أو قيادي جوه شركتك وعايز تبني معاه علاقة قوية.",
+        "why": "المرشد بيديك كلام، لكن الداعم (Sponsor) هو اللي بيذكر اسمك في الترقيات، ومش هيدعمك إلا لما يشوف شطارتك بتنقذه في شغل حقيقي.",
+        "example": "موظف: 'شفت حضرتك شغال على تقرير الميزانية، ممكن أفرغ لحضرتك بيانات الأقسام في الشيت النهاردة؟' المدير: 'يا ريت ده هيوفر عليا يوم كامل.. ابعتهولي أول ما تخلص.'",
+        "mistake": "تقول للمدير الكبير 'عايز ربع ساعة من وقتك أتعلم من مسيرتك'.. ده حمل عليه ومبيجبش نتيجة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "What is the most effective way to turn a senior executive into an internal career sponsor?",
+          "options": [
+            "Offer to take a concrete, time-consuming analytical task off their plate.",
+            "Ask them to schedule a bi-weekly 30-minute career mentoring coffee chat.",
+            "Send them your updated resume and ask what roles they recommend.",
+            "Praise their leadership publicly in town halls to get noticed."
+          ],
+          "explanation": "Delivering value on an executive's actual problem demonstrates competency directly, creating trust and genuine sponsorship."
+        },
+        "ar": {
+          "question": "إيه أذكى طريقة تخلي مدير كبير في شركتك يدعمك ويساعدك تترقى؟",
+          "options": [
+            "تعرض تشيل من عليه تاسك تقيلة ومحتاجة وقت في مشروعه الحالي.",
+            "تطلب منه ميتنج نص ساعة كل أسبوعين عشان يديك نصايح في الكارير.",
+            "تبعتله السي في بتاعك وتقوله شايفني مناسب لأنهي قسم في الشركة.",
+            "تقعد تجامله وتمدح فيه في الاجتماعات العامة عشان ياخد باله منك."
+          ],
+          "explanation": "لما تشيل شغل حقيقي وتثبت كفاءتك عملياً، المدير هيثق فيك وهيكون أول واحد يزق اسمك في الترقيات المقفولة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15_communication_headline-first",
+      "created_at": "2026-12-15T00:44:40.346203+00:00",
+      "topic": "communication",
+      "tags": [
+        "clarity",
+        "brevity",
+        "executive-presence"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "State the bottom line before the backstory",
+        "hook": "You spend 4 minutes explaining what went wrong with a server, and your boss interrupts: 'Wait, is the site down or not?'",
+        "action": "Use BLUF (Bottom Line Up Front). State the outcome or request in the first sentence; give the context only after.",
+        "key_phrase": "Bottom line: The site is live, but we need $200 for emergency server capacity by 3 PM.",
+        "when": "Giving status reports, delivering bad news, or writing urgent workplace messages.",
+        "why": "Senior people think in decisions, not stories. Leading with context causes anxiety because they spend minutes wondering what you need.",
+        "example": "Bad: 'So yesterday the vendor sent the file, then Ali tested it, and...' Good: 'We need to delay the launch by 2 days. The vendor delivered a broken file; Ali is patching it now.'",
+        "mistake": "Narrating events chronologically from the very beginning like telling a bedtime story."
+      },
+      "ar": {
+        "title": "ابدأ بالخلاصة والقرار الأول.. والتفاصيل بعدين",
+        "hook": "عمال تحكي لمديرك قصة كابل النت اللي اتقطع وموقف السيرفر، فيقاطعك بعصبية: 'يعني الموقع شغال ولا واقع دلوقتي؟!'",
+        "action": "طبق مبدأ (الخلاصة أولاً). قول القرار أو النتيجة أو طلبك في أول جملة، وبعدين اشرح الأسباب براحتك.",
+        "key_phrase": "الخلاصة: إحنا محتاجين نأجل التسليم يومين عشان بنصلح عيب في كود الدفع.",
+        "when": "وأنت بتبعت إيميل مهم، بتطلب طلب عاجل، أو بتبلغ مديرك بمشكلة حصلت.",
+        "why": "المديرين معندهمش وقت للتشويق الدرامي؛ طول ما أنت بتحكي تفاصيل هو قاعد قلقان ومش فاهم إنت عايز إيه.",
+        "example": "غلط: 'إمبارح كلمنا شركة الشحن وركبنا الموتوسيكل بس الطريق كان زحمة..' صح: 'الأوردرات هتتأخر ساعة النهاردة بسبب حادثة على الدائري، والمناديب شغالين على مسار بديل.'",
+        "mistake": "إنك تحكي الموضوع كأنه حدوتة بترتيب زمني من أول 'كان يا ما كان'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A critical software bug was found 2 hours before release. How do you open your message to leadership?",
+          "options": [
+            "We were running standard testing this morning when engineer John spotted something weird...",
+            "As you know, software development always carries edge-case risks during final stages...",
+            "Please don't panic, but there are a few technical hurdles we are currently evaluating...",
+            "Recommendation: Delay launch by 4 hours. We found a checkout bug and the patch is currently running."
+          ],
+          "explanation": "Giving the decision and core facts upfront respects executive attention and immediately clarifies what action is required."
+        },
+        "ar": {
+          "question": "اكتشفتوا مشكلة تقنية كبيرة قبل الإطلاق بساعتين، إزاي تفتح كلامك مع الإدارة في الإيميل؟",
+          "options": [
+            "النهاردة الصبح وإحنا بنجرب التيست العادي جون لاحظ حركة غريبة في السيستم...",
+            "زي ما حضراتكم عارفين البرمجة دايماً بيكون فيها مفاجآت في اللحظات الأخيرة...",
+            "محدش يقلق يا جماعة الموضوع بسيط بس بنقيم شوية عقبات فنية ظهرت فجأة...",
+            "القرار: محتاجين نأجل الإطلاق 4 ساعات. لقينا مشكلة في صفحة الدفع والباتش بيتجرب دلوقتي."
+          ],
+          "explanation": "البدء بالقرار والحل المباشر بيوفر وقت الإدارة وبيخليهم يفهموا حجم الموقف والتصرف المطلوب في ثانية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15_learning_guess-before-reading",
+      "created_at": "2026-12-15T00:44:40.346203+00:00",
+      "topic": "learning",
+      "tags": [
+        "memory",
+        "study-skills",
+        "retention"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Attempt the problem before reading the solution",
+        "hook": "You highlight an entire chapter or watch a 2-hour tutorial, nod along, and forget 90% of it by tomorrow morning.",
+        "action": "Spend 2 minutes attempting to guess or outline a solution to a problem before looking at the textbook or video answer.",
+        "key_phrase": "",
+        "when": "Learning any new concept, software feature, framework, or technical formula.",
+        "why": "Pre-testing creates 'cognitive hunger'. Failing to solve a puzzle primes your brain's memory hardware to lock in the correct answer when you finally see it.",
+        "example": "Before reading how flexbox centering works in CSS, spend 60 seconds guessing the properties in an empty editor. Even if wrong, seeing 'justify-content: center' afterwards sticks instantly.",
+        "mistake": "Passively consuming educational content with zero friction, mistaking recognition for real mastery."
+      },
+      "ar": {
+        "title": "حاول تحل المشكلة بنفسك الأول قبل ما تبص على الحل",
+        "hook": "تقعد تتفرج على كورس ساعتين وتهز في دماغك ومبسوط، وتيجي تاني يوم تفتح اللابتوب تلاقي نفسك ناسي 90% من اللي اتقال.",
+        "action": "قبل ما تقرأ الشرح أو تشوف الكود، اقفل الفيديو وخمن حل المشكلة في ورقة لمدة دقيقتين حتى لو غلط.",
+        "key_phrase": "",
+        "when": "وأنت بتتعلم أي مهارة جديدة، أداة برمجية، أو مفهوم معقد في مجالك.",
+        "why": "لما مخك يعصر نفسه ويفشل في إيجاد الحل، بيعمل 'جوع معرفي'.. فلما يشوف الحل الصح بعدها، بيلزق في الذاكرة وميتنسيش.",
+        "example": "قبل ما تقرأ إزاي تحسب تكلفة العميل (CAC)، اكتب في ورقة تخمينك للمعادلة. حتى لو طلعت هبد، أول ما تشوف المعادلة الصح هتثبت في دماغك علطول.",
+        "mistake": "المشاهدة السلبية للفيديوهات؛ بتحسسك إنك فاهم وإنت في الحقيقة مش حافظ خطوة واحدة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "What study method leads to the highest long-term retention when starting a new difficult topic?",
+          "options": [
+            "Re-reading the chapter three times with colored highlighters.",
+            "Testing yourself on practice questions before reading the chapter, even if you fail.",
+            "Watching a polished video explanation at 1.5x speed while taking notes.",
+            "Waiting until you understand all theory thoroughly before trying any exercises."
+          ],
+          "explanation": "The 'generation effect' proves that struggling to retrieve or guess an answer beforehand primes your brain to absorb the correct solution much deeper."
+        },
+        "ar": {
+          "question": "إيه أكتر طريقة تضمن إنك متنساش موضوع جديد وصعب بتذاكره؟",
+          "options": [
+            "تعيد قراءة الفصل 3 مرات وتحدد السطور المهمة بالماركر الفسفوري.",
+            "تحاول تحل مسائل وتختبر نفسك في الموضوع قبل ما تقرأ الشرح، حتى لو حليت غلط.",
+            "تتفرج على فيديو الشرح بسرعة 1.5 وأنت بتكتب ورا المحاضر.",
+            "تستنى لما تفهم النظري كويس جداً وبعدين تبدأ تجرب تطبق بإيدك."
+          ],
+          "explanation": "محاولة التخمين والحل المسبق بتنشط خلايا الذاكرة، فلما تشوف الحل الحقيقي بيثبت في دماغك أضعاف المذاكرة السلبية."
+        }
+      }
+    }
+  ]
+}

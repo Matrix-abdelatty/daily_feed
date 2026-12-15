@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-15_auto_02",
+  "created_at": "2026-12-15T00:43:15.415452+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-15_leadership_what-breaks-first",
+      "created_at": "2026-12-15T00:43:15.415452+00:00",
+      "topic": "leadership",
+      "tags": [
+        "management",
+        "meetings",
+        "decision-making"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask 'What breaks first?' instead of 'Are we all aligned?'",
+        "hook": "Ask a team 'Does everyone agree?' and you'll get nods. Ask what fails first, and the real truth comes out.",
+        "action": "After pitching a new strategy, ban the agreement question. Instead, ask the team to assume the project crashed in 60 days and name the exact point of failure.",
+        "key_phrase": "If this project fails completely next month, what broke first?",
+        "when": "Wrapping up a team planning session before signing off on execution.",
+        "why": "It removes social friction. People hesitate to look uncooperative by doubting a plan, but love solving hypothetical disaster puzzles.",
+        "example": "Leader: 'We launch on June 1st. If this crashes on June 5th, what broke first?' Engineer: 'The legacy payment gateway will choke if daily orders pass 500.'",
+        "mistake": "Asking for consensus, which creates polite silence and masks obvious operational risks."
+      },
+      "ar": {
+        "title": "اسأل 'إيه أول حاجة هتبوظ؟' بدل 'كله تمام ومتفقين؟'",
+        "hook": "لو سألت فريقك 'حد عنده اعتراض؟' الكل هيهز راسه بالموافقة. اسألهم إيه اللي هيبوظ، وهتسمع الحقيقة المرة فوراً.",
+        "action": "بعد ما تعرض أي خطة جديدة، امنع سؤال الموافقة التقليدي. اطلب منهم يتخيلوا إن المشروع لبس في الحيط بعد شهر، ويقولوا إيه السبب المباشر.",
+        "key_phrase": "لو الخطة دي فشلت تماماً الشهر الجاي، تفتكروا إيه أول حاجة هتضرب؟",
+        "when": "في نهاية اجتماعات التخطيط قبل ما تبدأوا تنفيذ أي فكرة جديدة.",
+        "why": "الناس بتخاف تبان محبطة أو بتعطل الشغل، لكن لما تحول المشكلة لتوقع افتراضي، بيتحمسوا يكشفوا العيوب بدون إحراج.",
+        "example": "المدير: 'هننزل التحديث أول الشهر. لو السيستم وقع يوم 5، إيه اللي وقعه؟' المطور: 'بوابة الدفع القديمة مستحيل تستحمل أكتر من 500 طلب في اليوم.'",
+        "mistake": "السعي وراء الإجماع السريع والسكوت المؤدب، وده بيخبي كوارث تشغيلية واضحة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You just presented a tight Q3 rollout plan. How do you uncover real blind spots before starting?",
+          "options": [
+            "Ask: 'Can I get a thumbs-up from everyone who is confident we hit the deadline?'",
+            "Ask: 'Assume we missed the launch by three weeks. What caused the delay?'",
+            "Send an anonymous follow-up email asking if anyone had quiet doubts.",
+            "Tell the team failure is not an option to keep confidence high."
+          ],
+          "explanation": "Option B uses prospective hindsight to lower social resistance, making it safe and fun for team members to point out vulnerabilities without sounding negative."
+        },
+        "ar": {
+          "question": "عرضت خطة تسليم لمشروع مهم ووقته ضيق. إزاي تكشف العيوب والمشاكل المستخبية قبل ما تبدأوا؟",
+          "options": [
+            "تسألهم: 'مين موافق وواثق إننا هنخلص في ميعادنا يرفع إيده؟'",
+            "تسألهم: 'تخيلوا إننا اتأخرنا عن التسليم 3 أسابيع، إيه السبب اللي عطلنا؟'",
+            "تبعت إيميل بدون أسماء بعد الاجتماع تسأل فيه لو حد كان قلقان.",
+            "تقولهم الفشل مش خيار عشان ترفع الروح المعنوية والحماس."
+          ],
+          "explanation": "الاختيار التاني بيقلل الحرج الاجتماعي، وبيخلي الفريق يفكر في المشاكل كأنه لغز ذكي بيحلوه مع بعض بدل ما يبانوا إنهم محبطين أو بيشككوا في الخطة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15_money_the-work-hours-test",
+      "created_at": "2026-12-15T00:43:15.415452+00:00",
+      "topic": "money",
+      "tags": [
+        "budgeting",
+        "spending",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Price impulse purchases in hours of your life",
+        "hook": "A $300 gadget doesn't cost $300. It costs three full, brutal work days at your real take-home rate.",
+        "action": "Calculate your net hourly rate (take-home pay divided by monthly hours). Before buying a non-essential item, divide its price by that hourly rate and ask if it's worth those hours.",
+        "key_phrase": "Is this worth sitting at my desk for 14 hours?",
+        "when": "Standing at the checkout or hovering over an online 'Buy Now' button for discretionary goods.",
+        "why": "Money is abstract; your physical labor and time are visceral. Converting price to life energy instantly breaks emotional shopping momentum.",
+        "example": "You want a $120 designer jacket. You net $15/hour after taxes and commuting. That jacket equals 8 hours of uninterrupted work. The urge fades instantly.",
+        "mistake": "Viewing purchases solely against your current bank balance instead of the personal effort required to replenish it."
+      },
+      "ar": {
+        "title": "احسب تمن مشترياتك بساعات من عمرك",
+        "hook": "الجاكيت اللي بـ 3000 جنيه مش تمنه فلوس وبس.. تمنه 4 أيام شغل وتعب ومرمطة مواصلات.",
+        "action": "احسب ساعة شغلك الصافية بكام (مرتبك الصافي مقسوم على عدد ساعات الشغل بالشهر). قبل أي شرا مش ضروري، اقسم السعر على أجر ساعتك واسأل نفسك هل يستاهل التعب ده.",
+        "key_phrase": "الحاجة دي تستاهل أقعد على مكتبي 12 ساعة شغل عشانها؟",
+        "when": "وأنت ماسك الكارت قدام الكاشير أو بتدوس على زرار الشراء أونلاين في حاجة رفاهية.",
+        "why": "الفلوس رقم مجرد على شاشة، لكن مجهودك ووقتك إحساس حقيقي. تحويل السعر لساعات من عمرك بيفوقك من وهم الشراء اللحظي فوراً.",
+        "example": "شايف ساعة عاجباك بـ 2000 جنيه. ساعة شغلك الصافية بـ 50 جنيه. يعني الساعة دي تمنها 40 ساعة شغل كاملين من حياتك. غالباً هتسيبها وتمشي.",
+        "mistake": "إنك تبص على الفلوس المتبقية في حسابك وتنسى المجهود اللي هتبذله عشان تعوض المبلغ ده تاني."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You see a $200 pair of shoes you really want on sale. Your net wage is $20/hour. What is the mental check?",
+          "options": [
+            "Check if you have $200 left in your monthly discretionary bucket.",
+            "Wait until the end of the month to see if you still have extra cash.",
+            "Ask yourself if you would trade 10 hours of working at your job to own them.",
+            "Calculate how much discount percentage the store is offering."
+          ],
+          "explanation": "Option C forces your brain to weigh the physical expenditure of time (10 hours of labor) against the utility of the object, breaking retail emotional appeal."
+        },
+        "ar": {
+          "question": "شوفت جزمة عجبتك بـ 1500 جنيه في التخفيضات. أجر ساعتك الصافي 50 جنيه. إيه التفكير الصح اللي يظبط قرارك؟",
+          "options": [
+            "تشوف لو لسه معاك في المحفظة 1500 جنيه زيادة عن مصاريف الشهر.",
+            "تستنى لآخر الشهر تشوف هيتبقى معاك فلوس ولا لأ.",
+            "تسأل نفسك: 'هل مستعد أشتغل 30 ساعة كاملة في الشغل عشان الجزمة دي؟'",
+            "تحسب نسبة الخصم وتشوف هل وفرت نسبة كويسة ولا لأ."
+          ],
+          "explanation": "الاختيار التالت بيربط السعر بالمجهود البدني والوقت الفعلي اللي بتبذله في الشغل (30 ساعة عمل)، وده بيفرمل الرغبة الاندفاعية للشراء."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15_persuasion_accusation-audit",
+      "created_at": "2026-12-15T00:43:15.415452+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "influence",
+        "difficult-conversations",
+        "negotiation"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Voice their worst thoughts about you before they do",
+        "hook": "Trying to defend yourself before delivering bad news sounds guilty. Accusing yourself first makes you sound reasonable.",
+        "action": "Before making an uncomfortable request or delivering bad updates, list every negative thought the other person is likely harboring about you, and state them explicitly upfront.",
+        "key_phrase": "You're probably going to think I’m disorganized and disrespectful of your time, but...",
+        "when": "Delivering delayed work, asking for an urgent favor, or requesting a contract change.",
+        "why": "Unspoken negative assumptions fester and build defensive walls. Speaking them aloud defuses their emotional charge and makes the listener instinctively soften their stance.",
+        "example": "'Before I show this draft, you’re probably going to think I totally ignored your notes and went rogue. Hear me out on why we hit this road block.'",
+        "mistake": "Starting with defensive excuses like 'I was super busy,' which only invites the other person to attack your reliability."
+      },
+      "ar": {
+        "title": "قول أسوأ فكرة عنك في دماغهم قبل ما هما يقولوها",
+        "hook": "الدفاع عن نفسك قبل ما تقول خبر وحش بيخليك تبان مذنب. لكن لما تهاجم نفسك الأول، بتبان ناضج ومسيطر على الموقف.",
+        "action": "قبل ما تطلب طلب تقيل أو تبلغ بتأخير، رص كل الأفكار السلبية والاتهامات اللي الطرف التاني ممكن يفكر فيها وقولها بلسانك الأول وبكل صراحة.",
+        "key_phrase": "أنت غالباً هتشوفني شخص مهمل ومش مقدر وقتك خالص، بس...",
+        "when": "لما تسلّم شغل متأخر، أو تطلب خدمة تقيلة فجأة، أو تعدل على اتفاق قديم.",
+        "why": "الأفكار السلبية المستخبية بتعمل جدار دفاعي. لما تنطقها أنت الأول، بتفرغ شحنة الغضب عند اللي قدامك ويخليه لا إرادياً يتعاطف معاك بدل ما يهاجمك.",
+        "example": "'قبل ما نبص على التقرير، غالباً هتشوفني قصرت ومسمعتش كلامك في التعديلات اللي فاتت. بس اسمعني الأول إيه اللي ظهر فجأة قدامنا.'",
+        "mistake": "البدء بالتبريرات الجاهزة زي 'معلش كنت مضغوط جداً'، وده بيخلي الطرف التاني يدخل في مود الهجوم فوراً."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You promised a client a final draft by Thursday at 2 PM, but you will miss it by three hours. What is the best opener?",
+          "options": [
+            "'You're likely going to feel I'm unreliable and reckless with deadlines today, and you have every right to feel that way...'",
+            "'My internet was down and our server crashed, so I had no way of finishing this by 2 PM.'",
+            "'Hey! The good news is the draft is 90% done, so you will definitely love it when it lands.'",
+            "'Are you free for a quick call so I can explain the internal complications on my end?'"
+          ],
+          "explanation": "Option A audits their negative assumptions immediately, disarming their impending frustration by acknowledging their exact grievance before they voice it."
+        },
+        "ar": {
+          "question": "وعدت عميلك بمسودة التصميم يوم الخميس الساعة 2 الظهر، وهتتأخر 3 ساعات. إيه أحسن دخلة تبدأ بيها معاه؟",
+          "options": [
+            "'غالباً هتحس إني شخص مش قد كلمتي ومبقدرش المواعيد، ومن حقك تضايق جداً...'",
+            "'النت كان قاطع والسيرفر وقع عندنا في المكتب ومكنش في أي طريقة أخلصه الساعة 2.'",
+            "'مساء الخير! الخبر الحلو إن التصميم خلصان منه 90% وهيعجبك جداً أول ما يوصلك.'",
+            "'ممكن مكالمة سريعة عشان أشرحلك التعقيدات اللي حصلت معايا جوه التيم؟'"
+          ],
+          "explanation": "الاختيار الأول بيعمل تفريغ لغضب العميل فوراً؛ لأنك نطقت أسوأ سيناريو في باله واديته الحق يزعل، وده بيخليه يهدى ويتقبل التأخير بدون خناق."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15_pricing_de-scope-never-discount",
+      "created_at": "2026-12-15T00:43:15.415452+00:00",
+      "topic": "pricing",
+      "tags": [
+        "client-management",
+        "freelancing",
+        "sales"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Never lower price without removing deliverables",
+        "hook": "If you drop your price by 20% just because a client asked, you just admitted your first price was an arbitrary markup.",
+        "action": "When a client pushes for a discount, agree cheerfully to the lower budget while simultaneously removing a specific scope item of equal value.",
+        "key_phrase": "We can definitely meet your $4,000 budget! We'll just remove the weekly reporting and the secondary landing page.",
+        "when": "A prospect says: 'We love your proposal, but our budget is 20% lower than your quote.'",
+        "why": "It protects the integrity of your pricing. Clients learn that price reductions cost functionality, stopping endless nickel-and-diming.",
+        "example": "Client: 'Can you do this branding package for $3,000 instead of $4,500?' Designer: 'Happy to! For $3,000 we can provide the logo and color palette, leaving out the brand guidelines book.'",
+        "mistake": "Slashing the invoice total while keeping the entire scope intact, training clients that your rates are inflated."
+      },
+      "ar": {
+        "title": "متنزلش في السعر غير لما تشيل قصاده خدمة",
+        "hook": "لو العميل طلب خصم 20% ووافقت علطول، أنت كده اعترفت ضمنياً إن سعرك الأولاني كان فيه نصب ومبالغة.",
+        "action": "أول ما العميل يقول ميزانيتي أقل، وافق برحابة صدر على ميزانيته، بس في نفس الجملة شيل جزء من الشغل يعادل الخصم ده بالظبط.",
+        "key_phrase": "مفيش مشكلة نوصل لرقمك، بس ساعتها هنشيل التعديلات الإضافية ومتابعة الحملة الأسبوعية.",
+        "when": "لما العميل يقولك: 'العرض ممتاز بس ميزانيتنا متسمحش غير بـ 80% من الرقم ده.'",
+        "why": "بتحافظ على قيمة تسعيرك. العميل بيفهم إن أي توفير في الفلوس قصاده تنازل عن ميزات، فبيفكر مرتين قبل ما يفاصل معاك.",
+        "example": "العميل: 'ممكن تعمل الفيديو ده بـ 5000 بدل 8000؟' المونتير: 'أكيد، بميزانية 5000 هنعمل الفيديو بس من غير موشن جرافيكس مخصص ومن غير فويس أوفر احترافي.'",
+        "mistake": "إنك توافق تنزل السعر وتسيب حجم الشغل زي ما هو، وده بيعلم العميل إنك بتطلب زيادة في الأول وخلاص."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A prospect says: 'Your quote is $5,000, but our hard cap is $3,800. Can you do it for $3,800?' How do you respond?",
+          "options": [
+            "'Since you're a new client, I'll make an exception this time and do it for $3,800.'",
+            "'No, my pricing is strictly non-negotiable based on my standard market rate.'",
+            "'Let me meet you in the middle at $4,400 as a courtesy discount.'",
+            "'We can make $3,800 work! We'll just adjust the scope by removing the expedited delivery and user testing phase.'"
+          ],
+          "explanation": "Option D protects your pricing power. It respects their budget constraint while enforcing the economic reality that less money buys fewer deliverables."
+        },
+        "ar": {
+          "question": "عميل قالك: 'عرضك بـ 10,000 جنيه، بس الميزانية المقفولة عندنا 7,500 جنيه، تقدر تخلصهالنا بالسعر ده؟' ترد بإيه؟",
+          "options": [
+            "'عشان دي أول مرة نشتغل مع بعض هعملك استثناء ونمشيها بـ 7,500.'",
+            "'لأ للأسف، أسعاري ثابتة ومش قابلة للتفاوض نهائياً في السوق.'",
+            "'طب نقسم البلد نصين ونخليها 8,750 ونمشي الدنيا؟'",
+            "'نقدر نشتغل بـ 7,500 تماماً! هنعدل بس حجم الشغل ونشيل مرحلة التصوير الميداني والاختبارات.'"
+          ],
+          "explanation": "الاختيار الرابع بيحافظ على هيبتك وتسعيرك. أنت كده احترمت ميزانية العميل من غير ما تحرق سعرك، وفهمته إن الفلوس الأقل بتشتري شغل أقل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15_psychology_ben-franklin-leverage",
+      "created_at": "2026-12-15T00:43:15.415452+00:00",
+      "topic": "psychology",
+      "tags": [
+        "rapport",
+        "behavioral-science",
+        "networking"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask cold contacts for micro-advice, not a favor",
+        "hook": "Doing a favor for someone makes you like them MORE, not less. Psychology calls this cognitive dissonance resolution.",
+        "action": "To warm up a distant colleague or skeptical stakeholder, ask for a tiny piece of advice or their quick feedback on a specific detail they excel at.",
+        "key_phrase": "I noticed your team nailed the vendor migration last month; do you have two minutes for a quick tip on that?",
+        "when": "Dealing with a lukewarm colleague or trying to build trust with someone who views you with skepticism.",
+        "why": "The brain resolves doing something kind for you by assuming: 'I wouldn't help this person unless I respected and liked them.'",
+        "example": "Instead of buying coffee for a defensive senior manager, ask: 'I love your presentation style; which slide template library do you use?' They immediately soften up.",
+        "mistake": "Trying to win over skeptical people by doing unsolicited favors for them, which often triggers suspicion."
+      },
+      "ar": {
+        "title": "اطلب رأي صغير عشان تحبب فيك الشخص اللي واخد منك موقف",
+        "hook": "المفاجأة إن الناس لما تعملك خدمة، بتحبك أنت أكتر! ده تأثير نفسي مثبت بيقلب الشك لود حقيقي.",
+        "action": "عشان تقرب من زميل بارد أو مدير واخد منك جنب، اطلب منه نصيحة صغيرة جداً في حاجة هو شاطر فيها ومبتكلفوش دقيقة.",
+        "key_phrase": "أنا لاحظت إنك ظبطت النقطة دي في البروجكت اللي فات، ممكن دقيقة من وقتك أسألك نصيحتك فيها إيه؟",
+        "when": "لما تحس إن في زميل في الشغل متحفظ تجاهك أو مش مرتاحلك من غير سبب واضح.",
+        "why": "مخ البني آدم لما بيساعد حد بيفسر تصرفه لنفسه كده: 'أنا مكنتش هساعده إلا لو كنت بحترمه وشايفه شخص كويس.' فبيبدأ يرتاحلك لا إرادياً.",
+        "example": "بدل ما تعزم زميل واخد منك جنب على قهوة ويحس إنك بتجامله، قوله: 'طريقتك في كتابة الإيميل كانت ممتازة، ترشح أكتب الصياغة دي إزاي؟' هتلاقيه فك وبقى حليف ليك.",
+        "mistake": "إنك تحاول تكسب الشخص البارد بإنك تعمله خدمات مبالغ فيها، وده بيخليه يشك في نواياك ويبعد أكتر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A senior colleague from another department acts distant and skeptical toward your team. How do you trigger the Ben Franklin effect?",
+          "options": [
+            "Send them a generous gift basket to their desk with a thank-you note.",
+            "Ask their opinion on a minor software tool they have deep expertise in.",
+            "Offer to take over some of their tedious administrative workload.",
+            "Confront them in a 1-on-1 and ask why there is tension between you."
+          ],
+          "explanation": "Option B uses the Ben Franklin effect. Asking for low-effort advice flatters their competence, and helping you subconsciously rewires their brain to view you favorably."
+        },
+        "ar": {
+          "question": "زميل قديم في إدارة تانية واخد منك موقف ومبيتكلمش معاك برياحة. إزاي تستغل التأثير النفسي ده عشان تكسر الحاجز؟",
+          "options": [
+            "تبعتله هدية لطيفة على مكتبه مع كارت شكر على مجهوداته العامة.",
+            "تطلب رأيه السريع في أداة تقنية هو خبير جداً فيها ومتمكن منها.",
+            "تعرض عليه إنك تشيل عنه شغل إداري ممل عشان تريحه.",
+            "تقعد معاه في ميتنج مغلق وتواجهه وتسأله هو واخد منك جنب ليه."
+          ],
+          "explanation": "الاختيار التاني بيطبق تأثير بن فرانكلين بذكاء؛ لما تطلب منه نصيحة في خبرته، أنت بتديله قيمته، ومخه بيفسر مساعدته ليك على إنه بيحبك وبيحترمك."
+        }
+      }
+    }
+  ]
+}

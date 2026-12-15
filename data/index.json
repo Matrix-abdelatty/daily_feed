@@ -1,11 +1,86 @@
 {
-  "generated_at": "2026-12-13T21:01:49.920036+00:00",
-  "total_files": 85,
-  "total_patches": 85,
-  "total_cards": 403,
+  "generated_at": "2026-12-15T00:45:53.855997+00:00",
+  "total_files": 88,
+  "total_patches": 88,
+  "total_cards": 418,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-15_auto_03",
+      "path": "cards/2026/2026-12-15_auto_03.json",
+      "date": "2026-12-15",
+      "created_at": "2026-12-15T00:44:40.346203+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-15_leadership_bet-against-plan",
+        "2026-12-15_business_paid-discovery",
+        "2026-12-15_career_sponsorship-ask",
+        "2026-12-15_communication_headline-first",
+        "2026-12-15_learning_guess-before-reading"
+      ],
+      "patch_number": 88,
+      "card_numbers": [
+        414,
+        415,
+        416,
+        417,
+        418
+      ],
+      "min_number": 414,
+      "max_number": 418
+    },
+    {
+      "batch_id": "2026-12-15_auto_02",
+      "path": "cards/2026/2026-12-15_auto_02.json",
+      "date": "2026-12-15",
+      "created_at": "2026-12-15T00:43:15.415452+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-15_leadership_what-breaks-first",
+        "2026-12-15_money_the-work-hours-test",
+        "2026-12-15_persuasion_accusation-audit",
+        "2026-12-15_pricing_de-scope-never-discount",
+        "2026-12-15_psychology_ben-franklin-leverage"
+      ],
+      "patch_number": 87,
+      "card_numbers": [
+        409,
+        410,
+        411,
+        412,
+        413
+      ],
+      "min_number": 409,
+      "max_number": 413
+    },
+    {
+      "batch_id": "2026-12-15_auto_01",
+      "path": "cards/2026/2026-12-15_auto_01.json",
+      "date": "2026-12-15",
+      "created_at": "2026-12-15T00:42:06.889261+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-15_leadership_delegate-the-dilemma",
+        "2026-12-15_career_the-pre-review-alignment",
+        "2026-12-15_communication_the-accusation-audit",
+        "2026-12-15_learning_the-thirty-second-retrieval",
+        "2026-12-15_meetings_the-decision-agenda"
+      ],
+      "patch_number": 86,
+      "card_numbers": [
+        404,
+        405,
+        406,
+        407,
+        408
+      ],
+      "min_number": 404,
+      "max_number": 408
+    },
     {
       "batch_id": "2026-12-13_auto_03",
       "path": "cards/2026/2026-12-13_auto_03.json",

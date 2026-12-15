@@ -1,5 +1,365 @@
 [
   {
+    "id": "2026-12-15_learning_guess-before-reading",
+    "number": 418,
+    "patch_number": 88,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "memory",
+      "study-skills",
+      "retention"
+    ],
+    "created_at": "2026-12-15T00:44:40.346203+00:00",
+    "file": "cards/2026/2026-12-15_auto_03.json",
+    "en": {
+      "title": "Attempt the problem before reading the solution",
+      "hook": "You highlight an entire chapter or watch a 2-hour tutorial, nod along, and forget 90% of it by tomorrow morning.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "حاول تحل المشكلة بنفسك الأول قبل ما تبص على الحل",
+      "hook": "تقعد تتفرج على كورس ساعتين وتهز في دماغك ومبسوط، وتيجي تاني يوم تفتح اللابتوب تلاقي نفسك ناسي 90% من اللي اتقال.",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2026-12-15_leadership_bet-against-plan",
+    "number": 417,
+    "patch_number": 88,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "management",
+      "feedback",
+      "risk"
+    ],
+    "created_at": "2026-12-15T00:44:40.346203+00:00",
+    "file": "cards/2026/2026-12-15_auto_03.json",
+    "en": {
+      "title": "Ask what would make someone bet against the plan",
+      "hook": "When you ask 'Any questions or concerns?', everyone stays silent. Then the project blows up two months later.",
+      "key_phrase": "If you had $10,000 to bet that this project fails, what specific risk would you bet on?"
+    },
+    "ar": {
+      "title": "اسأل فريقك: إيه اللي يخليك تراهن إن الخطة دي هتفشل؟",
+      "hook": "بتقول للناس 'حد عنده أي اعتراض؟' كلو يسكت ويهز دماغه، وبعد شهرين المشروع يلبس في الحيط بنفس المشاكل اللي كانوا عارفينها.",
+      "key_phrase": "لو معاك 10 آلاف جنيه هتراهن إن المشروع هيفشل، هتحط فلوسك على أنهي نقطة بالظبط؟"
+    }
+  },
+  {
+    "id": "2026-12-15_communication_headline-first",
+    "number": 416,
+    "patch_number": 88,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "clarity",
+      "brevity",
+      "executive-presence"
+    ],
+    "created_at": "2026-12-15T00:44:40.346203+00:00",
+    "file": "cards/2026/2026-12-15_auto_03.json",
+    "en": {
+      "title": "State the bottom line before the backstory",
+      "hook": "You spend 4 minutes explaining what went wrong with a server, and your boss interrupts: 'Wait, is the site down or not?'",
+      "key_phrase": "Bottom line: The site is live, but we need $200 for emergency server capacity by 3 PM."
+    },
+    "ar": {
+      "title": "ابدأ بالخلاصة والقرار الأول.. والتفاصيل بعدين",
+      "hook": "عمال تحكي لمديرك قصة كابل النت اللي اتقطع وموقف السيرفر، فيقاطعك بعصبية: 'يعني الموقع شغال ولا واقع دلوقتي؟!'",
+      "key_phrase": "الخلاصة: إحنا محتاجين نأجل التسليم يومين عشان بنصلح عيب في كود الدفع."
+    }
+  },
+  {
+    "id": "2026-12-15_career_sponsorship-ask",
+    "number": 415,
+    "patch_number": 88,
+    "topic": "career",
+    "level": "intermediate",
+    "tags": [
+      "promotion",
+      "networking",
+      "visibility"
+    ],
+    "created_at": "2026-12-15T00:44:40.346203+00:00",
+    "file": "cards/2026/2026-12-15_auto_03.json",
+    "en": {
+      "title": "Ask senior leaders for exposure, not generic advice",
+      "hook": "You have a great coffee chat with a VP, hear generic career advice, and 6 months later, you're in the exact same role.",
+      "key_phrase": "I have capacity to take on a small piece of your Q3 initiative. Can I draft the vendor comparison for you?"
+    },
+    "ar": {
+      "title": "اطلب من المديرين الكبار فرص ظهور مش مجرد نصايح",
+      "hook": "تقعد تشرب قهوة مع رئيس قطاع في شركتك، يديك نصايح عامة، وتمر 6 شهور وأنت محلك سر في نفس مكانك.",
+      "key_phrase": "عندي وقت فاضي الأسبوع ده، تسمحلي أجهزلك مقارنة عروض الشركات لمشروعك الجديد؟"
+    }
+  },
+  {
+    "id": "2026-12-15_business_paid-discovery",
+    "number": 414,
+    "patch_number": 88,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "consulting",
+      "sales"
+    ],
+    "created_at": "2026-12-15T00:44:40.346203+00:00",
+    "file": "cards/2026/2026-12-15_auto_03.json",
+    "en": {
+      "title": "Sell the diagnostic roadmap before quoting the whole build",
+      "hook": "You spend 12 hours writing a 20-page proposal for a client, only for them to take your strategy and hire someone cheaper.",
+      "key_phrase": "Before we quote the full build, we do a paid 1-week architecture roadmap. You own the spec whether you hire us or not."
+    },
+    "ar": {
+      "title": "بطل تعمل خطط ببلاش.. بيع مرحلة التشخيص الأول",
+      "hook": "تقعد يومين تكتب بروبوزال من 20 صفحة مليان خطط وحلول، تلاقي العميل أخد كلامك ونفذه مع فريلانسر أرخص.",
+      "key_phrase": "عشان نحدد التكلفة بدقة، بنبدأ بمرحلة تشخيص وتحليل مدفوعة، وهتستلم خطة تنفيذية كاملة تنفعك حتى لو منفذتش معانا."
+    }
+  },
+  {
+    "id": "2026-12-15_psychology_ben-franklin-leverage",
+    "number": 413,
+    "patch_number": 87,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "rapport",
+      "behavioral-science",
+      "networking"
+    ],
+    "created_at": "2026-12-15T00:43:15.415452+00:00",
+    "file": "cards/2026/2026-12-15_auto_02.json",
+    "en": {
+      "title": "Ask cold contacts for micro-advice, not a favor",
+      "hook": "Doing a favor for someone makes you like them MORE, not less. Psychology calls this cognitive dissonance resolution.",
+      "key_phrase": "I noticed your team nailed the vendor migration last month; do you have two minutes for a quick tip on that?"
+    },
+    "ar": {
+      "title": "اطلب رأي صغير عشان تحبب فيك الشخص اللي واخد منك موقف",
+      "hook": "المفاجأة إن الناس لما تعملك خدمة، بتحبك أنت أكتر! ده تأثير نفسي مثبت بيقلب الشك لود حقيقي.",
+      "key_phrase": "أنا لاحظت إنك ظبطت النقطة دي في البروجكت اللي فات، ممكن دقيقة من وقتك أسألك نصيحتك فيها إيه؟"
+    }
+  },
+  {
+    "id": "2026-12-15_pricing_de-scope-never-discount",
+    "number": 412,
+    "patch_number": 87,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "client-management",
+      "freelancing",
+      "sales"
+    ],
+    "created_at": "2026-12-15T00:43:15.415452+00:00",
+    "file": "cards/2026/2026-12-15_auto_02.json",
+    "en": {
+      "title": "Never lower price without removing deliverables",
+      "hook": "If you drop your price by 20% just because a client asked, you just admitted your first price was an arbitrary markup.",
+      "key_phrase": "We can definitely meet your $4,000 budget! We'll just remove the weekly reporting and the secondary landing page."
+    },
+    "ar": {
+      "title": "متنزلش في السعر غير لما تشيل قصاده خدمة",
+      "hook": "لو العميل طلب خصم 20% ووافقت علطول، أنت كده اعترفت ضمنياً إن سعرك الأولاني كان فيه نصب ومبالغة.",
+      "key_phrase": "مفيش مشكلة نوصل لرقمك، بس ساعتها هنشيل التعديلات الإضافية ومتابعة الحملة الأسبوعية."
+    }
+  },
+  {
+    "id": "2026-12-15_persuasion_accusation-audit",
+    "number": 411,
+    "patch_number": 87,
+    "topic": "persuasion",
+    "level": "advanced",
+    "tags": [
+      "influence",
+      "difficult-conversations",
+      "negotiation"
+    ],
+    "created_at": "2026-12-15T00:43:15.415452+00:00",
+    "file": "cards/2026/2026-12-15_auto_02.json",
+    "en": {
+      "title": "Voice their worst thoughts about you before they do",
+      "hook": "Trying to defend yourself before delivering bad news sounds guilty. Accusing yourself first makes you sound reasonable.",
+      "key_phrase": "You're probably going to think I’m disorganized and disrespectful of your time, but..."
+    },
+    "ar": {
+      "title": "قول أسوأ فكرة عنك في دماغهم قبل ما هما يقولوها",
+      "hook": "الدفاع عن نفسك قبل ما تقول خبر وحش بيخليك تبان مذنب. لكن لما تهاجم نفسك الأول، بتبان ناضج ومسيطر على الموقف.",
+      "key_phrase": "أنت غالباً هتشوفني شخص مهمل ومش مقدر وقتك خالص، بس..."
+    }
+  },
+  {
+    "id": "2026-12-15_money_the-work-hours-test",
+    "number": 410,
+    "patch_number": 87,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "budgeting",
+      "spending",
+      "habits"
+    ],
+    "created_at": "2026-12-15T00:43:15.415452+00:00",
+    "file": "cards/2026/2026-12-15_auto_02.json",
+    "en": {
+      "title": "Price impulse purchases in hours of your life",
+      "hook": "A $300 gadget doesn't cost $300. It costs three full, brutal work days at your real take-home rate.",
+      "key_phrase": "Is this worth sitting at my desk for 14 hours?"
+    },
+    "ar": {
+      "title": "احسب تمن مشترياتك بساعات من عمرك",
+      "hook": "الجاكيت اللي بـ 3000 جنيه مش تمنه فلوس وبس.. تمنه 4 أيام شغل وتعب ومرمطة مواصلات.",
+      "key_phrase": "الحاجة دي تستاهل أقعد على مكتبي 12 ساعة شغل عشانها؟"
+    }
+  },
+  {
+    "id": "2026-12-15_leadership_what-breaks-first",
+    "number": 409,
+    "patch_number": 87,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "management",
+      "meetings",
+      "decision-making"
+    ],
+    "created_at": "2026-12-15T00:43:15.415452+00:00",
+    "file": "cards/2026/2026-12-15_auto_02.json",
+    "en": {
+      "title": "Ask 'What breaks first?' instead of 'Are we all aligned?'",
+      "hook": "Ask a team 'Does everyone agree?' and you'll get nods. Ask what fails first, and the real truth comes out.",
+      "key_phrase": "If this project fails completely next month, what broke first?"
+    },
+    "ar": {
+      "title": "اسأل 'إيه أول حاجة هتبوظ؟' بدل 'كله تمام ومتفقين؟'",
+      "hook": "لو سألت فريقك 'حد عنده اعتراض؟' الكل هيهز راسه بالموافقة. اسألهم إيه اللي هيبوظ، وهتسمع الحقيقة المرة فوراً.",
+      "key_phrase": "لو الخطة دي فشلت تماماً الشهر الجاي، تفتكروا إيه أول حاجة هتضرب؟"
+    }
+  },
+  {
+    "id": "2026-12-15_meetings_the-decision-agenda",
+    "number": 408,
+    "patch_number": 86,
+    "topic": "meetings",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "meeting-hygiene",
+      "time-management"
+    ],
+    "created_at": "2026-12-15T00:42:06.889261+00:00",
+    "file": "cards/2026/2026-12-15_auto_01.json",
+    "en": {
+      "title": "Write agendas as decisions, not topics",
+      "hook": "Agendas titled 'Marketing Sync' or 'Q3 Planning' practically guarantee 45 minutes of aimless storytelling and zero concrete outcomes.",
+      "key_phrase": "Decision: Select either Vendor X or Vendor Y for Q4 data warehousing."
+    },
+    "ar": {
+      "title": "اكتب جدول الميتنج كـ 'قرارات' مش 'مواضيع'",
+      "hook": "لو كتبت في عنوان الميتنج 'مناقشة خطة التسويق'، اضمن إنك هتقعد 45 دقيقة فضفضة ورغي عام ومفيش أي قرار هيطلع في الآخر.",
+      "key_phrase": "قرار: اختيار شركة من الاتنين المتقدمين لحملة إعلانات الصيف."
+    }
+  },
+  {
+    "id": "2026-12-15_learning_the-thirty-second-retrieval",
+    "number": 407,
+    "patch_number": 86,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "retention",
+      "memory",
+      "deep-work"
+    ],
+    "created_at": "2026-12-15T00:42:06.889261+00:00",
+    "file": "cards/2026/2026-12-15_auto_01.json",
+    "en": {
+      "title": "Use the 30-second post-reading retrieval ritual",
+      "hook": "Highlighting text and nodding along feels productive, but 80% of what you read vanishes by tomorrow unless you force your brain to pull it out immediately.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "طبق قاعدة الـ 30 ثانية لتثبيت أي معلومة",
+      "hook": "التظليل بالماركر وإنك تهز راسك وأنت بتقرأ بيحسسك بالإنجاز، بس الحقيقة إن 80% من اللي بتقراه بيتبخر تاني يوم إلا لو أجبرت مخك يطلعه بنفسه فوراً.",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2026-12-15_leadership_delegate-the-dilemma",
+    "number": 406,
+    "patch_number": 86,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "delegation",
+      "autonomy",
+      "teamwork"
+    ],
+    "created_at": "2026-12-15T00:42:06.889261+00:00",
+    "file": "cards/2026/2026-12-15_auto_01.json",
+    "en": {
+      "title": "Delegate the dilemma, not just the task",
+      "hook": "Ever notice how delegating step-by-step tasks just turns your team into order-takers who run back the second a tiny snag hits?",
+      "key_phrase": "Here is the outcome we need and the constraints we face. If you were in my shoes, how would you solve this?"
+    },
+    "ar": {
+      "title": "فوض المشكلة مش بس الخطوات",
+      "hook": "عمرك لاحظت إنك لما بتدي التيم خطوات بالمسطرة، بيتحولوا لمنفذين أوامر وأول ما تقابلهم عقبة صغيرة بيرجعولك فوراً؟",
+      "key_phrase": "دي النتيجة اللي محتاجين نوصلها ودي القيود اللي قدامنا. لو مكانى، هتحل الموضوع ده إزاي؟"
+    }
+  },
+  {
+    "id": "2026-12-15_communication_the-accusation-audit",
+    "number": 405,
+    "patch_number": 86,
+    "topic": "communication",
+    "level": "advanced",
+    "tags": [
+      "difficult-conversations",
+      "conflict",
+      "influence"
+    ],
+    "created_at": "2026-12-15T00:42:06.889261+00:00",
+    "file": "cards/2026/2026-12-15_auto_01.json",
+    "en": {
+      "title": "Defuse pushback with an accusation audit",
+      "hook": "Trying to soften bad news usually triggers defensive alarm bells. The fastest way to disarm someone is to call out their worst thoughts about you first.",
+      "key_phrase": "You are probably going to feel like we dropped the ball and didn't respect your timeline on this."
+    },
+    "ar": {
+      "title": "انزع فتيل الغضب بإنك تقول أسوأ حاجة عن نفسك الأول",
+      "hook": "محاولة تجميل الأخبار الوحشة بتخلي اللي قدامك يشك فيك ويهاجمك. أسرع طريقة تهدي بيها الشخص هي إنك تقول بنفسك كل الأفكار السلبية اللي في باله عنك.",
+      "key_phrase": "أنت غالباً هتشوف إننا قصرنا ومعملناش حساب لوقتك ومواعيدك في النقطة دي."
+    }
+  },
+  {
+    "id": "2026-12-15_career_the-pre-review-alignment",
+    "number": 404,
+    "patch_number": 86,
+    "topic": "career",
+    "level": "intermediate",
+    "tags": [
+      "promotion",
+      "performance",
+      "communication"
+    ],
+    "created_at": "2026-12-15T00:42:06.889261+00:00",
+    "file": "cards/2026/2026-12-15_auto_01.json",
+    "en": {
+      "title": "Lock in promotion criteria six months early",
+      "hook": "Asking for a promotion during your annual review is already too late. Budgets were set two months ago, and decisions were already locked in.",
+      "key_phrase": "If I deliver exceptional results over the next six months, what specific outcome would make my promotion undeniable?"
+    },
+    "ar": {
+      "title": "ثبّت شروط ترقيتك قبل ميعادها بـ 6 شهور",
+      "hook": "إنك تطلب ترقية وقت التقييم السنوي ده بيكون متأخر جداً؛ الميزانيات والأسماء بتكون اتقفلت في السيستم من شهرين فاتوا.",
+      "key_phrase": "لو حققت نتائج ممتازة في الـ 6 شهور الجايين، إيه الأرقام أو النتايج المحددة اللي تخلي ترقيتي مضمونة ومفيهاش نقاش؟"
+    }
+  },
+  {
     "id": "2026-12-13_sales_no-oriented-question",
     "number": 403,
     "patch_number": 85,
