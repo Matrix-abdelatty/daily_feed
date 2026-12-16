@@ -1,11 +1,86 @@
 {
-  "generated_at": "2026-12-15T00:45:53.855997+00:00",
-  "total_files": 88,
-  "total_patches": 88,
-  "total_cards": 418,
+  "generated_at": "2026-12-16T02:06:21.971391+00:00",
+  "total_files": 91,
+  "total_patches": 91,
+  "total_cards": 433,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-16_auto_03",
+      "path": "cards/2026/2026-12-16_auto_03.json",
+      "date": "2026-12-16",
+      "created_at": "2026-12-16T02:04:31.602547+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-16_psychology_label-negative-emotion",
+        "2026-12-16_business_frictionless-cancellation",
+        "2026-12-16_career_weekly-done-list",
+        "2026-12-16_decision_making_10-10-10-rule",
+        "2026-12-16_leadership_what-do-you-recommend"
+      ],
+      "patch_number": 91,
+      "card_numbers": [
+        429,
+        430,
+        431,
+        432,
+        433
+      ],
+      "min_number": 429,
+      "max_number": 433
+    },
+    {
+      "batch_id": "2026-12-16_auto_02",
+      "path": "cards/2026/2026-12-16_auto_02.json",
+      "date": "2026-12-16",
+      "created_at": "2026-12-16T02:02:33.821751+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-16_money_working-hours-cost",
+        "2026-12-16_negotiation_trade-scope-drop-price",
+        "2026-12-16_persuasion_free-to-say-no",
+        "2026-12-16_pricing_decoy-comparison",
+        "2026-12-16_productivity_first-physical-verb"
+      ],
+      "patch_number": 90,
+      "card_numbers": [
+        424,
+        425,
+        426,
+        427,
+        428
+      ],
+      "min_number": 424,
+      "max_number": 428
+    },
+    {
+      "batch_id": "2026-12-16_auto_01",
+      "path": "cards/2026/2026-12-16_auto_01.json",
+      "date": "2026-12-16",
+      "created_at": "2026-12-16T01:57:02.478769+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-16_productivity_tomorrow-first-step",
+        "2026-12-16_decision_making_the-10-10-10-lens",
+        "2026-12-16_leadership_speak-dead-last",
+        "2026-12-16_learning_closed-book-retrieval",
+        "2026-12-16_meetings_agenda-as-questions"
+      ],
+      "patch_number": 89,
+      "card_numbers": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "min_number": 419,
+      "max_number": 423
+    },
     {
       "batch_id": "2026-12-15_auto_03",
       "path": "cards/2026/2026-12-15_auto_03.json",

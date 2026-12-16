@@ -1,5 +1,365 @@
 [
   {
+    "id": "2026-12-16_psychology_label-negative-emotion",
+    "number": 433,
+    "patch_number": 91,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "conflict",
+      "emotional-intelligence",
+      "communication"
+    ],
+    "created_at": "2026-12-16T02:04:31.602547+00:00",
+    "file": "cards/2026/2026-12-16_auto_03.json",
+    "en": {
+      "title": "Label Their Negative Emotion to Instantly Defuse It",
+      "hook": "Ever notice how telling an angry person to 'calm down' works like throwing lighter fluid on an open fire?",
+      "key_phrase": "It sounds like you're feeling completely overwhelmed by this delay."
+    },
+    "ar": {
+      "title": "سمّي الشعور السلبي اللي قدامك عشان تهديه فوراً",
+      "hook": "عمرك شفت حد متعصب وتقوله 'اهدا بس' فيقوم مولع زيادة زي اللي رميت عليه بنزين؟",
+      "key_phrase": "شكلك حاسس إنك اتعطلت ومخنوق جداً من التأخير ده."
+    }
+  },
+  {
+    "id": "2026-12-16_leadership_what-do-you-recommend",
+    "number": 432,
+    "patch_number": 91,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "delegation",
+      "coaching",
+      "management"
+    ],
+    "created_at": "2026-12-16T02:04:31.602547+00:00",
+    "file": "cards/2026/2026-12-16_auto_03.json",
+    "en": {
+      "title": "Ask 'What Do You Recommend?' Before Giving Answers",
+      "hook": "If your team knocks on your door for every single fire, you didn't hire assistants—you turned yourself into a massive bottleneck.",
+      "key_phrase": "Before I weigh in, what do you think we should do?"
+    },
+    "ar": {
+      "title": "اسأل 'شايف نعمل إيه؟' قبل ما ترمي حلولك الجاهزة",
+      "hook": "لو التيم بتاعك بيخبط على بابك في كل شاردة وواردة، فحضرتك مش مدير شاطر، أنت عملت من نفسك 'عنقة زجاجة' معطل الشغل.",
+      "key_phrase": "قبل ما أقول رأيي، إيه اقتراحك أنت للمشكلة دي؟"
+    }
+  },
+  {
+    "id": "2026-12-16_decision_making_10-10-10-rule",
+    "number": 431,
+    "patch_number": 91,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "anxiety",
+      "clarity",
+      "prioritization"
+    ],
+    "created_at": "2026-12-16T02:04:31.602547+00:00",
+    "file": "cards/2026/2026-12-16_auto_03.json",
+    "en": {
+      "title": "Use the 10/10/10 Rule to Escape Decision Paralysis",
+      "hook": "You're stressing over a hard email or an uncomfortable call because your brain treats social awkwardness like a mortal threat.",
+      "key_phrase": "Will this even matter in 10 months?"
+    },
+    "ar": {
+      "title": "استخدم قاعدة 10/10/10 واهرب من حيرة القرارات",
+      "hook": "قاعد مأجل مكالمة محرجة أو إيميل تقيل ومزنوق بقالك يومين، كأن رفض اللي قدامك نهاية العالم؟",
+      "key_phrase": "الموضوع ده هيفرق في حاجة كمان 10 شهور؟"
+    }
+  },
+  {
+    "id": "2026-12-16_career_weekly-done-list",
+    "number": 430,
+    "patch_number": 91,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "promotion",
+      "performance-review",
+      "visibility"
+    ],
+    "created_at": "2026-12-16T02:04:31.602547+00:00",
+    "file": "cards/2026/2026-12-16_auto_03.json",
+    "en": {
+      "title": "Keep a Weekly 3-Bullet 'Done List' for Effortless Raises",
+      "hook": "Performance review coming up and you can't even remember what you worked on three weeks ago, let alone six months ago?",
+      "key_phrase": "This week: reduced onboarding latency by 18%, resolved vendor escalation, trained 2 juniors."
+    },
+    "ar": {
+      "title": "اكتب 3 إنجازات كل جمعة عشان تضمن ترقيتك بسهولة",
+      "hook": "معاد التقييم السنوي قرب ومش فاكر أنت عملت إيه من 3 أسابيع، فما بالك بإنجازات الست شهور اللي فاتوا؟",
+      "key_phrase": "الأسبوع ده: قللت وقت الرد على العملاء 20%، حليت أزمة المورد، ودربت اتنين جداد."
+    }
+  },
+  {
+    "id": "2026-12-16_business_frictionless-cancellation",
+    "number": 429,
+    "patch_number": 91,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "retention",
+      "customer-service",
+      "churn"
+    ],
+    "created_at": "2026-12-16T02:04:31.602547+00:00",
+    "file": "cards/2026/2026-12-16_auto_03.json",
+    "en": {
+      "title": "Make Cancelling Frictionless to Win Return Customers",
+      "hook": "Hiding the 'unsubscribe' button doesn't save accounts; it just guarantees they will never hire you again.",
+      "key_phrase": "I've processed your cancellation immediately. If you're open to sharing: what was missing for you?"
+    },
+    "ar": {
+      "title": "سهّل إلغاء الخدمة عشان العميل يرجعلك برجله",
+      "hook": "إنك تصعّب على العميل إلغاء الاشتراك مبيحافظش عليه؛ ده بيضمن بنسبة 100% إنه مش هيتعامل معاك تاني أبداً.",
+      "key_phrase": "تم إلغاء الخدمة فوراً ومن غير أي تعقيدات. لو وقتك يسمح: إيه أكتر حاجة قصرنا فيها معاك؟"
+    }
+  },
+  {
+    "id": "2026-12-16_productivity_first-physical-verb",
+    "number": 428,
+    "patch_number": 90,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "procrastination",
+      "task-management",
+      "focus"
+    ],
+    "created_at": "2026-12-16T02:02:33.821751+00:00",
+    "file": "cards/2026/2026-12-16_auto_02.json",
+    "en": {
+      "title": "Shrink Tasks to the First Physical Verb",
+      "hook": "'Do taxes' or 'Launch campaign' isn't a task—it is an abstract emotional threat that makes your brain run away to social media.",
+      "key_phrase": "Open browser, go to portal, and download January PDF statement."
+    },
+    "ar": {
+      "title": "ابدأ التودو ليست بأول حركة بجسمك",
+      "hook": "كلمة زي 'أخلص البروجكت' أو 'أذاكر المحاضرات' دي مش مهمة.. دي تهديد نفسي بيخلي عقلك يهرب فوراً ويفتح تيك توك بالساعات.",
+      "key_phrase": "افتح اللابتوب ودوس على ملف البوربوينت واكتب عنوان السلايد."
+    }
+  },
+  {
+    "id": "2026-12-16_pricing_decoy-comparison",
+    "number": 427,
+    "patch_number": 90,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing-strategy",
+      "sales",
+      "consumer-behavior"
+    ],
+    "created_at": "2026-12-16T02:02:33.821751+00:00",
+    "file": "cards/2026/2026-12-16_auto_02.json",
+    "en": {
+      "title": "Use an Inferior Decoy to Drive Target Sales",
+      "hook": "Nobody can evaluate pricing in a vacuum. Customers need a deliberately unattractive option sitting right next to your target to see the bargain.",
+      "key_phrase": "Plan A: $80 for basic access. Plan B: $90 for full access with all features."
+    },
+    "ar": {
+      "title": "حط باقة 'طُعم' تبيع باقتك الأساسية",
+      "hook": "مفيش زبون بيعرف يقيم السعر في الفراغ؛ لازم تحطله اختيار خسران جنبه عشان يكتشف بنفسه إن باقتك الأساسية لقطة!",
+      "key_phrase": "الباقة الأولى: ٨٥٠ جنيه، الباقة التانية: ٩٩٠ جنيه وفيها كل المميزات والدعم."
+    }
+  },
+  {
+    "id": "2026-12-16_persuasion_free-to-say-no",
+    "number": 426,
+    "patch_number": 90,
+    "topic": "persuasion",
+    "level": "intermediate",
+    "tags": [
+      "influence",
+      "communication",
+      "psychology"
+    ],
+    "created_at": "2026-12-16T02:02:33.821751+00:00",
+    "file": "cards/2026/2026-12-16_auto_02.json",
+    "en": {
+      "title": "Use the 'Feel Free to Refuse' Permission",
+      "hook": "Tell someone they have to do something, and their brain fights back. Remind them they have 100% freedom to refuse, and compliance shoots up.",
+      "key_phrase": "...but please feel completely free to decline if your schedule is too tight."
+    },
+    "ar": {
+      "title": "سحر جملة 'براحتك تماماً ترفض'",
+      "hook": "لو حسست اللي قدامك إنه مجبر يساعدك هيعند ويهرب منك.. لو حسسته إن حريته محفوظة تماماً، احتمالية موافقته بتزيد للضعف!",
+      "key_phrase": "..وطبعاً براحتك خالص ترفض لو وقتك ما يسمحش ومفيش أي حرج."
+    }
+  },
+  {
+    "id": "2026-12-16_negotiation_trade-scope-drop-price",
+    "number": 425,
+    "patch_number": 90,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "freelancing",
+      "concessions"
+    ],
+    "created_at": "2026-12-16T02:02:33.821751+00:00",
+    "file": "cards/2026/2026-12-16_auto_02.json",
+    "en": {
+      "title": "Never Lower Price Without Cutting Scope",
+      "hook": "When you discount instantly without asking for anything back, clients don't think you're nice—they think you inflated your initial quote.",
+      "key_phrase": "We can certainly hit that $3,000 budget if we remove the custom animations and the second revision cycle."
+    },
+    "ar": {
+      "title": "نزّل السعر.. بس قصاده شيّل خدمة",
+      "hook": "لو العميل طلب خصم ووافقت في ثانية، هو مش هيشوفك ابن حلال.. هيشوف إنك كنت بتنصب عليه ونافخ السعر في الأول.",
+      "key_phrase": "ممكن نوصل للميزانية دي، بس هنشيل الدعم الفني بعد الإطلاق ونسلم بعد شهر بدل أسبوعين."
+    }
+  },
+  {
+    "id": "2026-12-16_money_working-hours-cost",
+    "number": 424,
+    "patch_number": 90,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "budgeting",
+      "spending",
+      "mindset"
+    ],
+    "created_at": "2026-12-16T02:02:33.821751+00:00",
+    "file": "cards/2026/2026-12-16_auto_02.json",
+    "en": {
+      "title": "Convert Price Tags to Working Hours",
+      "hook": "That $120 jacket doesn't cost $120. If your take-home pay is $20/hour, that jacket costs 6 hours of sitting at your desk taking orders.",
+      "key_phrase": "This costs me six hours of desk work. Not worth it."
+    },
+    "ar": {
+      "title": "احسب تمن الشروة بساعات شقاك",
+      "hook": "الجاكيت اللي بـ ١٥٠٠ جنيه مش مجرد رقم على الكارت.. ده تمنه ٨ ساعات كاملين شغال فيهم تحت ضغط ومستني ميعاد المرواح.",
+      "key_phrase": "دي تمنها يومين شغل ووجع دماغ.. لأ مش مستاهلة."
+    }
+  },
+  {
+    "id": "2026-12-16_productivity_tomorrow-first-step",
+    "number": 423,
+    "patch_number": 89,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "focus",
+      "habits",
+      "time-management"
+    ],
+    "created_at": "2026-12-16T01:57:02.478769+00:00",
+    "file": "cards/2026/2026-12-16_auto_01.json",
+    "en": {
+      "title": "Define your very first physical action before closing your laptop",
+      "hook": "You close your laptop at 6 PM, but your brain keeps debugging spreadsheets through dinner because nothing feels finished.",
+      "key_phrase": "Tomorrow at 9:00 AM: Open proposal doc and draft section two intro."
+    },
+    "ar": {
+      "title": "حدد أول خطوة حركية هتعملها بكرة الصبح قبل ما تقفل لابتوبك",
+      "hook": "بتقفل اللابتوب الساعة 6 المغرب، بس مخك بيفضل شغال وبيحل مشاكل الشغل وإنت قاعد بتتعشى مع عيلتك.",
+      "key_phrase": "بكرة 9 الصبح: هفتح ملف العرض التقديمي وأكتب أول جملة في المقدمة."
+    }
+  },
+  {
+    "id": "2026-12-16_meetings_agenda-as-questions",
+    "number": 422,
+    "patch_number": 89,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "efficiency",
+      "facilitation",
+      "decisions"
+    ],
+    "created_at": "2026-12-16T01:57:02.478769+00:00",
+    "file": "cards/2026/2026-12-16_auto_01.json",
+    "en": {
+      "title": "Turn every meeting agenda bullet into a direct decision-question",
+      "hook": "Most calendar invites say 'Q3 Strategy Discussion.' Translation: four people will debate philosophy for 60 minutes and nothing gets decided.",
+      "key_phrase": "Should we hire two junior designers or one senior art director by August?"
+    },
+    "ar": {
+      "title": "حول كل نقطة في جدول أعمال الاجتماع لسؤال محدد محتاج قرار",
+      "hook": "لما تشوف دعوة اجتماع مكتوب فيها 'مناقشة خطة الربع التالت'، اعرف إنكم هتقعدوا ساعة ترغوا في كلام نظري ومفيش قرار هيطلع.",
+      "key_phrase": "هل هنعين مصممين اتنين مبتدئين ولا واحد محترف ومرتبه عالي؟"
+    }
+  },
+  {
+    "id": "2026-12-16_learning_closed-book-retrieval",
+    "number": 421,
+    "patch_number": 89,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "memory",
+      "skill-building",
+      "study"
+    ],
+    "created_at": "2026-12-16T01:57:02.478769+00:00",
+    "file": "cards/2026/2026-12-16_auto_01.json",
+    "en": {
+      "title": "Test your recall immediately by writing a 3-sentence summary with books closed",
+      "hook": "Highlighting a book and rereading notes gives an illusion of mastery. Your eyes recognize words; your memory stored nothing.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "اقفل الكتاب واكتب 3 سطور بأسلوبك عشان تثبت المعلومة في مخك",
+      "hook": "إنك تعلم بالقلم الفسفوري وتعيد قراءة الملاحظات بيديك وهم إنك فهمت. عينك بس بتتعرف على الكلام، لكن مخك مخزنش حاجة.",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2026-12-16_leadership_speak-dead-last",
+    "number": 420,
+    "patch_number": 89,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "management",
+      "teamwork",
+      "psychological-safety"
+    ],
+    "created_at": "2026-12-16T01:57:02.478769+00:00",
+    "file": "cards/2026/2026-12-16_auto_01.json",
+    "en": {
+      "title": "Speak dead last in brainstorming and problem-solving meetings",
+      "hook": "The moment you say 'I think we should redesign the onboarding flow,' congratulations: you just killed every alternative idea.",
+      "key_phrase": "Here is the issue and our budget constraint. I want everyone's take before I share mine."
+    },
+    "ar": {
+      "title": "اتكلم آخر واحد خالص في اجتماعات حل المشاكل",
+      "hook": "أول ما تقول لفريقك 'أنا شايف إننا نغير خطة التسويق كلها'، مبروك: إنت قتلت أي فكرة تانية كانت ممكن تطلع منهم.",
+      "key_phrase": "دي المشكلة ودي الميزانية المتاحة. عاوز أسمع اقتراحاتكم كلكم الأول قبل ما أقول رأيي."
+    }
+  },
+  {
+    "id": "2026-12-16_decision_making_the-10-10-10-lens",
+    "number": 419,
+    "patch_number": 89,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "prioritization",
+      "clarity",
+      "stress"
+    ],
+    "created_at": "2026-12-16T01:57:02.478769+00:00",
+    "file": "cards/2026/2026-12-16_auto_01.json",
+    "en": {
+      "title": "Filter agonizing choices through the 10/10/10 time horizon",
+      "hook": "That awkward email you need to send feels like an existential crisis right now. But will it matter in 10 months?",
+      "key_phrase": "Will the awkwardness of doing this still affect me 10 months from now?"
+    },
+    "ar": {
+      "title": "فلتر قراراتك المقلقة بقاعدة الـ 10 دقايق والـ 10 شهور والـ 10 سنين",
+      "hook": "الإيميل المحرج أو المواجهة الصعبة اللي مأجلها باينة كأنها نهاية العالم دلوقتي، بس هل هتفرق معاك بعد 10 شهور؟",
+      "key_phrase": "هل الإحراج أو التعب المؤقت ده هيكون ليه أي أثر سلبي بعد 10 شهور؟"
+    }
+  },
+  {
     "id": "2026-12-15_learning_guess-before-reading",
     "number": 418,
     "patch_number": 88,

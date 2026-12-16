@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-16_auto_02",
+  "created_at": "2026-12-16T02:02:33.821751+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-16_money_working-hours-cost",
+      "created_at": "2026-12-16T02:02:33.821751+00:00",
+      "topic": "money",
+      "tags": [
+        "budgeting",
+        "spending",
+        "mindset"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Convert Price Tags to Working Hours",
+        "hook": "That $120 jacket doesn't cost $120. If your take-home pay is $20/hour, that jacket costs 6 hours of sitting at your desk taking orders.",
+        "action": "Before buying any non-essential item, divide its total price by your net hourly wage. Ask if trading those specific life hours is worth owning it.",
+        "key_phrase": "This costs me six hours of desk work. Not worth it.",
+        "when": "Hovering over the 'buy now' button on an impulse luxury or gadget purchase.",
+        "why": "Digital money is abstract and painless to spend, but trading away non-renewable life hours triggers immediate loss aversion.",
+        "example": "You want a $150 designer backpack. Net pay: $25/hour. $150 / $25 = 6 hours. You ask yourself: 'Am I willing to work from 9 AM to 3 PM purely for this bag?' If yes, buy it guilt-free. If no, close the tab.",
+        "mistake": "Comparing the price to your current bank balance instead of the labor required to replace it."
+      },
+      "ar": {
+        "title": "احسب تمن الشروة بساعات شقاك",
+        "hook": "الجاكيت اللي بـ ١٥٠٠ جنيه مش مجرد رقم على الكارت.. ده تمنه ٨ ساعات كاملين شغال فيهم تحت ضغط ومستني ميعاد المرواح.",
+        "action": "قبل ما تشتري أي رفاهية، اقسم تمن الحاجة على صافي اللي بيطلعلك في الساعة الواحدة، وشوف هل مستاهلة تبيع الساعات دي من عمرك عشانها؟",
+        "key_phrase": "دي تمنها يومين شغل ووجع دماغ.. لأ مش مستاهلة.",
+        "when": "وإنت ماسك الفيزا وبتشتري أونلاين حاجة مش ضرورية لمجرد إنها عاجباك.",
+        "why": "الفلوس على الكارت بتبان وهمية ومش بتوجع وإنت بتدفعها، بس لما تربطها بساعات عمرك اللي بتضيعها في الشغل، عقلك هيفوق ويفرمل فوراً.",
+        "example": "عجبك كوتشي بـ ٣٠٠٠ جنيه، وصافي ساعتك ٥٠ جنيه، يعني تمنه ٦٠ ساعة شغل (أسبوع ونص شغل كامل). اسأل نفسك: 'مستعد اشتغل أسبوع ونص عشان الجزمة دي؟' لو لأ، اقفل الصفحة فوراً.",
+        "mistake": "إنك تقيس تمن الحاجة على رصيدك اللي في الحساب، بدل ما تقيسها على المجهود اللي هتبذله عشان تعوض الفلوس دي."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You earn $20/hour net and are tempted by an impulse $100 watch. What is the most effective mental framing to stop mindless spending?",
+          "options": [
+            "Wait until Black Friday so it drops to $80.",
+            "Check if your checking account balance is over $1,000.",
+            "Ask yourself if you are willing to work five full hours strictly to own the watch.",
+            "Calculate how much money you can save by cutting out coffee next week."
+          ],
+          "explanation": "Converting price directly into net working hours ($100 / $20 = 5 hours) makes the psychological trade-off tangible and breaks the abstract spending illusion."
+        },
+        "ar": {
+          "question": "لو صافي دخلك ٥٠ جنيه في الساعة، وشوفت ساعة كمالية عاجباك بـ ٥٠٠ جنيه، إيه أفضل طريقة ذهنية تفرملك من الشرا المتهور؟",
+          "options": [
+            "تستنى عروض الجمعة البيضاء يمكن سعرها ينزل لـ ٤٠٠ جنيه.",
+            "تبص في محفظتك وتشوف معاك فلوس تكفي ولا لأ.",
+            "تسأل نفسك: 'هل مستعد أشتغل ١٠ ساعات كاملين بس عشان أشتري الساعة دي؟'",
+            "تقرر إنك تعوض الفلوس دي بإنك تبطل تطلب أكل من برة الأسبوع الجاي."
+          ],
+          "explanation": "تحويل السعر لساعات عمل حقيقية (٥٠٠ / ٥٠ = ١٠ ساعات) بيخلي عقلك يدرك حجم التضحية الحقيقي بالوقت والمجهود، فتبطل الشرا المندفع."
+        }
+      }
+    },
+    {
+      "id": "2026-12-16_negotiation_trade-scope-drop-price",
+      "created_at": "2026-12-16T02:02:33.821751+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "pricing",
+        "freelancing",
+        "concessions"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Never Lower Price Without Cutting Scope",
+        "hook": "When you discount instantly without asking for anything back, clients don't think you're nice—they think you inflated your initial quote.",
+        "action": "Whenever a client demands a lower rate, agree immediately on the price condition, but attach a trade-off that removes a specific deliverable or priority timeline.",
+        "key_phrase": "We can certainly hit that $3,000 budget if we remove the custom animations and the second revision cycle.",
+        "when": "A prospect says your proposal is over budget and asks for an arbitrary discount to sign.",
+        "why": "It protects the baseline value of your services while making the client realize that every discount has a tangible operational cost.",
+        "example": "Client: 'Can you do this website for $4,000 instead of $5,000?' You: 'We can make $4,000 work. To hit that, we'll use an off-the-shelf theme and drop the custom checkout logic. Would you like to proceed with that scope?'",
+        "mistake": "Caving in and giving an unreciprocated discount, which trains the client to push harder next time."
+      },
+      "ar": {
+        "title": "نزّل السعر.. بس قصاده شيّل خدمة",
+        "hook": "لو العميل طلب خصم ووافقت في ثانية، هو مش هيشوفك ابن حلال.. هيشوف إنك كنت بتنصب عليه ونافخ السعر في الأول.",
+        "action": "أول ما العميل يطلب تخفيض، وافق بشرط واحد: قصاد كل قرش ينزل من السعر، شيّل ميزة أو مدة تسليم أو خدمة محددة من العرض.",
+        "key_phrase": "ممكن نوصل للميزانية دي، بس هنشيل الدعم الفني بعد الإطلاق ونسلم بعد شهر بدل أسبوعين.",
+        "when": "لما العميل يقولك 'العرض حلو بس السعر غالي شوية، نزلي فيه عشان نوقع العقد'.",
+        "why": "الحركة دي بتثبت إن سعرك حقيقي ومدروس، وبتخلي العميل يفهم إن أي توفير في الفلوس هيقابله تنازل عن مميزات كان محتاجها.",
+        "example": "العميل: 'ماتخليها ٤٠ ألف بدل ٥٠؟' إنت: 'تمام ممكن نوصل لـ ٤٠ ألف، بس هنلغي التعديلات المفتوحة وهتكون جولة واحدة بس. تحب نمشي على كدة؟' العميل غالباً هيرجع للـ ٥٠ عشان ميخسرش الميزة.",
+        "mistake": "إنك تقدم تخفيض مباشر ومجاني من غير ما تاخد أي حاجة قصاده، فتبان مهزوز وتفتح نفسه للمفاصلة أكتر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A prospect loves your proposal but says: 'Your quote is $10k. If you can make it $8k, we sign today.' What is your best move?",
+          "options": [
+            "Split the difference and offer $9k to look cooperative.",
+            "Agree to $8k, but state you must remove the onboarding training session from the deliverable list.",
+            "Politely refuse any price change and reiterate your high quality.",
+            "Accept the $8k immediately to secure the contract before they change their mind."
+          ],
+          "explanation": "Trading scope for price preserves your value anchor; simply dropping to $8k proves your original $10k was arbitrary, while $9k is an unprincipled compromise."
+        },
+        "ar": {
+          "question": "عميل عاجبه شغلك جداً بس قالك: 'العرض بـ ١٠٠ ألف، لو خليتها ٨٠ ألف هنمضي العقد النهاردة.' أنسب رد إيه؟",
+          "options": [
+            "تقوله 'نخليها ٩٠ ألف في النص ونخلص' عشان تبان مرن.",
+            "توافق على الـ ٨٠ ألف، بس تشترط إنك هتلغي تدريب الفريق وتسلم السيستم بس.",
+            "ترفض بشكل قاطع وتكرر إن جودة شغلك تستاهل الـ ١٠٠ ألف.",
+            "توافق فوراً على الـ ٨٠ ألف قبل ما يغير رأيه والبيعة تضيع."
+          ],
+          "explanation": "ربط نزول السعر بتقليل الخدمات بيحافظ على هيبتك وقيمتك؛ النزول السريع المجاني بيثبت إنك كنت مبالغ في السعر الأولاني وخلاص."
+        }
+      }
+    },
+    {
+      "id": "2026-12-16_persuasion_free-to-say-no",
+      "created_at": "2026-12-16T02:02:33.821751+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "influence",
+        "communication",
+        "psychology"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 'Feel Free to Refuse' Permission",
+        "hook": "Tell someone they have to do something, and their brain fights back. Remind them they have 100% freedom to refuse, and compliance shoots up.",
+        "action": "Make your request with full clarity, then explicitly append that you respect their right to say no without any hard feelings.",
+        "key_phrase": "...but please feel completely free to decline if your schedule is too tight.",
+        "when": "Asking someone for a significant favor, introduction, or mentorship conversation.",
+        "why": "It disarms psychological reactance. People naturally resist feeling trapped; restoring their autonomy removes defensive resistance.",
+        "example": "'Hey Omar, could you review this 2-page grant pitch before Friday? But please feel completely free to say no if you're swamped.' Omar feels respected rather than cornered, making him far more likely to agree.",
+        "mistake": "Layering heavy guilt or urgency ('I really need this or I'm ruined') which triggers defensive avoidance."
+      },
+      "ar": {
+        "title": "سحر جملة 'براحتك تماماً ترفض'",
+        "hook": "لو حسست اللي قدامك إنه مجبر يساعدك هيعند ويهرب منك.. لو حسسته إن حريته محفوظة تماماً، احتمالية موافقته بتزيد للضعف!",
+        "action": "اطلب طلبك بكل وضوح، وقفل كلامك بجملة صريحة تخليه يحس إنه حر تماماً يرفض من غير أي إحراج أو زعل.",
+        "key_phrase": "..وطبعاً براحتك خالص ترفض لو وقتك ما يسمحش ومفيش أي حرج.",
+        "when": "وإنت بتطلب خدمة، توصية، أو مساعدة مهمة من حد مشغول أو مديره تقيل.",
+        "why": "الحركة دي بتكسر المقاومة الدفاعية عند الشخص، لأن البشر بطبعهم بيكرهوا التدبيس والضغط؛ لما تديله حرية الاختيار، عقله بيركز في الطلب نفسه مش في الهروب منك.",
+        "example": "'يا هندسة، ممكن تبص بصه سريعة على البروبوزال ده؟ بس طبعاً لو مضغوط براحتك خالص ولا تشيل هم.' اللي قدامك بيحس بتقديرك لوقته، فغالباً هيقولك: 'لا يا عم عينيا هبص عليه الليلة.'",
+        "mistake": "أسلوب الزن ولوي الدراع اللي بيحسس الطرف التاني بالذنب والتدبيس، فيقرر يتهرب ويتجاهل رسالتك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You need a senior executive in your network to introduce you to a potential client. How should you close your email request?",
+          "options": [
+            "'I really need this intro by tomorrow morning to hit my quarterly quota.'",
+            "'I'll follow up with you every two days until we can get this scheduled.'",
+            "'Since we've known each other for years, I know you won't let me down.'",
+            "'Would you be open to introducing us? But completely feel free to pass if the timing isn't right.'"
+          ],
+          "explanation": "Explicitly affirming their freedom to say no eliminates pressure and guilt, making the executive far more comfortable saying yes."
+        },
+        "ar": {
+          "question": "محتاج زميل قديم يعرفك على مدير شركة تانية عشان شغل. إيه أنسب خاتمة لرسالتك تخليه يساعدك برضا؟",
+          "options": [
+            "'أنا مزنوق جداً ومحتاج التوصية دي قبل بكرة الصبح ضروري.'",
+            "'هفضل أفكرك كل يومين لحد ما نعمل المكالمة دي.'",
+            "'عشان إحنا عشرة عمر، أنا واثق إنك مش هتكسفني.'",
+            "'هل ممكن تعمل لنا تعارف؟ وطبعاً براحتك خالص لو شايف التوقيت مش مناسب.'"
+          ],
+          "explanation": "الجملة اللي بتديله كامل الحرية إنه يرفض بتشيل عنه عبء الإحراج والضغط، وبتخليه يقبَل يساعدك بدافع الاحترام المتبادل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-16_pricing_decoy-comparison",
+      "created_at": "2026-12-16T02:02:33.821751+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing-strategy",
+        "sales",
+        "consumer-behavior"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use an Inferior Decoy to Drive Target Sales",
+        "hook": "Nobody can evaluate pricing in a vacuum. Customers need a deliberately unattractive option sitting right next to your target to see the bargain.",
+        "action": "Introduce a decoy package priced very close to your premium offer, but with noticeably fewer features, making the premium tier feel like a steal.",
+        "key_phrase": "Plan A: $80 for basic access. Plan B: $90 for full access with all features.",
+        "when": "Creating service packages, consulting tiers, or SaaS product subscription matrices.",
+        "why": "Human brains make relative rather than absolute evaluations; a decoy eliminates decision friction by manufacturing an obvious winner.",
+        "example": "A freelancer offers 'Web Design' for $1,500. Few buy. She adds: Option 1: Design only (no mobile view) for $1,350. Option 2: Full responsive design + SEO setup for $1,500. Option 2 sales triple because Option 1 makes it look like an unbeatable bargain.",
+        "mistake": "Offering two evenly balanced choices that force the prospect into analysis paralysis."
+      },
+      "ar": {
+        "title": "حط باقة 'طُعم' تبيع باقتك الأساسية",
+        "hook": "مفيش زبون بيعرف يقيم السعر في الفراغ؛ لازم تحطله اختيار خسران جنبه عشان يكتشف بنفسه إن باقتك الأساسية لقطة!",
+        "action": "اعمل باقة إضافية سعرها قريب جداً من باقتك الأساسية الكبيرة، بس مميزاتها أقل بشكل ملحوظ، عشان تخلي الباقة الكبيرة تبان مكسب باكتساح.",
+        "key_phrase": "الباقة الأولى: ٨٥٠ جنيه، الباقة التانية: ٩٩٠ جنيه وفيها كل المميزات والدعم.",
+        "when": "وإنت بتصمم عروض الأسعار لخدماتك أو الاشتراكات على موقعك.",
+        "why": "المخ البشري مبيعرفش يحسب القيمة المطلقة، بس شاطر جداً في المقارنة؛ وجود باقة 'طُعم' بيلغي الحيرة ويخلي العميل يختار الأغلى وهو مبسوط.",
+        "example": "مصمم بيعرض تصميم موقع بـ ٥٠٠٠ جنيه ومحدش بيشتري. قام ضايف باقتين: باقة عادية (صفحة واحدة بدون موبايل) بـ ٤٥٠٠ جنيه، وباقة كاملة متوافقة مع الموبايل بـ ٥٠٠٠ جنيه. كل الناس بقت تطلب أم ٥٠٠٠ وهي حاسة إنها كسبانة.",
+        "mistake": "إنك تقدم اختيارين متقاربين في القيمة ومختلفين جداً في المزايا، فتحط العميل في حيرة وتخليه يأجل القرار."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You want to sell your 'Complete Video Editing' package for $500. Which decoy package best nudges clients toward buying it?",
+          "options": [
+            "Basic cut only (no color grading, no audio cleanup) for $450.",
+            "Complete Video Editing with custom VFX for $1,200.",
+            "A mini social cut for $100.",
+            "Complete Video Editing with a 50% discount coupon for future work."
+          ],
+          "explanation": "A decoy must be priced close to the target ($450 vs $500) while missing critical benefits, making the $500 target appear overwhelmingly superior for just $50 more."
+        },
+        "ar": {
+          "question": "عايز تبيع باقة 'المونتاج الكامل' بـ ٥٠٠٠ جنيه. إيه باقة 'الطُعم' المثالية اللي تخلي العميل يختارها فوراً؟",
+          "options": [
+            "قص وتقطيع بس (بدون تعديل ألوان ولا تنقية صوت) بـ ٤٥٠٠ جنيه.",
+            "مونتاج مع مؤثرات بصرية هوليوودية بـ ١٥ ألف جنيه.",
+            "فيديو ريلز مدته ١٥ ثانية بـ ٥٠٠ جنيه.",
+            "مونتاج كامل مع خصم ٥٠٪ على الشغل اللي جاي."
+          ],
+          "explanation": "باقة الطُعم الناجحة بتكون قريبة جداً في السعر (٤٥٠٠ مقابل ٥٠٠٠) وناقصة مزايا حيوية، فبالتالي دفع الـ ٥٠٠ جنيه الإضافية بيبان صفقة عبقرية ومباشرة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-16_productivity_first-physical-verb",
+      "created_at": "2026-12-16T02:02:33.821751+00:00",
+      "topic": "productivity",
+      "tags": [
+        "procrastination",
+        "task-management",
+        "focus"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Shrink Tasks to the First Physical Verb",
+        "hook": "'Do taxes' or 'Launch campaign' isn't a task—it is an abstract emotional threat that makes your brain run away to social media.",
+        "action": "Rewrite every intimidating to-do item as an observable, physical micro-action that takes less than 60 seconds to perform.",
+        "key_phrase": "Open browser, go to portal, and download January PDF statement.",
+        "when": "Staring at a vague project on your to-do list that you have delayed for three days in a row.",
+        "why": "Procrastination is triggered by cognitive ambiguity, not laziness. Defining the exact physical bodily motion destroys startup inertia.",
+        "example": "Instead of writing 'Work on keynote presentation', write: 'Open PowerPoint and type title on slide 1.' Once slide 1 has text, cognitive momentum takes over and deep work continues uninterrupted.",
+        "mistake": "Writing huge, high-altitude outcomes on your daily task list instead of mechanical starting steps."
+      },
+      "ar": {
+        "title": "ابدأ التودو ليست بأول حركة بجسمك",
+        "hook": "كلمة زي 'أخلص البروجكت' أو 'أذاكر المحاضرات' دي مش مهمة.. دي تهديد نفسي بيخلي عقلك يهرب فوراً ويفتح تيك توك بالساعات.",
+        "action": "حوّل أي مهمة تقيلة ومرعبة لأول حركة مادية ملموسة بجسمك تاخد أقل من دقيقة عشان تنفذها على أرض الواقع.",
+        "key_phrase": "افتح اللابتوب ودوس على ملف البوربوينت واكتب عنوان السلايد.",
+        "when": "أول ما تلاقي نفسك بتسوف ومأجل بند معين في قايمة مهامك بقالك كذا يوم ومش طايق تبدأه.",
+        "why": "المخ مابيهربش من الشغل عشان كسلان، بيهرب من عدم الوضوح؛ لما تديله حركة فيزيائية تافهة، حاجز البداية بيتكسر والاندماج بيحصل تلقائياً.",
+        "example": "بدل ما تكتب في قايمتك: 'أذاكر كورس الداتا'، اكتب: 'أفتح الموقع وأشغل أول فيديو وأمسك القلم'. أول ما القلم يلمس الورقة، الزخم الذهني هيشتغل وهتلاقي نفسك قعدت تذاكر ساعة كاملة.",
+        "mistake": "إنك تكتب عناوين مشاريع ضخمة ومطاطة في التودو ليست فتحس بالعجز وتبدأ في المماطلة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You have procrastinated writing a client review report for five days. What should you put at the top of your to-do list today?",
+          "options": [
+            "Complete final review report before 5 PM.",
+            "Focus deeply on client data for two unbroken hours.",
+            "Open report template document and paste in client name.",
+            "Brainstorm ideas for improving client satisfaction."
+          ],
+          "explanation": "Opening the doc and pasting the name is an observable, 30-second physical motion that eliminates cognitive friction and builds instant starting momentum."
+        },
+        "ar": {
+          "question": "بقالك أسبوع بتأجل كتابة تقرير شهري لعميل مهم. إيه أنسب جملة تكتبها على رأس قايمة مهامك النهاردة؟",
+          "options": [
+            "أخلص التقرير الشهري كامل قبل الساعة ٥ المغرب.",
+            "أركز جامد في تحليل أرقام العميل لمدة ساعتين من غير تشتيت.",
+            "أفتح ملف الوورد وأكتب اسم العميل والتاريخ في أول صفحة.",
+            "أفكر في أفكار جديدة عشان أحسن نتايج العميل الشهر الجاي."
+          ],
+          "explanation": "فتح الملف وكتابة الاسم ده فعل حركي ملموس بياخد ٣٠ ثانية ومفهوش أي غموض، فبيكسر حاجز الخوف والبداية وبيخليك تندمج فوراً."
+        }
+      }
+    }
+  ]
+}

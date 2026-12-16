@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-16_auto_03",
+  "created_at": "2026-12-16T02:04:31.602547+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-16_psychology_label-negative-emotion",
+      "created_at": "2026-12-16T02:04:31.602547+00:00",
+      "topic": "psychology",
+      "tags": [
+        "conflict",
+        "emotional-intelligence",
+        "communication"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Label Their Negative Emotion to Instantly Defuse It",
+        "hook": "Ever notice how telling an angry person to 'calm down' works like throwing lighter fluid on an open fire?",
+        "action": "Name their emotion neutrally without defending yourself or agreeing with their complaint. Start your sentence with 'It sounds like...' or 'It seems like...'",
+        "key_phrase": "It sounds like you're feeling completely overwhelmed by this delay.",
+        "when": "When someone is venting, furious, or visibly defensive.",
+        "why": "Naming an emotion moves brain activity from the reactive amygdala to the rational prefrontal cortex, de-escalating physiological tension.",
+        "example": "Client yells: 'This delivery is late again! You guys don't care!' You reply: 'It sounds like you feel completely let down and stressed about your own deadline.' Client exhales: 'Exactly. Look, I just need it by tomorrow.'",
+        "mistake": "Explaining why they are wrong or telling them to relax, which makes them feel unheard and fight harder."
+      },
+      "ar": {
+        "title": "سمّي الشعور السلبي اللي قدامك عشان تهديه فوراً",
+        "hook": "عمرك شفت حد متعصب وتقوله 'اهدا بس' فيقوم مولع زيادة زي اللي رميت عليه بنزين؟",
+        "action": "سمّي المشاعر اللي حاسس بيها بنبرة حيادية تماماً، من غير ما تدافع عن نفسك أو تبرر. ابدأ جملتك بـ 'شكلك حاسس بـ...' أو 'باين عليك مضغوط من...'",
+        "key_phrase": "شكلك حاسس إنك اتعطلت ومخنوق جداً من التأخير ده.",
+        "when": "أول ما تلاقي اللي قدامك بيزعق، متنرفز، أو واخد وضع الهجوم.",
+        "why": "لما بتسمي الوجع أو الغضب، مخه بيحس إنه اتشاف، ونشاط الانفعال بيهدى ويبدأ يفكر بعقله بدل أعصابه.",
+        "example": "العميل بيزعق: 'الأوردر اتأخر تاني! أنتوا مش فارق معاكوا شغلي!' هترد بهدوء: 'شكلك حاسس بضغط ومقلق على معاد تسليمك.' العميل يهدا شوية ويقول: 'بالظبط، أنا مزنوق ومحتاجه بكرة الصبح ضروري.'",
+        "mistake": "إنك تبرر أو تقوله 'مفيش داعي للعصبية'، فبيحس إنك بتسخّف من مشكلته ويتعصب أكتر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A stakeholder bursts into your office furious that their report format was changed. How do you respond first?",
+          "options": [
+            "We followed company policy, so let me explain the new guidelines.",
+            "It sounds like you feel blindsided by this change and frustrated it broke your workflow.",
+            "Please calm down so we can have a productive and professional conversation.",
+            "I'm sorry, I'll switch it right back to the old way immediately."
+          ],
+          "explanation": "Option 2 labels their emotion directly without arguing or caving in, lowering their adrenaline. Option 1 triggers defensiveness, Option 3 invalidates them, and Option 4 compromises unnecessarily without hearing the real issue."
+        },
+        "ar": {
+          "question": "مدير إدارة داخل عليك متعصب جداً عشان شكل التقرير بتاعه اتغير من غير ما يعرف. أول رد تقوله إيه؟",
+          "options": [
+            "إحنا مشينا على السيستم الجديد للشركة، خليني أشرحلك ليه عملنا كده.",
+            "شكلك اتفاجئت بالتغيير ده ومضايق إنه عطلك عن شغلك.",
+            "اهدا بس بعد إذنك عشان نعرف نتكلم كلام مهني ومحترم.",
+            "أنا آسف جداً، هرجعهالك زي القديمة حالا وماتزعلش."
+          ],
+          "explanation": "الإجابة 2 بتسمي شعوره بالظبط من غير ما تدخل في جدال أو تضعف موقفك، وده بيهديه فوراً. الإجابة 1 بتعصبه زيادة، 3 بتقلل منه، و4 بتتنازل بسرعة قبل ما تفهم المشكلة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-16_business_frictionless-cancellation",
+      "created_at": "2026-12-16T02:04:31.602547+00:00",
+      "topic": "business",
+      "tags": [
+        "retention",
+        "customer-service",
+        "churn"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Make Cancelling Frictionless to Win Return Customers",
+        "hook": "Hiding the 'unsubscribe' button doesn't save accounts; it just guarantees they will never hire you again.",
+        "action": "Process cancellation requests instantly with zero guilt trips. Send a short, graceful goodbye message with one neutral question about what changed.",
+        "key_phrase": "I've processed your cancellation immediately. If you're open to sharing: what was missing for you?",
+        "when": "When a paying client or subscriber asks to terminate their contract or plan.",
+        "why": "Peak-end theory proves people judge experiences by how they end. Leaving on high dignity leaves the door open for referrals and easy reactivation.",
+        "example": "Client: 'We need to cancel our monthly retainer.' Agency: 'Done, processed effective today with zero hassle. We loved collaborating with you. If you ever need ad support again, our door is open.' Three months later, the client returns with a bigger budget.",
+        "mistake": "Forcing multiple phone calls, imposing hidden penalty clauses, or ghosting the client, which burns the bridge forever."
+      },
+      "ar": {
+        "title": "سهّل إلغاء الخدمة عشان العميل يرجعلك برجله",
+        "hook": "إنك تصعّب على العميل إلغاء الاشتراك مبيحافظش عليه؛ ده بيضمن بنسبة 100% إنه مش هيتعامل معاك تاني أبداً.",
+        "action": "نفذ طلب الإلغاء فوراً ومن غير لف ودوران أو إحراج. ابعت رسالة شياكة بتأكد الإلغاء، واسأله سؤال واحد حيادي عن سبب قراره.",
+        "key_phrase": "تم إلغاء الخدمة فوراً ومن غير أي تعقيدات. لو وقتك يسمح: إيه أكتر حاجة قصرنا فيها معاك؟",
+        "when": "أول ما عميل يطلب يوقف الشغل معاك أو يلغي اشتراكه.",
+        "why": "الناس بتفتكر دايمًا نهاية التجربة. لما بتنهي التعامل بشياكة واحترام، بتخليه يفتكرك كويس ويرشحك لغيره أو يرجعلك لما ظروفه تتعدل.",
+        "example": "العميل: 'عاوزين نوقف العقد الشهري.' صاحب البيزنس: 'تمام، اتلغى من النهاردة بكل سلاسة، اتبسطنا جداً بالشغل معاك. بابنا مفتوح دايماً.' بعد 3 شهور العميل رجع بميزانية أكبر عشان مالقاش نفس الاحترام برة.",
+        "mistake": "إنك تدخله في متاهة مكالمات ورسوم سرية عشان تعاقبه، وده بيحرق أي فرصة للرجوع."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A long-time B2B client emails: 'Our budget got cut; we must pause services this month.' What is the highest-leverage move?",
+          "options": [
+            "Remind them of the 30-day notice clause in the contract and charge them anyway.",
+            "Offer a 50% discount immediately to force them to stay.",
+            "Confirm the pause warmly right away, and set a reminder to check in with valuable insights in 60 days.",
+            "Ignore the email for a week hoping their budget issues resolve."
+          ],
+          "explanation": "Option 3 respects their reality, creates zero friction, and keeps the relationship warm for when budgets reopen. Option 1 burns goodwill, Option 2 devalues your service, and Option 4 looks amateurish."
+        },
+        "ar": {
+          "question": "عميل شغال معاك بقاله سنة بعت إيميل: 'الميزانية اتقطعت ومضطرين نوقف الشغل الشهر ده'. أذكى تصرف إيه؟",
+          "options": [
+            "تفكره بشرط الجزاء في العقد وإن لازم يبلغك قبلها بشهر وتحاسبه برضه.",
+            "تعرض عليه خصم 50% حالاً عشان تجبره يكمل معاك.",
+            "تأكدله توقيف الخدمة بشياكة، وتظبط عندك معاد تطمن عليه بمعلومة تفيده بعد شهرين.",
+            "تطنش الإيميل أسبوع على أمل إن أزمة فلوسهم تتحل لوحدها."
+          ],
+          "explanation": "الإجابة 3 بتحترم موقفه وبتسيب انطباع محترم، فبيكون أول واحد يكلمه لما الميزانية تفتح تاني. الإجابة 1 بتخسرك العميل للأبد، 2 بتقلل من قيمة شغلك، و4 تصرف غير احترافي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-16_career_weekly-done-list",
+      "created_at": "2026-12-16T02:04:31.602547+00:00",
+      "topic": "career",
+      "tags": [
+        "promotion",
+        "performance-review",
+        "visibility"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Keep a Weekly 3-Bullet 'Done List' for Effortless Raises",
+        "hook": "Performance review coming up and you can't even remember what you worked on three weeks ago, let alone six months ago?",
+        "action": "Set a recurring 10-minute calendar block every Friday at 4 PM. Write down exactly 3 tangible achievements, metrics improved, or problems solved that week.",
+        "key_phrase": "This week: reduced onboarding latency by 18%, resolved vendor escalation, trained 2 juniors.",
+        "when": "End of every work week, before closing your laptop.",
+        "why": "Managers suffer from recency bias; they evaluate you on the last 30 days unless you supply a dated, undeniable trail of business impact.",
+        "example": "At promotion time, instead of vague lines like 'I work hard,' you paste a bulleted 12-month impact summary showing 35 completed projects and exact dollars saved. The promotion takes 5 minutes to approve.",
+        "mistake": "Relying on your memory or assuming your manager naturally tracks every good thing you do behind the scenes."
+      },
+      "ar": {
+        "title": "اكتب 3 إنجازات كل جمعة عشان تضمن ترقيتك بسهولة",
+        "hook": "معاد التقييم السنوي قرب ومش فاكر أنت عملت إيه من 3 أسابيع، فما بالك بإنجازات الست شهور اللي فاتوا؟",
+        "action": "حط تنبيه 10 دقايق كل خميس أو جمعة قبل ما تقفل لابتوبك. اكتب فيه بالظبط 3 حاجات خلصتها: أرقام طورتها، أو مشاكل معقدة حليتها.",
+        "key_phrase": "الأسبوع ده: قللت وقت الرد على العملاء 20%، حليت أزمة المورد، ودربت اتنين جداد.",
+        "when": "نهاية كل أسبوع شغل، في ملف خاص بيك.",
+        "why": "المديرين بينسوا وبيفتكروا بس آخر شهر، فلما تدخل التقييم بدليل زمني بالأرقام على قيمتك، بتخليه ميعرفش يجادلك.",
+        "example": "في وقت التقييم، بدل ما تقول 'أنا بتعب جداً في الشغل'، طلعت ورقة فيها ملخص 40 إنجاز بالأرقام وفلوس وفرتها على الشركة خلال السنة. الترقية اتوافق عليها في قعدة واحدة.",
+        "mistake": "إنك تعتمد على ذاكرتك أو تفتكر إن مديرك مركز في كل حركة وتفصيلة أنت بتبذل فيها مجهود."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Your annual review is next month and your boss asks for your self-assessment. What should you submit?",
+          "options": [
+            "A concise list of measurable business outcomes and solved problems organized by quarter.",
+            "A detailed narrative describing how many hours you worked and your loyalty to the company.",
+            "A short note saying your work speaks for itself and you trust their fair judgment.",
+            "A list of projects your entire department worked on without specifying your role."
+          ],
+          "explanation": "Option 1 provides indisputable proof of ROI that managers can use to justify raises to HR. Option 2 highlights effort instead of results, Option 3 shows passivity, and Option 4 blurs your personal contribution."
+        },
+        "ar": {
+          "question": "تقييمك السنوي الشهر الجاي والمدير طلب منك تكتب تقرير عن شغلك (Self-Assessment). أفضل حاجة تقدمها إيه؟",
+          "options": [
+            "ملخص لأرقام ومشاكل حليتها متقسمة بالأرباع السنوية بتوضح قيمتك المباشرة للبيزنس.",
+            "شرح مفصل لعدد الساعات الإضافية اللي قعدتها وإخلاصك للشركة.",
+            "رسالة قصيرة إن شغلك باين ومش محتاج كلام وإنك واثق في عدله.",
+            "لستة بكل مشاريع التيم بتاعك من غير ما توضح دورك الشخصي كان إيه."
+          ],
+          "explanation": "الإجابة 1 بتقدم دليل قاطع على العائد من وجودك يقدر المدير يقنع بيه الإدارة والـ HR بسهولة. الإجابة 2 بتركز على التعب مش النتيجة، 3 سلبية جداً، و4 بتضيع مجهودك وسط التيم."
+        }
+      }
+    },
+    {
+      "id": "2026-12-16_decision_making_10-10-10-rule",
+      "created_at": "2026-12-16T02:04:31.602547+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "anxiety",
+        "clarity",
+        "prioritization"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 10/10/10 Rule to Escape Decision Paralysis",
+        "hook": "You're stressing over a hard email or an uncomfortable call because your brain treats social awkwardness like a mortal threat.",
+        "action": "Ask yourself: How will I feel about this choice in 10 minutes? In 10 months? In 10 years? If it won't matter in 10 months, decide within 10 minutes.",
+        "key_phrase": "Will this even matter in 10 months?",
+        "when": "When you catch yourself procrastinating on a tough, uncomfortable, or awkward decision.",
+        "why": "Temporal distancing disconnects you from acute emotional dread, letting your rational mind weigh long-term utility over short-term discomfort.",
+        "example": "Terrified of telling a demanding client 'no' on scope creep? In 10 minutes: uncomfortable. In 10 months: irrelevant. In 10 years: completely forgotten. You send the firm boundary email immediately.",
+        "mistake": "Treating transient 10-minute discomfort as if it has permanent 10-year consequences."
+      },
+      "ar": {
+        "title": "استخدم قاعدة 10/10/10 واهرب من حيرة القرارات",
+        "hook": "قاعد مأجل مكالمة محرجة أو إيميل تقيل ومزنوق بقالك يومين، كأن رفض اللي قدامك نهاية العالم؟",
+        "action": "اسأل نفسك: القرار ده هيفرق معايا إيه بعد 10 دقايق؟ بعد 10 شهور؟ بعد 10 سنين؟ لو ملوش أثر بعد 10 شهور، متاخدش أكتر من 10 دقايق عشان تقرره.",
+        "key_phrase": "الموضوع ده هيفرق في حاجة كمان 10 شهور؟",
+        "when": "لما تلاقي نفسك متوتر ومتردد في قرار محرج بس محتاج يتاخد.",
+        "why": "البعد الزمني بيفصل عقلك عن الخوف والإحراج اللحظي، وبيخليك تشوف الحجم الحقيقي للموضوع على المدى الطويل.",
+        "example": "خايف تقول لعميل 'لأ، مش هنعمل طلب إضافي ببلاش'؟ بعد 10 دقايق: إحراج خفيف. بعد 10 شهور: مش فاكره أصلاً. بعد 10 سنين: ولا الهوا. قومت باعت إيميل الرفض في ثانية وحميت وقتك.",
+        "mistake": "إنك تعامل كسوف أو إحراج مؤقت بتاع 10 دقايق كأنه كارثة هتدمر مستقبلك 10 سنين قدام."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You need to decline a speaking invitation from an acquaintance to focus on launching your product, but you feel guilty. What should you do?",
+          "options": [
+            "Accept the invitation anyway to avoid hurting their feelings.",
+            "Ignore their message until the event date passes so you don't have to say no directly.",
+            "Over-explain your entire personal schedule and apologize repeatedly.",
+            "Apply 10/10/10: decline politely now, knowing the 10-minute awkwardness won't matter in 10 months, while launching your product will."
+          ],
+          "explanation": "Option 4 uses temporal framing to recognize that brief social awkwardness is a tiny price to pay for real business priorities. Options 1 and 3 compromise your time and authority, while Option 2 damages your reputation."
+        },
+        "ar": {
+          "question": "معرفتك عازمك تتكلم في إيفنت مجاني، وأنت مزنوق جداً في إطلاق منتجك الجديد ومش عايز تروح. تتصرف إزاي؟",
+          "options": [
+            "توافق وتروح وتيجي على نفسك عشان ميزعلش منك.",
+            "تطنش رسالته لحد ما ميعاد الإيفنت يعدي وماتحتاجش ترفض.",
+            "تبعتله قصة طويلة بتبرر فيها ظروفك وتعتذر 10 مرات.",
+            "تطبق 10/10/10: تعتذر بذوق حالاً، لأن إحراج 10 دقايق مش هيفرق بعد 10 شهور، بس نجاح مشروعك هيفرق جداً."
+          ],
+          "explanation": "الإجابة 4 بتخليك تشوف إن الإحراج اللحظي ملوش تمن قدام أولوياتك الحقيقية. الإجابة 1 بتضيع وقتك، 2 بتقلل من احترامك لنفسك، و3 بتظهرك ضعيف."
+        }
+      }
+    },
+    {
+      "id": "2026-12-16_leadership_what-do-you-recommend",
+      "created_at": "2026-12-16T02:04:31.602547+00:00",
+      "topic": "leadership",
+      "tags": [
+        "delegation",
+        "coaching",
+        "management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask 'What Do You Recommend?' Before Giving Answers",
+        "hook": "If your team knocks on your door for every single fire, you didn't hire assistants—you turned yourself into a massive bottleneck.",
+        "action": "When a direct report brings you an urgent problem, don't solve it immediately. Pause and ask: 'Before I give my input, what's your recommendation?'",
+        "key_phrase": "Before I weigh in, what do you think we should do?",
+        "when": "Whenever an employee asks you to make a routine decision or troubleshoot an operational obstacle.",
+        "why": "It forces them to switch from passive problem-deliverer to active problem-solver, building autonomy while protecting your focus.",
+        "example": "Employee: 'The printer vendor canceled delivery, what do I do?' Manager: 'Before I jump in, what do you recommend?' Employee pauses: 'Well, we could call Vendor B or pick it up ourselves.' Manager: 'I like option A. Go run with it.'",
+        "mistake": "Instantly offering solutions, which trains your team to stop thinking and brings every tiny issue straight to your desk."
+      },
+      "ar": {
+        "title": "اسأل 'شايف نعمل إيه؟' قبل ما ترمي حلولك الجاهزة",
+        "hook": "لو التيم بتاعك بيخبط على بابك في كل شاردة وواردة، فحضرتك مش مدير شاطر، أنت عملت من نفسك 'عنقة زجاجة' معطل الشغل.",
+        "action": "أول ما حد من التيم يجيلك بأزمة، امسك نفسك ومتحلهاش في ثانية. بص له واسأله بهدوء: 'قبل ما أقول رأيي، أنت شايف الحل الأمثل إيه؟'",
+        "key_phrase": "قبل ما أقول رأيي، إيه اقتراحك أنت للمشكلة دي؟",
+        "when": "أول ما موظف يدخل يسألك: 'نعمل إيه في المصيبة دي يا فندم؟'",
+        "why": "السؤال ده بيجبره يتحول من ناقل للمشاكل لواحد بيفكر في حلول، فبيتعلم ياخد قرارات وبيريح دماغك من وجع التفاصيل.",
+        "example": "موظف: 'المورد اتأخر والأوردر مش هيطلع النهاردة، نتصرف إزاي؟' المدير: 'قبل ما أقولك، إيه اقتراحك؟' الموظف فكر ثانية: 'ممكن نكلم الفرع التاني يبعت كمية مؤقتة.' المدير: 'ممتاز، نفذ ده علطول.'",
+        "mistake": "إنك تجاوب فوراً وتديهم الحلول على الجاهز، فتعودهم يلغوا دماغهم ويسيبولك كل المشاكل تحلها أنت."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A team member approaches you: 'The client is asking for a feature outside our contract. What should I tell them?' What is the best coaching response?",
+          "options": [
+            "Tell them no, and CC me on the email so I can confirm.",
+            "Before I step in, what options are you considering and which one would you recommend?",
+            "Don't worry about it, I will draft the response and send it directly to them.",
+            "Why are you asking me this? You should already know how to handle scope creep."
+          ],
+          "explanation": "Option 2 trains the employee's critical judgment and problem-solving skills without leaving them stranded. Option 1 and 3 keep them dependent on you, while Option 4 creates fear without teaching."
+        },
+        "ar": {
+          "question": "موظف جالك المكتب: 'العميل طالب تعديل برة بنود العقد، أرد أقوله إيه؟' أفضل رد قيادي تقوله له إيه؟",
+          "options": [
+            "قوله لأ، وحطني في الإيميل CC عشان أكد كلامك.",
+            "قبل ما أتدخل، إيه الاختيارات اللي فكرت فيها وشايف أفضل واحد فيهم إيه؟",
+            "سيبك من الموضوع خالص، أنا هكتب الإيميل وأبعته للعميل بنفسي.",
+            "أنت بتسألني ليه في حاجة زي دي؟ المفروض تكون عارف تتصرف من غيري."
+          ],
+          "explanation": "الإجابة 2 بتدرب الموظف يفكر وياخد قرار بنفسه وبتنمي ثقته. الإجابة 1 و3 بتخليه عاجز ومعتمد عليك تماماً، و4 بتخوفه وتهدم تواصله معاك."
+        }
+      }
+    }
+  ]
+}

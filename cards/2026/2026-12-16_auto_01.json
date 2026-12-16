@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-16_auto_01",
+  "created_at": "2026-12-16T01:57:02.478769+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-16_productivity_tomorrow-first-step",
+      "created_at": "2026-12-16T01:57:02.478769+00:00",
+      "topic": "productivity",
+      "tags": [
+        "focus",
+        "habits",
+        "time-management"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Define your very first physical action before closing your laptop",
+        "hook": "You close your laptop at 6 PM, but your brain keeps debugging spreadsheets through dinner because nothing feels finished.",
+        "action": "End every workday by writing tomorrow's first task as a tiny physical movement, not an outcome. Specify the exact app to open and the first sentence to type.",
+        "key_phrase": "Tomorrow at 9:00 AM: Open proposal doc and draft section two intro.",
+        "when": "During the final 5 minutes of your workday.",
+        "why": "Unfinished tasks without concrete next actions linger in working memory. Specifying the physical starting motion clears mental bandwidth and stops morning hesitation.",
+        "example": "Instead of writing 'Work on Q3 budget', write: 'Open Excel, download July Stripe CSV, paste into Column B.' When you sit down at 9:00 AM, friction drops to zero.",
+        "mistake": "Leaving vague project names on your to-do list, which causes anxiety in the evening and procrastination the next morning."
+      },
+      "ar": {
+        "title": "حدد أول خطوة حركية هتعملها بكرة الصبح قبل ما تقفل لابتوبك",
+        "hook": "بتقفل اللابتوب الساعة 6 المغرب، بس مخك بيفضل شغال وبيحل مشاكل الشغل وإنت قاعد بتتعشى مع عيلتك.",
+        "action": "قبل ما تقفل يومك بـ 5 دقايق، اكتب أول تاسك لبكرة على شكل حركة محددة وسهلة مش هدف كبير. اكتب اسم الفايل اللي هتفتحه وأول سطر هتكتبه.",
+        "key_phrase": "بكرة 9 الصبح: هفتح ملف العرض التقديمي وأكتب أول جملة في المقدمة.",
+        "when": "في آخر خمس دقايق من يوم شغلك وقبل ما تقوم من على المكتب.",
+        "why": "المخ بيفضل معلق في الشغل المفتوح اللي ملوش خطوة جاية واضحة. لما بتحدد أول خطوة عملية، مخك بيهدى ومبتضيعش أول ساعة الصبح في التردد.",
+        "example": "بدل ما تكتب 'اشتغل على الميزانية'، اكتب: 'افتح شيت الإكسيل ونزل كشف حساب شهر 7 وحطه في العمود ب'. أول ما تبدأ الصبح هتلاقي المقاومة اختفت تماماً.",
+        "mistake": "إنك تسيب مهام عايمة وكبيرة في القائمة، وده بيخليك قلقان طول الليل وكسلان الصبح."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Which of the following is the most effective end-of-day task entry for tomorrow?",
+          "options": [
+            "Finalize the marketing pitch deck for client.",
+            "Open marketing deck slide 4 and insert the three cost charts.",
+            "Review customer feedback notes and brainstorm ideas.",
+            "Work on marketing strategy for at least two hours."
+          ],
+          "explanation": "Option 2 details an immediate, low-friction physical action. The others describe vague outcomes or time blocks that trigger decision fatigue."
+        },
+        "ar": {
+          "question": "أنهي واحدة من دول تعتبر أحسن صياغة لتاسك بكرة الصبح عشان تبدأ بدون تردد؟",
+          "options": [
+            "أخلص البرزنتيشن بتاعة العميل بالكامل.",
+            "أفتح الشريحة رقم 4 في البرزنتيشن وأحط التلات رسومات البيانية بتوع التكلفة.",
+            "أراجع تعليقات العملاء وأفكر في أفكار جديدة.",
+            "أشتغل على استراتيجية التسويق لمدة ساعتين على الأقل."
+          ],
+          "explanation": "الاختيار التاني بيحدد حركة واضحة وصغيرة ومفيهاش أي مجهود ذهني للبدء، بينما الباقي أهداف عايمة بتعمل تسويف."
+        }
+      }
+    },
+    {
+      "id": "2026-12-16_decision_making_the-10-10-10-lens",
+      "created_at": "2026-12-16T01:57:02.478769+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "prioritization",
+        "clarity",
+        "stress"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Filter agonizing choices through the 10/10/10 time horizon",
+        "hook": "That awkward email you need to send feels like an existential crisis right now. But will it matter in 10 months?",
+        "action": "Evaluate your dilemma through three distinct time horizons: How will I feel about this choice in 10 minutes? In 10 months? In 10 years?",
+        "key_phrase": "Will the awkwardness of doing this still affect me 10 months from now?",
+        "when": "When you are stuck in analysis paralysis or fear short-term awkwardness.",
+        "why": "Acute anxiety hijacks decision-making by overvaluing immediate social discomfort and undervaluing long-term strategic benefits.",
+        "example": "Dreading firing a toxic contractor? In 10 minutes: extreme discomfort and guilt. In 10 months: immense relief and team output is up 30%. In 10 years: you won't even remember their last name. Make the call.",
+        "mistake": "Optimizing for avoiding short-term discomfort while ignoring the compounding damage caused over months."
+      },
+      "ar": {
+        "title": "فلتر قراراتك المقلقة بقاعدة الـ 10 دقايق والـ 10 شهور والـ 10 سنين",
+        "hook": "الإيميل المحرج أو المواجهة الصعبة اللي مأجلها باينة كأنها نهاية العالم دلوقتي، بس هل هتفرق معاك بعد 10 شهور؟",
+        "action": "قيم القرار المتردد فيه بتلات أسئلة: هحس بإيه بعد 10 دقايق من تنفيذه؟ وبعد 10 شهور؟ وبعد 10 سنين؟",
+        "key_phrase": "هل الإحراج أو التعب المؤقت ده هيكون ليه أي أثر سلبي بعد 10 شهور؟",
+        "when": "لما تلاقي نفسك متوتر ومأجل قرار صعب عشان خايف من الإحراج أو الزعل اللحظي.",
+        "why": "التوتر اللحظي بيخليك تضخم الإحراج القريب وتتجاهل الفايدة الضخمة اللي هتحصل على المدى البعيد.",
+        "example": "خايف تنهي التعامل مع عميل متعب؟ بعد 10 دقايق: هتكون متضايق ومحرج. بعد 10 شهور: فريقك مرتاح ومبيعاتكم زادت لأن طاقتكم وفرتوها. بعد 10 سنين: غالباً مش هتفتكر اسمه أصلاً. خد القرار.",
+        "mistake": "إنك تفضل تهرب من إحراج نص ساعة، وتسيب الموضوع يدمر وقتك وأعصابك لشهور قدام."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A manager avoids giving blunt negative feedback to an underperforming lead. What is the core flaw revealed by the 10/10/10 lens?",
+          "options": [
+            "The manager will feel good in 10 minutes but indifferent in 10 years.",
+            "Feedback never impacts projects over a 10-year horizon.",
+            "The manager protects their 10-minute comfort at the expense of team failure in 10 months.",
+            "The employee will quit within 10 minutes of hearing critical feedback."
+          ],
+          "explanation": "Option 3 correctly identifies that avoiding the conversation optimizes for immediate relief (10 minutes) while creating a predictable disaster long-term (10 months)."
+        },
+        "ar": {
+          "question": "مدير مأجل يدخل في مواجهة مع موظف مقصر عشان محرجه ومكسوف منه. إيه العيب الأساسي اللي قاعدة 10/10/10 بتوضحه هنا؟",
+          "options": [
+            "المدير هيكون مبسوط بعد 10 دقايق ومش فارق معاه بعد 10 سنين.",
+            "الكلام مع الموظف مش هيغير أي حاجة في خطة الـ 10 سنين.",
+            "المدير بيشتري راحة باله لمدة 10 دقايق على حساب دمار المشروع بعد 10 شهور.",
+            "الموظف هيسيب الشغل في خلال 10 دقايق لو سمع كلام صريح."
+          ],
+          "explanation": "الاختيار التالت بيكشف جوهر المشكلة: إنه بيهرب من إحراج الـ 10 دقايق وبيورط فريقه في مشكلة كبيرة بعد 10 شهور."
+        }
+      }
+    },
+    {
+      "id": "2026-12-16_leadership_speak-dead-last",
+      "created_at": "2026-12-16T01:57:02.478769+00:00",
+      "topic": "leadership",
+      "tags": [
+        "management",
+        "teamwork",
+        "psychological-safety"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Speak dead last in brainstorming and problem-solving meetings",
+        "hook": "The moment you say 'I think we should redesign the onboarding flow,' congratulations: you just killed every alternative idea.",
+        "action": "Frame the strategic objective, establish constraints, and ask a direct prompt. Then mute yourself and do not offer your stance until the most junior person has spoken.",
+        "key_phrase": "Here is the issue and our budget constraint. I want everyone's take before I share mine.",
+        "when": "When leading a discussion where you genuinely need diverse, honest ideas from your team.",
+        "why": "Authority bias causes team members to anchor on the leader's preference, self-censoring dissent and safer contrarian options.",
+        "example": "Leader: 'Churn rose 4% this month. I have a hypothesis, but I won't bias you. Tarek, you run support tickets daily—what patterns are you seeing first?'",
+        "mistake": "Sharing your solution upfront and then asking 'Does anyone have other thoughts?' Nobody will risk contradicting you."
+      },
+      "ar": {
+        "title": "اتكلم آخر واحد خالص في اجتماعات حل المشاكل",
+        "hook": "أول ما تقول لفريقك 'أنا شايف إننا نغير خطة التسويق كلها'، مبروك: إنت قتلت أي فكرة تانية كانت ممكن تطلع منهم.",
+        "action": "وضح المشكلة والحدود المتاحة واقفل المايك تماماً. متقولش رأيك أو حلك غير بعد ما أصغر واحد خبرة في الأوضة يقول رأيه الأول.",
+        "key_phrase": "دي المشكلة ودي الميزانية المتاحة. عاوز أسمع اقتراحاتكم كلكم الأول قبل ما أقول رأيي.",
+        "when": "لما تكون مدير وعاوز حلول وأفكار حقيقية مش مجرد ناس بتبصم على كلامك.",
+        "why": "سلطتك كمدير بتخلي الناس تلقائياً تتفق معاك ويخافوا يقولوا رأي مخالف، فبتخسر كل الأفكار الإبداعية.",
+        "example": "المدير: 'نسبة الإلغاء زادت 4% الشهر ده. عندي فكرة بس مش هقولها دلوقتي عشان مشوشكوش. يا طارق، إنت اللي بترد على رسايل العملاء، إيه أكتر شكوى بتشوفها؟'",
+        "mistake": "إنك تبدأ الاجتماع بحلك إنت وتقول 'حد عنده فكرة تانية؟'.. مفيش حد هيجازف ويحرجك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You lead a team of engineers deciding on a new tech stack. What is the most effective way to start the session?",
+          "options": [
+            "Explain the technical criteria and ask the junior engineer to share their research first.",
+            "Pitch your preferred database option and ask if anyone spots any flaws.",
+            "Stay silent without setting an agenda and see who takes initiative.",
+            "Ask everyone to write down their thoughts on paper and read them aloud yourself."
+          ],
+          "explanation": "Option 1 sets clear boundaries without anchoring opinions, empowering junior contributors to speak honestly without fear."
+        },
+        "ar": {
+          "question": "إنت مدير فريق تقني ومجتمعين تختاروا قاعدة بيانات جديدة للمشروع. تبدأ الاجتماع إزاي صح؟",
+          "options": [
+            "توضح المتطلبات التقنية والميزانية، وتطلب من أصغر مهندس يبدأ يعرض بحثه الأول.",
+            "تقولهم إيه السيستم اللي إنت مفضله وتطلب منهم يراجعوا وراك لو فيه عيوب.",
+            "تسكت خالص ومتتكلمش في الأول وتستنى تشوف مين هياخد المبادرة من نفسه.",
+            "تطلب من كل واحد يكتب رأيه في ورقة وإنت اللي تقرا الورق بنفسك بصوت عالي."
+          ],
+          "explanation": "الاختيار الأول بيحط الإطار الصح من غير ما يفرض رأي المدير، وبيشجع أعضاء الفريق يعبروا عن آرائهم بدون خوف."
+        }
+      }
+    },
+    {
+      "id": "2026-12-16_learning_closed-book-retrieval",
+      "created_at": "2026-12-16T01:57:02.478769+00:00",
+      "topic": "learning",
+      "tags": [
+        "memory",
+        "skill-building",
+        "study"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Test your recall immediately by writing a 3-sentence summary with books closed",
+        "hook": "Highlighting a book and rereading notes gives an illusion of mastery. Your eyes recognize words; your memory stored nothing.",
+        "action": "Right after reading an article or watching an instructional video, close the screen completely. Write down the core thesis and one practical application using plain words.",
+        "key_phrase": "",
+        "when": "Immediately after consuming any educational book, video, or technical guide.",
+        "why": "Active retrieval forces neural pathways to reconstruct knowledge. Passive rereading only tests recognition, not durable recall.",
+        "example": "Finished a chapter on pricing? Shut the book. Open a blank notepad and type: 'Cost-plus pricing fails because buyers value outcomes, not inputs. To charge more, calculate how much client time we save.' Now it's yours.",
+        "mistake": "Rereading passages and highlighting text, which feels fluent but leaves zero retention after 48 hours."
+      },
+      "ar": {
+        "title": "اقفل الكتاب واكتب 3 سطور بأسلوبك عشان تثبت المعلومة في مخك",
+        "hook": "إنك تعلم بالقلم الفسفوري وتعيد قراءة الملاحظات بيديك وهم إنك فهمت. عينك بس بتتعرف على الكلام، لكن مخك مخزنش حاجة.",
+        "action": "أول ما تخلص قراءة مقال أو فيديو تعليمي، اقفل الشاشة تماماً. اكتب على ورقة بيضاء الفكرة الأساسية ومثال عملي من غير ما تبص في المصدر.",
+        "key_phrase": "",
+        "when": "بعد ما تخلص أي كتاب أو كورس أو فيديو تعليمي مباشرة.",
+        "why": "المجهود اللي مخك بيعمله عشان يسترجع المعلومة من غير غش هو اللي بيبني مسارات الذاكرة الحقيقية. إعادة القراءة مجرد تضييع وقت.",
+        "example": "خلصت فصل عن التسعير؟ اقفل الكتاب واكتب: 'التسعير بناءً على التكلفة فاشل لأن العميل بيدفع مقابل القيمة مش مجهودي. عشان أزود سعري، لازم أحسب وفّرت للعميل كام ساعة.' كده ثبتت.",
+        "mistake": "إنك تكتفي بالتظليل بالقلم الفسفوري وإعادة القراءة، وده بيتنسي تماماً بعد يومين."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "Which study method produces the highest retention of technical documentation after one week?",
+          "options": [
+            "Rereading the documentation three times on consecutive days.",
+            "Color-coding key definitions with digital highlighters.",
+            "Copying important code snippets directly into personal notes.",
+            "Closing the doc and attempting to write down the architecture from memory."
+          ],
+          "explanation": "Option 4 uses active retrieval practice, which forces the brain to pull data from storage, cementing long-term memory far better than passive review."
+        },
+        "ar": {
+          "question": "أنهي طريقة مذاكرة بتضمن إنك تفتكر التوثيق البرمجي (Documentation) كويس جداً بعد أسبوع؟",
+          "options": [
+            "تعيد قراءة الملف 3 مرات في 3 أيام ورا بعض.",
+            "تلون الجمل والمصطلحات المهمة بألوان مختلفة على اللابتوب.",
+            "تنقل سطور الكود المهمة بالظبط في ملف ملاحظاتك الخاص.",
+            "تقفل الصفحة وتحاول ترسم أو تشرح السيستم من دماغك على ورقة فاضية."
+          ],
+          "explanation": "الاختيار الرابع بيعتمد على الاسترجاع النشط من الذاكرة، وده التمرين الوحيد اللي بيثبت المعلومة في المخ ويخليك متنسهاش."
+        }
+      }
+    },
+    {
+      "id": "2026-12-16_meetings_agenda-as-questions",
+      "created_at": "2026-12-16T01:57:02.478769+00:00",
+      "topic": "meetings",
+      "tags": [
+        "efficiency",
+        "facilitation",
+        "decisions"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Turn every meeting agenda bullet into a direct decision-question",
+        "hook": "Most calendar invites say 'Q3 Strategy Discussion.' Translation: four people will debate philosophy for 60 minutes and nothing gets decided.",
+        "action": "Never list topics on your agenda. Frame every agenda line as a concrete question that requires a specific decision, and end the meeting the second all answers are agreed upon.",
+        "key_phrase": "Should we hire two junior designers or one senior art director by August?",
+        "when": "When creating calendar invites or structuring recurring team check-ins.",
+        "why": "Topics invite open-ended commentary without closure. Questions define a clear finish line: the discussion stops when the answer is documented.",
+        "example": "Bad Agenda: 'Item 1: Website traffic drop.' Good Agenda: 'Item 1: Do we reallocate $5,000 to SEO cleanup or launch paid retargeting this month?' Result: 15-minute alignment instead of an hour-long gripe session.",
+        "mistake": "Using vague topic labels like 'Updates' or 'Sync' that allow participants to talk without driving an outcome."
+      },
+      "ar": {
+        "title": "حول كل نقطة في جدول أعمال الاجتماع لسؤال محدد محتاج قرار",
+        "hook": "لما تشوف دعوة اجتماع مكتوب فيها 'مناقشة خطة الربع التالت'، اعرف إنكم هتقعدوا ساعة ترغوا في كلام نظري ومفيش قرار هيطلع.",
+        "action": "متحطش عناوين مواضيع في الأجندة أبداً. اكتب كل نقطة على شكل سؤال صريح محتاج إجابة وقرار، وأول ما تجاوبوا على الأسئلة، انهي الاجتماع فوراً.",
+        "key_phrase": "هل هنعين مصممين اتنين مبتدئين ولا واحد محترف ومرتبه عالي؟",
+        "when": "وإنت بتبعت دعوة لأي اجتماع عمل أو بتجهز لنقاش مع فريقك.",
+        "why": "المواضيع العايمة بتفتح مجال للرغي اللي ملوش نهاية، لكن السؤال بيحدد خط نهاية واضح: جاوبنا على السؤال يبقى خلصنا.",
+        "example": "أجندة وحشة: 'مناقشة انخفاض زيارات الموقع'. أجندة ممتازة: 'هل نخصص 20 ألف جنيه لتحسين السيو ولا نطلق إعلانات ممولة؟' النتيجة: قرار في 10 دقايق بدل شكوى لساعة كاملة.",
+        "mistake": "إنك تكتب كلام عام زي 'متابعة' أو 'نقاش مستجدات'، وده بيضيع وقت الكل على الفاضي."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Which meeting agenda title will keep a 30-minute product sync most focused?",
+          "options": [
+            "Sync on New Mobile App Checkout Flow",
+            "Are we shipping one-click Apple Pay this sprint or pushing it to November?",
+            "Mobile App Performance Updates and Bug Discussion",
+            "Brainstorming Session: Improving User Conversion"
+          ],
+          "explanation": "Option 2 is an explicit decision-question with clear parameters. The meeting ends as soon as the decision and rationale are agreed upon."
+        },
+        "ar": {
+          "question": "أنهي عنوان لأجندة اجتماع هو الأكفأ إنه يخلي اجتماع الـ 30 دقيقة سريع ويطلع بقرار؟",
+          "options": [
+            "متابعة تحديثات صفحة الدفع في التطبيق الجديد.",
+            "هل هنفعل خاصية الدفع بـ Apple Pay الأسبوع ده ولا هنأجلها لنوفمبر؟",
+            "مناقشة مشاكل الأداء وحصر الأخطاء البرمجية بالتطبيق.",
+            "جلسة عصف ذهني: إزاي نزود نسبة شراء المستخدمين."
+          ],
+          "explanation": "الاختيار التاني سؤال محدد ومباشر ومستني قرار بين خيارين واضحين، وأول ما الفريق يجاوب عليه الاجتماع بيخلص بنجاح."
+        }
+      }
+    }
+  ]
+}
