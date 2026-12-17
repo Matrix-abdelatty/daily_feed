@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-17_auto_01",
+  "created_at": "2026-12-17T12:28:27.950578+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-17_meetings_define-meeting-mode",
+      "created_at": "2026-12-17T12:28:27.950578+00:00",
+      "topic": "meetings",
+      "tags": [
+        "facilitation",
+        "productivity",
+        "clarity"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "State the meeting mode in the first 30 seconds",
+        "hook": "Ever sat through a 45-minute debate only to realize the organizer just wanted quick feedback, not a vote?",
+        "action": "Open every meeting by stating whether it is a Brainstorm, a Review, or a Decision meeting, and identify the single decision-maker.",
+        "key_phrase": "Today is an open exploration session; we are not making any final calls today.",
+        "when": "The first minute of facilitating or leading any internal meeting.",
+        "why": "Ambiguity causes frustration; people argue to win a vote that was never actually on the table.",
+        "example": "Team, quick framing: today is purely a brain dump to map friction in our onboarding. We won't pick solutions today. Let's just uncover pain points.",
+        "mistake": "Diving straight into the agenda without clarifying what concrete outcome means done."
+      },
+      "ar": {
+        "title": "حدد نوع الميتنج في أول 30 ثانية",
+        "hook": "أكيد قعدت في ميتنج 45 دقيقة خناق، وفي الآخر اكتشفت إن صاحب الميتنج كان عايز رأي سريع بس مش تصويت ولا قرار!",
+        "action": "أول ما تبدأ، وضّح فوراً: الميتنج ده عصف ذهني (Brainstorm)، ولا مراجعة، ولا عشان ناخد قرار محدد، ومين بالظبط صاحب القرار.",
+        "key_phrase": "يا جماعة الميتنج ده عشان نسمع أفكار بس، مش طالعين منه بقرار نهائي النهارده.",
+        "when": "في أول دقيقة بتفتح فيها أي ميتنج داخلي مع التيم.",
+        "why": "الغموض بيخلق عصبية؛ الناس بتدخل في جدال عشان تفرض رأيها في قرار مش مطلوب منهم أصلاً ياخدوه دلوقتي.",
+        "example": "يا شباب قبل ما نبدأ: قعدتنا دي عشان نحدد المشاكل اللي بتقابل العملاء الجداد بس. مش هنختار برامج ولا حلول النهارده، تركيزنا بس نطلع المشاكل.",
+        "mistake": "إنك تبدأ في السلايدز على طول من غير ما تحدد إيه النتيجة اللي لو وصلنا لها يبقى الميتنج نجح."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You gather your team to discuss process bottlenecks, but two managers start fiercely arguing about which software to buy. What went wrong?",
+          "options": [
+            "You did not prepare enough slides to keep them busy.",
+            "You did not clarify upfront whether the meeting was for problem discovery or purchasing decisions.",
+            "You should have excluded managers and kept it to junior staff only.",
+            "You let the meeting run 5 minutes past schedule."
+          ],
+          "explanation": "Stating the meeting mode at the start prevents participants from fighting over decisions that aren't meant to be made yet."
+        },
+        "ar": {
+          "question": "جمعت التيم عشان تناقشوا مشاكل الشغل، وفجأة اتنين مدراء بدأوا يمسكوا في خناق بعض على أنهي سيستم المفروض تشتروه. إيه الغلطة هنا؟",
+          "options": [
+            "إنك مجهّزتش بريزنتيشن طويلة تشغلهم بيها.",
+            "إنك ما وضحتش في أول دقيقة إن الميتنج لمعرفة المشاكل بس مش عشان نشتري حاجة دلوقتي.",
+            "إنك كان المفروض تعمل الميتنج مع الموظفين الصغيرين من غير المدراء.",
+            "إنك سبت الميتنج يطول 5 دقائق عن وقته."
+          ],
+          "explanation": "تحديد هدف الميتنج من أول ثانية بيمنع الناس تدخل في نقاشات عقيمة على قرارات لسه وقتها ما جاش."
+        }
+      }
+    },
+    {
+      "id": "2026-12-17_negotiation_accusation-audit",
+      "created_at": "2026-12-17T12:28:27.950578+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "psychology",
+        "objections",
+        "influence"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Disarm resistance with an upfront Accusation Audit",
+        "hook": "Waiting for the client to bring up your high price or late deadline puts you instantly on the defensive. Call it out first.",
+        "action": "List every negative thought, accusation, or criticism the other side might secretly hold against your proposal before they say a word.",
+        "key_phrase": "You're probably going to think our fee is steep and our timeline is too slow.",
+        "when": "Walking into a tense conversation, presenting a high price, or delivering bad news.",
+        "why": "Naming their negative emotions defuses them; keeping them hidden lets anxiety turn into stubborn rejection.",
+        "example": "Before we review the contract: you're probably going to feel our onboarding window is too long, and that we're asking for too much effort from your developers.",
+        "mistake": "Trying to gloss over obvious flaws and praying the client won't notice."
+      },
+      "ar": {
+        "title": "افضح عيوبك قبل ما هما يمسكوها عليك",
+        "hook": "لو استنيت العميل يشتكي من سعرك الغالي أو ميعاد التسليم المتأخر، هتلاقي نفسك بتدافع وموقفك ضعيف. اضرب أنت الأول!",
+        "action": "ابدأ كلامك برص كل الاعتراضات والانتقادات السلبية اللي هما بيفكروا فيها في سرهم قبل ما ينطقوا بكلمة.",
+        "key_phrase": "غالباً أول ما تشوف العرض هتحس إن سعرنا غالي وإن وقت التسليم أطول من المتوقع.",
+        "when": "وأنت داخل تفاوض على سعر عالي، أو بتسلّم خبر مش لطيف، أو في نقاش مشحون.",
+        "why": "لما بتقول العيب بلسانك بتفرغ الشحنة السلبية اللي عندهم؛ السكوت عنها بيخلي العميل يحس إنك بتغفله وينشف دماغه.",
+        "example": "قبل ما نفتح الأرقام: أنتوا غالباً هتحسوا إن تكلفة التجديد دي مبالغ فيها، وإننا بنطلب مجهود كبير من فريق الآي تي عندكم.",
+        "mistake": "إنك تعمل نفسك مش واخد بالك من العيوب الواضحة وتدعي إن العميل ما ياخدش باله."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You have to tell a client their delivery will be delayed by two weeks. What is the most disarming opening?",
+          "options": [
+            "We have great news on quality, but a tiny schedule shift.",
+            "Delays happen across all industries due to supply chains.",
+            "You're going to think we mismanaged your project and let you down.",
+            "Don't worry, we are working overtime this weekend."
+          ],
+          "explanation": "Air the worst accusation upfront. It validates their frustration immediately and neutralizes defensive outrage."
+        },
+        "ar": {
+          "question": "مضطر تقول لعميل إن مشروعه هيتأخر أسبوعين كاملين. إيه أفضل جملة تبدأ بيها تكسر غضبه؟",
+          "options": [
+            "عندنا أخبار ممتازة بخصوص الجودة، بس الجدول اتزحزح حاجة بسيطة خالص.",
+            "طبيعي يحصل تأخير في كل الشركات بسبب السوق والظروف.",
+            "غالباً هتشوف إننا أهملنا في إدارة مشروعك وقصرنا معاك جداً.",
+            "متقلقش خالص، إحنا هننزل أوفر تايم في الويك إند عشان نلحق."
+          ],
+          "explanation": "إنك تواجهه بأقسى فكرة سلبية في دماغه بينزع فتيل الغضب ويخليه يحس إنك فاهم حجم المشكلة ومش بتهرب."
+        }
+      }
+    },
+    {
+      "id": "2026-12-17_sales_negative-reverse-sell",
+      "created_at": "2026-12-17T12:28:27.950578+00:00",
+      "topic": "sales",
+      "tags": [
+        "closing",
+        "discovery",
+        "buyer-behavior"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the negative reverse to test true buyer intent",
+        "hook": "When a prospect acts lukewarm, pushing harder makes you look desperate. Taking a step backward makes them lean in.",
+        "action": "Gently suggest that your solution might actually be unnecessary or not worth their effort right now.",
+        "key_phrase": "It sounds like solving this issue isn't really a top priority for you this quarter.",
+        "when": "A prospect gives vague, lukewarm answers like 'our current system works okay.'",
+        "why": "People instinctively defend their problems when someone implies they lack urgency or commitment.",
+        "example": "Prospect: 'Our reporting tool is messy, but we survive.' Rep: 'Honestly, if you're surviving, it might not make sense to disrupt your team with a new platform right now.' Prospect: 'No, wait, it wastes three hours every Friday!'",
+        "mistake": "Leaping into aggressive feature pitches the moment you hear mild resistance."
+      },
+      "ar": {
+        "title": "استخدم حركة 'الرجوع لورا' عشان تفرز العميل الجاد",
+        "hook": "أول ما العميل يتقل أو يرد ببرود، زنّك وكلامك الكتير بيبيّن إنك ميت على البيعة. الحل؟ ارجع خطوة لورا وخليه هو اللي يقرّب.",
+        "action": "لمّح بهدوء إن الخدمة بتاعتك ممكن متكونش مناسبة له دلوقتي، أو إن الموضوع مش مستاهل وجع الدماغ.",
+        "key_phrase": "واضح كده إن الموضوع ده مش أولوية ملحّة عندكم في الفترة الحالية.",
+        "when": "لما تلاقي العميل بيمطوحك أو بيقول جمل زي: 'السيستم اللي معانا شغال ومشينا حالنا'.",
+        "why": "طبيعة الإنسان إنه لما تلمح إنه مش مهتم أو مش جاهز، بيتحفز يدافع عن نفسه ويشرح لك قد إيه المشكلة مأزماه.",
+        "example": "العميل: 'شيت الإكسيل القديم ملخبط شوية بس بنمشي بيه.' البياع: 'بصراحة، لو الشغل ماشي، بلاش تدوخوا نفسكم بتغيير السيستم دلوقتي.' العميل: 'لأ استنى! ده بيضيّع مننا 3 ساعات كل خميس!'.",
+        "mistake": "إنك تقعد ترص مميزات وخصومات أول ما تحس إن العميل متردد أو مكسل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A prospect sighs and says, 'Yeah, our invoicing is clunky, but we manage somehow.' What is the sharpest Sandler-style response?",
+          "options": [
+            "If it's manageable, maybe it's not worth changing your workflow right now.",
+            "Our software actually automates 95% of invoicing in under two minutes!",
+            "Can I offer you a 20% discount if you sign by end of month?",
+            "Why do you say you manage? Don't you care about efficiency?"
+          ],
+          "explanation": "Validating their inertia and offering an out forces the prospect to either defend the need to fix it or reveal they were never going to buy."
+        },
+        "ar": {
+          "question": "العميل اتنهد وقال: 'والله فواتيرنا متلخبطة شوية بس مسلكين أمورنا وخلاص.' إيه أحسن رد تكتيكي تقوله؟",
+          "options": [
+            "لو الأمور مسلكة، يمكن مش مستاهلة تشغلوا بالكم بتغيير الطريقة دلوقتي.",
+            "البرنامج بتاعنا بيخلصلك 95% من الفواتير دي في دقيقتين بس!",
+            "طب إيه رأيك أعملك خصم 20% لو قفلنا البيعة قبل آخر الشهر؟",
+            "إزاي بتقول مسلكين؟ هو أنتوا مش فارق معاكم كفاءة الشغل؟"
+          ],
+          "explanation": "إنك تسحب البيعة لورا بيخلي العميل يقرر: يا إما يدافع عن المشكلة ويكشف حجم الوجع الحقيقي، يا إما هتعرف إنه مش هيشتري وماتضيعش وقتك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-17_learning_voice-note-teachback",
+      "created_at": "2026-12-17T12:28:27.950578+00:00",
+      "topic": "learning",
+      "tags": [
+        "retention",
+        "feynman-technique",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Lock in complex ideas with a 60-second voice note test",
+        "hook": "Binging three podcasts on finance makes you feel smart, but if you can't explain it simply in 60 seconds, you didn't learn it.",
+        "action": "Right after finishing an article, video, or book chapter, record a 60-second voice memo explaining the core idea to a smart 12-year-old.",
+        "key_phrase": "The problem it solves is X, and it works by doing Y instead of Z.",
+        "when": "Within two minutes of completing any educational reading or video session.",
+        "why": "Passive recognition is an illusion of competence; active verbal retrieval forces your brain to build permanent synaptic pathways.",
+        "example": "Finished a video on API gateways? Record: 'Think of an API gateway like a hotel receptionist who checks your keycard before letting you into any private lounge.'",
+        "mistake": "Highlighting paragraphs or re-reading text, which produces virtually zero long-term retention."
+      },
+      "ar": {
+        "title": "ثبّت أي معلومة جديدة بفويس نوت مدته دقيقة",
+        "hook": "إنك تسمع بودكاست عن التسويق يديك إحساس زائف بالشطارة، بس لو ماعرفتش تشرح الفكرة ببساطة في دقيقة، يبقى ماتعلمتش حاجة.",
+        "action": "أول ما تخلص قراية مقال أو فيديو كورس، افتح التسجيل وسجل لنفسك فويس نوت دقيقة واحدة تشرح فيها الفكرة لطفل عنده 12 سنة.",
+        "key_phrase": "المشكلة اللي الفكرة دي بتحلها هي كذا، وطريقة عملها ببساطة كذا بدل كذا.",
+        "when": "في خلال دقيقتين بالظبط بعد ما تخلص أي كورس أو مقال أو كتاب.",
+        "why": "القراية السلبية بتديك وهم إنك فاهم؛ إنما الشرح بالصوت بيجبر مخك يسترجع المعلومة ويبني روابط عصبية حقيقية.",
+        "example": "خلصت درس عن الـ Caching في البرمجة؟ سجل فويس: 'الكاش ده عامل زي درج مكتبك، بتحط فيه الورق اللي بتحتاجه كل شوية بدل ما تروح الأرشيف كل دقيقة.'",
+        "mistake": "إنك تقعد تلوّن بالماركر على الكلام في الكتاب أو تقراه كذا مرة؛ ده مش بيثبت أي حاجة في الذاكرة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You just read an insightful 15-page chapter on investment valuation. What should you do next to guarantee you remember it next month?",
+          "options": [
+            "Re-read the chapter immediately with a bright highlighter.",
+            "Copy the best quotes into your digital note-taking app.",
+            "Take a break and review the chapter's table of contents tomorrow.",
+            "Record an unscripted 60-second voice memo explaining the mechanism without jargon."
+          ],
+          "explanation": "Unscripted, active verbal retrieval without notes reveals gaps in understanding and moves concepts into long-term memory."
+        },
+        "ar": {
+          "question": "لسه مخلص فصل مهم في كتاب عن تسعير الخدمات. تعمل إيه فوراً عشان تضمن إنك فاكره ومستوعبه بعد شهر؟",
+          "options": [
+            "تعيد قراية الفصل تاني وتلوّن الجمل المهمة بقلم ماركر.",
+            "تنقل الجمل اللي عجبتك على برنامج النوتس في موبايلك.",
+            "تقفل الكتاب وترجع تبص على الفهرس بكرة الصبح.",
+            "تسجل فويس نوت دقيقة من غير ورق ولا مصطلحات معقدة تشرح فيه الفكرة ببساطة."
+          ],
+          "explanation": "الاسترجاع الشفهي التلقائي هو اللي بيكشف لك النقط اللي مش فاهمها، وبيثبت الفكرة في الذاكرة طويلة المدى."
+        }
+      }
+    },
+    {
+      "id": "2026-12-17_persuasion_freedom-to-choose-nudge",
+      "created_at": "2026-12-17T12:28:27.950578+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "autonomy",
+        "psychological-reactance",
+        "influence"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Double your agreement rate by giving them the exit door",
+        "hook": "The harder you push people into a corner, the more their brain fights to escape. Remind them they can say no, and they lean toward yes.",
+        "action": "Pair every pitch, favor, or major request with an explicit reminder that they have absolute freedom to decline.",
+        "key_phrase": "Take a look at this idea, but obviously feel completely free to say no.",
+        "when": "Asking someone for a big favor, pitching a creative change, or asking for budget.",
+        "why": "Human brains trigger 'reactance' when freedom feels restricted. Giving explicit permission to refuse removes threat and restores agency.",
+        "example": "Hey Tarek, could you review this client proposal tonight? But honestly, if you're already swamped, feel totally free to pass and I'll find another route.",
+        "mistake": "Using pushy pressure lines like 'You really can't miss this' or 'This is an absolute no-brainer.'"
+      },
+      "ar": {
+        "title": "زوّد فرصة موافقتهم لما تديهم حرية الرفض",
+        "hook": "كل ما تزنق حد عشان يوافق، مخه تلقائياً هيعاند ويدور على مخرج. اديله أنت المخرج بنفسك، هتلاقيه بيميل للموافقة!",
+        "action": "أي طلب تطلبه أو فكرة تعرضها، اختمها بجملة واضحة إنهم أحرار تماماً يرفضوا ومن غير أي حرج.",
+        "key_phrase": "بص على الفكرة دي، وبراحتك تماماً لو مش مناسبة ومفيهاش أي حرج ترفض.",
+        "when": "لما تطلب خدمة تقيلة من زميلك، أو تعرض فكرة جديدة على مديرك، أو تطلب ميزانية.",
+        "why": "علم النفس بيسميها 'المقاومة النفسية'؛ الناس بتكره تحس إنها مجبورة. لما بتضمن لهم حرية الاختيار، بتشيل الضغط وبيفكروا في المصلحة بمزاجهم.",
+        "example": "يا طارق ممكن تبصلي على البروبوزال ده الليلة؟ بس بجد لو وراك ضغط ومش فاضي، ارفض براحتك خالص وأنا هتصرف بطريقة تانية.",
+        "mistake": "إنك تستخدم أسلوب الضغط زي 'الموضوع ده مفهوش تفكير' أو 'لازم توافق على ده فوراً'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You want a senior colleague to mentor you on Saturdays. Which request phrasing produces the highest genuine compliance?",
+          "options": [
+            "It would mean the world to me, and you're the only person who can do this.",
+            "I'd love your mentorship on Saturdays, but please feel completely free to say no if your weekends are packed.",
+            "This will only take 15 minutes of your time so there is really no reason to refuse.",
+            "I promised my manager I would find a mentor by this Monday."
+          ],
+          "explanation": "Reminding the person of their freedom to say no reduces defensive psychological reactance and dramatically increases voluntary agreement."
+        },
+        "ar": {
+          "question": "عايز زميل قديم في الشغل يدربك في الويك إند. أنهي صياغة في الطلب هتخليه يوافق باقتناع أكتر؟",
+          "options": [
+            "الموضوع ده هيفرق في حياتي جداً، وأنت الشخص الوحيد اللي يقدر ينقذني.",
+            "يشرفني أتعلم منك في الويك إند، بس لو وقتك مش سامح حس بالحرية التامة ترفض ومش هزعل أبداً.",
+            "الموضوع كله مش هياخد منك 15 دقيقة فمفيش أي داعي إنك ترفض.",
+            "أنا وعدت المدير إني هلاقي حد يدربني قبل يوم الاتنين."
+          ],
+          "explanation": "جملة 'أنت حر ترفض' بتشيل الإحراج والمقاومة النفسية، فبتخلي الشخص يوافق بمزاجه ومن غير ما يحس إنه اتورط."
+        }
+      }
+    }
+  ]
+}

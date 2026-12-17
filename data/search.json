@@ -1,5 +1,370 @@
 [
   {
+    "id": "2026-12-17_leadership_stop-upward-delegation",
+    "number": 448,
+    "patch_number": 94,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "delegation",
+      "coaching",
+      "problem-solving",
+      "accountability"
+    ],
+    "created_at": "2026-12-17T12:39:57.946251+00:00",
+    "file": "cards/2026/2026-12-17_auto_03.json",
+    "en": {
+      "title": "Stop upward delegation with the three-option rule",
+      "hook": "If your team drops every crisis on your desk and walks away, you are not a manager—you are their unpaid assistant.",
+      "key_phrase": "Before we decide: what are two viable options you considered, and which one do you recommend?"
+    },
+    "ar": {
+      "title": "بطّل تشيل مشاكل غيرك بقاعدة الحلين والرأي",
+      "hook": "لو كل موظف عندك بيدخل يرميلك المصيبة ويجري، فانت مش مدير، انت بقيت شغال سكرتير لمشاكلهم.",
+      "key_phrase": "قبل ما نقرر: إيه الحلين اللي فكرت فيهم، وشايف نختار أنهي واحد وليه؟"
+    }
+  },
+  {
+    "id": "2026-12-17_decision_making_two-way-door-filter",
+    "number": 447,
+    "patch_number": 94,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "strategy",
+      "speed",
+      "productivity",
+      "operations"
+    ],
+    "created_at": "2026-12-17T12:39:57.946251+00:00",
+    "file": "cards/2026/2026-12-17_auto_03.json",
+    "en": {
+      "title": "Speed up low-stakes choices with the two-way door filter",
+      "hook": "Teams blow weeks in circular debates over tiny changes, treating easily reversible edits like permanent legal contracts.",
+      "key_phrase": "Is this a two-way door? If yes, let's ship option A right now and evaluate on Friday."
+    },
+    "ar": {
+      "title": "سرّع قراراتك باختبار الباب اللي بيفتح ناحيتين",
+      "hook": "الفرق بتضيع أسابيع في جدال عقيم على تفاصيل تافهة، كأنهم بيمضوا عقد جواز لا رجعة فيه.",
+      "key_phrase": "ده باب بيفتح ناحيتين؟ لو أه، يلا ننفذ اختيار (أ) دلوقتي ونقيس النتيجة يوم الخميس."
+    }
+  },
+  {
+    "id": "2026-12-17_communication_reclaim-the-floor",
+    "number": 446,
+    "patch_number": 94,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "meetings",
+      "assertiveness",
+      "public-speaking",
+      "workplace"
+    ],
+    "created_at": "2026-12-17T12:39:57.946251+00:00",
+    "file": "cards/2026/2026-12-17_auto_03.json",
+    "en": {
+      "title": "Reclaim the floor politely when interrupted",
+      "hook": "Getting cut off in a meeting shrinks your authority instantly—especially if you just go quiet and yield.",
+      "key_phrase": "Hold that thought right there, Sara—let me finish this sentence so we have the full context."
+    },
+    "ar": {
+      "title": "استرد دورك في الكلام بهدوء لما حد يقاطعك",
+      "hook": "لما حد يقاطعك في اجتماع وتسكت فجأة، هيبتك وثقة الناس في كلامك بتتهز في ثانية.",
+      "key_phrase": "خلّي النقطة دي في بالك ثانية يا سارة—أخلّص الجملة دي عشان تبقى الصورة كاملة."
+    }
+  },
+  {
+    "id": "2026-12-17_career_hesitation-question",
+    "number": 445,
+    "patch_number": 94,
+    "topic": "career",
+    "level": "intermediate",
+    "tags": [
+      "promotion",
+      "management",
+      "1on1",
+      "feedback"
+    ],
+    "created_at": "2026-12-17T12:39:57.946251+00:00",
+    "file": "cards/2026/2026-12-17_auto_03.json",
+    "en": {
+      "title": "Uncover promotion blockers with the hesitation question",
+      "hook": "Managers often say 'You're doing great!' in reviews, then promote someone else when the spot opens.",
+      "key_phrase": "If leadership promoted me tomorrow, what is the single biggest hesitation you’d have?"
+    },
+    "ar": {
+      "title": "اكشف سر تأخير ترقيتك بـ سؤال التردد",
+      "hook": "مديرك يقولك في التقييم 'شغلك ممتاز وعاش!'، وتتفاجئ وقت الترقيات إنه اختار حد تاني.",
+      "key_phrase": "لو الإدارة قررت ترقيني بكرة، إيه أكبر نقطة تردد أو تخوف هيكون عندك؟"
+    }
+  },
+  {
+    "id": "2026-12-17_business_feature-deposit-filter",
+    "number": 444,
+    "patch_number": 94,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "b2b",
+      "product-management",
+      "customer-retention",
+      "sales"
+    ],
+    "created_at": "2026-12-17T12:39:57.946251+00:00",
+    "file": "cards/2026/2026-12-17_auto_03.json",
+    "en": {
+      "title": "Filter custom feature requests with a paid pilot deposit",
+      "hook": "Clients swear they will sign if you build that one custom feature. You spend three months building it, and then they vanish.",
+      "key_phrase": "We can build this next sprint if you co-fund a pilot deposit credited to your renewal."
+    },
+    "ar": {
+      "title": "فلتر طلبات الميزات الخاصة بـ عربون بايلوت مدفوع",
+      "hook": "العميل يحلفلك إنه هيشتري لو عملتله ميزة مخصوصة؛ تقعد تبني فيها 3 شهور وفجأة يختفي.",
+      "key_phrase": "نقدر نبرمج ده الأسبوع الجاي لو شاركت في بايلوت مدفوع يتخصم من تجديدك."
+    }
+  },
+  {
+    "id": "2026-12-17_sales_disarming-permission-opener",
+    "number": 443,
+    "patch_number": 93,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "communication",
+      "persuasion"
+    ],
+    "created_at": "2026-12-17T12:29:57.282794+00:00",
+    "file": "cards/2026/2026-12-17_auto_02.json",
+    "en": {
+      "title": "Lower Buyer Defenses Using a 30-Second Permission Opener",
+      "hook": "Cold prospects hate feeling cornered. Give them control over the conversation right from the first 5 seconds.",
+      "key_phrase": "I know I caught you out of the blue. Do you have 30 seconds so I can tell you why I called, and you decide if it's worth continuing?"
+    },
+    "ar": {
+      "title": "افتح السكة في المكالمات البيعية بطلب إذن مدته ٣٠ ثانية",
+      "hook": "محدش بيحب يحس إنه اتدبس في مكالمة مبيعات. اديهم التحكم في الحوار من أول ٥ ثواني.",
+      "key_phrase": "عارف إن المكالمة غير متوقعة، ممكن ٣٠ ثانية أقول لحضرتك سبب اتصالي، وحضرتك تقرر لو مستاهلة نكمل ولا لأ؟"
+    }
+  },
+  {
+    "id": "2026-12-17_productivity_two-minute-rule-execution",
+    "number": 442,
+    "patch_number": 93,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "habits",
+      "time_management"
+    ],
+    "created_at": "2026-12-17T12:29:57.282794+00:00",
+    "file": "cards/2026/2026-12-17_auto_02.json",
+    "en": {
+      "title": "Eliminate Micro-Task Backlog with the 2-Minute Execution Rule",
+      "hook": "Small unread emails and tiny admin tasks don't take time—they take mental bandwidth.",
+      "key_phrase": "If it takes less than 2 minutes, do it right now."
+    },
+    "ar": {
+      "title": "خلص من الكركبة الذهنية بقاعدة الدقيقتين",
+      "hook": "الرسائل القليلة والإيميلات الصغيرة مش بتاكل وقتك... دي بتاكل طاقتك وتركيزك طوال اليوم!",
+      "key_phrase": "لو المهمة بتاخد أقل من دقيقتين، خلصها دلوقتي حالاً."
+    }
+  },
+  {
+    "id": "2026-12-17_pricing_bracketed-pricing-options",
+    "number": 441,
+    "patch_number": 93,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "sales",
+      "business"
+    ],
+    "created_at": "2026-12-17T12:29:57.282794+00:00",
+    "file": "cards/2026/2026-12-17_auto_02.json",
+    "en": {
+      "title": "Anchor High by Offering Three Distinct Pricing Brackets",
+      "hook": "Give a customer one price, and they ask 'Is it worth it?' Give them three, and they ask 'Which one should I choose?'",
+      "key_phrase": "Here are three ways we can work together depending on your goals."
+    },
+    "ar": {
+      "title": "قدم ٣ مستويات للسعر عشان تخلي العميل يختار بين خياراتك انت",
+      "hook": "لما تدي العميل سعر واحد، بيفكر 'هل يستاهل ولا لأ؟'. لما تديله ٣ أسعار، بيفكر 'أني واحد أنسب لي؟'",
+      "key_phrase": "دي ٣ طرق نقدر نشتغل بيها مع بعض حسب الأهداف والميزانية."
+    }
+  },
+  {
+    "id": "2026-12-17_negotiation_label-their-fear",
+    "number": 440,
+    "patch_number": 93,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "persuasion",
+      "communication"
+    ],
+    "created_at": "2026-12-17T12:29:57.282794+00:00",
+    "file": "cards/2026/2026-12-17_auto_02.json",
+    "en": {
+      "title": "Diffuse Tensions First by Labeling the Other Side's Fear",
+      "hook": "When someone feels defensive, logic won't work. Address their unspoken fear before making your point.",
+      "key_phrase": "It seems like you're concerned we won't deliver on time."
+    },
+    "ar": {
+      "title": "هدي التوتر في الفصال بأنك تسمي خوفهم بصراحة",
+      "hook": "لما العميل يقفل منك ويبدأ يدافع عن نفسه، أي كلام منطقي مش هينفع. لازم تطلع الخوف المظلم اللي جواه للنور.",
+      "key_phrase": "شكل حضرتك قلقان إننا نتأخر في التسليم."
+    }
+  },
+  {
+    "id": "2026-12-17_meetings_end-with-action-bias",
+    "number": 439,
+    "patch_number": 93,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "meetings",
+      "leadership",
+      "productivity"
+    ],
+    "created_at": "2026-12-17T12:29:57.282794+00:00",
+    "file": "cards/2026/2026-12-17_auto_02.json",
+    "en": {
+      "title": "End Meetings by Assigning Single Owners to Every Action",
+      "hook": "You spent an hour talking, everyone agreed, but next week... nothing got done. Sound familiar?",
+      "key_phrase": "Who is taking direct point on this by Friday?"
+    },
+    "ar": {
+      "title": "أنهي أي اجتماع بتحديد مسؤول واحد بس لكل مهمة",
+      "hook": "قعدتوا ساعة تتكلموا وكلكم متفقين، وتيجي الأسبوع الجاي تلاقي محدش عمل حاجة! بتحصل صح؟",
+      "key_phrase": "مين اللي هيشيل المهمة دي ويخلصها قبل يوم الجمعة؟"
+    }
+  },
+  {
+    "id": "2026-12-17_sales_negative-reverse-sell",
+    "number": 438,
+    "patch_number": 92,
+    "topic": "sales",
+    "level": "advanced",
+    "tags": [
+      "closing",
+      "discovery",
+      "buyer-behavior"
+    ],
+    "created_at": "2026-12-17T12:28:27.950578+00:00",
+    "file": "cards/2026/2026-12-17_auto_01.json",
+    "en": {
+      "title": "Use the negative reverse to test true buyer intent",
+      "hook": "When a prospect acts lukewarm, pushing harder makes you look desperate. Taking a step backward makes them lean in.",
+      "key_phrase": "It sounds like solving this issue isn't really a top priority for you this quarter."
+    },
+    "ar": {
+      "title": "استخدم حركة 'الرجوع لورا' عشان تفرز العميل الجاد",
+      "hook": "أول ما العميل يتقل أو يرد ببرود، زنّك وكلامك الكتير بيبيّن إنك ميت على البيعة. الحل؟ ارجع خطوة لورا وخليه هو اللي يقرّب.",
+      "key_phrase": "واضح كده إن الموضوع ده مش أولوية ملحّة عندكم في الفترة الحالية."
+    }
+  },
+  {
+    "id": "2026-12-17_persuasion_freedom-to-choose-nudge",
+    "number": 437,
+    "patch_number": 92,
+    "topic": "persuasion",
+    "level": "intermediate",
+    "tags": [
+      "autonomy",
+      "psychological-reactance",
+      "influence"
+    ],
+    "created_at": "2026-12-17T12:28:27.950578+00:00",
+    "file": "cards/2026/2026-12-17_auto_01.json",
+    "en": {
+      "title": "Double your agreement rate by giving them the exit door",
+      "hook": "The harder you push people into a corner, the more their brain fights to escape. Remind them they can say no, and they lean toward yes.",
+      "key_phrase": "Take a look at this idea, but obviously feel completely free to say no."
+    },
+    "ar": {
+      "title": "زوّد فرصة موافقتهم لما تديهم حرية الرفض",
+      "hook": "كل ما تزنق حد عشان يوافق، مخه تلقائياً هيعاند ويدور على مخرج. اديله أنت المخرج بنفسك، هتلاقيه بيميل للموافقة!",
+      "key_phrase": "بص على الفكرة دي، وبراحتك تماماً لو مش مناسبة ومفيهاش أي حرج ترفض."
+    }
+  },
+  {
+    "id": "2026-12-17_negotiation_accusation-audit",
+    "number": 436,
+    "patch_number": 92,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "psychology",
+      "objections",
+      "influence"
+    ],
+    "created_at": "2026-12-17T12:28:27.950578+00:00",
+    "file": "cards/2026/2026-12-17_auto_01.json",
+    "en": {
+      "title": "Disarm resistance with an upfront Accusation Audit",
+      "hook": "Waiting for the client to bring up your high price or late deadline puts you instantly on the defensive. Call it out first.",
+      "key_phrase": "You're probably going to think our fee is steep and our timeline is too slow."
+    },
+    "ar": {
+      "title": "افضح عيوبك قبل ما هما يمسكوها عليك",
+      "hook": "لو استنيت العميل يشتكي من سعرك الغالي أو ميعاد التسليم المتأخر، هتلاقي نفسك بتدافع وموقفك ضعيف. اضرب أنت الأول!",
+      "key_phrase": "غالباً أول ما تشوف العرض هتحس إن سعرنا غالي وإن وقت التسليم أطول من المتوقع."
+    }
+  },
+  {
+    "id": "2026-12-17_meetings_define-meeting-mode",
+    "number": 435,
+    "patch_number": 92,
+    "topic": "meetings",
+    "level": "beginner",
+    "tags": [
+      "facilitation",
+      "productivity",
+      "clarity"
+    ],
+    "created_at": "2026-12-17T12:28:27.950578+00:00",
+    "file": "cards/2026/2026-12-17_auto_01.json",
+    "en": {
+      "title": "State the meeting mode in the first 30 seconds",
+      "hook": "Ever sat through a 45-minute debate only to realize the organizer just wanted quick feedback, not a vote?",
+      "key_phrase": "Today is an open exploration session; we are not making any final calls today."
+    },
+    "ar": {
+      "title": "حدد نوع الميتنج في أول 30 ثانية",
+      "hook": "أكيد قعدت في ميتنج 45 دقيقة خناق، وفي الآخر اكتشفت إن صاحب الميتنج كان عايز رأي سريع بس مش تصويت ولا قرار!",
+      "key_phrase": "يا جماعة الميتنج ده عشان نسمع أفكار بس، مش طالعين منه بقرار نهائي النهارده."
+    }
+  },
+  {
+    "id": "2026-12-17_learning_voice-note-teachback",
+    "number": 434,
+    "patch_number": 92,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "retention",
+      "feynman-technique",
+      "habits"
+    ],
+    "created_at": "2026-12-17T12:28:27.950578+00:00",
+    "file": "cards/2026/2026-12-17_auto_01.json",
+    "en": {
+      "title": "Lock in complex ideas with a 60-second voice note test",
+      "hook": "Binging three podcasts on finance makes you feel smart, but if you can't explain it simply in 60 seconds, you didn't learn it.",
+      "key_phrase": "The problem it solves is X, and it works by doing Y instead of Z."
+    },
+    "ar": {
+      "title": "ثبّت أي معلومة جديدة بفويس نوت مدته دقيقة",
+      "hook": "إنك تسمع بودكاست عن التسويق يديك إحساس زائف بالشطارة، بس لو ماعرفتش تشرح الفكرة ببساطة في دقيقة، يبقى ماتعلمتش حاجة.",
+      "key_phrase": "المشكلة اللي الفكرة دي بتحلها هي كذا، وطريقة عملها ببساطة كذا بدل كذا."
+    }
+  },
+  {
     "id": "2026-12-16_psychology_label-negative-emotion",
     "number": 433,
     "patch_number": 91,

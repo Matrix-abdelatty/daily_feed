@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-17_auto_03",
+  "created_at": "2026-12-17T12:39:57.946251+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-17_business_feature-deposit-filter",
+      "created_at": "2026-12-17T12:39:57.946251+00:00",
+      "topic": "business",
+      "tags": [
+        "b2b",
+        "product-management",
+        "customer-retention",
+        "sales"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Filter custom feature requests with a paid pilot deposit",
+        "hook": "Clients swear they will sign if you build that one custom feature. You spend three months building it, and then they vanish.",
+        "action": "Offer to prioritize the custom build immediately if they commit to a 20% deposit credited toward their next contract.",
+        "key_phrase": "We can build this next sprint if you co-fund a pilot deposit credited to your renewal.",
+        "when": "A prospect or client makes an urgent demand for a custom feature outside your roadmap.",
+        "why": "Complaining is free, but skin in the game separates real commercial pain from casual feature wishes.",
+        "example": "Client: 'If you don't add multi-currency payouts, we can't renew.' You: 'Understood. We can bump this to next sprint if you fund a $500 pilot deposit credited to your renewal.' Client: 'Actually, standard USD export is fine for now.'",
+        "mistake": "Committing engineering hours on verbal promises, only to build features nobody ever touches."
+      },
+      "ar": {
+        "title": "فلتر طلبات الميزات الخاصة بـ عربون بايلوت مدفوع",
+        "hook": "العميل يحلفلك إنه هيشتري لو عملتله ميزة مخصوصة؛ تقعد تبني فيها 3 شهور وفجأة يختفي.",
+        "action": "اعرض تنفذ الميزة فوراً كأولوية لو وافق يدفع عربون 20% يتخصم من فاتورة تجديده الجاية.",
+        "key_phrase": "نقدر نبرمج ده الأسبوع الجاي لو شاركت في بايلوت مدفوع يتخصم من تجديدك.",
+        "when": "لما عميل يزن على ميزة مخصوصة برة خطتك ويشترطها عشان يجدد أو يشتري.",
+        "why": "الكلام ببلاش؛ الدفع هو الحاجة الوحيدة اللي بتفرز الاحتياج الحقيقي من مجرد طلبات عابرة.",
+        "example": "العميل: 'لو ما ضفتوش تحويل باليورو مش هجدد!' أنت: 'تمام، نقدر نبرمجها الأسبوع الجاي لو دفعنا عربون بايلوت 300 دولار نخصمهم من اشتراكك السنوي.' العميل: 'بصراحة خلاص، الدولار شغال ومقضي الغرض.'",
+        "mistake": "إنك تصرف وقت وتكلفة برمجة على وعود شفوية وتكتشف في الآخر إن محدش استخدم الميزة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A tier-one B2B client demands a brand-new custom integration before renewing. What is your best response?",
+          "options": [
+            "Promise to deliver it within two weeks to close the renewal contract immediately.",
+            "Offer to build it as a priority paid pilot with the fee credited to their renewal.",
+            "Politely refuse and tell them custom work violates standard company policy.",
+            "Start building a prototype quietly and show them next month if they ask again."
+          ],
+          "explanation": "Tying custom development to a creditable deposit tests their genuine willingness to pay while protecting your engineering resources from phantom demands."
+        },
+        "ar": {
+          "question": "عميل كبير بيشترط ميزة جديدة مخصوصة مش موجودة عندك عشان يوافق يجدد العقد، إيه أحسن تصرف؟",
+          "options": [
+            "توعده إنك هتسلمها في أسبوعين عشان تلحق تقفل العقد معاه بسرعة.",
+            "تعرض تبنيها كبايلوت مدفوع بأولوية وتخصم المبلغ من فاتورة تجديده.",
+            "ترفض بأدب وتقوله إن سياسة الشركة بتمنع عمل أي خصائص مخصصة للعملاء.",
+            "تبدأ تبرمج نموذج مبدئي في السر وتعرضه عليه الشهر الجاي لو سأل تاني."
+          ],
+          "explanation": "ربط التطوير المخصوص بعربون يتخصم من التجديد بيكشف الجدية وبيحمي وقت التيم من طلبات وهمية مبيكونش وراها شراء حقيقي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-17_career_hesitation-question",
+      "created_at": "2026-12-17T12:39:57.946251+00:00",
+      "topic": "career",
+      "tags": [
+        "promotion",
+        "management",
+        "1on1",
+        "feedback"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Uncover promotion blockers with the hesitation question",
+        "hook": "Managers often say 'You're doing great!' in reviews, then promote someone else when the spot opens.",
+        "action": "Ask your boss for the single biggest hesitation leadership would have if they promoted you tomorrow morning.",
+        "key_phrase": "If leadership promoted me tomorrow, what is the single biggest hesitation you’d have?",
+        "when": "During a regular 1-on-1 or professional development check-in with your direct manager.",
+        "why": "Asking for 'feedback' triggers polite reassurances; asking for 'hesitation' forces them to confront specific perceived risks.",
+        "example": "You: 'I want to be ready for the team lead role. If you had to promote me tomorrow, what's your single biggest hesitation?' Boss: 'Honestly, you still try to solve every technical bug yourself instead of delegating.'",
+        "mistake": "Asking vague questions like 'How am I doing?' which invites safe, useless encouragement."
+      },
+      "ar": {
+        "title": "اكشف سر تأخير ترقيتك بـ سؤال التردد",
+        "hook": "مديرك يقولك في التقييم 'شغلك ممتاز وعاش!'، وتتفاجئ وقت الترقيات إنه اختار حد تاني.",
+        "action": "اسأل مديرك إيه المخاطرة أو التخوف الوحيد اللي هيخليه يتردد لو قرر يرقيك بكرة الصبح.",
+        "key_phrase": "لو الإدارة قررت ترقيني بكرة، إيه أكبر نقطة تردد أو تخوف هيكون عندك؟",
+        "when": "في قعدة الـ 1-on-1 أو جلسات مناقشة التطوير المهني مع مديرك المباشر.",
+        "why": "سؤال 'إيه رأيك في أدائي؟' بيجيب مجاملات، لكن سؤال 'التردد' بيجبره يسمي العيب الحقيقي اللي معطلك.",
+        "example": "أنت: 'عايز أكون جاهز لمنصب الليد. لو قررت ترقيني بكرة، إيه أكتر نقطة مقلقاك؟' مديرك: 'بصراحة، لسه بتنزل تحل المشاكل التقنية بنفسك بدل ما توزعها ع التيم.' كده مسكت طرف الخيط.",
+        "mistake": "إنك تسأل أسئلة عايمة زي 'شغلي عاجبك؟' فتسمع كلام ناعم ميفيدكش في الترقية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You feel ready for a senior promotion, but your manager only gives vague praise. What should you ask?",
+          "options": [
+            "Why haven't you promoted me yet when my metrics are clearly higher than my peers?",
+            "Can you tell me everything I need to do over the next twelve months to get promoted?",
+            "If leadership promoted me tomorrow, what is the single biggest hesitation you would have?",
+            "Do you think I am doing a good job in my current responsibilities this quarter?"
+          ],
+          "explanation": "Framing the question around the manager's 'hesitation' surfaces unspoken concerns and actionable blockers that polite general questions never reveal."
+        },
+        "ar": {
+          "question": "شايف نفسك جاهز للترقية بس مديرك دايماً بيكتفي بكلام تشجيعي عام. تسأله تقول إيه؟",
+          "options": [
+            "ليه لسه مرقتنيش لحد دلوقتي مع إن أرقامي أحسن من باقي زمايلي في التيم؟",
+            "ممكن تقولي قايمة بكل الحاجات اللي المفروض أعملها السنة الجاية عشان أترقى؟",
+            "لو الإدارة قررت ترقيني بكرة الصبح، إيه أكبر نقطة تردد أو تخوف هيكون عندك؟",
+            "هل شايف إني بأدي مسؤولياتي الحالية في المشروع ده بشكل كويس ومرضي؟"
+          ],
+          "explanation": "التركيز على كلمة 'تردد' أو تخوف بيطلع التحفظات الحقيقية المستخبية ورا المجاملات، وبيديك هدف واضح تشتغله عليه."
+        }
+      }
+    },
+    {
+      "id": "2026-12-17_communication_reclaim-the-floor",
+      "created_at": "2026-12-17T12:39:57.946251+00:00",
+      "topic": "communication",
+      "tags": [
+        "meetings",
+        "assertiveness",
+        "public-speaking",
+        "workplace"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Reclaim the floor politely when interrupted",
+        "hook": "Getting cut off in a meeting shrinks your authority instantly—especially if you just go quiet and yield.",
+        "action": "Acknowledge the interrupter by name, bookmark their point for ten seconds, and calmly finish your sentence.",
+        "key_phrase": "Hold that thought right there, Sara—let me finish this sentence so we have the full context.",
+        "when": "A colleague cuts in before you finish delivering a critical proposal or data point in a group meeting.",
+        "why": "Snapping looks aggressive, but shutting down looks weak; bookmarking validates their point while asserting ownership.",
+        "example": "Colleague: 'Wait, that server migration will double cloud spend—' You (calm, steady voice): 'Hold that thought right there, Sara—let me finish this sentence so we have full context. The vendor is covering the first six months.'",
+        "mistake": "Stopping mid-sentence and surrendering the floor, or talking louder in an angry shouting match."
+      },
+      "ar": {
+        "title": "استرد دورك في الكلام بهدوء لما حد يقاطعك",
+        "hook": "لما حد يقاطعك في اجتماع وتسكت فجأة، هيبتك وثقة الناس في كلامك بتتهز في ثانية.",
+        "action": "انده اللي قاطعك باسمه، اطلب منه يعلق فكرته 10 ثواني، وكمّل جملتك بنبرة صوت ثابتة وهادية.",
+        "key_phrase": "خلّي النقطة دي في بالك ثانية يا سارة—أخلّص الجملة دي عشان تبقى الصورة كاملة.",
+        "when": "لما زميل يدخل يقاطعك في نص كلامك قبل ما توصل للخلاصة في اجتماع مهم.",
+        "why": "العصبية بتبينك مهزوز، والسكوت بيبينك ضعيف؛ تثبيت نقطته والطلب بهدوء إنك تكمل بيظهر ثقة وتحكم.",
+        "example": "زميلتك: 'استنى بس نقل السيرفرات ده هيضيع الميزانية—' أنت (بهدوء وثبات): 'خلّي النقطة دي في بالك ثانية يا سارة—أخلّص الجملة دي عشان تبقى الصورة كاملة: الشركة الموردة هتشيل تكلفة أول 6 شهور.'",
+        "mistake": "إنك تتراجع وتسكت بإحراج، أو تدخل معاه في مسابقة صوت عالي وخناقة طفولية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A vocal peer interrupts your presentation to challenge an incomplete point. What is the most effective reaction?",
+          "options": [
+            "Say calmly: 'Hold that thought right there, [Name]—let me finish this sentence so we have full context.'",
+            "Stop speaking immediately, take notes on their objection, and answer it before continuing.",
+            "Raise your speaking volume and talk over them until they back down and stop speaking.",
+            "Say: 'Please do not be rude, I listened to you quietly when you presented your slides.'"
+          ],
+          "explanation": "Bookmarking acknowledges the peer by name while firmly retaining control of your speaking time without escalating into conflict."
+        },
+        "ar": {
+          "question": "زميل قاطع عرضك التقديمي باعتراض على نقطة لسه مكملتهاش، إيه أذكى تصرف ترجع بيه السيطرة؟",
+          "options": [
+            "تقوله بنبرة هادية: 'خلّي النقطة دي في بالك ثانية يا [فلان]، هخلّص الجملة دي عشان تبقى الصورة كاملة.'",
+            "تسكت فوراً وتسجل اعتراضه في نوتة وترد عليه الأول قبل ما تكمل كلامك.",
+            "تعلي صوتك جداً وتتكلم فوق صوته لحد ما يسكت ويحس إنه غلطان.",
+            "تقوله قدام الكل: 'لو سمحت متقاطعش بأسلوب مش لائق، أنا سمعتك لما كنت بتعرض شغلك.'"
+          ],
+          "explanation": "استخدام اسم الشخص وتثبيت فكرته لثواني بيمكنك تكمل نقطتك بقوة ومن غير ما تبان صدامي أو قليل الحيلة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-17_decision_making_two-way-door-filter",
+      "created_at": "2026-12-17T12:39:57.946251+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "strategy",
+        "speed",
+        "productivity",
+        "operations"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Speed up low-stakes choices with the two-way door filter",
+        "hook": "Teams blow weeks in circular debates over tiny changes, treating easily reversible edits like permanent legal contracts.",
+        "action": "Check if an option can be reversed within 48 hours at low cost; if yes, decide within ten minutes using 70% data.",
+        "key_phrase": "Is this a two-way door? If yes, let's ship option A right now and evaluate on Friday.",
+        "when": "Your team is locked in endless analysis paralysis over copy, layout, or minor workflow settings.",
+        "why": "Reversible decisions punish delay far more than errors; real market data beats days of theoretical office opinions.",
+        "example": "Designer: 'Should the landing button be emerald or royal blue? Let's run a focus group.' You: 'It's a two-way door. Launch emerald today. If click-through falls by Thursday, we switch it in thirty seconds.'",
+        "mistake": "Demanding 100% certainty and consensus on decisions that can be undone with a single click."
+      },
+      "ar": {
+        "title": "سرّع قراراتك باختبار الباب اللي بيفتح ناحيتين",
+        "hook": "الفرق بتضيع أسابيع في جدال عقيم على تفاصيل تافهة، كأنهم بيمضوا عقد جواز لا رجعة فيه.",
+        "action": "اسأل نفسك: هل ينفع نلغي القرار ده خلال 48 ساعة بخسارة لا تذكر؟ لو أه، خده في 10 دقايق بمعلومات 70%.",
+        "key_phrase": "ده باب بيفتح ناحيتين؟ لو أه، يلا ننفذ اختيار (أ) دلوقتي ونقيس النتيجة يوم الخميس.",
+        "when": "لما تلاقي المناقشة طولت على لون زرار، نص إيميل، أو إعدادات بسيطة في السيستم.",
+        "why": "القرارات القابلة للرجوع، التأخير فيها بيخسر أكتر من التجربة؛ داتا الواقع أحسن من خناقات المكاتب.",
+        "example": "المصمم: 'نخلي الزرار أخضر ولا كحلي؟ تيجي نعمل استطلاع رأي؟' أنت: 'ده باب مفتوح على الناحيتين؛ نزله أخضر النهاردة، ولو النقرات قلت ليوم الخميس نغيره في نص دقيقة.'",
+        "mistake": "إنك تستنى يقين 100% وإجماع كامل على قرارات تقدر تعدلها بكليك واحد بكره الصبح."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "Your product team has spent two weeks arguing whether to use 'Join Now' or 'Get Started' on a signup page. How should you resolve it?",
+          "options": [
+            "Schedule a half-day stakeholder workshop to reach full consensus.",
+            "Commission an external UX research agency to run a 3-week user study.",
+            "Escalate the dispute to executive management for a final top-down call.",
+            "Treat it as a two-way door: pick one today and swap it next week if metrics drop."
+          ],
+          "explanation": "A button label is a classic reversible 'two-way door' decision. Deliberating for weeks costs far more than launching an imperfect option and testing live results."
+        },
+        "ar": {
+          "question": "فريق المنتج بقاله أسبوعين بيتناقش نكتب على الزرار 'انضم الآن' ولا 'ابدأ مجاناً'. إيه الحل الصح؟",
+          "options": [
+            "تعمل ورشة عمل نص يوم تجمع كل الأطراف لحد ما توصلوا لإجماع كامل.",
+            "تتعاقد مع وكالة أبحاث خارجية تعمل دراسة مستخدمين تاخد 3 أسابيع.",
+            "ترفع الموضوع للمدير التنفيذي عشان ياخد هو القرار النهائي من فوق.",
+            "تتعامل معاه كـ باب مفتوح على الناحيتين: اختار كلمة النهاردة وغير الكلمة الأسبوع الجاي لو الأرقام نزلت."
+          ],
+          "explanation": "نص الزرار ده قرار ينفع ترجع فيه في دقيقة (باب بناحيتين)؛ تضييع أسبوعين نقاش تكلفته أعلى بكتير من تجربة كلمة ومراقبة النتائج الحية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-17_leadership_stop-upward-delegation",
+      "created_at": "2026-12-17T12:39:57.946251+00:00",
+      "topic": "leadership",
+      "tags": [
+        "delegation",
+        "coaching",
+        "problem-solving",
+        "accountability"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Stop upward delegation with the three-option rule",
+        "hook": "If your team drops every crisis on your desk and walks away, you are not a manager—you are their unpaid assistant.",
+        "action": "Never accept a bare problem; require the person to present two viable options and their recommended choice.",
+        "key_phrase": "Before we decide: what are two viable options you considered, and which one do you recommend?",
+        "when": "A team member enters your office saying 'We have a huge issue, what do you want me to do?'",
+        "why": "Solving their problems trains learned helplessness; demanding solutions builds ownership and decision-making muscles.",
+        "example": "Employee: 'The print vendor failed to deliver our event brochures!' You: 'What are two workable backup options, and which one would you pick?' Employee: 'Local rush printing or sending interactive PDFs. Local rush is safer.' You: 'Approved. Execute.'",
+        "mistake": "Instantly jumping into hero mode and fixing their operational hiccups yourself."
+      },
+      "ar": {
+        "title": "بطّل تشيل مشاكل غيرك بقاعدة الحلين والرأي",
+        "hook": "لو كل موظف عندك بيدخل يرميلك المصيبة ويجري، فانت مش مدير، انت بقيت شغال سكرتير لمشاكلهم.",
+        "action": "ارفض تستلم المشكلة وهي عريانة؛ الزم الموظف يجيب حلين واقعيين وترشيحه لأحسن حل فيهم.",
+        "key_phrase": "قبل ما نقرر: إيه الحلين اللي فكرت فيهم، وشايف نختار أنهي واحد وليه؟",
+        "when": "لما موظف يدخل عليك مخضوض ويقولك: 'حصلت مصيبة في الشغل، نعمل إيه؟'",
+        "why": "لما تحل بداله بتعوده على العجز والاتكالية؛ لما تطلب منه حلول بتبني جواه عقلية تحمل المسؤولية.",
+        "example": "موظف: 'المطبعة اتأخرت ومش هتسلم ورق المؤتمر!' أنت: 'إيه الحلين المتاحين قدامك ورأيك إيه؟' موظف: 'نطبع ديجيتال سريع بسعر أعلى أو نبعت للناس باركود PDF... وشايف نطبع ديجيتال أضمن.' أنت: 'معتمد، نفذ فوراً.'",
+        "mistake": "إنك تتقمص دور المنقذ على طول وتحل المشكلة بنفسك، فتخلي التيم يطفي دماغه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A team member rushes to you panicking: 'The client rejected our proposal draft, what should we do?' How do you respond?",
+          "options": [
+            "Tell them: 'Give me the file, I will rewrite the proposal myself tonight.'",
+            "Ask: 'What are two viable adjustments we could make, and which one do you recommend?'",
+            "Say: 'Calm down, why did you let this happen without checking with me first?'",
+            "Call the client immediately to smooth over the misunderstanding on their behalf."
+          ],
+          "explanation": "Asking for two options plus their personal recommendation halts upward delegation and trains your team member to think like an owner instead of a messenger."
+        },
+        "ar": {
+          "question": "موظف دخل عليك متوتر: 'العميل رفض مسودة العرض بتاعتنا تماماً، نعمل إيه دلوقتي؟' ترد بإيه؟",
+          "options": [
+            "تقوله: 'هات الفايل وسيبهولي، أنا هقعد أعيد كتابة العرض كله بنفسي النهاردة.'",
+            "تسأله: 'إيه الحلين المتاحين اللي فكرت فيهم للتعديل، وميّال ترشح أنهي حل فيهم؟'",
+            "تقوله بنرفزة: 'اهدى بس، إزاي تسيب حاجة زي دي تحصل من غير ما ترجعلي الأول؟'",
+            "ترفع سماعة التليفون وتكلم العميل بنفسك عشان تراضيه وتصلح الموقف بالنيابة عنه."
+          ],
+          "explanation": "المطالبة بحلين وتوصية بيوقف عادة رمي الشغل لفوق (Upward Delegation) وبيعوّد الموظف يفكر كصاحب قرار مش مجرد ناقل للمصايب."
+        }
+      }
+    }
+  ]
+}
