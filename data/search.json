@@ -1,5 +1,365 @@
 [
   {
+    "id": "2026-12-18_psychology_ask-small-favor",
+    "number": 463,
+    "patch_number": 97,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "rapport",
+      "office-politics",
+      "influence"
+    ],
+    "created_at": "2026-12-18T12:09:09.156196+00:00",
+    "file": "cards/2026/2026-12-18_auto_03.json",
+    "en": {
+      "title": "Win Over a Skeptic by Asking for a Tiny Favor",
+      "hook": "Colleague cold-shouldering you? Compliments feel fake. Instead, ask them for an effortless favor.",
+      "key_phrase": "Could I borrow that marker for two minutes?"
+    },
+    "ar": {
+      "title": "عايز حد يتقبلك؟ اطلب منه خدمة صغيرة",
+      "hook": "زميلك في الشغل بيتجاهلك أو مش طايقك؟ متجريش تمدحه، اطلب منه طلب تافه هيخليه يغير رأيه فيك لا إرادياً.",
+      "key_phrase": "ممكن أسلف القلم ده منك دقيقتين بس؟"
+    }
+  },
+  {
+    "id": "2026-12-18_decision_making_two-way-door",
+    "number": 462,
+    "patch_number": 97,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "speed",
+      "heuristics",
+      "leadership"
+    ],
+    "created_at": "2026-12-18T12:09:09.156196+00:00",
+    "file": "cards/2026/2026-12-18_auto_03.json",
+    "en": {
+      "title": "Use the Two-Way Door Rule to Cut Overthinking",
+      "hook": "Most teams crawl at a snail's pace because they treat tiny, fixable choices like life-or-death crises.",
+      "key_phrase": "Is this a one-way door or a two-way door? If it's two-way, let's ship it and adjust."
+    },
+    "ar": {
+      "title": "قاعدة البابين: ازاي تاخد قرار في 5 دقايق",
+      "hook": "أكتر حاجة بتعطل الشركات وتقتل السرعة إن الناس بتعامل القرارات التافهة كأنها مسألة حياة أو موت.",
+      "key_phrase": "هو القرار ده باب باتجاه واحد ولا بابين ونقدر نرجع؟ لو بابين، يلا نجرب حالاً."
+    }
+  },
+  {
+    "id": "2026-12-18_communication_accusation-audit",
+    "number": 461,
+    "patch_number": 97,
+    "topic": "communication",
+    "level": "advanced",
+    "tags": [
+      "difficult-conversations",
+      "conflict",
+      "framing"
+    ],
+    "created_at": "2026-12-18T12:09:09.156196+00:00",
+    "file": "cards/2026/2026-12-18_auto_03.json",
+    "en": {
+      "title": "Diffuse Hostility by Listing the Worst First",
+      "hook": "When you know someone is about to get angry, trying to sugarcoat the news only pours gasoline on the fire.",
+      "key_phrase": "You're probably going to think I’m disorganized, unreliable, and wasting your time, but..."
+    },
+    "ar": {
+      "title": "قول أسوأ اتهام ضد نفسك قبل ما هما يقولوه",
+      "hook": "لو عارف إن العميل أو المدير هيثور، محاولتك إنك تبرر أو تجمل الكلام بتخليه يتعصب أكتر.",
+      "key_phrase": "أنت غالباً هتشوفني شخص مهمل وغير ملتزم ومضيع وقتك، بس..."
+    }
+  },
+  {
+    "id": "2026-12-18_career_monthly-micro-feedback",
+    "number": 460,
+    "patch_number": 97,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "performance",
+      "one-on-one",
+      "growth"
+    ],
+    "created_at": "2026-12-18T12:09:09.156196+00:00",
+    "file": "cards/2026/2026-12-18_auto_03.json",
+    "en": {
+      "title": "Ask for 'One Adjustment' Every 30 Days",
+      "hook": "Waiting for your annual review to find out what your boss thinks of you is professional Russian roulette.",
+      "key_phrase": "What’s one thing I should do differently this month to make your life easier?"
+    },
+    "ar": {
+      "title": "سؤال شهري لمديرك يحميك من مفاجآت التقييم",
+      "hook": "إنك تستنى تقييم آخر السنة عشان تعرف رأي مديرك فيك، دي مخاطرة ملهاش أي لزمة وممكن تضيع ترقيتك.",
+      "key_phrase": "إيه الحاجة الوحيدة اللي لو غيرتها الشهر ده هتسهل شغلك أكتر؟"
+    }
+  },
+  {
+    "id": "2026-12-18_business_pre-mortem-kickoff",
+    "number": 459,
+    "patch_number": 97,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "project-management",
+      "client-retention",
+      "risk"
+    ],
+    "created_at": "2026-12-18T12:09:09.156196+00:00",
+    "file": "cards/2026/2026-12-18_auto_03.json",
+    "en": {
+      "title": "Run a Client Pre-Mortem in Kickoff Meetings",
+      "hook": "Clients smile during kickoffs, but behind that smile is sheer terror that you'll drop the ball.",
+      "key_phrase": "Let's imagine it's six months from now and this project completely bombed. What went wrong?"
+    },
+    "ar": {
+      "title": "اجتماع الكارثة قبل ما تبدأ المشروع",
+      "hook": "العميل بيبتسم في أول اجتماع للمشروع، بس في سره مرعوب إن فلوسه تضيع. ارمي القنبلة دي عشان تكسب ثقته.",
+      "key_phrase": "تعالوا نتخيل إننا بعد 6 شهور والمشروع باظ تماماً، تفتكروا إيه اللي ورطنا؟"
+    }
+  },
+  {
+    "id": "2026-12-18_productivity_the-hemingway-bridge",
+    "number": 458,
+    "patch_number": 96,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "deep-work",
+      "focus",
+      "habits"
+    ],
+    "created_at": "2026-12-18T12:07:32.224973+00:00",
+    "file": "cards/2026/2026-12-18_auto_02.json",
+    "en": {
+      "title": "Stop work mid-sentence to restart instantly tomorrow",
+      "hook": "The most exhausting moment of your day isn't finishing work—it's facing a blank screen tomorrow morning wondering where to start.",
+      "key_phrase": "Next step: Add bullets 2 and 3 using the table from slide 4."
+    },
+    "ar": {
+      "title": "سيب الشغل ناقص حتة سهلة عشان تبدأ بكرة طلقة",
+      "hook": "أصعب لحظة في أي شغلانة تقيلة مش إنك تخلصها، الأصعب إنك تصحى الصبح تقعد قدام شاشة فاضية ومش عارف تبدأ منين!",
+      "key_phrase": "الخطوة الجاية: كمل النقطة التانية في الإيميل من واقع ملف الإكسيل ده."
+    }
+  },
+  {
+    "id": "2026-12-18_pricing_three-option-tiering",
+    "number": 457,
+    "patch_number": 96,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "proposals",
+      "sales"
+    ],
+    "created_at": "2026-12-18T12:07:32.224973+00:00",
+    "file": "cards/2026/2026-12-18_auto_02.json",
+    "en": {
+      "title": "Never send a single-price quote",
+      "hook": "A single price forces one binary decision: 'Yes or No'. Three tiered options turn the decision into: 'Which of these is best for us?'",
+      "key_phrase": "Here are three ways we can tackle this depending on your timeline and priorities."
+    },
+    "ar": {
+      "title": "متسلمش بروبوزال بسعر واحد أبداً",
+      "hook": "لما تبعت للعميل سعر واحد، قراره الوحيد بيبقى: 'أقبل ولا أرفض؟' لكن 3 اختيارات بتحول سؤاله لـ: 'أختار أنهي فيهم؟'",
+      "key_phrase": "دي 3 باقات نقدر نشتغل بيهم مع بعض حسب ميزانيتكم وأولوياتكم."
+    }
+  },
+  {
+    "id": "2026-12-18_persuasion_but-you-are-free",
+    "number": 456,
+    "patch_number": 96,
+    "topic": "persuasion",
+    "level": "intermediate",
+    "tags": [
+      "influence",
+      "psychology",
+      "communication"
+    ],
+    "created_at": "2026-12-18T12:07:32.224973+00:00",
+    "file": "cards/2026/2026-12-18_auto_02.json",
+    "en": {
+      "title": "Grant explicit freedom to double agreement",
+      "hook": "The harder you push people to accept an idea, the harder their subconscious brain looks for reasons to say no.",
+      "key_phrase": "...but obviously, the decision is entirely in your hands."
+    },
+    "ar": {
+      "title": "اديهم حرية الرفض عشان يوافقوا",
+      "hook": "كل ما تضغط على اللي قدامك عشان يوافق، كل ما مخه هيدور على أي حجة عشان يقول 'لأ'، حتى لو كلامك صح ومصلحته.",
+      "key_phrase": "...بس في الأول والآخر القرار يرجعلك تماماً وإنت صاحب الشأن."
+    }
+  },
+  {
+    "id": "2026-12-18_negotiation_shrink-scope-concession",
+    "number": 455,
+    "patch_number": 96,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "deals",
+      "boundaries"
+    ],
+    "created_at": "2026-12-18T12:07:32.224973+00:00",
+    "file": "cards/2026/2026-12-18_auto_02.json",
+    "en": {
+      "title": "Never discount price without cutting scope",
+      "hook": "Caving on price without asking for anything in return proves to the client that your original number was an inflated sham.",
+      "key_phrase": "We can reach that number, provided we remove the live training and reduce revision rounds to one."
+    },
+    "ar": {
+      "title": "أوعى تنزل في السعر من غير ما تقلل في الشغل",
+      "hook": "لما العميل يطلب تخفيض وتوافق فوراً، بيحس إنك كنت بتنصب عليه في الأول وعامل سعر مبالغ فيه!",
+      "key_phrase": "نقدر نوصل للرقم ده، بس هنشيل ميزة [كذا] من الاتفاق، هل ده يناسبك؟"
+    }
+  },
+  {
+    "id": "2026-12-18_money_work-hour-conversion",
+    "number": 454,
+    "patch_number": 96,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "personal-finance",
+      "budgeting",
+      "spending"
+    ],
+    "created_at": "2026-12-18T12:07:32.224973+00:00",
+    "file": "cards/2026/2026-12-18_auto_02.json",
+    "en": {
+      "title": "Price items in working hours, not dollars",
+      "hook": "A $120 jacket feels affordable until you realize it costs two entire workdays of taking orders from your boss.",
+      "key_phrase": "Is this gadget worth 8 hours of sitting in meetings?"
+    },
+    "ar": {
+      "title": "احسب تمن الحاجة بساعات شغلك مش بالفلوس",
+      "hook": "جاكيت بـ 2000 جنيه ممكن يبان سعره عادي، لحد ما تستوعب إنه تمن يومين كاملين شغال فيهم ومطلع عينك!",
+      "key_phrase": "القميص ده يستاهل أقعد في الشغل عشانه 8 ساعات؟"
+    }
+  },
+  {
+    "id": "2026-12-18_pricing_bracket-scope-tiers",
+    "number": 453,
+    "patch_number": 95,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing-strategy",
+      "freelance",
+      "sales"
+    ],
+    "created_at": "2026-12-18T12:03:04.184605+00:00",
+    "file": "cards/2026/2026-12-18_auto_01.json",
+    "en": {
+      "title": "Always Present Three Scopes, Never One Price",
+      "hook": "Send a single price, and the client's only question is 'Yes or No?' Give them three options, and the question becomes 'Which one?'",
+      "key_phrase": "Here are three ways we can tackle this depending on how fast you want results."
+    },
+    "ar": {
+      "title": "ماتقدمش سعر واحد.. قدم 3 باقات للاختيار",
+      "hook": "لو بعت للعميل سعر واحد، تفكيره بيكون 'أوافق ولا لأ؟' لكن لو بعت 3 اختيارات، سؤاله بيبقى 'أختار أنهي فيهم؟'",
+      "key_phrase": "عندنا 3 طرق نقدر نشتغل بيهم حسب سرعتكم واحتياجكم."
+    }
+  },
+  {
+    "id": "2026-12-18_money_life-hours-filter",
+    "number": 452,
+    "patch_number": 95,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "personal-finance",
+      "spending",
+      "habits"
+    ],
+    "created_at": "2026-12-18T12:03:04.184605+00:00",
+    "file": "cards/2026/2026-12-18_auto_01.json",
+    "en": {
+      "title": "Calculate Price in Working Hours, Not Dollars",
+      "hook": "You see a $180 jacket and think, 'I can afford this.' But are you willing to work two full days just to own it?",
+      "key_phrase": "Is this worth 14 hours of sitting at my desk?"
+    },
+    "ar": {
+      "title": "احسب سعر الحاجة بساعات شغلك مش بالفلوس",
+      "hook": "بتشوف جاكيت بـ 3000 جنيه وبتقول 'معايا تمنه'. بس يا ترى مستعد تشتغل يومين كاملين من 9 لـ 5 عشانه بس؟",
+      "key_phrase": "دي تستاهل 14 ساعة شغل وضغط؟"
+    }
+  },
+  {
+    "id": "2026-12-18_meetings_outcome-based-meeting-titles",
+    "number": 451,
+    "patch_number": 95,
+    "topic": "meetings",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "leadership",
+      "time-management"
+    ],
+    "created_at": "2026-12-18T12:03:04.184605+00:00",
+    "file": "cards/2026/2026-12-18_auto_01.json",
+    "en": {
+      "title": "Name Meetings by Their Decision, Not Topic",
+      "hook": "When an invite says 'Catch-up on Project X,' attendees show up to chat for an hour. When it specifies the decision, it finishes in 15 minutes.",
+      "key_phrase": "Decide on Q4 hiring plan (3 options) instead of Q4 Team Discussion."
+    },
+    "ar": {
+      "title": "سمّي الاجتماع بالقرار المطلوب مش بالموضوع",
+      "hook": "لما تبعت دعوة مكتوب فيها 'مناقشة مشروع س'، الناس بتيجي تدردش ساعة. لما تكتب القرار المطلوب بالظبط، الميتنج بيخلص في ربع ساعة.",
+      "key_phrase": "اعتماد ميزانية الإعلانات لشهر 10 (بين خيارين) بدل مناقشة إعلانات شهر 10."
+    }
+  },
+  {
+    "id": "2026-12-18_learning_immediate-retrieval-test",
+    "number": 450,
+    "patch_number": 95,
+    "topic": "learning",
+    "level": "intermediate",
+    "tags": [
+      "memory",
+      "study-hacks",
+      "retention"
+    ],
+    "created_at": "2026-12-18T12:03:04.184605+00:00",
+    "file": "cards/2026/2026-12-18_auto_01.json",
+    "en": {
+      "title": "Close the Book and Write 3 Bullet Points",
+      "hook": "You highlight half a book and feel smart. A week later, you remember zero. Highlighting is passive; retrieval is muscle building.",
+      "key_phrase": "Without looking: what are the 3 big takeaways I just learned?"
+    },
+    "ar": {
+      "title": "اقفل الكتاب واكتب 3 نقط من الذاكرة",
+      "hook": "بتفضل تلوّن بالماركر في الكتاب وتحس إنك فاهم، وبعد أسبوع تكتشف إنك ناسي كل حاجة! التظليل وهم.. الاسترجاع هو الحل.",
+      "key_phrase": "من غير ما أبص.. إيه أهم 3 حاجات طلعت بيهم دلوقتي؟"
+    }
+  },
+  {
+    "id": "2026-12-18_communication_bluf-state-the-ask",
+    "number": 449,
+    "patch_number": 95,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "business-writing",
+      "clarity",
+      "workplace"
+    ],
+    "created_at": "2026-12-18T12:03:04.184605+00:00",
+    "file": "cards/2026/2026-12-18_auto_01.json",
+    "en": {
+      "title": "Put the Request in Line One (BLUF)",
+      "hook": "Nobody reads your 4-paragraph backstory. While they're skimming for your point, anxiety builds and your message gets ignored.",
+      "key_phrase": "Action needed: Please approve the attached $3,000 budget by Thursday 2 PM so we can launch on time."
+    },
+    "ar": {
+      "title": "حط طلبك في أول سطر وماتلفّش",
+      "hook": "مفيش مدير أو عميل هيقرا قصة حياتك في 4 فقرات. طول ما هو بيدور على 'المطلوب إيه'، رسالتك بتتركن على جنب.",
+      "key_phrase": "مطلوب موافقة: محتاجين اعتماد ميزانية الـ 50 ألف قبل الخميس 2 الظهر عشان نلحق نطلق الحملة."
+    }
+  },
+  {
     "id": "2026-12-17_leadership_stop-upward-delegation",
     "number": 448,
     "patch_number": 94,

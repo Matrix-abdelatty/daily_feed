@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-18_auto_02",
+  "created_at": "2026-12-18T12:07:32.224973+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-18_money_work-hour-conversion",
+      "created_at": "2026-12-18T12:07:32.224973+00:00",
+      "topic": "money",
+      "tags": [
+        "personal-finance",
+        "budgeting",
+        "spending"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Price items in working hours, not dollars",
+        "hook": "A $120 jacket feels affordable until you realize it costs two entire workdays of taking orders from your boss.",
+        "action": "Divide your net monthly pay by your actual working hours. Before buying any non-essential item, divide its price by that hourly rate.",
+        "key_phrase": "Is this gadget worth 8 hours of sitting in meetings?",
+        "when": "When you are about to impulse-buy an expensive want online or in-store.",
+        "why": "Money numbers on a card feel abstract. Measuring in life energy and work hours triggers an emotional brake that stops impulse spending.",
+        "example": "You want $150 boots and earn $15/hour net. You ask: 'Am I willing to work 10 full hours just to wear these?' If yes, buy guilt-free. If not, close the tab.",
+        "mistake": "Relying on sheer willpower or reviewing a budget app days after the money is already gone."
+      },
+      "ar": {
+        "title": "احسب تمن الحاجة بساعات شغلك مش بالفلوس",
+        "hook": "جاكيت بـ 2000 جنيه ممكن يبان سعره عادي، لحد ما تستوعب إنه تمن يومين كاملين شغال فيهم ومطلع عينك!",
+        "action": "اقسم مرتبك الصافي في الشهر على عدد ساعات الشغل الفعلية. قبل ما تشتري أي رفاهية، اقسم تمنها على تمن ساعتك وشوف هتدفع من عمرك قد إيه.",
+        "key_phrase": "القميص ده يستاهل أقعد في الشغل عشانه 8 ساعات؟",
+        "when": "وأنت واقف قدام المحل أو فاتح الأبلكيشن وخلاص هتدوس شراء في لحظة اندفاع.",
+        "why": "الفلوس على الكارت مجرد أرقام بنصرفها بسهولة، لكن تعبك ووقتك ليهم وزن نفسي تقيل يفرمل اندفاعك فوراً.",
+        "example": "عجبك سنيكرز بـ 3000 جنيه، وساعتك الصافية بـ 100 جنيه. اسأل نفسك: 'هل مستعد أشتغل 30 ساعة كاملة عشان الجزمة دي بس؟' لو لأ، اقفل الصفحة فوراً ووفر فلوسك.",
+        "mistake": "إنك تعتمد على قوة إرادتك في اللحظة، أو تبص على رصيدك وتقول لسه فيه فلوس فتصرف وتندم."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You make $25/hr net and are tempted by a $200 smartwatch. How should you evaluate it using this rule?",
+          "options": [
+            "Wait for a 20% sale next holiday season before buying.",
+            "Buy it now if you have more than $200 in your checking account.",
+            "Ask yourself if you are willing to trade 8 hours of focused work for it.",
+            "Calculate how much interest the $200 would make in a savings account."
+          ],
+          "explanation": "$200 divided by $25/hour equals 8 hours of labor. Translating the cost into physical work hours eliminates the abstract nature of money."
+        },
+        "ar": {
+          "question": "ساعتك الصافية بـ 50 جنيه، ونفسك تشتري نضارة شمس بـ 400 جنيه. إزاي تطبق القاعدة دي صح؟",
+          "options": [
+            "تستنى لما ينزل عليها سيل 20% في الصيف الجاي.",
+            "تشتريها فوراً طالما المحفظة فيها 400 جنيه ومكفيين.",
+            "تسأل نفسك: 'هل النضارة دي تستاهل أشتغل 8 ساعات كاملة عشانها؟'",
+            "تحسب الفلوس دي لو حطيتها في شهادة هتجيب كام أرباح."
+          ],
+          "explanation": "400 جنيه على 50 جنيه في الساعة = 8 ساعات شغل. تحويل الفلوس لتعب حقيقي بيخلي قرار الشراء عقلاني ومش دفاعي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-18_negotiation_shrink-scope-concession",
+      "created_at": "2026-12-18T12:07:32.224973+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "pricing",
+        "deals",
+        "boundaries"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Never discount price without cutting scope",
+        "hook": "Caving on price without asking for anything in return proves to the client that your original number was an inflated sham.",
+        "action": "Whenever a client demands a lower rate, match their lower number only by removing a feature, milestone, or deliverable.",
+        "key_phrase": "We can reach that number, provided we remove the live training and reduce revision rounds to one.",
+        "when": "A prospective client likes your offer but asks for a 15-25% discount before signing.",
+        "why": "Unconditional discounts degrade credibility. Linking lower fees to less output protects profit margins and makes clients defend the original package.",
+        "example": "Client: 'Can you do this branding work for $3,000 instead of $4,000?' You: 'We can make $3,000 work if we skip the brand guidelines document and focus only on the core logo assets. Fair?'",
+        "mistake": "Instantly cutting your price with 'Sure, I want to make this work!' which invites them to squeeze you harder."
+      },
+      "ar": {
+        "title": "أوعى تنزل في السعر من غير ما تقلل في الشغل",
+        "hook": "لما العميل يطلب تخفيض وتوافق فوراً، بيحس إنك كنت بتنصب عليه في الأول وعامل سعر مبالغ فيه!",
+        "action": "لو العميل طلب خصم، وافق بشرط واحد: شيل ميزة من الشغل، أو قلل جولات التعديل، أو مد مدة التسليم.",
+        "key_phrase": "نقدر نوصل للرقم ده، بس هنشيل ميزة [كذا] من الاتفاق، هل ده يناسبك؟",
+        "when": "لما العميل يقولك 'العرض عاجبني بس محتاجين نضغط السعر شوية عشان الميزانية'.",
+        "why": "التنازل المجاني بيثبت إن أسعارك كانت هوا، لكن ربط الخصم بنقص الشغل بيخليه هو اللي يتمسك بالسعر الأصلي عشان ما يخسرش مميزات.",
+        "example": "العميل: 'ماتخلي الويب سايت بـ 15 ألف بدل 20 ألف؟' ردك: 'تمام نقدر نعمل ده بـ 15 ألف لو لغينا بوابات الدفع واكتفينا بالدفع عند الاستلام. إيه رأيك؟'",
+        "mistake": "إنك تقول 'عشان خاطرك بس تمام!' وتتنازل، فتخسر ربحك وتفضل العميل شايف إنك كنت نافخ السعر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A prospect says: 'Your $5,000 quote is great, but we only have $4,200.' What is your best response?",
+          "options": [
+            "'We can do $4,200 if we drop the weekly reporting call and handle updates via email.'",
+            "'Let me ask my manager if we can do a special one-time courtesy discount.'",
+            "'Okay, but you have to promise to refer two new clients to make up the difference.'",
+            "'I understand, but $5,000 is my absolute bottom line and I cannot move.'"
+          ],
+          "explanation": "Tying the $800 price drop to the removal of live weekly calls preserves your hourly rate and teaches the client that lower price means less work."
+        },
+        "ar": {
+          "question": "العميل قالك: 'العرض بتاعك بـ 5000 ممتاز، بس ميزانيتنا آخِرها 4200.' ترد عليه بإيه؟",
+          "options": [
+            "'نقدر ننفذ بـ 4200 لو شلنا مكالمات المتابعة الأسبوعية واكتفينا بتقارير الإيميل.'",
+            "'هسأل المدير لو ينفع نعمل استثناء وخصم لشركتكم المرة دي.'",
+            "'ماشي موافق، بس توعدني ترشحلي عميلين تانيين يعوضوا الفرق ده.'",
+            "'آسف، الـ 5000 ده آخري ومش هقدر أنزل مليم واحد.'"
+          ],
+          "explanation": "ربط نزول السعر بشيل مهمة محددة بيحافظ على هيبتك وقيمة ساعتك، وبيخلي العميل يفكر مرتين قبل ما يطلب تنازلات زيادة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-18_persuasion_but-you-are-free",
+      "created_at": "2026-12-18T12:07:32.224973+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "influence",
+        "psychology",
+        "communication"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Grant explicit freedom to double agreement",
+        "hook": "The harder you push people to accept an idea, the harder their subconscious brain looks for reasons to say no.",
+        "action": "After pitching a recommendation, explicitly state that they have total freedom to refuse or choose another path.",
+        "key_phrase": "...but obviously, the decision is entirely in your hands.",
+        "when": "Closing a pitch, asking for team buy-in, or recommending an expensive upgrade.",
+        "why": "It disarms psychological reactance—the defensive panic triggered when autonomy feels threatened. Stripping away pressure lets them evaluate the real value.",
+        "example": "'We strongly recommend adding automated off-site backups before launching next week. But honestly, it's totally up to you.'",
+        "mistake": "Backing people into a corner with aggressive closing lines like 'You'd be crazy not to take this today.'"
+      },
+      "ar": {
+        "title": "اديهم حرية الرفض عشان يوافقوا",
+        "hook": "كل ما تضغط على اللي قدامك عشان يوافق، كل ما مخه هيدور على أي حجة عشان يقول 'لأ'، حتى لو كلامك صح ومصلحته.",
+        "action": "بعد ما تعرض فكرتك أو طلبك، فكر اللي قدامك فوراً وبشكل صريح إن القرار النهائي في إيده هو وإنه حر تماماً يرفض.",
+        "key_phrase": "...بس في الأول والآخر القرار يرجعلك تماماً وإنت صاحب الشأن.",
+        "when": "وأنت بتقترح خطة جديدة في الشغل، أو بتقفل بيعة مع عميل متردد.",
+        "why": "المخ البشري بيكره يحس إنه مجبر. لما تسحب الضغط، دفاعاته النفسية بتنزل ويبدأ يركز في ميزات كلامك بجدية.",
+        "example": "'أنا شايف إننا ننقل السيرفرات للباقة الأعلى عشان نحمي الموقع من السقوط، بس أكيد القرار النهائي يرجعلك ومفيش أي إجبار.'",
+        "mistake": "الزن واستخدام جمل ضغط رخيصة زي 'العرض ده هيفوتك وهتندم لو ما وافقتش دلوقتي!'"
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You are presenting a strategic workflow change to a skeptical department head. How do you pitch it using this rule?",
+          "options": [
+            "'Everyone in modern industry is doing this; we will fall behind if we don't.'",
+            "'This workflow eliminates two hours of daily data entry, but whether you adopt it is entirely your call.'",
+            "'If you sign off on this right now, I will personally guarantee your team's success.'",
+            "'I'll wait in your office until you have time to look through the proposal.'"
+          ],
+          "explanation": "Clarifying that adoption is completely their choice eliminates resistance and encourages them to focus on the objective benefit (saving 2 hours)."
+        },
+        "ar": {
+          "question": "بتعرض سيستم شغل جديد على مدير قسم متردد جداً. إيه أحسن صياغة تقنعه؟",
+          "options": [
+            "'كل الشركات بتعمل كده دلوقتي، وإحنا لو ما عملناش هنتفضح ونتأخر.'",
+            "'السيستم ده هيوفر على فريقك ساعتين إدخال بيانات يومياً، بس أكيد استخدامكم ليه قرار يرجعلك إنت تماماً.'",
+            "'لو وافقت حالاً أنا بنفسي هتكفل بتدريب الناس كلها من بكرة.'",
+            "'أنا هقعد في مكتبك لحد ما تخلص قراية العرض وتديني موافقة.'"
+          ],
+          "explanation": "الجملة بتعرض الميزة بوضوح (توفير ساعتين) وفي نفس الوقت بتسيب له حرية القرار، فبتلغي خوفه من فقدان السيطرة فيوافق أسرع."
+        }
+      }
+    },
+    {
+      "id": "2026-12-18_pricing_three-option-tiering",
+      "created_at": "2026-12-18T12:07:32.224973+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "proposals",
+        "sales"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Never send a single-price quote",
+        "hook": "A single price forces one binary decision: 'Yes or No'. Three tiered options turn the decision into: 'Which of these is best for us?'",
+        "action": "Always send 3 tiers: Basic (bare-bones), Target (your sweet spot), and VIP (2-3x pricier, packed with premium perks).",
+        "key_phrase": "Here are three ways we can tackle this depending on your timeline and priorities.",
+        "when": "Sending a proposal or service quote to any prospective client.",
+        "why": "The VIP option anchors high expectations, making the Target tier look like a great value, while the Basic tier stops them from shopping competitors for low prices.",
+        "example": "Package 1: Design only ($2k). Package 2: Design + build + training ($5k - Target). Package 3: Design + build + 6 months priority growth retainer ($12k). Most pick Package 2 happily.",
+        "mistake": "Sending a single fixed price that invites clients to open your quote alongside competitors to comparison shop."
+      },
+      "ar": {
+        "title": "متسلمش بروبوزال بسعر واحد أبداً",
+        "hook": "لما تبعت للعميل سعر واحد، قراره الوحيد بيبقى: 'أقبل ولا أرفض؟' لكن 3 اختيارات بتحول سؤاله لـ: 'أختار أنهي فيهم؟'",
+        "action": "قدّم دايماً 3 باقات: باقة أساسية (المطلوب بالعافية)، باقة الهدف (اللي إنت عايز تبيعها ومظبوطة)، وباقة VIP (ضعف السعر ومليانة دلع).",
+        "key_phrase": "دي 3 باقات نقدر نشتغل بيهم مع بعض حسب ميزانيتكم وأولوياتكم.",
+        "when": "وأنت بتبعت عرض سعر (Proposal) لشغل فريلانس أو استشارات.",
+        "why": "الباقة الغالية بتثبت سعر عالي في دماغه فيشوف الباقة الوسطى لقطة، والباقة الرخيصة بتمنعه يروح يدور على فريلانسر أرخص في السوق.",
+        "example": "باقة 1: كتابة المحتوى فقط (3 آلاف). باقة 2: كتابة + تصميم الصور والجدولة (7 آلاف - الهدف). باقة 3: إدارة كاملة + إعلانات ومتابعة يومية (16 ألف). 70% من الناس بتختار باقة 2.",
+        "mistake": "إنك تبعت رقم واحد بس مقفول، فتخلي العميل يقارن سعرك بأسعار المنافسين في السوق بدل ما يقارنك بنفسك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You want to sell a web consulting service for $3,000. How should your proposal be structured?",
+          "options": [
+            "Quote $3,000 and offer a 10% discount if they sign within 24 hours.",
+            "Quote $2,000 to win the bid first, then upsell them $1,000 in scope extras later.",
+            "Quote $4,000 so that when they negotiate down, you hit your $3,000 target.",
+            "Offer Basic at $1,200, Full Implementation at $3,000, and Done-for-You VIP at $7,500."
+          ],
+          "explanation": "Presenting $1,200 / $3,000 / $7,500 frames the $3,000 option as the natural, well-balanced choice while satisfying budget and premium buyers."
+        },
+        "ar": {
+          "question": "أنت عايز تبيع خدمة استشارات تسويقية بـ 6000 جنيه للعميل. إيه أفضل طريقة تسعير في العرض؟",
+          "options": [
+            "تبعت 6000 وتقوله لو مضيت في خلال 24 ساعة ليك خصم 10%.",
+            "تبعتله 4000 جنيه عشان تكسب الشغلانة، وبعدين تبدأ تطلب فلوس زيادة في نص الشغل.",
+            "تبعتله 8000 جنيه عشان لما يفاصل معاك يوصل للـ 6000 اللي إنت عايزها.",
+            "تعرض باقة مراجعة بـ 2500، وباقة التنفيذ بـ 6000، وباقة الإشراف الكامل VIP بـ 15000."
+          ],
+          "explanation": "وجود باقة رخيصة وباقة غالية بيخلي باقة الـ 6000 تبان الاختيار المنطقي والأكتر اتزاناً، وبيشيل فكرة الرفض التام من دماغ العميل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-18_productivity_the-hemingway-bridge",
+      "created_at": "2026-12-18T12:07:32.224973+00:00",
+      "topic": "productivity",
+      "tags": [
+        "deep-work",
+        "focus",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Stop work mid-sentence to restart instantly tomorrow",
+        "hook": "The most exhausting moment of your day isn't finishing work—it's facing a blank screen tomorrow morning wondering where to start.",
+        "action": "End your work session in the middle of an easy task rather than at a clean endpoint. Leave a 5-word prompt for your first morning move.",
+        "key_phrase": "Next step: Add bullets 2 and 3 using the table from slide 4.",
+        "when": "During the final 10 minutes of your workday on a multi-day project.",
+        "why": "Unfinished tasks stick in the subconscious (the Zeigarnik effect). Having a zero-friction, obvious starting point destroys next-day procrastination.",
+        "example": "Writing a long report? Stop at 5 PM right after writing half of paragraph 3. At 9 AM tomorrow, you won't dread beginning—you just finish that single sentence.",
+        "mistake": "Rushing to tie up every loose end at 5 PM, leaving yourself with a daunting zero-momentum cold start the next morning."
+      },
+      "ar": {
+        "title": "سيب الشغل ناقص حتة سهلة عشان تبدأ بكرة طلقة",
+        "hook": "أصعب لحظة في أي شغلانة تقيلة مش إنك تخلصها، الأصعب إنك تصحى الصبح تقعد قدام شاشة فاضية ومش عارف تبدأ منين!",
+        "action": "قبل ما تخلص يومك، متقفلش كل حاجة على مية بيضا. سيب خطوة سهلة جداً في النص مفتوحة واكتب ملحوظة من سطر واحد باللي هتعمله الصبح.",
+        "key_phrase": "الخطوة الجاية: كمل النقطة التانية في الإيميل من واقع ملف الإكسيل ده.",
+        "when": "آخر 10 دقايق في يوم شغلك وعندك مشروع مكمل معاك كذا يوم.",
+        "why": "المخ بيفضل يفكر في الحاجة المفتوحة لا إرادياً، ولما تلاقي الصبح حاجة سهلة تتصلح أو تكمل في دقيقة، بتكسر حاجز الكسل فوراً.",
+        "example": "بتكتب تقرير تقيل؟ وقف الساعة 5 بعد ما تكتب أول كلمتين في الفقرة التالتة وسيب الصفحة مفتوحة. تاني يوم الصبح هتلاقي إيدك بتكمل الجملة بدون أي تردد.",
+        "mistake": "إنك تعصر نفسك لآخر دقيقة وتقفل كل الملفات، فتصحى تاني يوم تبدأ من الصفر ومخك يهرب لتصفح الموبايل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "It is 4:55 PM and you are coding a new feature. How should you apply the Hemingway Bridge technique?",
+          "options": [
+            "Work an extra 45 minutes of overtime until the entire feature is compiled and merged.",
+            "Write the signature of the next simple function, leave a quick note, and pack up.",
+            "Close all editor tabs and clear your desk so you have a completely fresh workspace tomorrow.",
+            "Commit your code and draft a broad 50-step roadmap for everything due this month."
+          ],
+          "explanation": "Stopping right at the doorstep of an easy next action creates a quick entry ramp tomorrow, preventing start-of-day paralysis."
+        },
+        "ar": {
+          "question": "الساعة 4:55 العصر وشغال على تصميم بريزنتيشن طويلة. إزاي تطبق الطريقة دي صح قبل ما تمشي؟",
+          "options": [
+            "تفضل قاعد ساعة زيادة بعد مواعيد العمل لحد ما تصمم كل السلايدات وتسلمها.",
+            "تجهز السلايد الجاية وتحط عنوانها والصورة وتسيبها، وتكتب نوت بإنك هتكتب سطرين الشرح الصبح.",
+            "تقفل كل البرامج وتطفي اللاب توب عشان تبدأ الصبح على مية بيضا.",
+            "تمسح كل المسودات وتعمل جدول عام لكل الشغل المطلوب منك لآخر الشهر."
+          ],
+          "explanation": "تجهيز الشريحة وترك سطرين بس ناقصين بيخليك أول ما تفتح الصبح تدخل في المود في ثواني بدون تسويف أو توتر."
+        }
+      }
+    }
+  ]
+}

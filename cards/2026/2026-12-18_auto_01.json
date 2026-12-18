@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-18_auto_01",
+  "created_at": "2026-12-18T12:03:04.184605+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-18_money_life-hours-filter",
+      "created_at": "2026-12-18T12:03:04.184605+00:00",
+      "topic": "money",
+      "tags": [
+        "personal-finance",
+        "spending",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Calculate Price in Working Hours, Not Dollars",
+        "hook": "You see a $180 jacket and think, 'I can afford this.' But are you willing to work two full days just to own it?",
+        "action": "Divide any non-essential item's price by your net hourly earnings. Ask yourself if you would sit at your desk for that exact number of hours just for this item.",
+        "key_phrase": "Is this worth 14 hours of sitting at my desk?",
+        "when": "Before pulling out your card for any unplanned purchase over $50.",
+        "why": "Money is abstract, but time is tangible. Translating cash into life energy activates pain centers that prevent mindless spending.",
+        "example": "Mark wants a $300 gadget. He makes $25/hr after taxes. That gadget costs 12 full hours of meetings and deadlines. He realizes he doesn't want it that much and closes the tab.",
+        "mistake": "Checking your bank balance to see if you have enough cash instead of checking what it costs your life."
+      },
+      "ar": {
+        "title": "احسب سعر الحاجة بساعات شغلك مش بالفلوس",
+        "hook": "بتشوف جاكيت بـ 3000 جنيه وبتقول 'معايا تمنه'. بس يا ترى مستعد تشتغل يومين كاملين من 9 لـ 5 عشانه بس؟",
+        "action": "اقسم تمن أي حاجة مش ضرورية على صافي دخلك في الساعة. واسأل نفسك: مستعد أقعد على مكتبي كام ساعة شغل عشان دي بالذات؟",
+        "key_phrase": "دي تستاهل 14 ساعة شغل وضغط؟",
+        "when": "قبل ما تدفع في أي شرا مفاجئ أو خروجة مش حاسب حسابها.",
+        "why": "الفلوس مجرد أرقام بنصرفها عادي، بس الوقت غالي ومحسوس. لما تحول الفلوس لساعات من عمرك، مخك بيفوق فوراً.",
+        "example": "كريم شاف ساعة بـ 4000 جنيه. في الساعة بيقبض 100 جنيه صافي، يعني الساعة تمنها 40 ساعة شغل (أسبوع كامل). حس إنها متستاهلش وقفل الصفحة فوراً.",
+        "mistake": "تبص على رصيدك في البنك وتفرح إن معاك فلوس، من غير ما تفكر الفلوس دي خدت مجهود قد إيه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You make $20/hour net and want to buy an impulse $160 pair of sneakers. What should you evaluate?",
+          "options": [
+            "Check if you have $160 left in your checking account this week.",
+            "Ask if wearing those sneakers is worth working an entire 8-hour workday.",
+            "Wait for a 10% coupon code so the price drops slightly.",
+            "Buy them on credit so the cost is split across three months."
+          ],
+          "explanation": "Evaluating purchases in work hours (8 full hours of labor) reframes abstract money into concrete life energy, eliminating impulse buys."
+        },
+        "ar": {
+          "question": "صافي دخلك 50 جنيه في الساعة، وشوفت قميص عاجبك بـ 400 جنيه فجأة. إيه أفضل تقييم تعمله؟",
+          "options": [
+            "تشوف معاك الـ 400 جنيه كاش في المحفظة حالياً ولا لأ.",
+            "تسأل نفسك هل القميص ده يستاهل شغل يوم كامل (8 ساعات) على مكتبك.",
+            "تستنى لما المحل يعمل تخفيض 10% وتشتريه.",
+            "تقسط تمنه على كذا شهر عشان متدفعش المبلغ كله مرة واحدة."
+          ],
+          "explanation": "تحويل التمن لساعات عمل (8 ساعات شغل كاملين) بيخليك تدرك القيمة الحقيقية للمجهود مقابل السلعة ويبعدك عن الشراء العاطفي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-18_pricing_bracket-scope-tiers",
+      "created_at": "2026-12-18T12:03:04.184605+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing-strategy",
+        "freelance",
+        "sales"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Always Present Three Scopes, Never One Price",
+        "hook": "Send a single price, and the client's only question is 'Yes or No?' Give them three options, and the question becomes 'Which one?'",
+        "action": "Send 3 tiers: Tier 1 (Core fix only), Tier 2 (Target: Core + implementation, the one you want to sell), and Tier 3 (VIP: Full done-for-you with ongoing support at 2.5x price).",
+        "key_phrase": "Here are three ways we can tackle this depending on how fast you want results.",
+        "when": "Submitting any project proposal or consulting quote.",
+        "why": "Humans avoid extremes. Tier 3 anchors high value, Tier 1 feels inadequate, and Tier 2 becomes the irresistible 'safe' choice.",
+        "example": "Instead of pitching a website for $4,000, Sarah pitched: $2,500 (Basic design), $4,500 (Design + copywriting + SEO setup), and $9,000 (Full redesign + 6 months optimization). 80% picked the $4,500 option without asking for discounts.",
+        "mistake": "Sending a single flat quote that forces the client to negotiate down against you."
+      },
+      "ar": {
+        "title": "ماتقدمش سعر واحد.. قدم 3 باقات للاختيار",
+        "hook": "لو بعت للعميل سعر واحد، تفكيره بيكون 'أوافق ولا لأ؟' لكن لو بعت 3 اختيارات، سؤاله بيبقى 'أختار أنهي فيهم؟'",
+        "action": "ابعت 3 باقات: الأولى (الأساسيات بس)، التانية (المثالية اللي عايز تبيعها وفيها كل حاجة يحتاجها)، والتالتة (VIP بضعف السعر ومعاها دعم كامل ومتابعة).",
+        "key_phrase": "عندنا 3 طرق نقدر نشتغل بيهم حسب سرعتكم واحتياجكم.",
+        "when": "وأنت بتبعت أي بروبوزال أو عرض سعر لمشروع حر أو استشارة.",
+        "why": "نفسياً الناس بتهرب من أعلى سعر لأنه غالي، وبتقلق من أرخص سعر عشان جودته، فبيختاروا اللي في النص وهما مرتاحين.",
+        "example": "بدل ما سارة تقول المشروع بـ 40 ألف وخلاص، بعتت: 25 ألف (تصميم بس)، 45 ألف (تصميم ومحتوى وسيو)، و 85 ألف (كل حاجة مع دعم 6 شهور). العميل اختار أم 45 ألف بدون مفاصلة.",
+        "mistake": "إنك تبعت رقم واحد مقفول، فتخلي العميل مفيش قدامه غير إنه يفاصل في الرقم ده وينزله."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A freelance developer wants to sell a client a $5,000 package. What is the most effective proposal structure?",
+          "options": [
+            "Quote $5,000 and mention that the price is negotiable for quick closure.",
+            "Quote $6,000 so the client feels happy when bargaining it down to $5,000.",
+            "Present three options: $3,200 (basic), $5,200 (complete target), and $11,000 (premium).",
+            "Send an hourly rate estimate without a capped ceiling."
+          ],
+          "explanation": "Bracketing with a base tier and an anchor high tier shifts focus from 'accept/reject' to choosing between options, steering them right to the middle."
+        },
+        "ar": {
+          "question": "فريلانسر عايز يبيع مشروع قيمته 20 ألف جنيه لعميل. إيه أفضل طريقة لتقديم السعر؟",
+          "options": [
+            "يبعت 20 ألف ويكتب في الآخر إن السعر قابل للتفاوض لو خلصوا بسرعة.",
+            "يطلب 25 ألف عشان لما العميل يفاصل يوصلوا للـ 20 ألف.",
+            "يبعت 3 باقات: 12 ألف (أساسي)، 22 ألف (متكامل ومستهدف)، و 45 ألف (VIP كامل).",
+            "يحاسب العميل بالساعة من غير ما يحدد تكلفة إجمالية للمشروع."
+          ],
+          "explanation": "تقديم 3 باقات بيخلي المقارنة داخلية بين اختياراتك إنت، ويخلي باقة الـ 22 ألف تبان هي الحل الطبيعي والآمن للعميل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-18_communication_bluf-state-the-ask",
+      "created_at": "2026-12-18T12:03:04.184605+00:00",
+      "topic": "communication",
+      "tags": [
+        "business-writing",
+        "clarity",
+        "workplace"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Put the Request in Line One (BLUF)",
+        "hook": "Nobody reads your 4-paragraph backstory. While they're skimming for your point, anxiety builds and your message gets ignored.",
+        "action": "Start emails and Slack messages with the decision needed, deadline, and impact in the first sentence. Put context and details beneath.",
+        "key_phrase": "Action needed: Please approve the attached $3,000 budget by Thursday 2 PM so we can launch on time.",
+        "when": "Messaging busy stakeholders, clients, or managers.",
+        "why": "Senior people read to triage decisions. When the ask is upfront, their cognitive load drops and response speed triples.",
+        "example": "Don: 'Hey, hope you're good. So last week we met with vendors and they said...' (Ignored for 3 days). Maya: 'Need sign-off on Vendor B ($2k) by 4 PM today. Details below.' (Approved in 6 minutes).",
+        "mistake": "Building up context chronologically like a novel before finally asking what you need at the very end."
+      },
+      "ar": {
+        "title": "حط طلبك في أول سطر وماتلفّش",
+        "hook": "مفيش مدير أو عميل هيقرا قصة حياتك في 4 فقرات. طول ما هو بيدور على 'المطلوب إيه'، رسالتك بتتركن على جنب.",
+        "action": "ابدأ إيميلك أو رسالتك بالقرار المطلوب، والميعاد النهائي، والنتيجة في أول جملة. والتفاصيل وسياق الموضوع سيبهم تحت.",
+        "key_phrase": "مطلوب موافقة: محتاجين اعتماد ميزانية الـ 50 ألف قبل الخميس 2 الظهر عشان نلحق نطلق الحملة.",
+        "when": "لما تراسل مديرين، عملاء، أو ناس مضغوطة في الشغل.",
+        "why": "الناس المشغولة بتفتح الرسايل عشان تخلص مهام، مش تقرا قصص. لما تريحهم وتديهم المطلوب أول حاجة، بيردوا فوراً.",
+        "example": "أحمد كتب 3 فقرات بيشرح أزمة المورد وفي الآخر طلب فلوس فمحدش رد. منى كتبت: 'مطلوب اعتماد أمر الشراء 102 قبل الساعة 3. التفاصيل بالأسفل.' الإيميل اتوافق عليه في خمس دقايق.",
+        "mistake": "إنك تحكي القصة بالترتيب الزمني زي الرواية، وتسيب الطلب الحقيقي لآخر سطر في الإيميل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You need your director's urgent approval on a software contract. How should you open your email?",
+          "options": [
+            "'Action required: Please approve the $1,200 CRM renewal by 3 PM today to prevent service shutoff.'",
+            "'Hope your week is going great! I wanted to give you a quick recap of our software usage this quarter...'",
+            "'Can you check the attachment when you get a chance and tell me your thoughts?'",
+            "'We had a long discussion with customer support yesterday about our ongoing platform challenges.'"
+          ],
+          "explanation": "Option 1 uses BLUF (Bottom Line Up Front), clarifying the required action, cost, deadline, and risk in a single glance."
+        },
+        "ar": {
+          "question": "محتاج موافقة ضرورية من مديرك على تجديد اشتراك برنامج مهم، إيه أول جملة تبدأ بيها الإيميل؟",
+          "options": [
+            "'مطلوب اعتماد: محتاجين موافقتك على تجديد السيستم بـ 5000 جنيه قبل الساعة 3 العصر لتجنب انقطاع الخدمة.'",
+            "'يا رب يكون أسبوعك لطيف! كنت حابب أشاركك ملخص سريع لاستخدامنا للبرنامج الربع ده...'",
+            "'ممكن تبص بصه سريعة عالمرفقات وتقولي رأيك إيه أول ما تفضى؟'",
+            "'إمبارح قعدنا مع فريق الدعم الفني وراجعنا المشاكل اللي واجهتنا كلها في الشهور اللي فاتت.'"
+          ],
+          "explanation": "الاختيار الأول بيحط الزتونة في أول سطر: الإجراء المطلوب، المبلغ، الميعاد النهائي، والنتيجة لو متعملش، وده اللي بيخلي الرد فوري."
+        }
+      }
+    },
+    {
+      "id": "2026-12-18_learning_immediate-retrieval-test",
+      "created_at": "2026-12-18T12:03:04.184605+00:00",
+      "topic": "learning",
+      "tags": [
+        "memory",
+        "study-hacks",
+        "retention"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Close the Book and Write 3 Bullet Points",
+        "hook": "You highlight half a book and feel smart. A week later, you remember zero. Highlighting is passive; retrieval is muscle building.",
+        "action": "As soon as you finish a chapter, video, or article, look away from the screen and write down the top 3 ideas from pure memory before checking your notes.",
+        "key_phrase": "Without looking: what are the 3 big takeaways I just learned?",
+        "when": "Right after finishing any article, chapter, podcast, or training module.",
+        "why": "Memory isn't formed by consuming information; it's reinforced by the mental strain of pulling it out of long-term storage (the testing effect).",
+        "example": "Alex read a 30-page market report. Instead of re-reading his highlights, he closed his laptop and scribbled down the 3 core risks from memory. A month later in a board meeting, he recalled every detail effortlessly.",
+        "mistake": "Re-reading and highlighting, which creates the illusion of mastery without building memory."
+      },
+      "ar": {
+        "title": "اقفل الكتاب واكتب 3 نقط من الذاكرة",
+        "hook": "بتفضل تلوّن بالماركر في الكتاب وتحس إنك فاهم، وبعد أسبوع تكتشف إنك ناسي كل حاجة! التظليل وهم.. الاسترجاع هو الحل.",
+        "action": "أول ما تخلص مقال، كورس، أو فصل من كتاب، اقفل الشاشة تماماً واكتب أهم 3 نقط فهمتهم من دماغك من غير ما تبص في المصدر.",
+        "key_phrase": "من غير ما أبص.. إيه أهم 3 حاجات طلعت بيهم دلوقتي؟",
+        "when": "فوراً بعد ما تخلص قراية مقال مهم، أو حلقة بودكاست، أو فيديو تعليمي.",
+        "why": "المخ مبيثبتش المعلومة وإنت بتستقبلها، بيثبتها لما يعصر نفسه عشان يسترجعها من الذاكرة (مبدأ اسمه جهد الاسترجاع).",
+        "example": "مصطفى قرأ تقرير تسويقي مهم. بدل ما يعيد قرايته، قفل اللابتوب وكتب النقط الأساسية على ورقة بيضا من دماغه. بعد شهر في اجتماع الشركة، كان الوحيد اللي حافظ الأرقام وفاهمها.",
+        "mistake": "إنك تعيد قراية وتلوين الكلام، وده بيديك إحساس خادع بالفهم وأنت مش حافظ أي حاجة بجد."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You just spent 40 minutes watching a technical tutorial. What guarantees the highest long-term retention?",
+          "options": [
+            "Re-watching the difficult segments at 1.5x speed immediately.",
+            "Highlighting and categorizing your typed notes into a clean color-coded doc.",
+            "Sharing the video link with a colleague and saving it to your bookmarks.",
+            "Closing the screen and summarizing the 3 core steps on paper completely from memory."
+          ],
+          "explanation": "Active retrieval forces your brain to reconstruct pathways without clues, building durable retention far superior to passive re-reading or formatting notes."
+        },
+        "ar": {
+          "question": "لسه مخلص فيديو تعليمي مدته 40 دقيقة عن مهارة جديدة. إيه أكتر حاجة تضمن إن المعلومة تثبت في دماغك لسنين؟",
+          "options": [
+            "إنك تعيد مشاهدة الأجزاء الصعبة فوراً بسرعة 1.5x.",
+            "إنك تلون النوتس بتاعتك وتنسقها بألوان مختلفة في فايل جديد.",
+            "إنك تبعت لينك الفيديو لزميلك وتحفظه في المفضلة عندك.",
+            "إنك تقفل الفيديو تماماً وتكتب أهم 3 خطوات على ورقة بيضا من ذاكرتك بس."
+          ],
+          "explanation": "الاسترجاع النشط بيجبر المخ إنه يبني مسارات عصبية للمعلومة عشان يجيبها من غير غش، وده أقوى بمراحل من التظليل أو مجرد إعادة المشاهدة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-18_meetings_outcome-based-meeting-titles",
+      "created_at": "2026-12-18T12:03:04.184605+00:00",
+      "topic": "meetings",
+      "tags": [
+        "productivity",
+        "leadership",
+        "time-management"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Name Meetings by Their Decision, Not Topic",
+        "hook": "When an invite says 'Catch-up on Project X,' attendees show up to chat for an hour. When it specifies the decision, it finishes in 15 minutes.",
+        "action": "Ban topic titles. Write calendar invites with a verb and the concrete outcome required by the end of the call.",
+        "key_phrase": "Decide on Q4 hiring plan (3 options) instead of Q4 Team Discussion.",
+        "when": "Setting up any internal meeting or calendar invite with more than 2 people.",
+        "why": "Topics encourage endless rambling because there is no finish line. An outcome creates a shared finish line that naturally terminates the discussion.",
+        "example": "David replaced 'Product sync' with 'Pick release date: Nov 1st vs Nov 15th'. The team debated the two dates directly and ended the 45-minute meeting in 18 minutes.",
+        "mistake": "Titling meetings with vague nouns like 'Sync,' 'Touchbase,' or 'Marketing update' without an objective."
+      },
+      "ar": {
+        "title": "سمّي الاجتماع بالقرار المطلوب مش بالموضوع",
+        "hook": "لما تبعت دعوة مكتوب فيها 'مناقشة مشروع س'، الناس بتيجي تدردش ساعة. لما تكتب القرار المطلوب بالظبط، الميتنج بيخلص في ربع ساعة.",
+        "action": "امنع العناوين العايمة في الكالندر. اكتب عنوان الميتنج يبدأ بفعل والنتيجة المحددة اللي لازم نخرج بيها قبل ما نقفل.",
+        "key_phrase": "اعتماد ميزانية الإعلانات لشهر 10 (بين خيارين) بدل مناقشة إعلانات شهر 10.",
+        "when": "وأنت بتبعت أي دعوة لاجتماع فيه أكتر من شخصين.",
+        "why": "المواضيع العامة بتفتح كلام ورغي ملوش نهاية، لكن تحديد 'القرار المطلوب' بيحط خط نهاية واضح يخلي الكل يركز عليه.",
+        "example": "تامر غير عنوان اجتماعه من 'متابعة المنتج' لـ 'اختيار معاد الإطلاق: 1 ولا 15 نوفمبر'. الفريق دخل اتكلم في النقطتين دول بس وخلصوا اجتماع الـ 45 دقيقة في 18 دقيقة.",
+        "mistake": "تسمية الميتنج بكلمات مطاطة زي 'متابعة سريعة'، 'دردشة'، أو 'تحديثات الشغل' من غير هدف ملموس."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Which of the following calendar invites is most likely to produce a fast, productive meeting?",
+          "options": [
+            "'Bi-weekly Marketing Catch-up & Brainstorm'",
+            "'Decision: Select Vendor A vs Vendor B for CRM Migration'",
+            "'Project Alpha Updates & Status Discussion'",
+            "'Open Forum: Team Q3 Feedback Session'"
+          ],
+          "explanation": "Option 2 names the exact decision needed. People arrive ready to compare the two vendors, and the meeting ends immediately once chosen."
+        },
+        "ar": {
+          "question": "أنهي عنوان اجتماع من دول هيخلي الميتنج سريع ومثمر وميضيعش وقت الفريق؟",
+          "options": [
+            "'قعدة عصف ذهني ومتابعة دورية للتسويق'",
+            "'قرار: اختيار شركة س أو ص لتنفيذ السيستم الجديد'",
+            "'تحديثات ومناقشة تطورات مشروع ألفا'",
+            "'مساحة مفتوحة: مناقشة آراء الفريق في الربع تالت'"
+          ],
+          "explanation": "العنوان التاني بيحدد 'القرار' المطلوب بالظبط، فالكل هيدخل محضر مقارنة بين الشركتين والميتنج هيخلص أول ما يختاروا واحدة."
+        }
+      }
+    }
+  ]
+}

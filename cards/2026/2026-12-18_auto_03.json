@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-18_auto_03",
+  "created_at": "2026-12-18T12:09:09.156196+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-18_psychology_ask-small-favor",
+      "created_at": "2026-12-18T12:09:09.156196+00:00",
+      "topic": "psychology",
+      "tags": [
+        "rapport",
+        "office-politics",
+        "influence"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Win Over a Skeptic by Asking for a Tiny Favor",
+        "hook": "Colleague cold-shouldering you? Compliments feel fake. Instead, ask them for an effortless favor.",
+        "action": "Ask for a trivial piece of advice or a physical item that costs them zero effort. Thank them warmly and leave it at that.",
+        "key_phrase": "Could I borrow that marker for two minutes?",
+        "when": "When working with someone standoffish or suspicious of your motives.",
+        "why": "Cognitive dissonance: their brain reasons that we only help people we like, so helping you subconsciously warms them up.",
+        "example": "\"Hey Kareem, quick question—how did you sort those raw leads yesterday? Mind showing me that shortcut?\" Kareem shares it, feels valued, and visibly softens in the next meeting.",
+        "mistake": "Over-complimenting them or trying too hard to please, which triggers defensiveness."
+      },
+      "ar": {
+        "title": "عايز حد يتقبلك؟ اطلب منه خدمة صغيرة",
+        "hook": "زميلك في الشغل بيتجاهلك أو مش طايقك؟ متجريش تمدحه، اطلب منه طلب تافه هيخليه يغير رأيه فيك لا إرادياً.",
+        "action": "اطلب منه نصيحة سريعة في تخصصه أو قلم يستلفه دقيقتين. اشكره ببساطة وسيبه يكمل يومه.",
+        "key_phrase": "ممكن أسلف القلم ده منك دقيقتين بس؟",
+        "when": "لما تلاقي زميل قافل منك ومش مرتاحلك بدون سبب واضح.",
+        "why": "المخ مبيحبش التناقض: لما يقدم لك خدمة، عقله الباطن بيقنعه إنه ساعدك عشان هو متقبلك ومرتاحلك.",
+        "example": "\"يا كريم، بعد إذنك.. الحركة اللي عملتها في شيت الإكسيل دي طلعت مظبوطة إزاي؟ وريهالي كدة في ثانية.\" كريم شرحها وحس بتقدير، وبدأ يعامله بلطف بعدها.",
+        "mistake": "إنك تفضل تمدحه بشكل مبالغ فيه فيحسك بتجامله أو بتتمصلح عليه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A senior peer seems guarded around you. What is the fastest way to lower their guard?",
+          "options": [
+            "Send them an unsolicited coffee to break the ice.",
+            "Ask them for a very quick piece of technical advice they can answer instantly.",
+            "Give them a public shout-out in the general Slack channel.",
+            "Confront them directly about why they seem distant."
+          ],
+          "explanation": "Asking for a small, easily granted favor or micro-advice engages the Benjamin Franklin effect without putting them on the defensive."
+        },
+        "ar": {
+          "question": "زميل أقدم منك واخد منك جنب وقافل في المعاملة. إيه أحسن تصرف يخليه يهدى ناحيتك؟",
+          "options": [
+            "تجيبله كوباية قهوة من غير مناسبة كنوع من كسر الجليد.",
+            "تسأله عن نصيحة فنية سريعة يقدر يجاوبها في ثواني.",
+            "تمدحه في شات الشغل العام قدام كل التيم.",
+            "تواجهه فوراً وتسأله ليه واخد منك موقف."
+          ],
+          "explanation": "طلب خدمة صغيرة أو نصيحة سريعة بيخلي عقله يحس بتقدير وبيلغي التنافسية من غير ما يحس إنك بتتملق."
+        }
+      }
+    },
+    {
+      "id": "2026-12-18_business_pre-mortem-kickoff",
+      "created_at": "2026-12-18T12:09:09.156196+00:00",
+      "topic": "business",
+      "tags": [
+        "project-management",
+        "client-retention",
+        "risk"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Run a Client Pre-Mortem in Kickoff Meetings",
+        "hook": "Clients smile during kickoffs, but behind that smile is sheer terror that you'll drop the ball.",
+        "action": "Open the risk conversation by assuming disaster has already happened, then ask everyone to brainstorm why.",
+        "key_phrase": "Let's imagine it's six months from now and this project completely bombed. What went wrong?",
+        "when": "During the first onboarding or project kickoff call with a new client.",
+        "why": "It removes the stigma of being negative and exposes hidden bottlenecks before contracts and budgets get burned.",
+        "example": "Agency: \"Imagine it's December and we missed our targets. What killed us?\" Client: \"Honestly? Our legal team usually takes three weeks to approve copies.\" Bottleneck found on day one.",
+        "mistake": "Only discussing best-case scenarios and leaving silent worries unspoken."
+      },
+      "ar": {
+        "title": "اجتماع الكارثة قبل ما تبدأ المشروع",
+        "hook": "العميل بيبتسم في أول اجتماع للمشروع، بس في سره مرعوب إن فلوسه تضيع. ارمي القنبلة دي عشان تكسب ثقته.",
+        "action": "افترضوا مع بعض إن المشروع فشل فشل ذريع، واسأل الكل بصراحة إيه اللي وصلنا للنتيجة دي.",
+        "key_phrase": "تعالوا نتخيل إننا بعد 6 شهور والمشروع باظ تماماً، تفتكروا إيه اللي ورطنا؟",
+        "when": "في أول اجتماع انطلاق لأي مشروع جديد مع عميل أو إدارة تانية.",
+        "why": "بيشيل الحرج عن الناس ويخليهم يقولوا مخاوفهم الحقيقية اللي مكنوش هيتكلموا فيها لو الأجواء وردية.",
+        "example": "أحمد للعميل: \"لو المشروع فشل، تتوقع إيه السبب؟\" العميل: \"بصراحة، الإدارة القانونية عندنا بتاخد شهر عشان تمضي أي تصميم.\" كدة حطوا إيدهم على المشكلة من أول يوم.",
+        "mistake": "إنك ترسم صورة وردية وتهرب من مناقشة المخاوف والمطبات الواقعية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "Why is asking 'Imagine this project failed—what caused it?' better than asking 'What risks do you see?'",
+          "options": [
+            "It scares the client into giving you full control.",
+            "It lets you blame external factors if things go wrong later.",
+            "It frees people to voice pessimistic truths without sounding unsupportive.",
+            "It proves your agency has never failed a project before."
+          ],
+          "explanation": "Framing the failure as a hypothetical certainty removes social pressure, allowing participants to state hard truths safely."
+        },
+        "ar": {
+          "question": "ليه سؤال 'تخيلوا المشروع فشل، إيه السبب؟' أحسن بكتير من 'إيه المخاطر اللي شايفينها؟'؟",
+          "options": [
+            "عشان يخوف العميل ويسيبلك التحكم الكامل في الشغل.",
+            "عشان تثبت إن الغلط لو حصل هيكون من أسباب خارجية.",
+            "عشان بيدي مساحة للكل يقول مخاوفه الصعبة بدون ما يتحسب إنه متشائم أو بيعطل الشغل.",
+            "عشان يبين للعميل إنك عمرك ما غلطت قبل كدة."
+          ],
+          "explanation": "افتراض الفشل كأمر واقع خيالي بيكسر حاجز الإحراج، وبيخلي الكل يتكلم عن المشاكل الحقيقية اللي مكسوفين يقولوها."
+        }
+      }
+    },
+    {
+      "id": "2026-12-18_career_monthly-micro-feedback",
+      "created_at": "2026-12-18T12:09:09.156196+00:00",
+      "topic": "career",
+      "tags": [
+        "performance",
+        "one-on-one",
+        "growth"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask for 'One Adjustment' Every 30 Days",
+        "hook": "Waiting for your annual review to find out what your boss thinks of you is professional Russian roulette.",
+        "action": "At the end of your monthly one-on-one, ask for exactly one behavior or output to modify over the next four weeks.",
+        "key_phrase": "What’s one thing I should do differently this month to make your life easier?",
+        "when": "The last two minutes of your monthly check-in with your manager.",
+        "why": "Generic questions get generic 'you're doing great' answers; asking for one specific pivot forces actionable candor.",
+        "example": "Sarah: \"What's one thing I should tweak this month?\" Boss: \"Send shorter recap emails. Two bullets max.\" Sarah fixes it immediately; no nasty surprise in December.",
+        "mistake": "Asking vague questions like 'How am I doing?' which always triggers safe, useless praise."
+      },
+      "ar": {
+        "title": "سؤال شهري لمديرك يحميك من مفاجآت التقييم",
+        "hook": "إنك تستنى تقييم آخر السنة عشان تعرف رأي مديرك فيك، دي مخاطرة ملهاش أي لزمة وممكن تضيع ترقيتك.",
+        "action": "في آخر مكالمة أو اجتماع شهري مع مديرك، اطلب تعديل واحد بس تعمله في شغلك الشهر الجاي.",
+        "key_phrase": "إيه الحاجة الوحيدة اللي لو غيرتها الشهر ده هتسهل شغلك أكتر؟",
+        "when": "في آخر دقيقتين من اجتماع المتابعة الفردي بتاع كل شهر.",
+        "why": "الأسئلة العامة بتجيب ردود دبلوماسية؛ طلب تعديل واحد محدد بيجبر المدير يفكر ويديك توجيه واقعي يتنفذ فوراً.",
+        "example": "نادر سأل مديره: \"إيه اللي محتاج أعدله الشهر ده؟\" مديره قاله: \"قلل تفاصيل تقاريرك شوية وخليها نقطتين في وش الشيت.\" نادر عدلها وارتاح من أي انتقاد.",
+        "mistake": "إنك تسأل 'أنا أدائي إيه عموماً؟' فالمدير يريح نفسه ويقولك 'كله تمام يا وحش'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Which question is most likely to extract honest, high-impact feedback from a busy manager?",
+          "options": [
+            "\"What is one specific thing I could do differently this month to improve my output?\"",
+            "\"Are you satisfied with my recent performance overall?\"",
+            "\"Do you think I'm on track for a promotion this cycle?\"",
+            "\"Let me know whenever you see anything wrong with my work.\""
+          ],
+          "explanation": "Asking for one specific adjustment lowers the social friction of criticizing you and yields concrete, testable direction."
+        },
+        "ar": {
+          "question": "أنهي سؤال من دول هيجيبلك نقد مفيد وصريح من مديرك بدون مجاملة؟",
+          "options": [
+            "\"إيه الحاجة المحددة اللي لو عدلتها الشهر ده تفرق في شغلي معاك؟\"",
+            "\"حضرتك راضي عن أدائي الفترة اللي فاتت عموماً؟\"",
+            "\"شايف إني ماشي كويس في سكة الترقية ولا لأ؟\"",
+            "\"لو شوفت أي حاجة غلط في شغلي في أي وقت ابقى قولي.\""
+          ],
+          "explanation": "طلب تعديل واحد ومحدد بيقلل الحرج عند المدير وبيخليه يديك معلومة عملية تعرف تطبقها وتصلحها فوراً."
+        }
+      }
+    },
+    {
+      "id": "2026-12-18_communication_accusation-audit",
+      "created_at": "2026-12-18T12:09:09.156196+00:00",
+      "topic": "communication",
+      "tags": [
+        "difficult-conversations",
+        "conflict",
+        "framing"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Diffuse Hostility by Listing the Worst First",
+        "hook": "When you know someone is about to get angry, trying to sugarcoat the news only pours gasoline on the fire.",
+        "action": "Name all the terrible things they are probably thinking about you before you deliver the bad news.",
+        "key_phrase": "You're probably going to think I’m disorganized, unreliable, and wasting your time, but...",
+        "when": "Delivering delays, budget overruns, or renegotiating an agreed deliverable.",
+        "why": "Stating their negative thoughts aloud deflates their emotional charge; arguing against you would force them to defend you.",
+        "example": "\"Omar, you're going to think I'm completely careless. The shipment was held at customs because I missed an export code. Here is how I’m resolving it today.\" Omar exhales: \"Okay, at least you're on top of it.\"",
+        "mistake": "Starting with excuses or trying to minimize the error before stating it."
+      },
+      "ar": {
+        "title": "قول أسوأ اتهام ضد نفسك قبل ما هما يقولوه",
+        "hook": "لو عارف إن العميل أو المدير هيثور، محاولتك إنك تبرر أو تجمل الكلام بتخليه يتعصب أكتر.",
+        "action": "سمّي كل الأفكار السلبية والوحشة اللي هو بيفكر فيها عنك بصوت عالي قبل ما تقول الخبر السيء.",
+        "key_phrase": "أنت غالباً هتشوفني شخص مهمل وغير ملتزم ومضيع وقتك، بس...",
+        "when": "لما تكون رايح تقول خبر وحش، زي تأخير تسليم أو غلطة اتعملت في الشغل.",
+        "why": "لما تنطق الاتهامات بلسانك بتسحب قوتها؛ الطرف التاني بيبطل يفكر يهاجمك وبيبدأ يفكر معاك في الحل.",
+        "example": "\"يا أستاذ طارق، حضرتك هتشوفني مستهتر، الديزاين هيتأخر يومين لأن المقاسات طلعت محتاجة تعديل من جهتي. ده اللي بعمله دلوقتي عشان ألحق الوقت.\" طارق هدي وقاله: \"تمام، المهم تلحقها.\"",
+        "mistake": "إنك تبدأ بمبررات خارجية وأعذار تافهة فتحسسهم إنك بتهرب من المسؤولية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You made a scheduling mistake that pushes back a launch by two days. How do you start the update to leadership?",
+          "options": [
+            "\"Our vendor delayed the final files, so launch is pushed back slightly.\"",
+            "\"Good news: the final product is looking great despite a minor calendar tweak.\"",
+            "\"I have bad news, but please don't get upset until I explain the background.\"",
+            "\"You're going to feel like I dropped the ball on timing here, and you're right. We're two days late.\""
+          ],
+          "explanation": "Owning the harshest judgment immediately disarms anger and moves the conversation straight into problem-solving."
+        },
+        "ar": {
+          "question": "غلطت في الجدول الزمني وتأخر تسليم المشروع يومين. هتبدأ إيميلك للإدارة بإيه؟",
+          "options": [
+            "\"المورد الخارجي اتأخر في الملفات فبالتالي اتأخرنا حاجة بسيطة.\"",
+            "\"الأخبار كويسة والشغل طالع ممتاز، بس فيه تعديل بسيط في المواعيد.\"",
+            "\"عندي خبر مش حلو، بس لو سمحتوا متتعصبوش غير لما تسمعوا الظروف.\"",
+            "\"غالباً هتشوفوني قصرت جداً في ضبط الميعاد، والحق معاكم. إحنا متأخرين يومين، وده الحل.\""
+          ],
+          "explanation": "الاعتراف المباشر بأسوأ سيناريو اتهامي بيمتص الغضب فوراً ويخلي الإدارة تركز على الحل بدل ما تركز في اللوم."
+        }
+      }
+    },
+    {
+      "id": "2026-12-18_decision_making_two-way-door",
+      "created_at": "2026-12-18T12:09:09.156196+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "speed",
+        "heuristics",
+        "leadership"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the Two-Way Door Rule to Cut Overthinking",
+        "hook": "Most teams crawl at a snail's pace because they treat tiny, fixable choices like life-or-death crises.",
+        "action": "Ask if the decision can be easily reversed in 48 hours. If yes, decide in under 5 minutes without a committee.",
+        "key_phrase": "Is this a one-way door or a two-way door? If it's two-way, let's ship it and adjust.",
+        "when": "When stalled on pricing tests, email subject lines, landing page layouts, or minor policy changes.",
+        "why": "High velocity beats perfect analysis for reversible decisions; real-world data teaches faster than theoretical debate.",
+        "example": "Team debated a landing page button color for 45 minutes. Lead: \"Can we change it back tomorrow? Yes? Two-way door. Launch blue now, review metrics Friday.\"",
+        "mistake": "Calling meetings and drafting consensus memos for decisions that take five minutes to undo."
+      },
+      "ar": {
+        "title": "قاعدة البابين: ازاي تاخد قرار في 5 دقايق",
+        "hook": "أكتر حاجة بتعطل الشركات وتقتل السرعة إن الناس بتعامل القرارات التافهة كأنها مسألة حياة أو موت.",
+        "action": "اسأل نفسك: لو القرار ده طلع غلط، نقدر نرجع فيه خلال 48 ساعة؟ لو الإجابة أه، خده في 5 دقايق بدون اجتماعات.",
+        "key_phrase": "هو القرار ده باب باتجاه واحد ولا بابين ونقدر نرجع؟ لو بابين، يلا نجرب حالاً.",
+        "when": "لما تلاقي التيم واقف ومحتار في شكل إعلان، تيست تسعير بسيط، أو صياغة إيميل.",
+        "why": "القرارات اللي تقدر ترجع فيها بتحتاج سرعة مش دقة؛ التجربة الواقعية بتديك أرقام حقيقية أسرع من ألف اجتماع.",
+        "example": "التيم قاعد يتخانق على لون زرار الشراء نص ساعة. المدير: \"لو اللون طلع وحش، نعرف نغيره بكرة الصبح؟ أه؟ يبقى ننزله بالأزرق دلوقتي ونشوف الأرقام الجمعة.\"",
+        "mistake": "إنك تفتح اجتماعات وتطلب موافقات طويلة على قرارات عادية ممكن تتصلح بضغطة زرار."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Which of the following is a classic 'two-way door' decision that should be made quickly?",
+          "options": [
+            "Signing a 5-year non-cancelable commercial office lease.",
+            "Testing a new pricing page headline for 72 hours.",
+            "Selling 25% equity in your company to an outside investor.",
+            "Firing your head of engineering during a major crisis."
+          ],
+          "explanation": "A headline test can be undone or adjusted in minutes with zero irreversible damage, making endless debate a waste of time."
+        },
+        "ar": {
+          "question": "أنهي قرار من دول يعتبر 'باب باتجاهين' ومفروض يتاخد في دقايق معدودة؟",
+          "options": [
+            "إمضاء عقد إيجار مقر للشركة لمدة 5 سنين غير قابل للإلغاء.",
+            "تجربة عنوان جديد لصفحة البيع لمدة 3 أيام.",
+            "بيع 25% من أسهم شركتك لمستثمر خارجي.",
+            "طرد مدير التكنولوجيا أثناء أزمة تقنية في السيستم."
+          ],
+          "explanation": "تغيير عنوان في صفحة بيع تقدر ترجعه في ثانية لو منفعش، فالمناقشة الطويلة فيه مضيعة للوقت والجهد."
+        }
+      }
+    }
+  ]
+}
