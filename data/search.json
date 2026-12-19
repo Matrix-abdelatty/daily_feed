@@ -1,5 +1,365 @@
 [
   {
+    "id": "2026-12-19_sales_negative-reverse-selling",
+    "number": 478,
+    "patch_number": 100,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "discovery",
+      "objections",
+      "closing"
+    ],
+    "created_at": "2026-12-19T11:41:02.602399+00:00",
+    "file": "cards/2026/2026-12-19_auto_03.json",
+    "en": {
+      "title": "Disarm hesitant buyers by gently pushing them away",
+      "hook": "Ever notice how hard people pull back when you tug on a rope? Sales pitches work the exact same way.",
+      "key_phrase": "Honestly, this might be overkill for your team right now. Should we just table this?"
+    },
+    "ar": {
+      "title": "اكسب الزبون المتردد بإنك ترجع خطوة لورا",
+      "hook": "عارف لعبة شد الحبل؟ أول ما بتشد جامد، التاني بيشد في الاتجاه المعاكس. في البيع بالظبط نفس الفكرة.",
+      "key_phrase": "بصراحة، حاسس إن الحل ده ممكن يكون زيادة عن احتياجكم دلوقتي.. تحب نأجل الكلام؟"
+    }
+  },
+  {
+    "id": "2026-12-19_decision_making_pre-mortem-exercise",
+    "number": 477,
+    "patch_number": 100,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "risk-management",
+      "strategy",
+      "planning"
+    ],
+    "created_at": "2026-12-19T11:41:02.602399+00:00",
+    "file": "cards/2026/2026-12-19_auto_03.json",
+    "en": {
+      "title": "Kill disastrous projects before launch using a Pre-Mortem",
+      "hook": "Post-mortems are medical autopsies for failed projects. A pre-mortem prevents the death while the patient is still alive.",
+      "key_phrase": "Let's assume this project failed horribly next year. What caused it?"
+    },
+    "ar": {
+      "title": "اكشف كوارث المشروع قبل ما تبدأ بأسلوب (التشريح المسبق)",
+      "hook": "اجتماع تقييم الفشل (Post-Mortem) زي تشريح الجثة بعد الوفاة؛ التشريح المسبق بينقذ المريض وهو لسه عايش.",
+      "key_phrase": "افترضوا إن المشروع ده بعد سنة فشل فشل ذريع.. يا ترى إيه السبب الحقيقي؟"
+    }
+  },
+  {
+    "id": "2026-12-19_communication_labeling-defensiveness",
+    "number": 476,
+    "patch_number": 100,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "conflict-resolution",
+      "empathy",
+      "de-escalation"
+    ],
+    "created_at": "2026-12-19T11:41:02.602399+00:00",
+    "file": "cards/2026/2026-12-19_auto_03.json",
+    "en": {
+      "title": "Defuse defensive colleagues by labeling their silent emotion",
+      "hook": "Telling an upset coworker 'Calm down' works about as well as throwing gasoline on a house fire.",
+      "key_phrase": "It feels like you're carrying the brunt of this delay and feeling unsupported."
+    },
+    "ar": {
+      "title": "هدي عصبية زميلك بإنك تسمي مشاعره بوضوح",
+      "hook": "إنك تقول لواحد متعصب في الشغل 'اهدى بس وصلي على النبي' زي بالظبط اللي بيطفي حريقة ببنزين.",
+      "key_phrase": "شكلك حاسس إنك شايل الليلة لوحدك ومفيش حد واقف في ضهرك."
+    }
+  },
+  {
+    "id": "2026-12-19_career_brag-sheet-checkin",
+    "number": 475,
+    "patch_number": 100,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "promotion",
+      "visibility",
+      "performance-review"
+    ],
+    "created_at": "2026-12-19T11:41:02.602399+00:00",
+    "file": "cards/2026/2026-12-19_auto_03.json",
+    "en": {
+      "title": "Send a monthly progress snapshot before annual reviews",
+      "hook": "Managers don't forget your achievements out of malice; they forget because their own inbox is burning.",
+      "key_phrase": "Quick monthly recap so you don't have to chase down my numbers for reporting."
+    },
+    "ar": {
+      "title": "ابعت لمديرك ملخص إنجاز شهري قبل التقييم السنوي",
+      "hook": "المدير مش بينسى إنجازاتك عشان شخص وحش، هو بينسى عشان غرقان في مشاكله وإيميلاته الخاصة.",
+      "key_phrase": "ملخص سريع لآخر الشهر عشان يسهل عليك كتابة التقارير من غير ما تدور ورايا."
+    }
+  },
+  {
+    "id": "2026-12-19_business_capacity-pricing",
+    "number": 474,
+    "patch_number": 100,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "profitability",
+      "consulting"
+    ],
+    "created_at": "2026-12-19T11:41:02.602399+00:00",
+    "file": "cards/2026/2026-12-19_auto_03.json",
+    "en": {
+      "title": "Raise prices by pricing your calendar, not your scope",
+      "hook": "A busy agency owner was fully booked, working 70 hours a week, and still broke at the end of the month.",
+      "key_phrase": "We only onboard two new partners this quarter to protect delivery quality."
+    },
+    "ar": {
+      "title": "ارفع سعرك لما جدولك يتملي مش لما تعوز فلوس",
+      "hook": "صاحب شركة خدمات شغال 70 ساعة في الأسبوع وعنده عملاء كتير، بس في آخر الشهر مفيش أرباح تكفي.",
+      "key_phrase": "إحنا بناخد عميلين اتنين بس الربع ده عشان نحافظ على جودة الشغل للكل."
+    }
+  },
+  {
+    "id": "2026-12-19_sales_revive-ghosted-leads",
+    "number": 473,
+    "patch_number": 99,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "closing",
+      "followup"
+    ],
+    "created_at": "2026-12-19T11:37:06.057818+00:00",
+    "file": "cards/2026/2026-12-19_auto_02.json",
+    "en": {
+      "title": "Revive Ghosted Deals with a One-Liner",
+      "hook": "You sent a tailored proposal, followed up twice, and got dead silence. Stop writing essays. Send one 7-word question.",
+      "key_phrase": "Have you given up on this project?"
+    },
+    "ar": {
+      "title": "صَحّي العميل اللي طنّشك بسؤال واحد",
+      "hook": "بعت عرض سعر محترم، تابعت مرتين، وفص ملح وداب؟ بطل تبعت مقالات، ابعتله سؤال واحد من ست كلمات.",
+      "key_phrase": "هل صرفت نظر تماماً عن المشروع ده؟"
+    }
+  },
+  {
+    "id": "2026-12-19_psychology_ask-advice-not-feedback",
+    "number": 472,
+    "patch_number": 99,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "psychology",
+      "career",
+      "leadership"
+    ],
+    "created_at": "2026-12-19T11:37:06.057818+00:00",
+    "file": "cards/2026/2026-12-19_auto_02.json",
+    "en": {
+      "title": "Ask for Advice, Never for Feedback",
+      "hook": "Asking colleagues for 'feedback' transforms them into evaluators hunting for mistakes. Swap one word, and they instantly become your co-pilots.",
+      "key_phrase": "What advice would you give me to make this stronger?"
+    },
+    "ar": {
+      "title": "اطلب نصيحة، وبطل تطلب 'فيدباك'",
+      "hook": "أول ما تطلب من حد 'فيدباك'، عقله بيتحول لقاضي بيدورلك على أي غلطة. غيّر كلمة واحدة بس، وهتخليه شريك معاك في النجاح.",
+      "key_phrase": "إيه نصيحتك ليا عشان أخلّي الشغل ده أقوى؟"
+    }
+  },
+  {
+    "id": "2026-12-19_productivity_ugly-first-draft",
+    "number": 471,
+    "patch_number": 99,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "focus",
+      "deepwork"
+    ],
+    "created_at": "2026-12-19T11:37:06.057818+00:00",
+    "file": "cards/2026/2026-12-19_auto_02.json",
+    "en": {
+      "title": "Beat Procrastination with the 'Ugly Draft'",
+      "hook": "You are rarely avoiding difficult tasks; you are avoiding the fear of producing mediocre work. Break the trance by intentionally creating garbage.",
+      "key_phrase": "I am intentionally writing a completely terrible version right now."
+    },
+    "ar": {
+      "title": "اهزم التسويف بـ 'المسودة المعفنة'",
+      "hook": "أنت في الغالب مش بتأجل التاسك عشان تقيلة، أنت بتأجلها عشان خايف تطلع نتيجة عادية. اكسر الخوف ده بإنك تتعمد تطلع أسوأ نسخة.",
+      "key_phrase": "أنا دلوقتي بكتب أسوأ نسخة ممكنة ومسموحلي أغلط براحتي."
+    }
+  },
+  {
+    "id": "2026-12-19_persuasion_freedom-to-choose",
+    "number": 470,
+    "patch_number": 99,
+    "topic": "persuasion",
+    "level": "beginner",
+    "tags": [
+      "persuasion",
+      "influence",
+      "communication"
+    ],
+    "created_at": "2026-12-19T11:37:06.057818+00:00",
+    "file": "cards/2026/2026-12-19_auto_02.json",
+    "en": {
+      "title": "Double Agreement by Granting Freedom to Refuse",
+      "hook": "Push someone to say yes, and their brain scrambles for a reason to say no. Give them explicit permission to walk away, and compliance spikes.",
+      "key_phrase": "Obviously, feel completely free to say no, but..."
+    },
+    "ar": {
+      "title": "زوّد نسبة موافقتهم بإنك تديهم حق الرفض",
+      "hook": "أول ما تحسس اللي قدامك إنه مجبر يوافق، رده التلقائي هيكون 'لأ'. عايز موافقته؟ اديله مخرج صريح للرفض قبل ما يقرر.",
+      "key_phrase": "طبعاً براحتك تماماً ترفض، بس..."
+    }
+  },
+  {
+    "id": "2026-12-19_negotiation_accusation-audit",
+    "number": 469,
+    "patch_number": 99,
+    "topic": "negotiation",
+    "level": "advanced",
+    "tags": [
+      "negotiation",
+      "conflict",
+      "persuasion"
+    ],
+    "created_at": "2026-12-19T11:37:06.057818+00:00",
+    "file": "cards/2026/2026-12-19_auto_02.json",
+    "en": {
+      "title": "Disarm Hostility with an Accusation Audit",
+      "hook": "Before dropping tough news or a steep demand, your instinct is to make excuses. Do the opposite: list the worst things they could think about you first.",
+      "key_phrase": "You are probably going to think we are being unreasonable and disorganized, but..."
+    },
+    "ar": {
+      "title": "فرّغ غضب اللي قدامك بـ 'جرد الاتهامات'",
+      "hook": "قبل ما تقول خبر وحش أو تطلب طلب تقيل، طبيعي بتميل للتبرير. اعمل العكس: انطق أسوأ اتهامات ممكن يفكروا فيها عنك بنفسك الأول.",
+      "key_phrase": "غالباً هتشوف إننا مش منظمين وبنطلب طلب مش منطقي، بس..."
+    }
+  },
+  {
+    "id": "2026-12-19_sales_name-the-silent-fear",
+    "number": 468,
+    "patch_number": 98,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "objections",
+      "closing",
+      "tactical-empathy"
+    ],
+    "created_at": "2026-12-19T11:33:15.922512+00:00",
+    "file": "cards/2026/2026-12-19_auto_01.json",
+    "en": {
+      "title": "Call out the unspoken fear before pushing for the close",
+      "hook": "Your demo went great. They nod along, then hit you with: 'Send us an email, we'll review it.' They aren't stalling on price; they fear internal chaos.",
+      "key_phrase": "It sounds like you're worried about the headache of switching systems and onboarding your team right now."
+    },
+    "ar": {
+      "title": "انطق الخوف المستخبي قبل ما تطلب إتمام البيعة",
+      "hook": "عرضت الشغل والعميل عمال يهز في دماغه ومبسوط، وفجأة قالك: 'تمام ابعتلنا إيميل وهندرسه'. هو مش معترض على السعر، هو خايف من وجع الدماغ اللي هيحصله جوه شركته.",
+      "key_phrase": "شكلك قلقان من فكرة تبديل السيستم ووجع دماغ تدريب التيم في التوقيت ده بالذات."
+    }
+  },
+  {
+    "id": "2026-12-19_psychology_the-two-minute-advice-request",
+    "number": 467,
+    "patch_number": 98,
+    "topic": "psychology",
+    "level": "beginner",
+    "tags": [
+      "rapport",
+      "persuasion",
+      "workplace-politics"
+    ],
+    "created_at": "2026-12-19T11:33:15.922512+00:00",
+    "file": "cards/2026/2026-12-19_auto_01.json",
+    "en": {
+      "title": "Win over a distant colleague by asking for tiny advice",
+      "hook": "Got a stakeholder who seems skeptical or cold toward you? Trying to impress them usually backfires. Ask them for micro-guidance instead.",
+      "key_phrase": "I saw how clean your team handled that client escalation—could I get your quick take on how to frame our project update?"
+    },
+    "ar": {
+      "title": "اكسب زميل بارد معاك بإنك تطلب منه نصيحة سريعة",
+      "hook": "عندك مدير أو زميل في الشغل معاملته ناشفة وحاسس إنه مش طايقك؟ كل ما تحاول تثبتله إنك شاطر هينفر أكتر. الحل تطلب رأيه في حاجة صغيرة.",
+      "key_phrase": "شوفت طريقتك المنظمة في حل مشكلة العميل اللي فات، ممكن آخد رأيك السريع أكتب إيميل المتابعة ده إزاي؟"
+    }
+  },
+  {
+    "id": "2026-12-19_money_automate-the-blind-skim",
+    "number": 466,
+    "patch_number": 98,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "personal-finance",
+      "saving",
+      "automation"
+    ],
+    "created_at": "2026-12-19T11:33:15.922512+00:00",
+    "file": "cards/2026/2026-12-19_auto_01.json",
+    "en": {
+      "title": "Save by automatically stealing from yourself on payday",
+      "hook": "Tracking every coffee on a spreadsheet never works. By day 25, your balance is mysteriously zero anyway. Rely on systems, not nightly willpower.",
+      "key_phrase": "Spend whatever is left over after saving; never save whatever is left over after spending."
+    },
+    "ar": {
+      "title": "حوش فلوسك بإنك تسرق نفسك أول ما المرتب ينزل",
+      "hook": "حوار إنك تسجل كل فنجان قهوة في نوتة مش هينفعك. بيجي يوم 25 في الشهر وتلاقي الحساب صفر برضو. متعتمدش على قوة إرادتك، اعتمد على السيستم.",
+      "key_phrase": "اصرف اللي يتبقى بعد ما تحوّش، مش تحوّش اللي يتبقى بعد ما تصرف."
+    }
+  },
+  {
+    "id": "2026-12-19_decision_making_the-ten-month-test",
+    "number": 465,
+    "patch_number": 98,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "emotional-regulation",
+      "clarity",
+      "biases"
+    ],
+    "created_at": "2026-12-19T11:33:15.922512+00:00",
+    "file": "cards/2026/2026-12-19_auto_01.json",
+    "en": {
+      "title": "Kill anxiety with the 10-minute vs. 10-month filter",
+      "hook": "Dreading sending that uncomfortable email or firing a toxic client? Your survival brain treats 10 minutes of social awkwardness like a tiger attack.",
+      "key_phrase": "Will this discomfort matter in 10 months, or will the consequence of avoiding it ruin my next 10 months?"
+    },
+    "ar": {
+      "title": "اكسر ترددك باختبار 'الـ 10 دقايق والـ 10 شهور'",
+      "hook": "مرعوب تبعت إيميل مواجهة أو تنهي شغل مع عميل متعب؟ مخك بيتعامل مع 10 دقايق إحراج أو توتر كأنها نهاية العالم وهتموت فيها.",
+      "key_phrase": "الإحراج ده هينتهي بعد 10 دقايق، لكن سكوتي عليه هيدمر راحتي الـ 10 شهور الجايين."
+    }
+  },
+  {
+    "id": "2026-12-19_business_park-scope-creep-phase-two",
+    "number": 464,
+    "patch_number": 98,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "scope-creep",
+      "freelancing",
+      "client-management"
+    ],
+    "created_at": "2026-12-19T11:33:15.922512+00:00",
+    "file": "cards/2026/2026-12-19_auto_01.json",
+    "en": {
+      "title": "Stop scope creep cold with the 'Phase 2' parking lot",
+      "hook": "Client: 'Can we just add this tiny filter?' Say no, and they feel shortchanged. Say yes, and you work 10 unpaid hours. There is a third way.",
+      "key_phrase": "That's a killer addition. Let's park it for Phase 2 right after next week's rollout so we don't risk the hard launch date."
+    },
+    "ar": {
+      "title": "وقف طلبات العميل الزيادة بحيلة 'المرحلة التانية'",
+      "hook": "العميل في نص المشروع: 'معلش ضيفلي بس الزرار والصفحة دي على الماشي'. لو قولت 'لأ' هيزعل، ولو قولت 'حاضر' هتشتغل أسبوعين ببلاش. فيه حل تالت أذكى بكثير.",
+      "key_phrase": "الفكرة دي ممتازة جداً وهتفرق، عشان كده هنركنها للمرحلة التانية بعد الإطلاق على طول عشان ميعاد تسليم الخميس ميتأخرش."
+    }
+  },
+  {
     "id": "2026-12-18_psychology_ask-small-favor",
     "number": 463,
     "patch_number": 97,

@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-19_auto_03",
+  "created_at": "2026-12-19T11:41:02.602399+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-19_sales_negative-reverse-selling",
+      "created_at": "2026-12-19T11:41:02.602399+00:00",
+      "topic": "sales",
+      "tags": [
+        "discovery",
+        "objections",
+        "closing"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Disarm hesitant buyers by gently pushing them away",
+        "hook": "Ever notice how hard people pull back when you tug on a rope? Sales pitches work the exact same way.",
+        "action": "When a prospect acts on the fence, give them permission to walk away. State calmly that your solution might actually be too much or not the right fit for them right now.",
+        "key_phrase": "Honestly, this might be overkill for your team right now. Should we just table this?",
+        "when": "When a prospect gives lukewarm answers or acts guarded during a discovery call.",
+        "why": "It eliminates sales resistance. When you stop chasing, their natural instinct flips from defending against a pitch to defending why they actually need you.",
+        "example": "Prospect: 'Yeah, it looks nice, but I'm just not sure.' You: 'Totally fair. Honestly, given your current volume, our platform might be overkill for you guys right now.' Prospect: 'Wait, no, our volume doubles next quarter, so we definitely need a system.'",
+        "mistake": "Doubling down with feature lists and discounts to convince someone who is pulling away."
+      },
+      "ar": {
+        "title": "اكسب الزبون المتردد بإنك ترجع خطوة لورا",
+        "hook": "عارف لعبة شد الحبل؟ أول ما بتشد جامد، التاني بيشد في الاتجاه المعاكس. في البيع بالظبط نفس الفكرة.",
+        "action": "لما تلاقي العميل متردد ومش متحمس، اديله مساحة ينسحب. قوله بهدوء وبكل ثقة إن الخدمة دي ممكن تكون زيادة عن احتياجه أو مش أنسب وقت ليها حالياً.",
+        "key_phrase": "بصراحة، حاسس إن الحل ده ممكن يكون زيادة عن احتياجكم دلوقتي.. تحب نأجل الكلام؟",
+        "when": "أول ما تلاقي العميل بيرد ببرود أو حاسس إنه خايف تلبسه بيعة في المكالمة.",
+        "why": "بتكسر حاجز الدفاع عنده فوراً. طول ما إنت بتطارد، هو بيهرب؛ أول ما ترجع لورا، هو اللي هيبدأ يبرر ليه هو محتاجك فعلاً.",
+        "example": "العميل: 'يعني.. السيستم لطيف بس مش عارف.' إنت: 'حقك تماماً، بصراحة بحجم الشغل الحالي عندكم، السيستم ده ممكن يبقى كبير ومكلف زيادة عن اللزوم.' العميل: 'لأ استنى، إحنا حجم شغلنا هيتضاعف الربع الجاي ومحتاجين ننظم الدنيا من دلوقتي!'",
+        "mistake": "إنك ترغي أكتر في المميزات وتعرض خصم فوري عشان تخليه يشتري بالعافية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A prospect sighing says: 'I like it, but I just don't know if we can pull this off.' What is the best response?",
+          "options": [
+            "'Trust me, our onboarding team guarantees you'll pull it off in 2 weeks.'",
+            "'What if I give you a 20% discount on the implementation fee?'",
+            "'That's fair. If your team is already stretched thin, maybe now isn't the right time to take this on?'",
+            "'Let me send you three case studies of clients who felt the same way.'"
+          ],
+          "explanation": "Giving them permission to say no removes sales pressure and forces them to evaluate if they truly want to solve the problem now, whereas pushing discounts or guarantees triggers defensiveness."
+        },
+        "ar": {
+          "question": "عميل قالك بنبرة تردد: 'الموضوع عاجبني، بس مش متأكد إذا كان فريقنا هيعرف ينفذه دلوقتي ولا لأ.' ترد بإيه؟",
+          "options": [
+            "'عيب عليك! فريق الدعم عندنا هيضمنلك التنفيذ في أسبوعين زمن.'",
+            "'طب إيه رأيك أعملك خصم 20% على مصاريف التشغيل؟'",
+            "'حقك تماماً.. لو الفريق مضغوط ومش هيستحمل، تفتكر الأحسن نأجل الموضوع خالص دلوقتي؟'",
+            "'هبعتلك 3 دراسات حالة لشركات تانية كانت خايفة من نفس النقطة.'"
+          ],
+          "explanation": "لما تديله الحق يرفض وتهدي اللعب، بتشيل ضغط البيع من عليه وبتخليه هو اللي يفكر بجد هل مستعد يحل المشكلة، عكس تقديم وعود أو خصومات بتخليه يقلق أكتر."
+        }
+      }
+    },
+    {
+      "id": "2026-12-19_business_capacity-pricing",
+      "created_at": "2026-12-19T11:41:02.602399+00:00",
+      "topic": "business",
+      "tags": [
+        "pricing",
+        "profitability",
+        "consulting"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Raise prices by pricing your calendar, not your scope",
+        "hook": "A busy agency owner was fully booked, working 70 hours a week, and still broke at the end of the month.",
+        "action": "Set a hard cap on active clients. Once you reach 80% capacity, increase prices by 25% for every new incoming lead until someone says no.",
+        "key_phrase": "We only onboard two new partners this quarter to protect delivery quality.",
+        "when": "When your client pipeline is steady but your profit margins and personal energy are tapped out.",
+        "why": "Scarcity is real when your calendar is genuinely full. High pricing filters out high-maintenance low-budget clients and protects delivery standards.",
+        "example": "Instead of saying 'Our retainer is $3,000,' say: 'We have room for exactly one client this month, and our tier starts at $4,500.' If they sign, great. If they don't, you didn't overextend your capacity anyway.",
+        "mistake": "Keeping the same baseline rates when you're overwhelmed, fearing that empty calendar slots mean failure."
+      },
+      "ar": {
+        "title": "ارفع سعرك لما جدولك يتملي مش لما تعوز فلوس",
+        "hook": "صاحب شركة خدمات شغال 70 ساعة في الأسبوع وعنده عملاء كتير، بس في آخر الشهر مفيش أرباح تكفي.",
+        "action": "حط حد أقصى لعدد العملاء اللي تقدر تخدمهم بجودة. أول ما جدولك يوصل لـ 80%، ارفع سعرك 25% لأي عميل جديد يدخل عليك لحد ما تلاقي حد بيرفض.",
+        "key_phrase": "إحنا بناخد عميلين اتنين بس الربع ده عشان نحافظ على جودة الشغل للكل.",
+        "when": "لما تلاقي عندك شغل كتير وطلبات جاية، بس طاقتك خلصانة ومفيش هامش ربح محرز.",
+        "why": "الندرة هنا حقيقية مش تمثيل، لأن وقتك خلصان بجد. السعر العالي بينقيلك العملاء اللي يقدروك وبيفلتر وجع الدماغ.",
+        "example": "بدل ما تقول 'باقتنا الشهرية بـ 15 ألف'، قول: 'إحنا متاح عندنا مكان لعميل واحد بس الشهر ده وسعر الباقة 22 ألف'. لو وافق كسبت أكتر، ولو رفض إنت أصلاً معندكش وقت لعميل جديد.",
+        "mistake": "إنك تفضل تبيع بنفس السعر الرخيص وإنت مزنوق في الوقت لمجرد إنك خايف تقول 'لأ' لأي عميل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Your agency has 90% of its delivery bandwidth full. A new promising inbound lead asks for your pricing. What should you do?",
+          "options": [
+            "Offer a small discount so you don't lose the deal while you are busy.",
+            "Quote a rate 25-30% higher than your standard rate, citing strictly limited intake.",
+            "Tell them to contact you back in three months when you might be free.",
+            "Accept them at standard rate and hire a cheap freelancer to handle the overflow."
+          ],
+          "explanation": "When capacity is high, you have zero downside to quoting premium pricing: either you win a highly profitable project or avoid overextending your operational team."
+        },
+        "ar": {
+          "question": "طاقتك الاستيعابية في الشغل مليانة بنسبة 90%، ودخل عميل جديد محتمل يسأل عن الأسعار. أحسن تصرف إيه؟",
+          "options": [
+            "تديله خصم بسيط عشان تضمن البيعة وماتضيعش منك وإنت شغال.",
+            "تديله سعر أعلى 25-30% من سعرك الطبيعي، وتوضح إنك بتاخد عميل واحد بس دلوقتي.",
+            "تقوله كلمني كمان 3 شهور أكون فضيت شوية.",
+            "تقبله بنفس سعرك العادي وتجيب فريلانسر رخيص يشيل الشغل الزيادة."
+          ],
+          "explanation": "طالما وقتك مليان، معندكش حاجة تخسرها لو طلبت سعر عالي: يا إما هتكسب مشروع بربح ممتاز يعوض مجهودك، يا إما هتتجنب إنك تضغط نفسك وفريقك فوق طاقتهم."
+        }
+      }
+    },
+    {
+      "id": "2026-12-19_career_brag-sheet-checkin",
+      "created_at": "2026-12-19T11:41:02.602399+00:00",
+      "topic": "career",
+      "tags": [
+        "promotion",
+        "visibility",
+        "performance-review"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Send a monthly progress snapshot before annual reviews",
+        "hook": "Managers don't forget your achievements out of malice; they forget because their own inbox is burning.",
+        "action": "On the last Friday of every month, send your boss a 4-bullet email listing what was delivered, quantified business impact, and your top priority for next month.",
+        "key_phrase": "Quick monthly recap so you don't have to chase down my numbers for reporting.",
+        "when": "Consistently throughout the year, long before your annual compensation or promotion cycle.",
+        "why": "It replaces blurry memory with a searchable paper trail and positions you as low-maintenance and self-managing.",
+        "example": "Subject: Monthly Impact Recap - June\n- Shipped checkout v2 (reduced drop-off by 4.2%)\n- Handled 14 escalated tickets with 0 SLA breaches\n- Priority for July: Automating customer onboarding emails",
+        "mistake": "Dumping a massive 12-month list of tasks onto your manager during the annual review and expecting them to remember the context."
+      },
+      "ar": {
+        "title": "ابعت لمديرك ملخص إنجاز شهري قبل التقييم السنوي",
+        "hook": "المدير مش بينسى إنجازاتك عشان شخص وحش، هو بينسى عشان غرقان في مشاكله وإيميلاته الخاصة.",
+        "action": "في آخر جمعة أو خميس من كل شهر، ابعت إيميل سريع من 4 نقط: الحاجات اللي سلمتها، أثرها بالأرقام، وأهم أولوية للشهر الجاي.",
+        "key_phrase": "ملخص سريع لآخر الشهر عشان يسهل عليك كتابة التقارير من غير ما تدور ورايا.",
+        "when": "بشكل منتظم كل شهر، مش بس أسبوعين قبل ميعاد الزيادة السنوية أو الترقية.",
+        "why": "بتعمل لنفسك أرشيف واضح ومكتوب، وبتبان في نظر مديرك إنك موظف شايل شيلتك ومريح في التعامل ومش محتاج زن.",
+        "example": "العنوان: ملخص إنجازات شهر يونيو\n- أطلقنا صفحة الدفع الجديدة (قللت انسحاب العملاء 4%)\n- حليت 14 مشكلة معقدة بدون تأخير عن الوقت المحدد\n- أولوية يوليو: أتمتة إيميلات الترحيب بالعملاء الجدد",
+        "mistake": "إنك تستنى ميعاد التقييم السنوي وتروح رامي قدامه لستة طويلة بكل حاجة عملتها في 12 شهر ومتوقع إنه فاكر تفاصيلها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "What is the most effective way to document your work for a future promotion?",
+          "options": [
+            "Send a crisp, quantified monthly update focused on business outcomes.",
+            "Keep a secret personal document on your desktop until review day.",
+            "CC your manager on every single email you send to prove you're busy.",
+            "Ask your manager every Friday afternoon if they are satisfied with you."
+          ],
+          "explanation": "A proactive, quantified monthly summary solves the manager's reporting headache while cementing your reputation as a high-impact professional over time."
+        },
+        "ar": {
+          "question": "إيه أكتر طريقة فعالة توثق بيها شغلك عشان تترقى في ميعاد التقييم؟",
+          "options": [
+            "تبعت إيميل شهري مختصر فيه أرقام ونتائج بيزنس واضحة لكل اللي أنجزته.",
+            "تكتب لستة سرية في ملف عندك وماتوريهاش لحد غير يوم التقييم السنوي.",
+            "تحط مديرك CC في كل إيميل بتبعته عشان يشوفك وإنت شغال طول اليوم.",
+            "تسأل مديرك كل يوم خميس: 'هو حضرتك راضي عن أدائي الأسبوع ده؟'"
+          ],
+          "explanation": "الملخص الشهري المكتوب بالأرقام بيريح المدير جداً في تقاريره، وبيثبت قيمتك وإنجازاتك خطوة بخطوة طول السنة مش فجأة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-19_communication_labeling-defensiveness",
+      "created_at": "2026-12-19T11:41:02.602399+00:00",
+      "topic": "communication",
+      "tags": [
+        "conflict-resolution",
+        "empathy",
+        "de-escalation"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Defuse defensive colleagues by labeling their silent emotion",
+        "hook": "Telling an upset coworker 'Calm down' works about as well as throwing gasoline on a house fire.",
+        "action": "Name their underlying unspoken feeling neutrally using 'It sounds like...' or 'It feels like...'. Never use the word 'I' in the opener.",
+        "key_phrase": "It feels like you're carrying the brunt of this delay and feeling unsupported.",
+        "when": "When an engineer, client, or teammate becomes defensive, tight-lipped, or passive-aggressive.",
+        "why": "Brain imaging shows that vocalizing negative emotions deactivates the amygdala. Naming the feeling forces the nervous system to calm down.",
+        "example": "Teammate slams laptop: 'Fine, do whatever you want with the deadline!' You: 'It sounds like you feel like your team's warnings about the scope were totally ignored.' Teammate exhales: 'Yes! Exactly. We told product two weeks ago.'",
+        "mistake": "Trying to reason logically or explain why they shouldn't feel frustrated while their emotion is still peaking."
+      },
+      "ar": {
+        "title": "هدي عصبية زميلك بإنك تسمي مشاعره بوضوح",
+        "hook": "إنك تقول لواحد متعصب في الشغل 'اهدى بس وصلي على النبي' زي بالظبط اللي بيطفي حريقة ببنزين.",
+        "action": "انطق الإحساس اللي هو حاسه بس مش قايله بنبرة هادية وبداية زي: 'شكلك حاسس إن...' أو 'واضح إن الموضوع فيه...'. متستعملش كلمة 'أنا' في الأول.",
+        "key_phrase": "شكلك حاسس إنك شايل الليلة لوحدك ومفيش حد واقف في ضهرك.",
+        "when": "أول ما تلاقي زميل في الشغل قفل وبقى عصبي أو بيرد ببرود وتريقة (Passive-Aggressive).",
+        "why": "علم النفس بيثبت إنك أول ما بتنطق المشاعر السلبية بالاسم، المخ بيهدى وتوتر الجهاز العصبي بيقل عشان حس إنه اتشاف واتفهم.",
+        "example": "زميلك قفل اللابتوب بعصبية: 'اعملوا اللي انتوا عايزينه بقى في الميعاد!' إنت: 'واضح إنك حاسس إن تحذيراتك عن ضغط الشغل اتطنشت ومحدش عملها حساب.' زميلك اتنهد: 'بالظبط! ده اللي حارق دمي، قولتلهم من أسبوعين.'",
+        "mistake": "إنك تحاول تشرحله بالمنطق وتبرر الموقف وهو لسه في قمة غضبه وانفعاله."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A stakeholder aggressively says in a meeting: 'This timeline is completely ridiculous and shows zero understanding of our work!' What should you say?",
+          "options": [
+            "'Please keep your tone professional so we can solve this.'",
+            "'Let me pull up the Gantt chart to show you the math behind it.'",
+            "'I understand, but management set this hard target, not me.'",
+            "'It sounds like you feel our plan completely overlooks your team's real workload.'"
+          ],
+          "explanation": "Labeling their emotion disarms anger immediately without conceding to scope changes, whereas tone policing, blaming management, or showing charts sparks bigger arguments."
+        },
+        "ar": {
+          "question": "مدير قسم تاني قال في الاجتماع بنرفزة: 'الجدول الزمني ده تهريج ومفيهوش أي فهم لطبيعة شغلنا!' أحسن رد فوري إيه؟",
+          "options": [
+            "'لو سمحت اتكلم بأسلوب مهني أكتر عشان نعرف نتفاهم.'",
+            "'خليني افتحلك شيت الإكسيل عشان أثبتلك إن الحسابات مظبوطة.'",
+            "'أنا فاهمك، بس الإدارة العليا هي اللي فارضة الميعاد ده مش أنا.'",
+            "'واضح إنك حاسس إن الخطة دي تجاهلت تماماً حجم الضغط الفعلي اللي فريقك بيواجهه.'"
+          ],
+          "explanation": "تسمية المشاعر بتهدي الغضب في ثواني وبتخليه يحس إنه مسموع، في حين إن الدفاع بالأرقام أو لوم الإدارة بيزود الخناقة سخونة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-19_decision_making_pre-mortem-exercise",
+      "created_at": "2026-12-19T11:41:02.602399+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "risk-management",
+        "strategy",
+        "planning"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Kill disastrous projects before launch using a Pre-Mortem",
+        "hook": "Post-mortems are medical autopsies for failed projects. A pre-mortem prevents the death while the patient is still alive.",
+        "action": "Gather your team right before signing off on a major decision. Tell them: 'Imagine it's 12 months from now, and this initiative failed catastrophically. Write down exactly why it collapsed.'",
+        "key_phrase": "Let's assume this project failed horribly next year. What caused it?",
+        "when": "Right before launching a major strategic initiative, product rollout, or massive hire.",
+        "why": "It removes social taboo around criticizing optimistic managers. People compete to show insight rather than being labeled 'pessimistic naysayers.'",
+        "example": "Team was excited about a new CRM migration. Manager ran a 15-minute Pre-Mortem. A quiet dev wrote: 'Sales reps refused to log calls manually.' Result: they automated data capture before spending $50k on licensing.",
+        "mistake": "Asking 'Does anyone see any risks?' in an upbeat kickoff meeting where junior staff are too intimidated to disagree."
+      },
+      "ar": {
+        "title": "اكشف كوارث المشروع قبل ما تبدأ بأسلوب (التشريح المسبق)",
+        "hook": "اجتماع تقييم الفشل (Post-Mortem) زي تشريح الجثة بعد الوفاة؛ التشريح المسبق بينقذ المريض وهو لسه عايش.",
+        "action": "قبل ما تمضي أو توافق نهائياً على قرار مصيري، اجمع الفريق وقولهم: 'تخيلوا إننا في نفس اليوم السنة الجاية، والمشروع ده فشل تماماً ولبس في الحيط. كل واحد يكتب إيه اللي موته بالظبط.'",
+        "key_phrase": "افترضوا إن المشروع ده بعد سنة فشل فشل ذريع.. يا ترى إيه السبب الحقيقي؟",
+        "when": "قبل إطلاق منتج جديد، تغيير استراتيجية كبيرة، أو تعيين مدير في منصب حساس.",
+        "why": "بتشيل الإحراج والخوف من الاعتراض على كلام المديرين؛ الموظف بدل ما يخاف يتقال عليه نكدي ومحبط، بيبقى متشجع يظهر ذكاؤه في كشف الثغرات المستخبية.",
+        "example": "شركة كانت هتشتري سيستم جديد ومتحمسين، المدير عمل تمرين التشريح المسبق. موظف صغير كتب: 'مناديب المبيعات كسلوا يدخلوا البيانات بإيديهم فالسيستم بقى فاضي.' النتيجة: طوروا إدخال آلي للبيانات قبل ما يصرفوا آلاف الدولارات ع الفاضي.",
+        "mistake": "إنك تسأل في نص الاجتماع بحماس: 'حد عنده أي مخاوف يا شباب؟'، فمحدش يجرؤ يتكلم عشان ميبوظش فرحة المدير."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Why is running a Pre-Mortem far superior to simply asking a team 'Are there any concerns?'",
+          "options": [
+            "Because it legally protects you if the project ultimately fails later.",
+            "Because it reframes spotting failure points as helpful expertise rather than negative whining.",
+            "Because it lets the manager blame junior employees in advance for hidden bugs.",
+            "Because it reduces the actual development time of the product by half."
+          ],
+          "explanation": "Asking for concerns creates social pressure to conform, whereas assuming total disaster gives everyone safe psychological air cover to speak harsh truths."
+        },
+        "ar": {
+          "question": "ليه أسلوب 'التشريح المسبق' أحسن بكتير من سؤال الفريق العادي: 'حد شايف أي مشاكل ممكن تقابلنا؟'",
+          "options": [
+            "عشان بيحميك قانونياً لو المشروع خسر وفشل قدام مجلس الإدارة.",
+            "عشان بيخلي التفكير في المشاكل نوع من الذكاء والخبرة بدل ما يبان إنه طاقة سلبية وإحباط.",
+            "عشان بيسمح للمدير يلبس الغلطة للموظفين الصغيرين من بدري.",
+            "عشان بيقلل وقت تنفيذ المشروع للنص تقريباً."
+          ],
+          "explanation": "السؤال العادي بيخلي الناس تخاف تعترض عشان ميبانوش سلبيين، لكن فرضية الفشل الحتمي بتدي أمان نفسي لكل الفريق إنهم يطلعوا البلاوي المستخبية بحرية."
+        }
+      }
+    }
+  ]
+}

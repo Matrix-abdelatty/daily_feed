@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-19_auto_01",
+  "created_at": "2026-12-19T11:33:15.922512+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-19_sales_name-the-silent-fear",
+      "created_at": "2026-12-19T11:33:15.922512+00:00",
+      "topic": "sales",
+      "tags": [
+        "objections",
+        "closing",
+        "tactical-empathy"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Call out the unspoken fear before pushing for the close",
+        "hook": "Your demo went great. They nod along, then hit you with: 'Send us an email, we'll review it.' They aren't stalling on price; they fear internal chaos.",
+        "action": "State their unspoken risk before they make up an excuse. Use a neutral label starting with 'It sounds like...'",
+        "key_phrase": "It sounds like you're worried about the headache of switching systems and onboarding your team right now.",
+        "when": "When a prospect acts polite and interested but hesitates to take the next concrete step.",
+        "why": "Unexpressed fears kill deals silently. Naming their hidden risk directly shows empathy and disarms defense mechanisms.",
+        "example": "Client: 'Looks interesting, let us think about it.' You: 'Totally fair. It sounds like you're worried this will disrupt your team during an already busy quarter.' Client: 'Honestly, yes. We barely have bandwidth right now.'",
+        "mistake": "Pitching more features or offering a premature discount instead of addressing the emotional hesitation."
+      },
+      "ar": {
+        "title": "انطق الخوف المستخبي قبل ما تطلب إتمام البيعة",
+        "hook": "عرضت الشغل والعميل عمال يهز في دماغه ومبسوط، وفجأة قالك: 'تمام ابعتلنا إيميل وهندرسه'. هو مش معترض على السعر، هو خايف من وجع الدماغ اللي هيحصله جوه شركته.",
+        "action": "سمّي الخوف اللي هو مكسوف يقوله مباشرة وبنبرة هادية باستخدام جملة تبدأ بـ 'شكلك شايل هم...'",
+        "key_phrase": "شكلك قلقان من فكرة تبديل السيستم ووجع دماغ تدريب التيم في التوقيت ده بالذات.",
+        "when": "أول ما تحس العميل بيجاملك ولطيف بس بيهرب من تحديد ميعاد الخطوة الجاية.",
+        "why": "الخوف اللي العميل بيكتمه بيوقف أي صفقة في صمت. لما تنطقه بنفسك، بتريحه وتخليه يتكلم بصراحة بدل ما يختفي.",
+        "example": "العميل: 'حلو أوي، سيبنا نفكر.' إنت: 'حقك طبعاً. بس شكلك شايل هم إن التغيير ده يعطل التيم في كوارتر مضغوط زي ده؟' العميل: 'بصراحة أه، إحنا مش ملاحقين شغل أصلاً.'",
+        "mistake": "إنك تقعد ترص مميزات زيادة أو ترخص سعرك بسرعة وتفتكر إن المشكلة فلوس."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A prospect gives vague praise but avoids scheduling onboarding. What is the most effective response?",
+          "options": [
+            "Offer a 15% discount if they sign before Friday.",
+            "Say: 'It feels like you're concerned about how much time setup will pull from your team.'",
+            "Send them three more case studies proving other clients had zero setup friction.",
+            "Ask: 'What feature did you feel was missing from our platform?'"
+          ],
+          "explanation": "Labeling the hidden friction lowers defensiveness and forces the real obstacle into the light. Discounts and more PDFs ignore the emotional barrier."
+        },
+        "ar": {
+          "question": "العميل عمال يمدح في السيستم بتاعك بس بيتهرب من تحديد ميعاد يبدأ فيه. أنسب رد إيه؟",
+          "options": [
+            "تعرض عليه خصم 15% لو وقّع العقد قبل يوم الخميس.",
+            "تقوله: 'شكلك قلقان من موضوع الوقت اللي هياخده التجهيز وتدريب الفريق دلوقتي.'",
+            "تبعتله 3 قصص نجاح لعملاء تانيين ماخدوش وقت في التجهيز.",
+            "تسأله: 'إيه الميزة اللي حسيت إنها ناقصة في برنامجنا؟'"
+          ],
+          "explanation": "تسمية العقبة المستخبية بتكسر حاجز الخوف وتخليه يعترف بالسبب الحقيقي للتردد، بينما الخصومات أو رص الإيميلات بتهرب من المشكلة الأصلية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-19_psychology_the-two-minute-advice-request",
+      "created_at": "2026-12-19T11:33:15.922512+00:00",
+      "topic": "psychology",
+      "tags": [
+        "rapport",
+        "persuasion",
+        "workplace-politics"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Win over a distant colleague by asking for tiny advice",
+        "hook": "Got a stakeholder who seems skeptical or cold toward you? Trying to impress them usually backfires. Ask them for micro-guidance instead.",
+        "action": "Ask for their brief recommendation on a specific problem where they have clear expertise, taking under two minutes of their time.",
+        "key_phrase": "I saw how clean your team handled that client escalation—could I get your quick take on how to frame our project update?",
+        "when": "When you need to build trust with someone guarded, critical, or lukewarm toward you.",
+        "why": "Cognitive dissonance kicks in: their brain reasons that if they took time to help you, they must respect and value you.",
+        "example": "You ask the skeptical finance lead: 'I noticed your framework for tracking vendor delays. Which tool would you pick for a 3-person team?' They explain it for 90 seconds, feel respected, and greet you warmly all week.",
+        "mistake": "Trying to prove your competence by talking non-stop about your achievements."
+      },
+      "ar": {
+        "title": "اكسب زميل بارد معاك بإنك تطلب منه نصيحة سريعة",
+        "hook": "عندك مدير أو زميل في الشغل معاملته ناشفة وحاسس إنه مش طايقك؟ كل ما تحاول تثبتله إنك شاطر هينفر أكتر. الحل تطلب رأيه في حاجة صغيرة.",
+        "action": "اطلب منه نصيحة محددة وسريعة في حتة هو شاطر فيها جداً ومتاخدش من وقته أكتر من دقيقتين.",
+        "key_phrase": "شوفت طريقتك المنظمة في حل مشكلة العميل اللي فات، ممكن آخد رأيك السريع أكتب إيميل المتابعة ده إزاي؟",
+        "when": "لما تحس إن شخص مهم في الشغل واخد منك موقف حذر أو مش مقتنع بيك.",
+        "why": "مخه بيعمل حركة لاإرادية: 'طالما أنا ساعدته وقدمتله نصيحة، يبقى أنا بحترمه وبثق فيه'. المساعدة بتولد قبول نفسي.",
+        "example": "روحت للمدير المالي اللي كان بارد معاك وقولتله: 'شوفت إكسيل شيت الميزانية بتاعتك وعجبتني جداً، تنصحني أعتمد على إيه عشان أتعلم الفورمولا دي؟' شرحهالك في دقيقة، ومن يومها بقى بيتعامل معاك كحليف.",
+        "mistake": "إنك تفضل تتباهى بإنجازاتك قدامه عشان تبهره، وده بيزود التحدي والبرود بينكم."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A senior team member frequently dismisses your proposals in meetings. What is the smartest way to soften their stance?",
+          "options": [
+            "Challenge their objections publicly with data to prove your competence.",
+            "Avoid talking to them and route your ideas through their manager.",
+            "Privately ask their advice on a minor technical aspect of your next proposal before the meeting.",
+            "Bring them coffee and give a general compliment about their leadership."
+          ],
+          "explanation": "Asking for specific input before the meeting gives them ownership and triggers cognitive consistency—they can't easily attack something they advised on."
+        },
+        "ar": {
+          "question": "واحد أقدم منك في الشغل دايماً بيكسر مقترحاتك في الاجتماعات. إيه أذكى حركة تخليه يلين موقفه؟",
+          "options": [
+            "تهاجم اعتراضاته قدام الكل بالأرقام عشان تثبت إنك أفهم منه.",
+            "تتجنب التعامل معاه وتبعت أفكارك لمديره مباشرة.",
+            "تروحله بينك وبينه قبل الميتينج وتطلب نصيحته في نقطة فنية صغيرة في المقترح.",
+            "تجبله قهوة وتمدح قيادته بكلام عام عشان تكسب وده."
+          ],
+          "explanation": "طلب نصيحته بيخليه يحس إنه شريك في الفكرة، ومخه مستحيل يهاجم مقترح هو شخصياً ساهم في ضبطه قبل الميتينج."
+        }
+      }
+    },
+    {
+      "id": "2026-12-19_business_park-scope-creep-phase-two",
+      "created_at": "2026-12-19T11:33:15.922512+00:00",
+      "topic": "business",
+      "tags": [
+        "scope-creep",
+        "freelancing",
+        "client-management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Stop scope creep cold with the 'Phase 2' parking lot",
+        "hook": "Client: 'Can we just add this tiny filter?' Say no, and they feel shortchanged. Say yes, and you work 10 unpaid hours. There is a third way.",
+        "action": "Praise the idea, declare it too valuable to rush into the current release, and formally move it to an upcoming Phase 2 review.",
+        "key_phrase": "That's a killer addition. Let's park it for Phase 2 right after next week's rollout so we don't risk the hard launch date.",
+        "when": "Mid-project when the client asks for additions outside the agreed contract under the guise of 'a small tweak.'",
+        "why": "It protects your timeline and margins without rejecting their enthusiasm. The boundary is framed around protecting their launch date.",
+        "example": "Client: 'Can you also make a custom dashboard for reps?' You: 'Brilliant idea. Let's log it in our Phase 2 backlog. Right now, locking Phase 1 keeps us on track for Thursday's demo. I'll price Phase 2 on Friday.'",
+        "mistake": "Agreeing casually out of politeness, then resenting the client when the project drags on for weeks."
+      },
+      "ar": {
+        "title": "وقف طلبات العميل الزيادة بحيلة 'المرحلة التانية'",
+        "hook": "العميل في نص المشروع: 'معلش ضيفلي بس الزرار والصفحة دي على الماشي'. لو قولت 'لأ' هيزعل، ولو قولت 'حاضر' هتشتغل أسبوعين ببلاش. فيه حل تالت أذكى بكثير.",
+        "action": "امدح الفكرة واعتبرها ممتازة ومهمة، بس ارميها فوراً في 'المرحلة التانية' بحجة الحفاظ على ميعاد التسليم المتفق عليه.",
+        "key_phrase": "الفكرة دي ممتازة جداً وهتفرق، عشان كده هنركنها للمرحلة التانية بعد الإطلاق على طول عشان ميعاد تسليم الخميس ميتأخرش.",
+        "when": "لما العميل يطلب تعديلات أو إضافات مش موجودة في الاتفاق الأصلي على إنها 'حاجة بسيطة'.",
+        "why": "إنت كده رفضت الشغل الزيادة المجاني من غير ما تقول كلمة 'لأ'، وخلفت انطباع إنك خايف على مصلحته وميعاد مشروعه.",
+        "example": "العميل: 'ممكن تعملنا داشبورد للتقارير بالمرة؟' إنت: 'فكرة صايعة جداً! هسجلها في لستة المرحلة التانية. نخلص تسليم النسخة الأساسية يوم الأحد زي ما اتفقنا، والاتنين أبعتلك تسعير الداشبورد.'",
+        "mistake": "إنك تتكسف وتقول 'تمام هعملها'، وتلاقي نفسك بتشتغل ضعف الوقت بنفس الفلوس وبتحرق دمك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A client requests an unbudgeted feature two days before delivery. What is your best response?",
+          "options": [
+            "Celebrate the idea and offer to scope and quote it as a priority upgrade immediately after launch.",
+            "Tell them bluntly that this was not in the contract and refuses to do it.",
+            "Do it quickly late at night to ensure they leave a 5-star review.",
+            "Ignore the request and deliver only what was initially agreed upon without explaining."
+          ],
+          "explanation": "Validating the concept while deferring it protects your boundary and your relationship, turning scope creep into a future upsell opportunity."
+        },
+        "ar": {
+          "question": "العميل طلب ميزة جديدة زيادة برة العقد قبل التسليم بيومين. أنسب تصرف احترافي إيه؟",
+          "options": [
+            "تقوله الفكرة ممتازة ونسجلها للمرحلة الجاية ونسعرها بعد ما نسلم النسخة الحالية في ميعادها.",
+            "تقوله بنشفان: ده مش مكتوب في العقد ومش هعمله.",
+            "تسهر طول الليل وتعملهاله مجاناً عشان تاخد تقييم حلو وخلاص.",
+            "تطنش طلبه وتسلمه الشغل القديم بس من غير ما تشرح أي حاجة."
+          ],
+          "explanation": "إنك ترحب بالفكرة وترحّلها لمرحلة تانية بيحمي وقتك وفلوسك ويحول الطلب لفرصة بيع جديدة بدل ما يكون خناقة أو شغل مجاني."
+        }
+      }
+    },
+    {
+      "id": "2026-12-19_decision_making_the-ten-month-test",
+      "created_at": "2026-12-19T11:33:15.922512+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "emotional-regulation",
+        "clarity",
+        "biases"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Kill anxiety with the 10-minute vs. 10-month filter",
+        "hook": "Dreading sending that uncomfortable email or firing a toxic client? Your survival brain treats 10 minutes of social awkwardness like a tiger attack.",
+        "action": "Before freezing, ask: 'Will the awkwardness of this decision matter in 10 minutes, 10 months, or 10 years?'",
+        "key_phrase": "Will this discomfort matter in 10 months, or will the consequence of avoiding it ruin my next 10 months?",
+        "when": "When fear of immediate friction prevents you from taking a necessary tough decision.",
+        "why": "Short-term emotions overwhelm prefrontal logic. Projecting yourself 10 months forward disconnects panic and restores strategic clarity.",
+        "example": "You need to renegotiate your rate. In 10 minutes: extreme sweat and racing heart. In 10 months: higher base income and better self-respect. Run the move.",
+        "mistake": "Prioritizing avoiding 10 minutes of awkwardness today at the cost of 10 months of chronic misery."
+      },
+      "ar": {
+        "title": "اكسر ترددك باختبار 'الـ 10 دقايق والـ 10 شهور'",
+        "hook": "مرعوب تبعت إيميل مواجهة أو تنهي شغل مع عميل متعب؟ مخك بيتعامل مع 10 دقايق إحراج أو توتر كأنها نهاية العالم وهتموت فيها.",
+        "action": "أول ما تحس إنك مشلول ومش قادر تاخد القرار، اسأل نفسك: 'الإحراج ده هيفرق معايا بعد 10 دقايق، ولا بعد 10 شهور؟'",
+        "key_phrase": "الإحراج ده هينتهي بعد 10 دقايق، لكن سكوتي عليه هيدمر راحتي الـ 10 شهور الجايين.",
+        "when": "لما التردد والخوف من المواجهة يخليك تأجل قرار إنت عارف إنه صح.",
+        "why": "المخ متبرمج يهرب من أي وجع لحظي. لما تجبره يبص على بعد 10 شهور، الرعب الوهمي بيختفي وتشوف الصورة الكبيرة.",
+        "example": "خايف تقول لمديرك إنك مش هتشيل شغل زميلك المستهتر. بعد 10 دقايق: مكسوف ومحروج. بعد 10 شهور: ارتحت من ضغط شغل مش بتاعك وحميت وقتك.",
+        "mistake": "إنك تهرب من إحراج مدته 10 دقايق وتدفع تمنه شهور من القرف والضغط العصبي."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You have been putting off an uncomfortable conversation with an underperforming contractor for two weeks. How should you evaluate the block?",
+          "options": [
+            "Wait until your emotions settle completely before mentioning anything.",
+            "Drop hints in shared team chats hoping they correct the behavior themselves.",
+            "Assign their work to someone else so you avoid confrontation altogether.",
+            "Contrast the 10 minutes of hard confrontation against 10 months of wasted budget and carry it out."
+          ],
+          "explanation": "Immediate discomfort is fleeting, while compounding avoidance poisons progress. The 10-month perspective destroys the illusion that waiting helps."
+        },
+        "ar": {
+          "question": "بقالك أسبوعين مأجل مكالمة شديدة مع مورد شغله سيء عشان محرج تواجهه. تقيم الموقف إزاي صح؟",
+          "options": [
+            "تستنى لما مشاعرك تهدى خالص بعد شهرين وتبدأ تلمحله.",
+            "ترمي كلام في جروب الشغل عشان يفهم لوحده ويعدل طريقته.",
+            "تسحب منه الشغل تديه لحد تاني وتدفع للاثنين عشان تتفادى المواجهة.",
+            "تقارن بين 10 دقايق كلام ناشف ومحرج، وبين 10 شهور فلوس بتترمي في الأرض وتدخل المكالمة فوراً."
+          ],
+          "explanation": "الإحراج اللحظي بيعدي في دقايق، لكن الهروب من المواجهة بيكلفك فلوس وأعصاب على مدار شهور. التفكير طويل المدى بيكسر حاجز الخوف."
+        }
+      }
+    },
+    {
+      "id": "2026-12-19_money_automate-the-blind-skim",
+      "created_at": "2026-12-19T11:33:15.922512+00:00",
+      "topic": "money",
+      "tags": [
+        "personal-finance",
+        "saving",
+        "automation"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Save by automatically stealing from yourself on payday",
+        "hook": "Tracking every coffee on a spreadsheet never works. By day 25, your balance is mysteriously zero anyway. Rely on systems, not nightly willpower.",
+        "action": "Set an automated bank rule that transfers 10-20% of your earnings to a separate, hard-to-access account within 2 hours of payday.",
+        "key_phrase": "Spend whatever is left over after saving; never save whatever is left over after spending.",
+        "when": "On the exact calendar date income lands in your primary checking account.",
+        "why": "Parkinson's Law: humans consume whatever resource is visibly available. If the money is gone before lunch, you naturally adapt your spending without feeling deprived.",
+        "example": "Your salary hits at 9:00 AM. At 10:00 AM, $300 auto-transfers to an investment/saving vault. You live on the remaining balance for the month with zero guilt or manual budgeting.",
+        "mistake": "Waiting until the end of the month to see 'what's left to save'—which is always zero."
+      },
+      "ar": {
+        "title": "حوش فلوسك بإنك تسرق نفسك أول ما المرتب ينزل",
+        "hook": "حوار إنك تسجل كل فنجان قهوة في نوتة مش هينفعك. بيجي يوم 25 في الشهر وتلاقي الحساب صفر برضو. متعتمدش على قوة إرادتك، اعتمد على السيستم.",
+        "action": "اعمل تحويل بنكي أوتوماتيك يسحب من 10% لـ 20% لحساب تاني مقفول عليه، خلال ساعتين بالظبط من نزول المرتب.",
+        "key_phrase": "اصرف اللي يتبقى بعد ما تحوّش، مش تحوّش اللي يتبقى بعد ما تصرف.",
+        "when": "في نفس الساعة اللي الفلوس بتسمّع فيها في حسابك البنكي كل شهر.",
+        "why": "مخك بيتكيف ويصرف كل الفلوس اللي قدام عينه في المحفظة. لما تشيل الجزء ده من قدام عينك في أول يوم، هتعيش بالباقي عادي من غير ما تحس بحرمان.",
+        "example": "المرتب نزل 9 الصبح. الساعة 10 اتحول منه 2000 جنيه أوتوماتيك لشهادة أو حساب توفير من غير كارت سحب. عيشت بقية الشهر بالباقي ومرتاح البال.",
+        "mistake": "إنك تقول 'هصرف عادي واللي يتبقى آخر الشهر هحطه في التوفير'.. مفيش مليم بيتبقى."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Why does automated 'paying yourself first' dramatically beat tracking every transaction manually?",
+          "options": [
+            "Because banking apps charge penalty fees if you do manual transfers at month-end.",
+            "Because removing the money immediately forces your lifestyle to fit the remaining balance without daily friction.",
+            "Because manually tracking expenses has been proven to increase overall impulse spending.",
+            "Because investments only generate returns if purchased on the first calendar day of the month."
+          ],
+          "explanation": "Human spending naturally expands to fill the cash visible. Removing it before you can spend it bypasses daily willpower battles entirely."
+        },
+        "ar": {
+          "question": "ليه الخصم التلقائي أول ما المرتب ينزل بيكتسح محاولات تدوين المصاريف بالورقة والقلم؟",
+          "options": [
+            "عشان البنوك بتفرض غرامات لو محولتش فلوس التوفير في أول الشهر.",
+            "عشان سحب الفلوس من قدام عينك بيجبر مصاريفك تتكيف مع الباقي بدون صراع نفسي يومي.",
+            "عشان تدوين المصاريف بالورقة والقلم بيخلي الشخص يصرف أكتر من الطبيعي.",
+            "عشان أرباح الشهادات والاستثمار بتتحسب بس لو اشتريت أول يوم في الشهر."
+          ],
+          "explanation": "طبيعة الإنسان إنه بيصرف المتاح في إيده. لما تشيل نسبة التحويش فوراً، بتجبر نمط حياتك يمشي على الباقي بدون ما تعتمد على قوة تحملك ومقاومة المغريات طول الشهر."
+        }
+      }
+    }
+  ]
+}

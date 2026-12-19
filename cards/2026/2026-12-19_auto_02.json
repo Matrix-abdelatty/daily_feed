@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-19_auto_02",
+  "created_at": "2026-12-19T11:37:06.057818+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-19_sales_revive-ghosted-leads",
+      "created_at": "2026-12-19T11:37:06.057818+00:00",
+      "topic": "sales",
+      "tags": [
+        "sales",
+        "closing",
+        "followup"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Revive Ghosted Deals with a One-Liner",
+        "hook": "You sent a tailored proposal, followed up twice, and got dead silence. Stop writing essays. Send one 7-word question.",
+        "action": "Send an email or message containing only one line: 'Have you given up on this project?' Do not add pleasantries, explanations, or apologies.",
+        "key_phrase": "Have you given up on this project?",
+        "when": "A prospect stops replying after showing high interest and receiving your offer.",
+        "why": "Loss aversion makes people hate conceding defeat or closing doors. Facing a blunt question about giving up triggers an urge to explain the real roadblock.",
+        "example": "Lead ghosts for 2 weeks. You write: 'Have you given up on redesigning the website?' Within 20 minutes: 'No! Budget was frozen until Q2. Can we speak Tuesday?'",
+        "mistake": "Sending needy follow-ups like 'Just checking in' or 'Touching base to see if you have any questions.'"
+      },
+      "ar": {
+        "title": "صَحّي العميل اللي طنّشك بسؤال واحد",
+        "hook": "بعت عرض سعر محترم، تابعت مرتين، وفص ملح وداب؟ بطل تبعت مقالات، ابعتله سؤال واحد من ست كلمات.",
+        "action": "ابعت إيميل أو رسالة فيها جملة واحدة صريحة: 'هل صرفت نظر تماماً عن المشروع ده؟' من غير ديباجة ولا اعتذارات.",
+        "key_phrase": "هل صرفت نظر تماماً عن المشروع ده؟",
+        "when": "لما العميل يختفي فجأة بعد ما كان متحمس جداً ومش بيرد على متابعاتك.",
+        "why": "طبيعة البني آدم بيكره فكرة الاستسلام أو إنه يفوّت فرصة. السؤال ده بيلمس حتة الخوف من الخسارة وبيخليه يرد يبرر التأخير فوراً.",
+        "example": "العميل ماردش بقاله أسبوعين. تبعتله: 'هل صرفت نظر تماماً عن مشروع السيستم؟' يرد في ربع ساعة: 'لا خالص! الميزانية بس كانت مستنية توقيع المدير، نكلم بعض بكرة؟'",
+        "mistake": "إنك تبعت رسايل المتابعة الميتة بتاعة 'كنت حابب أطمن لو شوفت الإيميل' أو 'بطمن على الأخبار'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A qualified prospect has ignored your last two follow-up emails after receiving the proposal. What is the most effective message to send?",
+          "options": [
+            "\"Just checking in to see if you have had time to review the PDF I sent last week.\"",
+            "\"Have you given up on this project?\"",
+            "\"I will give you a 10% discount if we can finalize the contract by Friday.\"",
+            "\"Since you are not answering, I assume you went with our competitor.\""
+          ],
+          "explanation": "\"Have you given up on this project?\" triggers loss aversion and prompts a quick response without sounding desperate. 'Just checking in' gets ignored, while discounts look desperate and accusations damage rapport."
+        },
+        "ar": {
+          "question": "عميل مهتم جداً اختفى وماردش على آخر رسالتين متابعة بعد ما استلم العرض. إيه أفضل رسالة تبعتهاله؟",
+          "options": [
+            "\"كنت حابب أطمن لو حضرتك لحقت تبص على الملف اللي بعته الأسبوع اللي فات.\"",
+            "\"هل صرفت نظر تماماً عن المشروع ده؟\"",
+            "\"ممكن أعمل لحضرتك خصم 10% لو قفلنا العقد قبل يوم الخميس.\"",
+            "\"طالما مردتش يبقى أكيد تعاقدت مع شركة تانية منافسة.\""
+          ],
+          "explanation": "جملة 'هل صرفت نظر تماماً عن المشروع ده؟' بتستفز رغبة الطرف التاني في الدفاع عن موقفه وتوضيح السبب بدون توسل. باقي الرسايل إما روتينية وبتتجاهل، أو بتبين ضعفك وعرض خصم غير مبرر."
+        }
+      }
+    },
+    {
+      "id": "2026-12-19_negotiation_accusation-audit",
+      "created_at": "2026-12-19T11:37:06.057818+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "conflict",
+        "persuasion"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Disarm Hostility with an Accusation Audit",
+        "hook": "Before dropping tough news or a steep demand, your instinct is to make excuses. Do the opposite: list the worst things they could think about you first.",
+        "action": "Explicitly state every negative accusation the other side might harbor before presenting your request. Lead with: 'You are probably going to think that I am...'",
+        "key_phrase": "You are probably going to think we are being unreasonable and disorganized, but...",
+        "when": "Asking for a contract extension, announcing a price increase, or fixing a costly mistake.",
+        "why": "Calling out negative perceptions drains their emotional charge. When you state them openly, the counterpart feels understood and naturally shifts to soothing you.",
+        "example": "\"Before looking at this update, you'll probably think we dropped the ball and can't manage time. We found an architectural flaw that needs 3 days to fix cleanly.\" Client: \"Look, thanks for being honest. Just keep us posted.\"",
+        "mistake": "Sugarcoating the situation or waiting until the counterpart explodes before defending yourself."
+      },
+      "ar": {
+        "title": "فرّغ غضب اللي قدامك بـ 'جرد الاتهامات'",
+        "hook": "قبل ما تقول خبر وحش أو تطلب طلب تقيل، طبيعي بتميل للتبرير. اعمل العكس: انطق أسوأ اتهامات ممكن يفكروا فيها عنك بنفسك الأول.",
+        "action": "سمّي كل الأفكار السلبية والاتهامات اللي في دماغ الطرف التاني قبل ما تعرض موضوعك. ابدأ بـ: 'غالباً هتشوفوا إننا مهملين أو مش مقدرين...'",
+        "key_phrase": "غالباً هتشوف إننا مش منظمين وبنطلب طلب مش منطقي، بس...",
+        "when": "لما تروح ترفع أسعار، تأجل تسليم بروجكت، أو تعترف بغلطة حصلت في الشغل.",
+        "why": "أول ما بتنطق المخاوف السلبية بنفسك، بتسحب الشحنة الانفعالية من الموقف، واللي قدامك بيتحول من وضع الهجوم لوضع التهدئة والمشاركة في الحل.",
+        "example": "\"قبل ما تشوف التعديل ده، غالباً هتحس إننا بنماطل ومش ملتزمين بالديدلاين. لقينا مشكلة تقنية محتاجة يومين زيادة عشان نحلها صح.\" العميل: \"مقدّر صراحتك، المهم متتكررش.\"",
+        "mistake": "إنك تزوق الأخبار السيئة وتلف وتدور، أو تستنى لحد ما يثور ويبدأ يهاجمك فتبدأ تبرر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You must inform an enterprise client that their software launch will be delayed by one week. What opening line best neutralizes their frustration?",
+          "options": [
+            "\"Good news, the project is 95% complete, but we have a tiny scheduling update.\"",
+            "\"It is not entirely our fault, the third-party API documentation had huge errors.\"",
+            "\"You are probably going to feel like we let you down and failed to keep our word on the timeline.\"",
+            "\"Can we jump on a quick call without agenda items whenever you have a minute?\""
+          ],
+          "explanation": "Addressing the exact accusation directly ('we let you down') defuses defensive anger before it manifests. Minimizing the delay or blaming third parties makes you look evasive and unprofessional."
+        },
+        "ar": {
+          "question": "محتاج تبلّغ عميل تقيل إن تسليم السوفت وير هيتأخر أسبوع كامل. إيه أفضل جملة تبدأ بيها عشان تمتص غضبه؟",
+          "options": [
+            "\"أخبار حلوة، المشروع خلصان بنسبة 95% بس عندنا تعديل بسيط جداً في الجدول.\"",
+            "\"الموضوع مش غلطتنا بالكامل، الشركة اللي بنربط معاها السيستم اتأخرت في الرد.\"",
+            "\"غالباً هتحس إننا خذلناكم ومش قد كلمتنا بخصوص ميعاد التسليم اللي اتفقنا عليه.\"",
+            "\"ممكن نطلع مكالمة سريعة في أي وقت يناسبك عشان ندردش في نقطة سريعة؟\""
+          ],
+          "explanation": "لما تبدأ بتسمية الاتهام الصريح ('إننا خذلناكم ومش قد كلمتنا') بتفرّغ شحنة الغضب وتخليه يسمعك بهدوء. تصغير المشكلة أو إلقاء اللوم على أطراف تانية بيظهرك بمظهر المتهرب."
+        }
+      }
+    },
+    {
+      "id": "2026-12-19_persuasion_freedom-to-choose",
+      "created_at": "2026-12-19T11:37:06.057818+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "influence",
+        "communication"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Double Agreement by Granting Freedom to Refuse",
+        "hook": "Push someone to say yes, and their brain scrambles for a reason to say no. Give them explicit permission to walk away, and compliance spikes.",
+        "action": "Append a direct reminder of their autonomy to any major ask: 'Obviously, you are completely free to say no, but...' then state your pitch.",
+        "key_phrase": "Obviously, feel completely free to say no, but...",
+        "when": "Pitching a new initiative, asking for an urgent favor, or asking a client to commit.",
+        "why": "Psychological reactance triggers resistance whenever autonomy is threatened. Reaffirming their freedom eliminates the pressure to rebel.",
+        "example": "\"I’d love your team to test this workflow for two weeks. Obviously, feel completely free to say no if your bandwidth is tight, but it could save 5 hours a week.\" Colleague: \"Honestly, let’s give it a shot.\"",
+        "mistake": "Backing people into a corner with pushy closes like 'There is no reason not to do this right now.'"
+      },
+      "ar": {
+        "title": "زوّد نسبة موافقتهم بإنك تديهم حق الرفض",
+        "hook": "أول ما تحسس اللي قدامك إنه مجبر يوافق، رده التلقائي هيكون 'لأ'. عايز موافقته؟ اديله مخرج صريح للرفض قبل ما يقرر.",
+        "action": "ضيف جملة تضمن حريته بعد أي طلب تقيل: 'طبعاً ليك كامل الحرية ترفض تماماً، بس...' وبعدها قول طلبك.",
+        "key_phrase": "طبعاً براحتك تماماً ترفض، بس...",
+        "when": "لما تطلب خدمة صعبة من زميل، تقترح مبادرة جديدة، أو تعرض شراكة على عميل متردد.",
+        "why": "العند والمقاومة النفسية بيزيدوا أول ما الإنسان يحس إنه محاصر ومسلوب الإرادة. لما تؤكد على استقلاليته، عقله بيرتاح ويكون أسهل عليه يوافق.",
+        "example": "\"حابب فريقك يجرب الأداة دي أسبوعين. طبعاً براحتك ترفض تماماً لو مضغوطين، بس هتوفر 5 ساعات شغل أسبوعياً.\" زميلك: \"والله فكرة كويسة، خلينا نجربها.\"",
+        "mistake": "إنك تحشره في زاوية بأسلوب زن زي: 'مفيش أي مبرر يخليك ترفض تجربة زي دي دلوقتي!'"
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You are asking a busy senior colleague to review a critical presentation before tomorrow's meeting. Which framing yields the highest chance of them helping?",
+          "options": [
+            "\"Could you look over these slides? Obviously feel free to say no if your schedule is slammed, but 10 minutes of your eyes would make a huge difference.\"",
+            "\"You are the only person who can catch blind spots in this deck, so I really need you to say yes today.\"",
+            "\"It will only take 3 minutes, you won't even notice the time passing.\"",
+            "\"I know you're free this afternoon based on your calendar, so can you review this draft?\""
+          ],
+          "explanation": "Giving them permission to refuse ('feel free to say no') removes psychological reactance and makes agreeing feel like a generous personal choice rather than an imposed burden."
+        },
+        "ar": {
+          "question": "بتطلب من زميل قديم ومضغوط يراجع معاك بريزنتيشن مهمة قبل ميتنج بكرة. إيه الصياغة اللي تديك أعلى فرصة إنه يوافق؟",
+          "options": [
+            "\"ممكن تبص على السلايدز دي؟ طبعاً براحتك ترفض لو يومك مقفول، بس 10 دقايق من وقتك هيفرقوا جداً.\"",
+            "\"أنت الشخص الوحيد اللي هيفهم الغلطات دي، عشان كده لازم توافق تبص عليها النهاردة.\"",
+            "\"الموضوع كله هياخد 3 دقايق مش هتحس بيهم خالص.\"",
+            "\"أنا شوفت الكالندر بتاعتك ولقيت عندك وقت فاضي العصر، ممكن تراجع ده؟\""
+          ],
+          "explanation": "إعطاء الطرف التاني حرية الرفض بوضوح ('براحتك ترفض') بيقضي على المقاومة النفسية وبيخلي مساعدتك قرار نابع من كرمه واختياره مش فرض عليه."
+        }
+      }
+    },
+    {
+      "id": "2026-12-19_productivity_ugly-first-draft",
+      "created_at": "2026-12-19T11:37:06.057818+00:00",
+      "topic": "productivity",
+      "tags": [
+        "productivity",
+        "focus",
+        "deepwork"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Beat Procrastination with the 'Ugly Draft'",
+        "hook": "You are rarely avoiding difficult tasks; you are avoiding the fear of producing mediocre work. Break the trance by intentionally creating garbage.",
+        "action": "Set a timer for 10 minutes and deliberately create the lowest-quality, bullet-riddled version of the deliverable possible. Title it 'Terrible Draft 0'.",
+        "key_phrase": "I am intentionally writing a completely terrible version right now.",
+        "when": "Stuck staring at a blank document, slide deck, or proposal with zero momentum.",
+        "why": "Perfectionism creates massive cognitive friction. Lowering your quality standard to rock bottom eliminates performance anxiety and engages your critical editing brain.",
+        "example": "Paralyzed by an end-of-year review memo. You open a blank doc, title it 'Awful Draft', and dump disjointed thoughts and sentence fragments. Ten minutes later, you have 400 raw words ready to refine.",
+        "mistake": "Editing while writing—polishing the opening sentence for an hour instead of getting ideas onto the page."
+      },
+      "ar": {
+        "title": "اهزم التسويف بـ 'المسودة المعفنة'",
+        "hook": "أنت في الغالب مش بتأجل التاسك عشان تقيلة، أنت بتأجلها عشان خايف تطلع نتيجة عادية. اكسر الخوف ده بإنك تتعمد تطلع أسوأ نسخة.",
+        "action": "اضبط تايمر 10 دقايق واكتب أسوأ نسخة ممكنة من التقرير أو الشغل، سمي الملف 'مسودة زبالة رقم 0' واكتب بدون أي فلاتر.",
+        "key_phrase": "أنا دلوقتي بكتب أسوأ نسخة ممكنة ومسموحلي أغلط براحتي.",
+        "when": "لما تلاقي نفسك متنح قدام شاشة بيضاء أو سلايد فاضية ومش عارف تبدأ منين.",
+        "why": "السعي للكمال بيعمل شلل تفكير وضغط نفسي. لما تنزل سقف توقعات الجودة للصفر، بتشيل الخوف من الفشل وبتدخل في حالة التدفق وتكمل شغل.",
+        "example": "مطلوب منك خطة عمل ومش قادر تبدأ بقالك 3 ساعات. تفتح ملف وتسميه 'كروتة أولية' وترمي كل الأفكار ملخبطة. بعد ربع ساعة تلاقي قدامك صفحة مليانة أفكار جاهزة للتنظيم.",
+        "mistake": "إنك تفضل تعدل وتمسح في أول سطر كتبته لمدة ساعة بدل ما تدلق الأفكار الأول وبعدين ترتبها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You have spent 45 minutes staring at a blank presentation for the executive board. What is the most reliable strategy to start moving?",
+          "options": [
+            "Browse online templates for another hour until visual inspiration strikes.",
+            "Take a 30-minute break to scroll social media and clear your headspace.",
+            "Force yourself to polish the title slide until the design and wording are executive-ready.",
+            "Set a 10-minute timer to dump chaotic, misspelled bullet points without formatting."
+          ],
+          "explanation": "Lowering expectations and producing an 'ugly draft' breaks the friction of perfectionism. Polishing slide one leads to further stalling, while browsing templates is merely productive procrastination."
+        },
+        "ar": {
+          "question": "بقالك 45 دقيقة قاعد متنح قدام بريزنتيشن فاضية المفروض تعرضها على الإدارة. إيه أضمن طريقة تكسر بيها البلوك وتبدأ فوراً؟",
+          "options": [
+            "تقعد تدور على قوالب وتصميمات جاهزة كمان ساعة لحد ما تلاقي إلهام بصري.",
+            "تقوم تاخد بريك نص ساعة تقلب في الموبايل عشان تفصل دماغك.",
+            "تضغط على نفسك وتظبط سلايد العنوان لحد ما التصميم والكلام يبقوا مثاليين.",
+            "تضبط تايمر 10 دقايق وترمي نقط عشوائية وسريعة بدون تنسيق ولا تصحيح إملائي."
+          ],
+          "explanation": "تنزيل سقف الجودة وكتابة مسودة أولية سريعة بيكسر رعب البداية وشلل الكمال. تلميع أول شريحة هيعطلك أكتر، وتصفح القوالب هو نوع من التسويف المقنع."
+        }
+      }
+    },
+    {
+      "id": "2026-12-19_psychology_ask-advice-not-feedback",
+      "created_at": "2026-12-19T11:37:06.057818+00:00",
+      "topic": "psychology",
+      "tags": [
+        "psychology",
+        "career",
+        "leadership"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask for Advice, Never for Feedback",
+        "hook": "Asking colleagues for 'feedback' transforms them into evaluators hunting for mistakes. Swap one word, and they instantly become your co-pilots.",
+        "action": "Replace 'Do you have any feedback on this?' with 'What is one piece of advice you’d give me to make this more impactful?'",
+        "key_phrase": "What advice would you give me to make this stronger?",
+        "when": "Presenting projects, drafts, or career plans to managers, mentors, or clients.",
+        "why": "'Feedback' looks backward at flaws and invites judgment. 'Advice' looks forward to possibilities and forces the person to mentally partner with you on solutions.",
+        "example": "\"Sami, what advice do you have for how I should position this pricing slide?\" Sami: \"If I were in your shoes, I’d highlight the ROI before the subscription cost.\" (Result: practical coaching, not red pen).",
+        "mistake": "Asking open-ended, lazy questions like 'What do you think of this?' which invites superficial nitpicking."
+      },
+      "ar": {
+        "title": "اطلب نصيحة، وبطل تطلب 'فيدباك'",
+        "hook": "أول ما تطلب من حد 'فيدباك'، عقله بيتحول لقاضي بيدورلك على أي غلطة. غيّر كلمة واحدة بس، وهتخليه شريك معاك في النجاح.",
+        "action": "بطل تقول 'ممكن فيدباك على الشغل ده؟' واستبدلها بـ: 'إيه النصيحة اللي تديهاني عشان أطلع الفكرة دي بأقوى شكل؟'",
+        "key_phrase": "إيه نصيحتك ليا عشان أخلّي الشغل ده أقوى؟",
+        "when": "لما تعرض مسودة مشروع أو برزنتيشن على مديرك، منتور، أو عميل مهم.",
+        "why": "كلمة 'فيدباك' بتبص لورا وبتخلي الشخص يركز على تقييم ونقد العيوب، لكن كلمة 'نصيحة' بتبص لقدام وبتجبره يفكر معاك في حلول كإنه شغال في صفك.",
+        "example": "\"يا سامي، إيه نصيحتك ليا عشان أقنع العميل بسلايد الأسعار دي؟\" سامي: \"لو مكانك، هعرض العائد على الاستثمار قبل ما أقول السعر الشهري.\" (النتيجة: حل عملي مش تصيد أخطاء).",
+        "mistake": "إنك تسأل بكسل: 'إيه رأيك في الشغل ده؟' فتفتح الباب لتعليقات سطحية وتصيد أخطاء في التنسيق."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You have drafted a strategic proposal and need your VP's support. Which question is most likely to turn them into an advocate for your project?",
+          "options": [
+            "\"Can you give me your honest feedback on whether this proposal will pass?\"",
+            "\"What advice do you have on how I can best position this to get leadership approval?\"",
+            "\"Do you like the direction of this draft, or should I rethink it?\"",
+            "\"Please mark up whatever errors or issues you spot across the sections.\""
+          ],
+          "explanation": "Asking for 'advice on positioning' places the VP in the role of a forward-looking mentor and co-creator. Asking for 'feedback' or 'pointing out errors' prompts them to critique you as a judge."
+        },
+        "ar": {
+          "question": "كتبت مقترح استراتيجي جديد ومحتاج دعم نائب مدير الشركة. إيه السؤال اللي يحوله لداعم ومساند لمشروعك؟",
+          "options": [
+            "\"ممكن تديني فيدباك صريح لو كان المقترح ده هيعدي ولا لأ؟\"",
+            "\"إيه نصيحتك ليا بخصوص أفضل طريقة أعرض بيها المشروع عشان الإدارة توافق؟\"",
+            "\"هل حضرتك عاجبك الاتجاه بتاع الفكرة دي ولا أغيرها تماماً؟\"",
+            "\"يا ريت تعلّم على أي غلطات أو مشاكل تشوفها في الأقسام دي.\""
+          ],
+          "explanation": "طلب 'النصيحة في طريقة العرض' بيحط المدير في مكان الشريك والناصح اللي بيبص لقدام للمستقبل، بينما طلب 'الفيدباك' أو 'تصيد الأخطاء' بيخليه يتقمص دور القاضي اللي بيقيّمك."
+        }
+      }
+    }
+  ]
+}
