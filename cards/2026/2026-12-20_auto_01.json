@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-20_auto_01",
+  "created_at": "2026-12-20T11:42:18.509887+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-20_leadership_thirty-percent-feedback",
+      "created_at": "2026-12-20T11:42:18.509887+00:00",
+      "topic": "leadership",
+      "tags": [
+        "delegation",
+        "feedback",
+        "management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 30% feedback rule to stop wasted work",
+        "hook": "Your team member spends 20 hours polishing a presentation, only for you to dismantle the core idea in 30 seconds.",
+        "action": "Ask to review their draft when it is only 30% done. Explicitly instruct them to ignore fonts, formatting, and minor details, focusing only on the structure and direction.",
+        "key_phrase": "Send me the messy outline before you spend hours making it look pretty.",
+        "when": "Delegating any project that requires significant research, writing, or strategy.",
+        "why": "People get defensive after investing hours into styling. Reviewing early lowers ego attachment and saves dozens of wasted hours on the wrong path.",
+        "example": "Manager: 'Omar, don't worry about slides or styling yet. Just throw bullet points of your 3 main arguments into a blank doc by Tuesday. Let's align on direction before you sink 15 hours into design.'",
+        "mistake": "Waiting until a project is 95% finished before giving structural feedback."
+      },
+      "ar": {
+        "title": "قاعدة الـ 30%: راجع الشغل وهو لسه كروكي",
+        "hook": "واحد من تيمك يقعد 20 ساعة يزوق بريزنتيشن، وتيجي أنت في دقيقة تقوله: الفكرة نفسها غلط ومحتاجة تتغير من الأول.",
+        "action": "اطلب تشوف الشغل وهو لسه 30% بس. وضح له إنه ميهتمش بالتنسيق ولا الألوان، وقوله عايز أشوف بس الهيكل الأساسي والاتجاه العام.",
+        "key_phrase": "ابعتلي الشغل شخبطة ومسودة قبل ما تضيع وقت تزوّقه.",
+        "when": "لما تسلّم حد مهمة كبيرة فيها بحث أو استراتيجية أو محتوى.",
+        "why": "الشخص لما بيقعد ساعات ينسق ويجمّل في الفكرة بيتعلق بيها عاطفياً ومبيقبلش التعديل. المراجعة البدري بتوفر مجهود جبار وبتحمي من تضييع الوقت في سكة غلط.",
+        "example": "المدير: 'يا عمر، بلاش تفتح باوربوينت دلوقتي خالص. اكتبلي بس نقط بالـ 3 أفكار في ملف وورد عادي يوم التلات، نتفق على الاتجاه الأول قبل ما تضيع 15 ساعة في التصميم.'",
+        "mistake": "إنك تسيب الموظف يشتغل لغاية ما يخلص 95% وبعدين تكتشف إنه ماشي في سكة تانية خالص."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A junior analyst is drafting an important market report. When should you do your first structural check?",
+          "options": [
+            "Right after they finish proofreading the final draft",
+            "At 80% completion, when all the charts and appendices are placed",
+            "At 30% completion, when only the outline and core arguments exist",
+            "Never; you should let them finish entirely to preserve creative autonomy"
+          ],
+          "explanation": "Checking at 30% catches wrong strategic directions before the employee invests heavy emotional and manual effort into visual polish."
+        },
+        "ar": {
+          "question": "محلل مبتدئ عندك بيكتب تقرير سوق مهم جداً. إمتى المفروض تعمل أول مراجعة لهيكل التقرير؟",
+          "options": [
+            "أول ما يخلص مراجعة الأخطاء اللغوية في النسخة النهائية",
+            "لما يوصل لـ 80% ويكون حط كل الجداول والرسومات البيانية",
+            "لما يوصل لـ 30%، وهو لسه مجرد نقط عريضة وأفكار أساسية",
+            "ماتراجعش خالص عشان تديله مساحته الإبداعية الكاملة"
+          ],
+          "explanation": "المراجعة عند 30% بتكشف لو ماشي في اتجاه غلط بدري، قبل ما الموظف يستنزف طاقته ويتعلق بالشكل النهائي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-20_learning_voice-note-audit",
+      "created_at": "2026-12-20T11:42:18.509887+00:00",
+      "topic": "learning",
+      "tags": [
+        "active-recall",
+        "retention",
+        "knowledge-work"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 2-minute voice note audit for true retention",
+        "hook": "Highlighting book lines feels productive, but 48 hours later you can't summarize a single core concept.",
+        "action": "Right after reading a chapter or listening to a podcast, open a voice recorder and explain the main idea in 120 seconds without looking at your notes.",
+        "key_phrase": "If I can't explain this out loud in two minutes, I didn't actually learn it.",
+        "when": "Immediately after consuming any training video, business book chapter, or conference talk.",
+        "why": "Active retrieval forces your brain to reconstruct concepts from scratch, exposing illusions of competence and cementing neural pathways.",
+        "example": "You finish reading about cash conversion cycles. Instead of bookmarking the page, you open your phone and record: 'The cash conversion cycle is simply how many days it takes for every dollar spent on inventory to return as cash...'",
+        "mistake": "Re-reading or highlighting text and assuming recognition equals comprehension."
+      },
+      "ar": {
+        "title": "فويس نوت الدقيقتين: اكشف وهم الفهم الحقيقي",
+        "hook": "تخطيط السطور بالماركر الأصفر في الكتب يديك إحساس إنك عبقري، وتيجي بعدها بيومين تسأل نفسك استفدت إيه.. تلاقي دماغك بيضا.",
+        "action": "أول ما تخلص قراية فصل في كتاب أو تسمع بودكاست مفيد، افتح ريكوردر الموبايل وسجل فويس نوت مدتها دقيقتين بتشرح الفكرة الأساسية من غير ما تبص في الورق.",
+        "key_phrase": "لو معرفتش أشرح الفكرة دي بصوتي في دقيقتين، يبقى أنا مفهمتهاش بجد.",
+        "when": "فوراً بعد ما تخلص أي كورس، أو تقرأ مقال دسم، أو تخرج من محاضرة تدريبية.",
+        "why": "الاسترجاع النشط بيجبر مخك يبني الفكرة من الصفر، وبيفضح نقط الضعف اللي كنت متخيل إنك فاهمها، وده اللي بيثبت المعلومة بجد.",
+        "example": "خلصت قراية جزء عن التفاوض. بدل ما تقفل الكتاب، افتح ريكورد وقول: 'الـ BATNA دي باختصار هي البديل اللي هلجأ له لو الصفقة دي طارت، وقوتها بتحدد سقفي في التفاوض...'",
+        "mistake": "إنك تعيد قراية الكلام وتفضل تلون في السطور وتفتكر إنك كده حفظت وفهمت."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Why is recording a 2-minute audio explanation immediately after reading more effective than highlighting key sentences?",
+          "options": [
+            "It trains your vocal cords for public speaking events",
+            "It forces active recall, which shatters the false sense of understanding created by passive reading",
+            "It generates audio transcripts you can store in your cloud notes",
+            "It replaces the need to ever apply the material in the real world"
+          ],
+          "explanation": "Highlighting is passive recognition. Forcing yourself to explain concepts out loud reveals knowledge gaps instantly."
+        },
+        "ar": {
+          "question": "ليه تسجيل فويس نوت دقيقتين تشرح فيها اللي قريته أحسن بكتير من إنك تظلل الجمل المهمة بقلم ألوان؟",
+          "options": [
+            "عشان بيدرب صوتك ومخارج الحروف على الكلام قدام جمهور",
+            "عشان بيجبر مخك على الاسترجاع النشط وبيكسر وهم الفهم اللي بتسببه القراية السلبية",
+            "عشان بيعملك مكتبة تسجيلات صوتية ترفعها على درايف",
+            "عشان بيغنيك تماماً عن إنك تطبق الكلام ده عملي في شغلك"
+          ],
+          "explanation": "التظليل مجرد تعرّف سلبي على الكلام. لكن الشرح بصوت عالي بيكشف فوراً هل الفكرة ركبت في دماغك ولا لسه مبهمة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-20_career_friday-impact-log",
+      "created_at": "2026-12-20T11:42:18.509887+00:00",
+      "topic": "career",
+      "tags": [
+        "promotion",
+        "performance-review",
+        "documentation"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Keep a 5-minute Friday impact log for easy promotions",
+        "hook": "It's performance review season, your manager asks what you accomplished this year, and you can't even remember last month.",
+        "action": "Set a recurring calendar block every Friday at 4:30 PM. In a private document, write down exactly two entries: one hard metric you influenced, and one problem you resolved.",
+        "key_phrase": "What measurable value did I ship this week that wouldn't have happened without me?",
+        "when": "Every Friday afternoon before shutting your laptop.",
+        "why": "Human memory heavily favors recency bias. Having 50 weeks of documented impact turns salary reviews from subjective debates into objective evidence.",
+        "example": "Friday 4:30 PM entry: 'Oct 14: Reduced vendor API latency by 18% by caching queries. Resolved conflict between product and QA on release 4.2.'",
+        "mistake": "Relying on your memory or your manager's awareness to prove your worth at year-end."
+      },
+      "ar": {
+        "title": "سجل إنجازات الجمعة: وثّق شطارتك أسبوع بأسبوع",
+        "hook": "يجي وقت التقييم السنوي والزيادات، والمدير يسألك عملت إيه السنة دي.. تلاقي نفسك مش فاكر حتى أنت سلمت إيه الشهر اللي فات.",
+        "action": "اعمل تذكير أسبوعي كل يوم خميس أو جمعة الساعة 4:30 بعد الضهر. افتح ملف خاص وسجل سطرين محددين: رقم ملموس حققته، ومشكلة عويصة حلتها الأسبوع ده.",
+        "key_phrase": "إيه القيمة الحقيقية اللي ضفتها الأسبوع ده ومكنتش هتحصل لو مكنتش موجود؟",
+        "when": "نهاية كل أسبوع شغل قبل ما تقفل لابتوبك وتمشي.",
+        "why": "الذاكرة بتنسى بسرعة وبتركّز بس في آخر أسبوعين. لما تدخل ميعاد الترقية ومعاك 50 أسبوع متسجل فيهم أرقام ومواقف، الموضوع بيتحول من جدال لواقع مفروغ منه.",
+        "example": "تدوينة سريعة: 'الخميس 14 أكتوبر: قللت وقت رد السيرفر 18% بعد تعديل الكود، وحليت الخناقة اللي بين تيم التيست وتيم البرودكت في تسليمة النسخة الجديدة.'",
+        "mistake": "إنك تعتمد على ذاكرتك أو تفترض إن مديرك مركز وعارف كل مجهودك وتضحياتك طول السنة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Which of these notes is the most effective entry for your weekly impact log?",
+          "options": [
+            "'Automated client onboarding pipeline, cutting manual data entry time by 4 hours weekly.'",
+            "'Worked really hard this week and attended all the team sprint ceremonies.'",
+            "'Helped a lot of colleagues when they had questions about internal tools.'",
+            "'Had a very positive conversation with the director of engineering in the hallway.'"
+          ],
+          "explanation": "Option 1 connects a specific action to a clear, measurable outcome (saving 4 hours weekly), making your business value undeniable."
+        },
+        "ar": {
+          "question": "أنهي جملة من دول تعتبر التدوينة الأقوى والأصح في سجل إنجازاتك الأسبوعي؟",
+          "options": [
+            "'عملت أتمتة لخطوات تسجيل العملاء الجداد، وده وفر 4 ساعات شغل يدوي للتيم كل أسبوع.'",
+            "'اشتغلت بضمير جداً الأسبوع ده وحضرت كل اجتماعات التيم في مواعيدها.'",
+            "'ساعدت ناس كتير من زمايلي لما كان عندهم أسئلة ومش فاهمين السيستم.'",
+            "'اتكلمت مع مدير القسم كلام إيجابي جداً وإحنا واقفين بنشرب قهوة.'"
+          ],
+          "explanation": "الاختيار الأول بيربط فعل محدد بقيمة ورقم ملموس (توفير 4 ساعات أسبوعياً)، وده اللي الإدارة بتقدره وبتبني عليه الزيادات والترقيات."
+        }
+      }
+    },
+    {
+      "id": "2026-12-20_communication_what-sounds-unrealistic",
+      "created_at": "2026-12-20T11:42:18.509887+00:00",
+      "topic": "communication",
+      "tags": [
+        "alignment",
+        "clarity",
+        "stakeholder-management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Replace 'Does that make sense?' with a friction question",
+        "hook": "You present a tight plan, ask 'Does that make sense?', everyone politely nods, and two weeks later the entire project derails.",
+        "action": "Never ask for vague agreement. Directly invite skepticism by asking the room which part of the proposal sounds the most unrealistic.",
+        "key_phrase": "Which part of this timeline looks completely unrealistic to you?",
+        "when": "Concluding a proposal, setting deadlines, or handing off project specs.",
+        "why": "'Does that make sense?' puts social pressure on people to nod so they don't look slow. Asking for flaws gives permission to surface silent blockers.",
+        "example": "Project Lead: 'We're aiming to launch on the 15th. Ahmed, from the backend side, what part of this deadline looks most unrealistic?' Ahmed: 'Honestly, the database migration needs an extra 3 days.'",
+        "mistake": "Asking 'Does that make sense?' or 'Any questions?' and confusing polite silence with true agreement."
+      },
+      "ar": {
+        "title": "بلاش 'مفهوم كدة؟'.. اسأل: 'إيه اللي شكله مش منطقي؟'",
+        "hook": "تشرح خطة المشروع، وتسأل: 'كله تمام كدة ومفهوم؟'.. الكل يهز راسه بابتسامة، وتيجي بعد أسبوعين تلاقي الكارثة حصلت ومحدش سلم حاجة.",
+        "action": "بطل تسأل أسئلة مجاملة بتطلب موافقة عمياء. اطلب الاعتراضات بالاسم، واسأل الناس إيه أكتر جزء في الخطة حاسين إنه مستحيل أو مش واقعي.",
+        "key_phrase": "أنهي حتة في الجدول الزمني ده حاسس إنها مش منطقية أو مستحيل تتنفذ؟",
+        "when": "لما تخلص شرح خطة، أو بتوزع مهام وديدلاينز جديدة على التيم أو العميل.",
+        "why": "سؤال 'مفهوم؟' بيحط ضغط نفسي على اللي قدامك إنه يقول 'آه تمام' عشان ميبانش إنه مش مستوعب. لكن لما تطلب الانتقاد بنفسك، بتديهم أمان يتكلموا عن المشاكل الحقيقية.",
+        "example": "مدير المشروع: 'المفروض نسلم يوم 15. يا أحمد، من ناحية البرمجة، إيه أكتر جزء في الميعاد ده شايف إنه مش واقعي؟' أحمد: 'بصراحة، نقل الداتابيز محتاج 3 أيام زيادة ومش هنلحق.'",
+        "mistake": "إنك تسأل 'حد عنده أي سؤال؟' وتفتكر إن سكوت الناس معناه إنهم موافقين وجاهزين ينفذوا."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You just finished laying out a complex client rollout schedule. What is the most effective way to ensure the team is genuinely aligned?",
+          "options": [
+            "Ask: 'Does everybody understand their assigned tasks?'",
+            "Say: 'I assume we are all on the same page unless anyone objects right now.'",
+            "Send an email recap ending with: 'Please reply if you have questions.'",
+            "Ask: 'If this deadline fails next month, which part of this plan will have caused it?'"
+          ],
+          "explanation": "Asking what could break the plan (pre-mortem phrasing) removes defensiveness and actively uncovers hidden bottlenecks."
+        },
+        "ar": {
+          "question": "خلصت شرح خطة معقدة لتسليم مشروع لعميل. إيه أفضل طريقة تتأكد بيها إن التيم متفق بجد وفاهم؟",
+          "options": [
+            "تسأل: 'كل واحد فهم التاسك المطلوب منه كويس؟'",
+            "تقول: 'أنا هفترض إننا كلنا متفقين إلا لو حد عنده اعتراض دلوقتي حالا.'",
+            "تبعت إيميل ملخص وتقول في آخره: 'ياريت اللي عنده سؤال يبعتلي.'",
+            "تسأل: 'لو التسليمة دي باظت الشهر الجاي، إيه الجزء في الخطة اللي هيكون السبب؟'"
+          ],
+          "explanation": "السؤال عن إيه اللي ممكن يبوّظ الخطة بيدي أمان للتيم إنه يعترف بالعقبات والمشاكل المستخبية بدون خوف."
+        }
+      }
+    },
+    {
+      "id": "2026-12-20_meetings_five-minute-silent-read",
+      "created_at": "2026-12-20T11:42:18.509887+00:00",
+      "topic": "meetings",
+      "tags": [
+        "meeting-design",
+        "efficiency",
+        "collaboration"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Start meetings with 5 minutes of silent reading",
+        "hook": "The first 25 minutes of your meeting is someone reciting 14 text-heavy slides you could have read yourself in 3 minutes.",
+        "action": "Ban slide presentations for decision meetings. Share a 1-page briefing doc and dedicate the first 5 minutes of the call to total silence while everyone reads and leaves comments.",
+        "key_phrase": "We'll spend the first 5 minutes in silence reading the doc, then go straight to questions.",
+        "when": "Any meeting intended to review proposals, approve strategies, or resolve cross-team bottlenecks.",
+        "why": "People absorb written words 3x faster than spoken words. Silent reading guarantees everyone actually digests the facts instead of pretending they read the pre-read.",
+        "example": "Host: 'Welcome everyone. The link is in the chat. Let's take the first 5 minutes on mute to read sections 1 and 2 and leave comments. At 10:05, we start directly with debate.'",
+        "mistake": "Sending a 'pre-read' the night before and expecting busy stakeholders to actually read it."
+      },
+      "ar": {
+        "title": "أول 5 دقايق صمت: انسى عرض الباوربوينت الممل",
+        "hook": "أول نص ساعة في الاجتماع بتضيع في شخص بيقرأ كلام مكتوب في سلايدز باوربوينت، كلام أنت كان ممكن تقراه بعينك في دقيقتين وتخلص.",
+        "action": "الغي البريزنتيشن في اجتماعات اتخاذ القرارات. اكتب ملخص صفحة واحدة، وخلّي أول 5 دقايق في الميتنج صمت تام، الكل يقفل المايك ويقرا ويسيب كومنتات.",
+        "key_phrase": "هناخد أول 5 دقايق في صمت تام نقرا الورقة دي، وبعدها هندخل في المناقشة علطول.",
+        "when": "أي ميتنج معمول عشان تاخدوا قرار، توافقوا على استراتيجية، أو تحلوا مشكلة مشتركة.",
+        "why": "العين بتقرا أسرع تلات مرات من سرعة الكلام. والـ 5 دقايق صمت بتضمن إن كل اللي حاضر قرا وفهم بجد بدل ما يدعوا إنهم قروه قبل الميتنج.",
+        "example": "المنظم: 'أهلاً بيكم يا شباب، اللينك في الشات. هناخد أول 5 دقايق كلنا ميوت نقرا النقطتين بتوع المقترح ونكتب ملاحظاتنا، والساعة 10:05 هندخل في المناقشة والقرار علطول.'",
+        "mistake": "إنك تبعت ملف طويل قبل الميتنج بيوم وتتخيل إن الناس المشغولة دي هتقعد تقراه بضمير في بيوتها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Why is beginning a meeting with a 5-minute silent read superior to sending a mandatory pre-read doc the evening before?",
+          "options": [
+            "It gives late attendees an excuse to miss the first five minutes without penalty",
+            "It levels the playing field because practically nobody reads pre-meeting attachments beforehand",
+            "It eliminates the need to prepare any documentation or agenda items in advance",
+            "It allows the meeting organizer to avoid answering tough questions"
+          ],
+          "explanation": "Almost everyone ignores pre-reads due to packed schedules. Allocating the first 5 minutes guarantees real context before debate begins."
+        },
+        "ar": {
+          "question": "ليه إنك تبدأ الميتنج بـ 5 دقايق قراية في صمت أحسن بكتير من إنك تبعت فايل للناس وتقولهم 'اقروه قبل الميتنج'؟",
+          "options": [
+            "عشان بيدي فرصة للناس اللي بتيجي متأخر تدخل براحتها من غير كسوف",
+            "عشان في أرض الواقع نادراً لما حد بيقرا المرفقات قبل الميعاد، فالصمت بيضمن إن الكل على نفس الصفحة",
+            "عشان بيخليك مش محتاج تجهز أي أجندة أو ورق للميتنج من الأساس",
+            "عشان بيخلي منظم الميتنج يهرب من إنه يجاوب على الأسئلة الصعبة"
+          ],
+          "explanation": "أغلب الناس مبتقراش الإيميلات قبل الميتنج بسبب ضغط الشغل. تخصيص أول 5 دقايق بيضمن إن الكل قرا واستوعب الكلام قبل ما تبدأوا تضيعوا وقت في مناقشات عشوائية."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-20_auto_02",
+  "created_at": "2026-12-20T11:45:35.987446+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-20_leadership_absorb-first-ten-percent",
+      "created_at": "2026-12-20T11:45:35.987446+00:00",
+      "topic": "leadership",
+      "tags": [
+        "feedback",
+        "accountability",
+        "management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Absorb the first 10% of blame when a subordinate fails",
+        "hook": "Ever notice how asking 'Why did you do that?' immediately turns your smartest team member into a defensive statue?",
+        "action": "Open the conversation by admitting one thing you could have explained clearer or monitored sooner. Once you take 10% of the blame, ask them how to solve the remaining 90%.",
+        "key_phrase": "I should have checked if our timeline was realistic. What made this go off track from your perspective?",
+        "when": "A team member misses a deadline or turns in subpar work.",
+        "why": "Defensiveness freezes problem-solving. Acknowledging your own small slip kills fear and invites genuine accountability.",
+        "example": "Manager: 'I probably didn't emphasize that client feedback had to go in before Friday. That's on me. What blocked you from finishing the revisions?' Employee: 'Honestly, I got pulled into support tickets. Let me finish the draft by 2 PM.'",
+        "mistake": "Interrogating them aggressively, which makes them hide future mistakes instead of fixing them early."
+      },
+      "ar": {
+        "title": "شيل أول 10% من الغلطة بنفسك",
+        "hook": "أول ما بتسأل موظف عندك: 'ليه عملت كده؟'، مخه تلقائياً بيقلب وضع الدفاع ومابتطلعش منه بحل مفيد.",
+        "action": "ابدأ الكلام بالاعتراف بحاجة صغيرة كان ممكن توضحها أحسن. أول ما ترفع عنه حرج الهجوم المباشر، اطلب منه يشرح لك الحل في باقي المشكلة.",
+        "key_phrase": "أنا ما وضحتش كفاية أولوية الديدلاين ده، قولي إيه اللي عطل الدنيا من ناحيتك؟",
+        "when": "لما حد في فريقك يتأخر في تسليمة أو يسلّم شغل فيه غلطة واضحة.",
+        "why": "الدفاع عن النفس بيشل التفكير المنطقي. لما تبدأ بامتصاص الصدمة، الموظف بيحس بالأمان ويركز في الحل بدل ما يبرر.",
+        "example": "المدير: 'أنا مقولتش بوضوح إن ملاحظات العميل لازم تخلص قبل الجمعة، ده تقصير مني. إيه اللي عطلك بالظبط؟' الموظف: 'بصراحة اتزنقت في تذاكر الدعم الفني، هقفل التعديلات قبل الساعة 2.'",
+        "mistake": "التحقيق واللوم السريع، وده بيخلي الموظف يخبي الكوارث بعد كده لحد ما تنفجر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A junior developer delivers a buggy feature past the deadline. How should you start the debrief?",
+          "options": [
+            "Why didn't you escalate this before the deadline arrived?",
+            "Don't worry about it at all, mistakes happen to everyone in software.",
+            "I should have clarified how tight this scope was. What blocked you from finishing on time?",
+            "Take the rest of the day off to clear your head so this doesn't repeat."
+          ],
+          "explanation": "Option 3 absorbs initial friction by owning part of the setup, disarming defense mechanisms and opening the door to real root-cause analysis."
+        },
+        "ar": {
+          "question": "موظف جديد سلّم مشروع متأخر وفيه أخطاء كتير. إزاي تفتح معاه الموضوع من غير ما تقفل دماغه؟",
+          "options": [
+            "ليه مبلغتنيش قبل الميعاد إنك مش هتلحق؟",
+            "ولا يهمك خالص، كلنا بنغلط ومفيش مشكلة.",
+            "أنا كان المفروض أحدد معاك تفاصيل التسليم بدقة أكبر. قولي إيه اللي وقفك في الشغل؟",
+            "سيب كل حاجة وروح بدري النهاردة عشان تركز بكرة."
+          ],
+          "explanation": "الاختيار التالت بيكسر حاجز الخوف لأنه بيعترف بجزء من التقصير في التوجيه، فالموظف بيتكلم بصراحة عن المشاكل الحقيقية بدل ما يدافع عن نفسه."
+        }
+      }
+    },
+    {
+      "id": "2026-12-20_learning_the-blank-sheet-test",
+      "created_at": "2026-12-20T11:45:35.987446+00:00",
+      "topic": "learning",
+      "tags": [
+        "memory",
+        "study-skills",
+        "retention"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the blank sheet test right after consuming info",
+        "hook": "You highlight three chapters in a book, nod your head, and 48 hours later remember zero details. Sound familiar?",
+        "action": "Close your browser tab or book immediately after finishing. Take a blank page and write the core mechanism in 3 bullet points entirely from memory before looking back.",
+        "key_phrase": "",
+        "when": "Immediately after finishing an article, video tutorial, or book chapter.",
+        "why": "Recognition is not recall. Forcing your brain to retrieve info without visual cues signals that the data is critical, locking it into long-term memory.",
+        "example": "Instead of re-reading a 10-page guide on Google Ads, Sara shuts her laptop. She scribbles on a scrap paper: 1. Target negative keywords first. 2. Align ad copy with headline. 3. Bid for clicks before conversions. Then she reopens the guide to check gaps.",
+        "mistake": "Re-reading and highlighting, which creates an illusion of competence without building retention."
+      },
+      "ar": {
+        "title": "طبق اختبار الورقة الفاضية بعد أي محتوى تعليمي",
+        "hook": "بتقرأ فصل كامل من كتاب أو بتشوف كورس وتفضل تهز راسك، وبعد يومين متفتكرش منه غير كلمتين؟",
+        "action": "أول ما تخلص قراءة أو فرجة، اقفل الشاشة تماماً. هات ورقة بيضاء واكتب من ذاكرتك بس أهم 3 نقط فهمتهم قبل ما تبص في أي ملخص.",
+        "key_phrase": "",
+        "when": "أول ما تخلص مقال دسم، حلقة بودكاست، أو درس في كورس.",
+        "why": "مجرد قراءة الكلام بتديك إيحاء كاذب بالفهم. إجبار المخ إنه يسترجع المعلومة على ورقة فاضية بيثبتها في الذاكرة طويلة المدى.",
+        "example": "بدل ما سارة تعيد قراءة مقال التسويق للمرة التانية، قفلت الموبايل وجابت ورقة وكتبت: 1. استهدف الكلمات السلبية أولاً. 2. خلي عنوان الإعلان شبه الصفحة. 3. متدفعش على التحويلات قبل الزيارات. بعدين راجعت اللي نسيته.",
+        "mistake": "إعادة القراءة والتعليم بالقلم الفسفوري، وده بيحسسك إنك حفظت وأنت أصلاً نسيت."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You just completed a 45-minute technical workshop. What is the most effective immediate next step to retain it?",
+          "options": [
+            "Re-read the provided slide deck from slide 1 to 45.",
+            "Close all slides and write down the core process on a blank notebook page.",
+            "Highlight the key phrases in the transcript using two colors.",
+            "Schedule a repeat reading session for next week without testing yourself."
+          ],
+          "explanation": "Active retrieval without reference sheets forces the brain to construct pathways for the knowledge, generating far higher retention than passive review."
+        },
+        "ar": {
+          "question": "خلصت ورشة تدريبية مدتها 45 دقيقة. إيه أحسن حاجة تعملها فوراً عشان تثبت اللي اتعلمته؟",
+          "options": [
+            "تعيد قراءة ملف الـ Slides كله من أوله لآخره.",
+            "تقفل الملف خالص وتكتب الخطوات الأساسية في ورقة بيضاء من دماغك.",
+            "تعلّم على أهم الجمل بالقلم الفسفوري في المذكرة.",
+            "تأجل مراجعة المحتوى للأسبوع الجاي وتقراه تاني وخلاص."
+          ],
+          "explanation": "الاختيار التاني (الاسترجاع النشط) هو اللي بيجبر مخك يبني مسارات عصبية للمعلومة، بينما مجرد القراءة بيولد وهم الحفظ."
+        }
+      }
+    },
+    {
+      "id": "2026-12-20_money_calculate-cost-in-work-hours",
+      "created_at": "2026-12-20T11:45:35.987446+00:00",
+      "topic": "money",
+      "tags": [
+        "budgeting",
+        "spending",
+        "behavioral-finance"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Convert impulse purchases into real hours of labor",
+        "hook": "A jacket looks harmless at $120. But does it still look good when it costs 12 hours of sitting at your desk?",
+        "action": "Calculate your net hourly wage (monthly take-home divided by monthly hours). Before buying a non-essential, divide the item's price by that hourly rate and ask if you would trade that time for it.",
+        "key_phrase": "Is this gadget worth 3 full work days of my life?",
+        "when": "Staring at an online cart or standing in front of a luxury display.",
+        "why": "Money numbers feel abstract and detached. Trading concrete chunks of your finite life makes the real trade-off painfully clear.",
+        "example": "Omar earns 100 EGP per net work hour. He sees a branded smartwatch for 4,000 EGP. He pauses: '40 hours... a full week of 9-to-5 grind just for wrist notifications? Not worth it.' He puts it back.",
+        "mistake": "Judging purchases only by whether you currently have enough balance in your checking account."
+      },
+      "ar": {
+        "title": "احسب تمن المشتروات بساعات شقاك مش بالفلوس",
+        "hook": "الجاكيت بـ 3000 جنيه ممكن يبان عادي في المحفظة، بس هل هيفضل عادي لو عرفت إنه تمن 3 أيام شغل متواصل؟",
+        "action": "احسب ساعتك بكام بالظبط (مرتبك الصافي مقسوم على عدد ساعات شغلك شهرياً). قبل ما تشتري رفاهية، اقسم تمنها على أجر ساعتك وشوف هل تستاهل المجهود ده؟",
+        "key_phrase": "هل الحاجة دي تسوى أقعد على مكتبي 3 أيام شغل كاملة عشانها؟",
+        "when": "وأنت باصص على عربة التسوق أونلاين أو واقف في محل ومغريك تشتري حاجة زيادة.",
+        "why": "أرقام الفلوس بنتعامل معاها بتجريد، لكن لما تربط السعر بساعات من عمرك وطاقتك، قيمتها الحقيقية بتبان فوراً.",
+        "example": "عمر بيقبض صافي 50 جنيه في الساعة. لقى سماعة وايرلس بـ 2500 جنيه. حسبها لقاها 50 ساعة شغل (يعني أسبوع كامل من الصبح لليل). قال لنفسه: 'مستحيل أشتغل أسبوع عشان سماعة'، ومشتراهاش.",
+        "mistake": "إنك تقرر الشراء بمجرد إن رصيد حسابك في البنك يسمح، من غير ما تبص لقيمة تعبك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You earn $20/hour net. You want a $160 pair of shoes you don't strictly need. How does the labor-cost rule evaluate this?",
+          "options": [
+            "You decide if having the shoes is worth enduring 8 full hours of labor.",
+            "You split the $160 over four installment payments so it feels smaller.",
+            "You check if you have more than $320 in your savings account first.",
+            "You justify it by calculating how many days of the year you will wear them."
+          ],
+          "explanation": "Option 1 directly applies the formula: $160 divided by $20/hr equals 8 hours of dedicated work life traded for the item."
+        },
+        "ar": {
+          "question": "أنت بتعمل صافي 100 جنيه في الساعة، وناوي تشتري نظارة شمس رفاهية بـ 800 جنيه. إزاي تطبق قاعدة ساعات العمل؟",
+          "options": [
+            "تسأل نفسك: هل النظارة دي تستاهل اشتغل 8 ساعات كاملة من عمري عشانها؟",
+            "تقسط الـ 800 على 4 شهور عشان متحسش بتقل المبلغ.",
+            "تتأكد إن رصيد كارتك فيه ضعف المبلغ قبل ما تقرر.",
+            "تحسب كام يوم في الصيف هتلبس فيه النظارة عشان تقنع نفسك."
+          ],
+          "explanation": "الاختيار الأول يطبق القاعدة مباشرة: 800 قسمة 100 تساوي 8 ساعات عمل، وده المقياس الحقيقي لتكلفة الشراء."
+        }
+      }
+    },
+    {
+      "id": "2026-12-20_persuasion_the-freedom-to-say-no",
+      "created_at": "2026-12-20T11:45:35.987446+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "influence",
+        "byaf-technique",
+        "negotiation"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Grant explicit permission to decline before asking",
+        "hook": "The harder you push someone to say yes, the faster their brain searches for an escape hatch.",
+        "action": "Add a phrase explicitly stating they have zero obligation to accept right before you state your request. Keep your tone neutral and relaxed.",
+        "key_phrase": "Feel completely free to say no, but would you be open to reviewing this draft?",
+        "when": "Asking a colleague, mentor, or client for a significant favor or meeting.",
+        "why": "Human beings fight for their autonomy. By preemptively confirming their autonomy is safe, psychological reactance drops and their willingness to help surges.",
+        "example": "Freelancer to busy consultant: 'I know your calendar is packed, so feel completely free to decline, but would you be open to a 10-minute feedback call on my portfolio?' Consultant: 'Appreciate the no-pressure vibe. Send me the link, I'll take a look.'",
+        "mistake": "Over-selling how easy or quick it is for them, which creates guilt and triggers a reflexive 'I'm too busy.'"
+      },
+      "ar": {
+        "title": "اديهم حق الرفض صراحة قبل ما تطلب",
+        "hook": "كل ما تضغط على اللي قدامك عشان يوافق، كل ما مخه يدور على أي حجة عشان يهرب منك.",
+        "action": "قبل ما تقول طلبك مباشرة، فكّر الشخص إن من حقه تماماً يرفض ومفيش أي حرج. خلي نبرتك هادية وبدون ضغط.",
+        "key_phrase": "براحتك تماماً لو مش مناسبك، بس هل عندك وقت تراجع معايا الفكرة دي؟",
+        "when": "لما تطلب خدمة كبيرة أو وقت من عميل أو مدير مزحوم.",
+        "why": "الإنسان بطبعه بيقاوم الإجبار. لما تضمن له حريته في الرفض في الأول، مقاومته النفسية بتنزل للنص وبيبقى أهدى إنه يوافق.",
+        "example": "مصمم بيكلم مخرج مشهور: 'أنا مقدر وقتك جداً وبراحتك ترفض تماماً لو وراك شغل، بس هل يناسبك تبص 5 دقايق على شغلي وتقولي رأيك؟' المخرج: 'تسلم على أسلوبك الراقي، ابعت اللينك وهبص عليه بالليل.'",
+        "mistake": "إنك تحلف عليه وتقوله 'مش هتاخد من وقتك ثانية' وده بيخليه يحس بالزن فيرفض على طول."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You need a senior executive to mentor you for 15 minutes. Which outreach message has the highest psychological compliance rate?",
+          "options": [
+            "This will only take 2 minutes of your time, please help me out!",
+            "I'm desperate for your advice and would appreciate any time you have.",
+            "As an expert, you owe it to the community to guide newcomers.",
+            "Feel completely free to pass if your plate is full, but would you be open to a 15-minute chat?"
+          ],
+          "explanation": "Option 4 uses the 'But You Are Free' (BYAF) principle, removing perceived pressure and disarming the executive's defensive reaction."
+        },
+        "ar": {
+          "question": "عايز تطلب استشارة من خبير في مجالك لمدة ربع ساعة. أنهي صيغة احتمالية موافقته عليها أعلى؟",
+          "options": [
+            "الموضوع مش هياخد دقيقتين من وقتك أرجوك ساعدني!",
+            "أنا محتار ومحتاج مساعدتك بأي شكل في أقرب وقت.",
+            "أنت كشخص قديم في المجال لازم تساعد الجيل الجديد عشان ده واجبك.",
+            "براحتك ترفض تماماً لو وقتك مضغوط، بس هل ممكن 15 دقيقة أخد رأيك في مسار شغلي؟"
+          ],
+          "explanation": "الاختيار الرابع بيطبق مبدأ 'لك كامل الحرية' اللي بيرفع الضغط النفسي، فبيخلي الطرف التاني يقرر بمزاجه وبدون إحساس بالحصار."
+        }
+      }
+    },
+    {
+      "id": "2026-12-20_pricing_anchor-top-down",
+      "created_at": "2026-12-20T11:45:35.987446+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing-strategy",
+        "sales-proposals",
+        "anchoring"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Present your highest pricing tier first, never last",
+        "hook": "Show a client a $500 option first, and $1,500 feels expensive. Show them a $4,000 option first, and $1,500 feels like a bargain.",
+        "action": "Format your proposal or menu from left to right (or top to bottom) starting with your most expensive, full-service package before revealing the mid and basic options.",
+        "key_phrase": "Our Enterprise tier is $8,000, but based on your current scale, our $3,200 Professional tier is the sweet spot.",
+        "when": "Creating proposal packages, pricing tables, or pitching retainers.",
+        "why": "The initial number encountered serves as the psychological anchor. Reading top-down reframes cheaper packages as savings rather than extra expenses.",
+        "example": "Agency founder pitches: 'Tier 1 includes full production and distribution at $10k. Tier 2 delivers just the production for $4k.' Client thinks: 'Phew, $4k saves us $6k and gets us the main asset.' If pitched $4k first, client would think: '$4k is a lot for a video.'",
+        "mistake": "Listing the cheapest starter tier first to 'not scare them', which anchors expectations to the floor."
+      },
+      "ar": {
+        "title": "اعرض باقتك الأغلى الأول مش العكس",
+        "hook": "لو شفت أول باقة بـ 500 دولار، الباقة اللي بـ 1500 هتبان غالية نار. لكن لو شفت باقة بـ 5000 الأول، الـ 1500 هتبان لقطة.",
+        "action": "رتّب جدول الأسعار في عرضك من الشمال لليمين (أو من فوق لتحت) بحيث تبدأ بالباقة الأكبر والأغلى، بعدها الباقة المتوسطة، ثم الأساسية.",
+        "key_phrase": "الباقة المتكاملة بتكلف 10 آلاف، بس على حجم شغلك الباقة المتوسطة بـ 4 آلاف هتديك كل اللي محتاجه بالظبط.",
+        "when": "وأنت بتبعت بروبوزال أو بتعرض باقات خدماتك للعميل في الاجتماع.",
+        "why": "أول رقم بيشوفه العميل بيبقى هو المقياس (Anchor). لما تبدأ بالأعلى، كل باقة بعدها بتبان كأنها توفير للفلوس مش مصاريف زيادة.",
+        "example": "صاحب شركة تسويق قال للعميل: 'الباقة الكبيرة فيها تصوير وإعلانات بـ 50 ألف، والباقة المتوسطة تصوير بس بـ 20 ألف.' العميل حس إنه وفّر 30 ألف، بينما لو بدأ معاه بـ 20 ألف كان هيقول 'كتير أوي على تصوير بس'.",
+        "mistake": "إنك تبدأ بعرض أرخص باقة عشان 'متخضش العميل'، فتعوده على الأرقام القليلة وتصعّب بيع أي حاجة أعلى."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You have three packages: Basic ($1,000), Pro ($2,500), and VIP ($6,000). Your main goal is selling Pro. How should you order them in your pitch deck?",
+          "options": [
+            "Basic first ($1,000) so they see how affordable you can be.",
+            "VIP first ($6,000), then Pro ($2,500), then Basic ($1,000).",
+            "Pro first ($2,500) and keep the other two hidden unless asked.",
+            "Randomize the order so the client doesn't notice a psychological pattern."
+          ],
+          "explanation": "Anchoring at $6,000 makes the $2,500 target tier feel accessible and cost-effective by comparison, whereas starting at $1,000 makes $2,500 feel like a painful hike."
+        },
+        "ar": {
+          "question": "عندك 3 باقات: العادية (1000$)، المتقدمة (2500$)، وVIP (6000$). هدفك تبيع الباقة المتقدمة. تعرضهم بانهي ترتيب؟",
+          "options": [
+            "العادية (1000$) الأول عشان العميل يطمن إن أسعارك في المتناول.",
+            "الـ VIP أولاً (6000$)، بعدها المتقدمة (2500$)، وفي الآخر العادية (1000$).",
+            "تعرض المتقدمة (2500$) بس وتخبي الباقيين لحد ما يسأل.",
+            "ترتبهم عشوائي عشان العميل ميحسش إنها حركة تسويقية."
+          ],
+          "explanation": "الاختيار التاني بيثبت رقم 6000$ كمثبت ذهني (Anchor)، فـ 2500$ تظهر في عين العميل كخيار اقتصادي ذكي وفر له فلوس مقارنة بالـ VIP."
+        }
+      }
+    }
+  ]
+}

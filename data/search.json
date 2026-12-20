@@ -1,5 +1,370 @@
 [
   {
+    "id": "2026-12-20_psychology_label-hostility",
+    "number": 493,
+    "patch_number": 103,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "de-escalation",
+      "negotiation",
+      "conflict",
+      "empathy"
+    ],
+    "created_at": "2026-12-20T11:46:37.157336+00:00",
+    "file": "cards/2026/2026-12-20_auto_03.json",
+    "en": {
+      "title": "Label Their Frustration Before Defending Yourself",
+      "hook": "The fastest way to pour gasoline on an angry person is saying 'calm down.' Here is how hostage negotiators defuse hostility in 5 seconds.",
+      "key_phrase": "It sounds like you feel completely ignored on this project."
+    },
+    "ar": {
+      "title": "سمّي زعلهم الأول بدل ما تدافع عن نفسك",
+      "hook": "أسرع طريقة تولع بيها في حد متعصب هي إنك تقوله 'اهدا'. طب تعمل إيه لما تلاقي العميل أو مديرك داخل سخن؟",
+      "key_phrase": "شكلك حاسس إن رأيك اتجاهل تماماً في المشروع ده."
+    }
+  },
+  {
+    "id": "2026-12-20_leadership_pre-mortem-safeguard",
+    "number": 492,
+    "patch_number": 103,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "risk-management",
+      "planning",
+      "meetings",
+      "decision-making"
+    ],
+    "created_at": "2026-12-20T11:46:37.157336+00:00",
+    "file": "cards/2026/2026-12-20_auto_03.json",
+    "en": {
+      "title": "Run A 10-Minute Pre-Mortem Before Launching",
+      "hook": "Post-mortems are autopsies; everyone is sad and pointing fingers. A pre-mortem prevents disaster while the patient is still alive.",
+      "key_phrase": "Assume this initiative failed completely—what was the root cause?"
+    },
+    "ar": {
+      "title": "اعمل ميتنج 'توقع الفشل' قبل ما تطلق مشروعك",
+      "hook": "ميتنج تحليل الأخطاء بعد ما المشروع يفرقع بيكون شبه تشريح الجثة وكل الناس بتلوم بعض. امنع الكارثة قبل ما تبدأ.",
+      "key_phrase": "افترضوا إن المشروع فشل تماماً وبقى كارثة.. يا ترى إيه السبب الأساسي؟"
+    }
+  },
+  {
+    "id": "2026-12-20_communication_mirror-last-three-words",
+    "number": 491,
+    "patch_number": 103,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "active-listening",
+      "persuasion",
+      "rapport",
+      "interviews"
+    ],
+    "created_at": "2026-12-20T11:46:37.157336+00:00",
+    "file": "cards/2026/2026-12-20_auto_03.json",
+    "en": {
+      "title": "Mirror The Last Three Words To Dig Deeper",
+      "hook": "Ask someone 'What do you mean by that?' and they become guarded. Repeat their last three words instead, and they spill everything.",
+      "key_phrase": "...doesn't feel scalable?"
+    },
+    "ar": {
+      "title": "كرر آخر 3 كلمات عشان تخليه يفضفض أكتر",
+      "hook": "لو سألت حد 'قصدك إيه بالكلام ده؟' هيقفل ويدافع. كرر آخر تلات كلمات قالهم بنبرة استفسار، وهتلاقيه بيحكيلك كل التفاصيل.",
+      "key_phrase": "...مش حاسس إنها مضمونة؟"
+    }
+  },
+  {
+    "id": "2026-12-20_career_brag-sheet-impact-metric",
+    "number": 490,
+    "patch_number": 103,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "promotions",
+      "performance-review",
+      "resume",
+      "positioning"
+    ],
+    "created_at": "2026-12-20T11:46:37.157336+00:00",
+    "file": "cards/2026/2026-12-20_auto_03.json",
+    "en": {
+      "title": "Report Outcomes, Not Hours Worked",
+      "hook": "Your leadership does not care that you spent 14 hours reformatting a spreadsheet. They care why it matters to company revenue.",
+      "key_phrase": "...which reduced onboarding turnaround by 35% and saved 6 hours weekly."
+    },
+    "ar": {
+      "title": "اكتب إنجازاتك بالأثر مش بعدد الساعات",
+      "hook": "مديرك مش فارق معاه إنك فضلت قاعد 14 ساعة تظبط شيت إكسيل. هو فارق معاه ده فاد الشركة في إيه.",
+      "key_phrase": "...وده قلل وقت تدريب الموظف 35% ووفر 6 ساعات شغل كل أسبوع."
+    }
+  },
+  {
+    "id": "2026-12-20_business_validate-demand-with-budget",
+    "number": 489,
+    "patch_number": 103,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "startups",
+      "product-market-fit",
+      "discovery"
+    ],
+    "created_at": "2026-12-20T11:46:37.157336+00:00",
+    "file": "cards/2026/2026-12-20_auto_03.json",
+    "en": {
+      "title": "Never Ask 'Would You Buy This?'",
+      "hook": "People love being polite, especially when lying costs them zero dollars. Here is how you uncover actual commercial demand in one question.",
+      "key_phrase": "What are you currently paying to handle this problem right now?"
+    },
+    "ar": {
+      "title": "أوعى تسأل العميل: 'تشتري المنتج ده لو عملته؟'",
+      "hook": "الناس بطبعها لطيفة، وسهل جداً يجاملوك طالما الكذبة مش هتكلفهم قرش. اعرف إزاي تكشف الطلب الحقيقي بسؤال واحد.",
+      "key_phrase": "بتدفعوا كام أو بتستخدموا إيه حالياً علشان تحلوا المشكلة دي؟"
+    }
+  },
+  {
+    "id": "2026-12-20_pricing_anchor-top-down",
+    "number": 488,
+    "patch_number": 102,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing-strategy",
+      "sales-proposals",
+      "anchoring"
+    ],
+    "created_at": "2026-12-20T11:45:35.987446+00:00",
+    "file": "cards/2026/2026-12-20_auto_02.json",
+    "en": {
+      "title": "Present your highest pricing tier first, never last",
+      "hook": "Show a client a $500 option first, and $1,500 feels expensive. Show them a $4,000 option first, and $1,500 feels like a bargain.",
+      "key_phrase": "Our Enterprise tier is $8,000, but based on your current scale, our $3,200 Professional tier is the sweet spot."
+    },
+    "ar": {
+      "title": "اعرض باقتك الأغلى الأول مش العكس",
+      "hook": "لو شفت أول باقة بـ 500 دولار، الباقة اللي بـ 1500 هتبان غالية نار. لكن لو شفت باقة بـ 5000 الأول، الـ 1500 هتبان لقطة.",
+      "key_phrase": "الباقة المتكاملة بتكلف 10 آلاف، بس على حجم شغلك الباقة المتوسطة بـ 4 آلاف هتديك كل اللي محتاجه بالظبط."
+    }
+  },
+  {
+    "id": "2026-12-20_persuasion_the-freedom-to-say-no",
+    "number": 487,
+    "patch_number": 102,
+    "topic": "persuasion",
+    "level": "intermediate",
+    "tags": [
+      "influence",
+      "byaf-technique",
+      "negotiation"
+    ],
+    "created_at": "2026-12-20T11:45:35.987446+00:00",
+    "file": "cards/2026/2026-12-20_auto_02.json",
+    "en": {
+      "title": "Grant explicit permission to decline before asking",
+      "hook": "The harder you push someone to say yes, the faster their brain searches for an escape hatch.",
+      "key_phrase": "Feel completely free to say no, but would you be open to reviewing this draft?"
+    },
+    "ar": {
+      "title": "اديهم حق الرفض صراحة قبل ما تطلب",
+      "hook": "كل ما تضغط على اللي قدامك عشان يوافق، كل ما مخه يدور على أي حجة عشان يهرب منك.",
+      "key_phrase": "براحتك تماماً لو مش مناسبك، بس هل عندك وقت تراجع معايا الفكرة دي؟"
+    }
+  },
+  {
+    "id": "2026-12-20_money_calculate-cost-in-work-hours",
+    "number": 486,
+    "patch_number": 102,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "budgeting",
+      "spending",
+      "behavioral-finance"
+    ],
+    "created_at": "2026-12-20T11:45:35.987446+00:00",
+    "file": "cards/2026/2026-12-20_auto_02.json",
+    "en": {
+      "title": "Convert impulse purchases into real hours of labor",
+      "hook": "A jacket looks harmless at $120. But does it still look good when it costs 12 hours of sitting at your desk?",
+      "key_phrase": "Is this gadget worth 3 full work days of my life?"
+    },
+    "ar": {
+      "title": "احسب تمن المشتروات بساعات شقاك مش بالفلوس",
+      "hook": "الجاكيت بـ 3000 جنيه ممكن يبان عادي في المحفظة، بس هل هيفضل عادي لو عرفت إنه تمن 3 أيام شغل متواصل؟",
+      "key_phrase": "هل الحاجة دي تسوى أقعد على مكتبي 3 أيام شغل كاملة عشانها؟"
+    }
+  },
+  {
+    "id": "2026-12-20_learning_the-blank-sheet-test",
+    "number": 485,
+    "patch_number": 102,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "memory",
+      "study-skills",
+      "retention"
+    ],
+    "created_at": "2026-12-20T11:45:35.987446+00:00",
+    "file": "cards/2026/2026-12-20_auto_02.json",
+    "en": {
+      "title": "Use the blank sheet test right after consuming info",
+      "hook": "You highlight three chapters in a book, nod your head, and 48 hours later remember zero details. Sound familiar?",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "طبق اختبار الورقة الفاضية بعد أي محتوى تعليمي",
+      "hook": "بتقرأ فصل كامل من كتاب أو بتشوف كورس وتفضل تهز راسك، وبعد يومين متفتكرش منه غير كلمتين؟",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2026-12-20_leadership_absorb-first-ten-percent",
+    "number": 484,
+    "patch_number": 102,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "feedback",
+      "accountability",
+      "management"
+    ],
+    "created_at": "2026-12-20T11:45:35.987446+00:00",
+    "file": "cards/2026/2026-12-20_auto_02.json",
+    "en": {
+      "title": "Absorb the first 10% of blame when a subordinate fails",
+      "hook": "Ever notice how asking 'Why did you do that?' immediately turns your smartest team member into a defensive statue?",
+      "key_phrase": "I should have checked if our timeline was realistic. What made this go off track from your perspective?"
+    },
+    "ar": {
+      "title": "شيل أول 10% من الغلطة بنفسك",
+      "hook": "أول ما بتسأل موظف عندك: 'ليه عملت كده؟'، مخه تلقائياً بيقلب وضع الدفاع ومابتطلعش منه بحل مفيد.",
+      "key_phrase": "أنا ما وضحتش كفاية أولوية الديدلاين ده، قولي إيه اللي عطل الدنيا من ناحيتك؟"
+    }
+  },
+  {
+    "id": "2026-12-20_meetings_five-minute-silent-read",
+    "number": 483,
+    "patch_number": 101,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "meeting-design",
+      "efficiency",
+      "collaboration"
+    ],
+    "created_at": "2026-12-20T11:42:18.509887+00:00",
+    "file": "cards/2026/2026-12-20_auto_01.json",
+    "en": {
+      "title": "Start meetings with 5 minutes of silent reading",
+      "hook": "The first 25 minutes of your meeting is someone reciting 14 text-heavy slides you could have read yourself in 3 minutes.",
+      "key_phrase": "We'll spend the first 5 minutes in silence reading the doc, then go straight to questions."
+    },
+    "ar": {
+      "title": "أول 5 دقايق صمت: انسى عرض الباوربوينت الممل",
+      "hook": "أول نص ساعة في الاجتماع بتضيع في شخص بيقرأ كلام مكتوب في سلايدز باوربوينت، كلام أنت كان ممكن تقراه بعينك في دقيقتين وتخلص.",
+      "key_phrase": "هناخد أول 5 دقايق في صمت تام نقرا الورقة دي، وبعدها هندخل في المناقشة علطول."
+    }
+  },
+  {
+    "id": "2026-12-20_learning_voice-note-audit",
+    "number": 482,
+    "patch_number": 101,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "active-recall",
+      "retention",
+      "knowledge-work"
+    ],
+    "created_at": "2026-12-20T11:42:18.509887+00:00",
+    "file": "cards/2026/2026-12-20_auto_01.json",
+    "en": {
+      "title": "Use the 2-minute voice note audit for true retention",
+      "hook": "Highlighting book lines feels productive, but 48 hours later you can't summarize a single core concept.",
+      "key_phrase": "If I can't explain this out loud in two minutes, I didn't actually learn it."
+    },
+    "ar": {
+      "title": "فويس نوت الدقيقتين: اكشف وهم الفهم الحقيقي",
+      "hook": "تخطيط السطور بالماركر الأصفر في الكتب يديك إحساس إنك عبقري، وتيجي بعدها بيومين تسأل نفسك استفدت إيه.. تلاقي دماغك بيضا.",
+      "key_phrase": "لو معرفتش أشرح الفكرة دي بصوتي في دقيقتين، يبقى أنا مفهمتهاش بجد."
+    }
+  },
+  {
+    "id": "2026-12-20_leadership_thirty-percent-feedback",
+    "number": 481,
+    "patch_number": 101,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "delegation",
+      "feedback",
+      "management"
+    ],
+    "created_at": "2026-12-20T11:42:18.509887+00:00",
+    "file": "cards/2026/2026-12-20_auto_01.json",
+    "en": {
+      "title": "Use the 30% feedback rule to stop wasted work",
+      "hook": "Your team member spends 20 hours polishing a presentation, only for you to dismantle the core idea in 30 seconds.",
+      "key_phrase": "Send me the messy outline before you spend hours making it look pretty."
+    },
+    "ar": {
+      "title": "قاعدة الـ 30%: راجع الشغل وهو لسه كروكي",
+      "hook": "واحد من تيمك يقعد 20 ساعة يزوق بريزنتيشن، وتيجي أنت في دقيقة تقوله: الفكرة نفسها غلط ومحتاجة تتغير من الأول.",
+      "key_phrase": "ابعتلي الشغل شخبطة ومسودة قبل ما تضيع وقت تزوّقه."
+    }
+  },
+  {
+    "id": "2026-12-20_communication_what-sounds-unrealistic",
+    "number": 480,
+    "patch_number": 101,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "alignment",
+      "clarity",
+      "stakeholder-management"
+    ],
+    "created_at": "2026-12-20T11:42:18.509887+00:00",
+    "file": "cards/2026/2026-12-20_auto_01.json",
+    "en": {
+      "title": "Replace 'Does that make sense?' with a friction question",
+      "hook": "You present a tight plan, ask 'Does that make sense?', everyone politely nods, and two weeks later the entire project derails.",
+      "key_phrase": "Which part of this timeline looks completely unrealistic to you?"
+    },
+    "ar": {
+      "title": "بلاش 'مفهوم كدة؟'.. اسأل: 'إيه اللي شكله مش منطقي؟'",
+      "hook": "تشرح خطة المشروع، وتسأل: 'كله تمام كدة ومفهوم؟'.. الكل يهز راسه بابتسامة، وتيجي بعد أسبوعين تلاقي الكارثة حصلت ومحدش سلم حاجة.",
+      "key_phrase": "أنهي حتة في الجدول الزمني ده حاسس إنها مش منطقية أو مستحيل تتنفذ؟"
+    }
+  },
+  {
+    "id": "2026-12-20_career_friday-impact-log",
+    "number": 479,
+    "patch_number": 101,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "promotion",
+      "performance-review",
+      "documentation"
+    ],
+    "created_at": "2026-12-20T11:42:18.509887+00:00",
+    "file": "cards/2026/2026-12-20_auto_01.json",
+    "en": {
+      "title": "Keep a 5-minute Friday impact log for easy promotions",
+      "hook": "It's performance review season, your manager asks what you accomplished this year, and you can't even remember last month.",
+      "key_phrase": "What measurable value did I ship this week that wouldn't have happened without me?"
+    },
+    "ar": {
+      "title": "سجل إنجازات الجمعة: وثّق شطارتك أسبوع بأسبوع",
+      "hook": "يجي وقت التقييم السنوي والزيادات، والمدير يسألك عملت إيه السنة دي.. تلاقي نفسك مش فاكر حتى أنت سلمت إيه الشهر اللي فات.",
+      "key_phrase": "إيه القيمة الحقيقية اللي ضفتها الأسبوع ده ومكنتش هتحصل لو مكنتش موجود؟"
+    }
+  },
+  {
     "id": "2026-12-19_sales_negative-reverse-selling",
     "number": 478,
     "patch_number": 100,

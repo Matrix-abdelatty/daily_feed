@@ -1,11 +1,86 @@
 {
-  "generated_at": "2026-12-19T11:48:28.073137+00:00",
-  "total_files": 100,
-  "total_patches": 100,
-  "total_cards": 478,
+  "generated_at": "2026-12-20T11:48:47.140290+00:00",
+  "total_files": 103,
+  "total_patches": 103,
+  "total_cards": 493,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-20_auto_03",
+      "path": "cards/2026/2026-12-20_auto_03.json",
+      "date": "2026-12-20",
+      "created_at": "2026-12-20T11:46:37.157336+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-20_psychology_label-hostility",
+        "2026-12-20_business_validate-demand-with-budget",
+        "2026-12-20_career_brag-sheet-impact-metric",
+        "2026-12-20_communication_mirror-last-three-words",
+        "2026-12-20_leadership_pre-mortem-safeguard"
+      ],
+      "patch_number": 103,
+      "card_numbers": [
+        489,
+        490,
+        491,
+        492,
+        493
+      ],
+      "min_number": 489,
+      "max_number": 493
+    },
+    {
+      "batch_id": "2026-12-20_auto_02",
+      "path": "cards/2026/2026-12-20_auto_02.json",
+      "date": "2026-12-20",
+      "created_at": "2026-12-20T11:45:35.987446+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-20_leadership_absorb-first-ten-percent",
+        "2026-12-20_learning_the-blank-sheet-test",
+        "2026-12-20_money_calculate-cost-in-work-hours",
+        "2026-12-20_persuasion_the-freedom-to-say-no",
+        "2026-12-20_pricing_anchor-top-down"
+      ],
+      "patch_number": 102,
+      "card_numbers": [
+        484,
+        485,
+        486,
+        487,
+        488
+      ],
+      "min_number": 484,
+      "max_number": 488
+    },
+    {
+      "batch_id": "2026-12-20_auto_01",
+      "path": "cards/2026/2026-12-20_auto_01.json",
+      "date": "2026-12-20",
+      "created_at": "2026-12-20T11:42:18.509887+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-20_leadership_thirty-percent-feedback",
+        "2026-12-20_learning_voice-note-audit",
+        "2026-12-20_career_friday-impact-log",
+        "2026-12-20_communication_what-sounds-unrealistic",
+        "2026-12-20_meetings_five-minute-silent-read"
+      ],
+      "patch_number": 101,
+      "card_numbers": [
+        479,
+        480,
+        481,
+        482,
+        483
+      ],
+      "min_number": 479,
+      "max_number": 483
+    },
     {
       "batch_id": "2026-12-19_auto_03",
       "path": "cards/2026/2026-12-19_auto_03.json",
