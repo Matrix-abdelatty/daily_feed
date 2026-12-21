@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-21_auto_02",
+  "created_at": "2026-12-21T14:35:05.089495+00:00",
+  "source": "groq:openai/gpt-oss-120b",
+  "cards": [
+    {
+      "id": "2026-12-21_negotiation_three_sec_pause",
+      "created_at": "2026-12-21T14:35:05.089495+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "pause",
+        "leverage",
+        "talk"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "The 3‑Second Pause",
+        "hook": "The moment a demand lands, most people blurt out a counter—don’t be one of them.",
+        "action": "After the other side speaks, count silently to three before replying.",
+        "key_phrase": "",
+        "when": "During any live negotiation when a proposal is presented.",
+        "why": "A brief silence signals confidence and forces the counterpart to fill the gap, often revealing more information or softening their stance.",
+        "example": "Client says, “We can’t go above $5k.” You count 1‑2‑3, then reply, “I understand. Let’s explore how we can add value within that range.”",
+        "mistake": "Jumping straight into a counter‑offer without processing."
+      },
+      "ar": {
+        "title": "ثلاث ثواني صمت",
+        "hook": "أول ما ييجي طلب، معظم الناس بيردوا على طول—متكونش واحد منهم.",
+        "action": "بعد ما الطرف التاني يتكلم، عدّ بصمت لحد ثلاثة قبل ما ترد.",
+        "key_phrase": "",
+        "when": "في أي مفاوضة مباشرة لما يُقدَّم عرض.",
+        "why": "الصمت القصير بيوحي بالثقة وبيخلّي الطرف التاني يملأ الفراغ، غالباً يفضح تفاصيل أكتر أو يهدى موقفه.",
+        "example": "العميل قال: “ما نقدرش نتعدى 5 آلاف.” إنت عدّ 1‑2‑3، بعدين قول: “فاهم، يلا نشوف إزاي نضيف قيمة ضمن المبلغ ده.”",
+        "mistake": "إنك ترد على طول بعرض مضاد من غير ما تفكر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "Client: “We can’t go above $5k.” What’s the best reply?",
+          "options": [
+            "Accept the limit immediately",
+            "Say “No, that’s too low”",
+            "Count to three then respond with a value‑add question",
+            "Offer a discount right away"
+          ],
+          "explanation": "Counting to three gives you composure and signals confidence; then you can steer the conversation. Jumping to a discount or rejection loses leverage."
+        },
+        "ar": {
+          "question": "العميل: “ما نقدرش نتعدى 5 آلاف.” إيه أحسن رد؟",
+          "options": [
+            "تقبل الحد فوراً",
+            "تقول “لا، ده قليل جداً”",
+            "تعدّ لثلاثة ثواني وترد بسؤال يضيف قيمة",
+            "تقدّم خصم فوراً"
+          ],
+          "explanation": "العد لثلاث ثواني بيديك هدوء وبيظهر ثقة، بعد كده تقدر توجه الحوار. الرد الفوري بالرفض أو الخصم بيقلل من قوتك التفاوضية."
+        }
+      }
+    }
+  ]
+}

@@ -1,5 +1,171 @@
 [
   {
+    "id": "2026-12-21_psychology_ben-franklin-effect",
+    "number": 500,
+    "patch_number": 106,
+    "topic": "psychology",
+    "level": "beginner",
+    "tags": [
+      "rapport",
+      "persuasion",
+      "social-skills"
+    ],
+    "created_at": "2026-12-21T14:46:08.635973+00:00",
+    "file": "cards/2026/2026-12-21_auto_03.json",
+    "en": {
+      "title": "Turn a cold colleague into an ally with a tiny favor",
+      "hook": "Want someone who acts distant to suddenly like you? Don't compliment them—ask for a small favor.",
+      "key_phrase": "Could I get your quick take on this detail since you're great at it?"
+    },
+    "ar": {
+      "title": "خلي اللي قدامك يحبك بطلب بسيط",
+      "hook": "عوز تحول حد بيعاملك ببرود لـ حليف ليك؟ بلاش تجامله.. اطلب منه خدمة صغيرة جداً.",
+      "key_phrase": "ممكن أخد رأيك الدقيقة دي في تفصيلة صغيرة بما إنك خبير فيها؟"
+    }
+  },
+  {
+    "id": "2026-12-21_leadership_self-evaluation-feedback",
+    "number": 499,
+    "patch_number": 106,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "feedback",
+      "coaching",
+      "management"
+    ],
+    "created_at": "2026-12-21T14:46:08.635973+00:00",
+    "file": "cards/2026/2026-12-21_auto_03.json",
+    "en": {
+      "title": "Deliver critical feedback without triggering team defensiveness",
+      "hook": "Dreading giving critical feedback? Stop using the fake 'compliment sandwich' technique—everyone sees right through it.",
+      "key_phrase": "What went smoothly in this deliverable, and what is one detail we should tweak next time?"
+    },
+    "ar": {
+      "title": "إزاي تدي ملاحظات من غير ما تخسر التيم",
+      "hook": "بتكره تدي ملاحظات سلبية عشان التيم ميزعلش؟ طريقة 'الساندوتش' القديمة مبقتش تأكل عيش.",
+      "key_phrase": "إيه في رأيك اللي مشي كويس في المشروع ده؟ وإيه النقطة اللي محتاجين نعدلها المرة الجاية؟"
+    }
+  },
+  {
+    "id": "2026-12-21_career_weekly-brag-log",
+    "number": 498,
+    "patch_number": 106,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "promotion",
+      "performance",
+      "visibility"
+    ],
+    "created_at": "2026-12-21T14:46:08.635973+00:00",
+    "file": "cards/2026/2026-12-21_auto_03.json",
+    "en": {
+      "title": "Secure your raise by maintaining a weekly 'Brag Document'",
+      "hook": "Your boss won't remember what you achieved six months ago—and honestly, neither will you.",
+      "key_phrase": "Here is the summary of project impact and revenue saved this quarter."
+    },
+    "ar": {
+      "title": "ملف الإنجازات: سلاحك في الترقية والزيادة",
+      "hook": "مديرك مش فاكر أنت عملت إيه من 6 شهور، والصراحة.. ولا أنت فاكر!",
+      "key_phrase": "ده ملخص الأرقام والمشاكل اللي حليتها الكوارتر ده وأثرها على التيم."
+    }
+  },
+  {
+    "id": "2026-12-21_business_paid-discovery-offer",
+    "number": 497,
+    "patch_number": 106,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "pricing",
+      "deals"
+    ],
+    "created_at": "2026-12-21T14:46:08.635973+00:00",
+    "file": "cards/2026/2026-12-21_auto_03.json",
+    "en": {
+      "title": "Unstick hesitant prospects with a low-risk paid discovery sprint",
+      "hook": "Prospect ghosted after receiving your big proposal? They aren't rejecting the price; they fear the risk.",
+      "key_phrase": "How about we start with a 3-day paid audit to map the roadmap before committing to the full project?"
+    },
+    "ar": {
+      "title": "طيّر الخوف من العميل بـ مرحلة تقييم مدفوعة",
+      "hook": "العميل اختفى بعد ما بعتله العرض؟ هو مش رافض السعر، هو خايف يلبس في قرار غلط.",
+      "key_phrase": "إيه رأيك نبتدي بمراجعة مدفوعة مدتها 3 أيام نطلع بيها بالتوصيات، وبعدها تقرر تكمل المشروع؟"
+    }
+  },
+  {
+    "id": "2026-12-21_negotiation_three_sec_pause",
+    "number": 496,
+    "patch_number": 105,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "pause",
+      "leverage",
+      "talk"
+    ],
+    "created_at": "2026-12-21T14:35:05.089495+00:00",
+    "file": "cards/2026/2026-12-21_auto_02.json",
+    "en": {
+      "title": "The 3‑Second Pause",
+      "hook": "The moment a demand lands, most people blurt out a counter—don’t be one of them.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "ثلاث ثواني صمت",
+      "hook": "أول ما ييجي طلب، معظم الناس بيردوا على طول—متكونش واحد منهم.",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2026-12-21_productivity_2min_rule",
+    "number": 495,
+    "patch_number": 104,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "focus",
+      "time"
+    ],
+    "created_at": "2026-12-21T14:23:11.340000+00:00",
+    "file": "cards/2026/2026-12-21_auto_01.json",
+    "en": {
+      "title": "Start any task with the 2‑minute rule",
+      "hook": "You’re scrolling and see a tiny task—like replying to a short message. Most people postpone it and it piles up.",
+      "key_phrase": "Just do it now"
+    },
+    "ar": {
+      "title": "ابدأ أي مهمة بقاعدة الـ2 دقيقة",
+      "hook": "أنت بتتصفح الفيسبوك وتلاقي مهمة بسيطة زي رد على رسالة. معظم الناس بيؤجلوها وتتكوم.",
+      "key_phrase": "اعملها دلوقتي"
+    }
+  },
+  {
+    "id": "2026-12-21_decision_making_10sec_pause",
+    "number": 494,
+    "patch_number": 104,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "choice",
+      "pause"
+    ],
+    "created_at": "2026-12-21T14:23:11.340000+00:00",
+    "file": "cards/2026/2026-12-21_auto_01.json",
+    "en": {
+      "title": "Pause 10 seconds before deciding",
+      "hook": "You’ve almost hit ‘send’ on an angry email—then you remember the 10‑second pause that saved many mishaps.",
+      "key_phrase": "Hold on, let me think"
+    },
+    "ar": {
+      "title": "قف 10 ثواني قبل ما تاخد قرار",
+      "hook": "على وشك إنك تبعت إيميل غاضب، تفتكر وقفة الـ10 ثواني اللي أنقذت كتير من المواقف.",
+      "key_phrase": "استنى شوية، هفكر"
+    }
+  },
+  {
     "id": "2026-12-20_psychology_label-hostility",
     "number": 493,
     "patch_number": 103,

@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-21_auto_03",
+  "created_at": "2026-12-21T14:46:08.635973+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-21_psychology_ben-franklin-effect",
+      "created_at": "2026-12-21T14:46:08.635973+00:00",
+      "topic": "psychology",
+      "tags": [
+        "rapport",
+        "persuasion",
+        "social-skills"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Turn a cold colleague into an ally with a tiny favor",
+        "hook": "Want someone who acts distant to suddenly like you? Don't compliment them—ask for a small favor.",
+        "action": "Ask the person for a tiny piece of advice or to lend you something simple in an area they excel at.",
+        "key_phrase": "Could I get your quick take on this detail since you're great at it?",
+        "when": "When starting a new job or dealing with a distant teammate you need to warm up.",
+        "why": "Cognitive dissonance makes their brain think: 'I am helping them, so I must like and respect them.'",
+        "example": "Omar asked his cold teammate: 'Do you have a book recommendation on UX?' The teammate brought one the next day and initiated a friendly conversation.",
+        "mistake": "Over-complimenting or buying them gifts, which feels transactional and suspicious."
+      },
+      "ar": {
+        "title": "خلي اللي قدامك يحبك بطلب بسيط",
+        "hook": "عوز تحول حد بيعاملك ببرود لـ حليف ليك؟ بلاش تجامله.. اطلب منه خدمة صغيرة جداً.",
+        "action": "اطلب منه استشارة سريعة في حتة هو شاطر فيها، أو استعير منه حاجة بسيطة.",
+        "key_phrase": "ممكن أخد رأيك الدقيقة دي في تفصيلة صغيرة بما إنك خبير فيها؟",
+        "when": "لما تحس إن زميلك في شغل جديد عاملك ببرود ومحتاج تكسر الجليد معاه.",
+        "why": "عقله هيبسطها لنفسه: طالما أنا بساعده، يبقى أكيد أنا بحترمه وبحبه.",
+        "example": "عمر طلب من زميله البارد ترشيح كتاب في التصميم. تاني يوم زميله جابله الكتاب وبدأ هو اللي يفتح معاه كلام.",
+        "mistake": "إنك تعزم أو تجامل بزيادة فتبان بتطبل أو بتتمحك فيه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A new team member seems standoffish toward you. What is the best psychological move to build rapport?",
+          "options": [
+            "Buy them coffee every morning until they open up.",
+            "Ask them for a small recommendation on a tool they master.",
+            "Praise their work publicly during the next general team meeting.",
+            "Ignore them completely until they decide to approach you."
+          ],
+          "explanation": "Asking for a small favor triggers cognitive dissonance (Ben Franklin Effect), compelling their brain to justify helping you by viewing you more favorably."
+        },
+        "ar": {
+          "question": "زميل جديد في الفريق بيعاملك ببرود وحذر. إيه أفضل تصرف نفسي عشان تكسر الجليد معاه؟",
+          "options": [
+            "تشتريله قهوة كل يوم الصبح لحد ما يفك معاك.",
+            "تطلب منه ترشيح بسيط لأداة هو شاطر جداً فيها.",
+            "تمدح شغله قدام التيم كله في أول اجتماع.",
+            "تطنش وجوده تماماً لحد ما هو يقرر يكلمك."
+          ],
+          "explanation": "طلب خدمة صغيرة بيشغل ظاهرة التنافر المعرفي، فدماغه يبرر مساعدته ليك إنه بيحبك وبيحترم خبرتك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-21_business_paid-discovery-offer",
+      "created_at": "2026-12-21T14:46:08.635973+00:00",
+      "topic": "business",
+      "tags": [
+        "sales",
+        "pricing",
+        "deals"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Unstick hesitant prospects with a low-risk paid discovery sprint",
+        "hook": "Prospect ghosted after receiving your big proposal? They aren't rejecting the price; they fear the risk.",
+        "action": "Offer a short, paid mini-audit or discovery sprint before pitching the full long-term scope.",
+        "key_phrase": "How about we start with a 3-day paid audit to map the roadmap before committing to the full project?",
+        "when": "When a prospect loves your solution but hesitates to sign a large contract.",
+        "why": "Lowering upfront risk builds buyer trust and makes saying 'yes' instantly frictionless.",
+        "example": "Instead of a $10,000 project quote, the agency offered a $500 2-day strategy audit. The client agreed instantly and hired them for the full project after seeing the results.",
+        "mistake": "Pushing for an all-or-nothing giant contract on day one without establishing trust."
+      },
+      "ar": {
+        "title": "طيّر الخوف من العميل بـ مرحلة تقييم مدفوعة",
+        "hook": "العميل اختفى بعد ما بعتله العرض؟ هو مش رافض السعر، هو خايف يلبس في قرار غلط.",
+        "action": "اعرض عليه مرحلة تقييم أو مرحلة أولى مدفوعة بسعر بسيط يلمس فيها شغلك قبل المشروع الكبير.",
+        "key_phrase": "إيه رأيك نبتدي بمراجعة مدفوعة مدتها 3 أيام نطلع بيها بالتوصيات، وبعدها تقرر تكمل المشروع؟",
+        "when": "لما تلاقي العميل متردد وياخد وقت طويل في التفكير في مشروع ميزانيته كبيرة.",
+        "why": "تقليل المخاطرة بيبني الثقة وبيخلي قرار السير في المشروع أسهل بكتير.",
+        "example": "بدال عرض بـ 50 ألف، الشركة عرضت تقييم مبدئي بـ 2000 جنيه في يومين. العميل وافق فوراً واشترى المشروع كامل بعدها.",
+        "mistake": "إنك تضغط عليه يقبل عرض كبير ومكلف مرة واحدة بدون مرحلة ثقة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A prospect says your $15,000 implementation project proposal looks great, but they need 'time to think.' What should you do?",
+          "options": [
+            "Offer a 30% discount immediately to close today.",
+            "Send them daily follow-up emails asking if they have made a decision.",
+            "Propose a $1,000 3-day paid assessment sprint to remove their decision risk.",
+            "Tell them the offer expires in 24 hours to create artificial urgency."
+          ],
+          "explanation": "Offering a small paid discovery sprint reduces perceived financial risk while proving your competence, naturally leading to the full contract."
+        },
+        "ar": {
+          "question": "عميل قال إن عرض المشروع بتاعك بـ 100 ألف ممتاز، بس محتاج 'وقت يفكر'. إيه أفضل خطوة تعملها؟",
+          "options": [
+            "تعرض عليه خصم 30% فوراً عشان تقفل البيعة النهاردة.",
+            "تبعتبله إيميل كل يوم تسأله لو خد القرار ولا لسه.",
+            "تعرض عليه خطوة استشارية مدفوعة بـ 5 آلاف تقيم الوضع وتقلل ريسك القرار.",
+            "تقوله إن العرض هينتهي بعد 24 ساعة عشان تزنقه في الوقت."
+          ],
+          "explanation": "تقديم مرحلة مدفوعة صغيرة بيقلل المخاطرة المالية على العميل ويثبت شطارتك، فيوافق على باقي المشروع بسهولة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-21_career_weekly-brag-log",
+      "created_at": "2026-12-21T14:46:08.635973+00:00",
+      "topic": "career",
+      "tags": [
+        "promotion",
+        "performance",
+        "visibility"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Secure your raise by maintaining a weekly 'Brag Document'",
+        "hook": "Your boss won't remember what you achieved six months ago—and honestly, neither will you.",
+        "action": "Spend 5 minutes every Friday logging your metric wins, solved crises, and praise emails in a private doc.",
+        "key_phrase": "Here is the summary of project impact and revenue saved this quarter.",
+        "when": "During annual performance reviews or salary negotiation meetings.",
+        "why": "Managers react to hard, documented metrics rather than vague recaps based on memory.",
+        "example": "Sara opened her document during her review: 'In May, I optimized our ad spend by 14%, saving $8k.' She walked out with a 20% bump.",
+        "mistake": "Relying on memory at the end of the year and listing routine job duties instead of actual outcomes."
+      },
+      "ar": {
+        "title": "ملف الإنجازات: سلاحك في الترقية والزيادة",
+        "hook": "مديرك مش فاكر أنت عملت إيه من 6 شهور، والصراحة.. ولا أنت فاكر!",
+        "action": "اعمل ملف بسيط وسجل فيه أسبوعياً أي رقم حققته، مشكلة حليتها، أو إيميل شكر جالك.",
+        "key_phrase": "ده ملخص الأرقام والمشاكل اللي حليتها الكوارتر ده وأثرها على التيم.",
+        "when": "في اجتماعات تقييم الأداء السنوي أو لما تطلب زيادة في المرتب.",
+        "why": "المديرين بيتأثروا بالأرقام والحقائق المثبتة أكتر بكثير من الكلام العام المعتمد على الذاكرة.",
+        "example": "سارة في التقييم فتحت الملف: في مايو وفرت 15% من الميزانية وفي يوليو أنقذت عميل رئيسي. أخدت الزيادة في ساعتها.",
+        "mistake": "إنك تعتمد على ذاكرة مديرك إنه يفتكر مجهودك لوحده لما يجري التقييم."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You are preparing for your annual salary review. How should you present your work to get the highest raise?",
+          "options": [
+            "Present a documented list of specific business results, saved costs, and completed projects.",
+            "Remind your manager how loyal you have been and how long you have stayed at the company.",
+            "Explain that inflation has increased and you need more money for living expenses.",
+            "List your official daily job description duties line by line."
+          ],
+          "explanation": "Concrete, documented business outcomes (from your brag doc) provide undeniable justification for a higher compensation tier."
+        },
+        "ar": {
+          "question": "بتستعد لاجتماع زيادة المرتب السنوي. إيه أفضل طريقة تعرض بيها شغلك عشان تاخد أعلى زيادة؟",
+          "options": [
+            "تعرض قائمة متوثقة بأرقام الأرباح، التكاليف اللي وفرتها، والمشاريع اللي نجحتها.",
+            "تفكر مديرك بقال لك قد إيه مخلص وليه فترة طويلة في الشركة.",
+            "تشرح إن مصاريف المعيشة زادت وإنك محتاج الفلوس ضروري.",
+            "تقرأله الوصف الوظيفي بتاعك سطر سطر وتأكد إنك عملته."
+          ],
+          "explanation": "عرض النتائج والأرقام الموثقة بيثبت قيمتك المالية للشركة، وده اللي بيدي المدير مبرر قوي يزودك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-21_decision_making_10-10-10-rule",
+      "created_at": "2026-12-21T14:46:08.635973+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "clarity",
+        "emotional-control",
+        "strategy"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 10-10-10 rule to kill short-term decision anxiety",
+        "hook": "Agonizing over a difficult text or risky career pivot? Your brain treats short-term discomfort as permanent failure.",
+        "action": "Ask yourself: How will I feel about this choice in 10 minutes? 10 months? 10 years?",
+        "key_phrase": "Will this choice actually matter to me 10 months from today?",
+        "when": "When struggling to make an uncomfortable but necessary choice due to fear of immediate embarrassment.",
+        "why": "It forces temporal distance, separating immediate emotional anxiety from long-term real impact.",
+        "example": "Mark feared declining a draining side-project. 10 minutes: uncomfortable. 10 months: relieved and focused on core goals. 10 years: won't matter. He said no.",
+        "mistake": "Making life decisions solely to relieve emotional tension felt in the next 10 minutes."
+      },
+      "ar": {
+        "title": "قاعدة 10-10-10 لإنهاء التردد في القرارات الصعبة",
+        "hook": "محتار ومتردد في قرار صعب؟ دماغك حالياً شايف التوتر اللحظي كأنه مصيبة دائمة.",
+        "action": "اسأل نفسك: القرار ده هيخليني حاسس بإيه بعد 10 دقايق؟ و10 شهور؟ و10 سنين؟",
+        "key_phrase": "يا ترى القرار ده هيهمني في إيه بعد 10 شهور من دلوقتي؟",
+        "when": "لما تكون خايف تاخد مواجهة صعبة أو تفوض قرار بسبب الإحراج اللحظي.",
+        "why": "بتفصل المشاعر المؤقتة عن الأثر الحقيقي للقرار على المدى الطويل.",
+        "example": "علي خايف يعتذر عن مشروع فوق طاقته. بعد 10 دقايق إحراج، بعد 10 شهور راحة وإنجاز، بعد 10 سنين ولا افتكر. أخد القرار ورفض.",
+        "mistake": "اتخاذ قرارات مصيرية عشان تهرب من توتر وقتي هيختفي بعد ساعة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You need to exit an underperforming partnership, but you dread the awkward initial conversation. How should you process this decision?",
+          "options": [
+            "Delay the conversation until the end of the year to avoid ruinous immediate confrontation.",
+            "Send a cold text message so you don't have to see their emotional reaction in person.",
+            "Ask a neutral mutual friend to tell them you are stepping down.",
+            "Apply 10-10-10: realize 10 minutes of awkwardness saves 10 months of wasted energy."
+          ],
+          "explanation": "Evaluating the decision over 10 minutes vs. 10 months puts immediate social awkwardness in perspective against long-term freedom."
+        },
+        "ar": {
+          "question": "محتاج تنهي شراكة غير ناجحة، بس خايف جداً من المواجهة والإحراج. نفذ القرار إزاي؟",
+          "options": [
+            "تأجل الموضوع لآخر السنة عشان تتفادى أي صدام في الوقت الحالي.",
+            "تبعتبله رسالة واتساب وخلاص عشان متشوفش رد فعله.",
+            "تخلي حد صاحبكم مشترك هو اللي يبلغه القرار.",
+            "تطبق 10-10-10: 10 دقايق إحراج هيوفروا عليك 10 شهور استنزاف."
+          ],
+          "explanation": "تقييم القرار على مدى 10 دقايق قصاد 10 شهور بيصغر حجم الإحراج المؤقت قدام المكسب الحقيقي المستقبلي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-21_leadership_self-evaluation-feedback",
+      "created_at": "2026-12-21T14:46:08.635973+00:00",
+      "topic": "leadership",
+      "tags": [
+        "feedback",
+        "coaching",
+        "management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Deliver critical feedback without triggering team defensiveness",
+        "hook": "Dreading giving critical feedback? Stop using the fake 'compliment sandwich' technique—everyone sees right through it.",
+        "action": "Ask the employee to self-evaluate the outcome first before you state your observation.",
+        "key_phrase": "What went smoothly in this deliverable, and what is one detail we should tweak next time?",
+        "when": "During 1-on-1 coaching sessions following a project mistake or subpar deliverable.",
+        "why": "When people identify their own mistakes, defensiveness drops to zero and ownership increases.",
+        "example": "Manager: 'How did the presentation go?' Junior: 'I rushed through the numbers section.' Manager: 'Agreed. How do we ensure those slides are clear next time?'",
+        "mistake": "Launching straight into a lecture of what went wrong, forcing them into defensive mode."
+      },
+      "ar": {
+        "title": "إزاي تدي ملاحظات من غير ما تخسر التيم",
+        "hook": "بتكره تدي ملاحظات سلبية عشان التيم ميزعلش؟ طريقة 'الساندوتش' القديمة مبقتش تأكل عيش.",
+        "action": "اسأل الموظف عن رأيه وتقييمه لأداؤه الأول قبل ما تقول ملاحظتك السلبية.",
+        "key_phrase": "إيه في رأيك اللي مشي كويس في المشروع ده؟ وإيه النقطة اللي محتاجين نعدلها المرة الجاية؟",
+        "when": "في جلسات المتابعة الفردية بعد ما يحصل غلط أو تقصير في تسليم معين.",
+        "why": "لما الموظف يقول الغلطة بنفسه، دفاعيته بتقل صفر وبيبقى حريص يحلها.",
+        "example": "المدير: إيه رأيك في عرض النهاردة؟ الموظف: التأخير في شرح الأرقام كان وحش. المدير: مظبوط، إزاي نضمن ده ميتكررش المرة الجاية؟",
+        "mistake": "إنك تهاجم الغلطة مباشرة كأنك بتحقق معاه فتدفعه يدافع ويبرر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A team member missed a client deadline due to poor planning. How should a strong manager initiate the feedback call?",
+          "options": [
+            "Start with fake praise, mention the deadline failure, then give another compliment.",
+            "Ask them: 'Walk me through how the timeline went—where did we lose momentum?'",
+            "Tell them immediately that missing deadlines is unacceptable and will affect their bonus.",
+            "Fix the mistake yourself silently to avoid an awkward conversation."
+          ],
+          "explanation": "Asking open-ended reflective questions prompts self-assessment, encouraging personal responsibility without triggering argument."
+        },
+        "ar": {
+          "question": "حد من التيم تأخر في تسليم مطلوب للعميل بسبب سوء التخطيط. إيه أفضل بداية للمدير في اجتماع المتابعة؟",
+          "options": [
+            "يمدحه في حاجة ملهاش علاقة، بعدين يقوله الغلطة، وبعدين يمدحه تاني.",
+            "يسأله: 'احكيلي الجدول المشي إزاي.. إيه النقطة اللي الوقت افلت مننا فيها؟'",
+            "يقوله فوراً إن التأخير ممنوع وده هيأثر على البونص بتاعه.",
+            "يصلح الغلطة بنفسه من غير ما يكلمه عشان يريح دماغه."
+          ],
+          "explanation": "طرح أسئلة تخليه يراجع خطواته بيخليه يشوف الغلطة بنفسه فيتحمل مسؤولية التغيير بدون دفاع وهجوم."
+        }
+      }
+    }
+  ]
+}

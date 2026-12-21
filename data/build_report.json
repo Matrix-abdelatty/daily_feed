@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-20T11:48:47.151187+00:00",
-  "total_files_scanned": 103,
-  "total_patches": 103,
-  "total_valid_cards": 493,
-  "total_active_search_cards": 493,
+  "timestamp": "2026-12-21T14:50:43.948865+00:00",
+  "total_files_scanned": 106,
+  "total_patches": 106,
+  "total_valid_cards": 500,
+  "total_active_search_cards": 500,
   "deleted_cards_count": 0,
-  "highest_card_number": 493,
-  "skipped_cards_count": 4,
+  "highest_card_number": 500,
+  "skipped_cards_count": 5,
   "skipped_details": [
     {
       "file": "cards/2026/2026-11-25_auto_03.json",
@@ -27,6 +27,11 @@
       "file": "cards/2026/2026-12-09_auto_03.json",
       "card_id": "2026-12-09_decision_making_10-10-10-rule",
       "reason": "Too similar (0.85 >= 0.85) to '2026-11-27_decision_making_10-10-10-rule'"
+    },
+    {
+      "file": "cards/2026/2026-12-21_auto_03.json",
+      "card_id": "2026-12-21_decision_making_10-10-10-rule",
+      "reason": "Too similar (0.86 >= 0.85) to '2026-11-12_decision_making_ten-ten-ten-rule'"
     }
   ]
 }

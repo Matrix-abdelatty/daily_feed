@@ -1,11 +1,70 @@
 {
-  "generated_at": "2026-12-20T11:48:47.140290+00:00",
-  "total_files": 103,
-  "total_patches": 103,
-  "total_cards": 493,
+  "generated_at": "2026-12-21T14:50:43.936397+00:00",
+  "total_files": 106,
+  "total_patches": 106,
+  "total_cards": 500,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-21_auto_03",
+      "path": "cards/2026/2026-12-21_auto_03.json",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21T14:46:08.635973+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 4,
+      "card_ids": [
+        "2026-12-21_psychology_ben-franklin-effect",
+        "2026-12-21_business_paid-discovery-offer",
+        "2026-12-21_career_weekly-brag-log",
+        "2026-12-21_leadership_self-evaluation-feedback"
+      ],
+      "patch_number": 106,
+      "card_numbers": [
+        497,
+        498,
+        499,
+        500
+      ],
+      "min_number": 497,
+      "max_number": 500
+    },
+    {
+      "batch_id": "2026-12-21_auto_02",
+      "path": "cards/2026/2026-12-21_auto_02.json",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21T14:35:05.089495+00:00",
+      "source": "groq:openai/gpt-oss-120b",
+      "card_count": 1,
+      "card_ids": [
+        "2026-12-21_negotiation_three_sec_pause"
+      ],
+      "patch_number": 105,
+      "card_numbers": [
+        496
+      ],
+      "min_number": 496,
+      "max_number": 496
+    },
+    {
+      "batch_id": "2026-12-21_auto_01",
+      "path": "cards/2026/2026-12-21_auto_01.json",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21T14:23:11.340000+00:00",
+      "source": "groq:openai/gpt-oss-120b",
+      "card_count": 2,
+      "card_ids": [
+        "2026-12-21_productivity_2min_rule",
+        "2026-12-21_decision_making_10sec_pause"
+      ],
+      "patch_number": 104,
+      "card_numbers": [
+        494,
+        495
+      ],
+      "min_number": 494,
+      "max_number": 495
+    },
     {
       "batch_id": "2026-12-20_auto_03",
       "path": "cards/2026/2026-12-20_auto_03.json",

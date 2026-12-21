@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-21_auto_01",
+  "created_at": "2026-12-21T14:23:11.340000+00:00",
+  "source": "groq:openai/gpt-oss-120b",
+  "cards": [
+    {
+      "id": "2026-12-21_productivity_2min_rule",
+      "created_at": "2026-12-21T14:23:11.340000+00:00",
+      "topic": "productivity",
+      "tags": [
+        "focus",
+        "time"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Start any task with the 2‑minute rule",
+        "hook": "You’re scrolling and see a tiny task—like replying to a short message. Most people postpone it and it piles up.",
+        "action": "If a task will take two minutes or less, do it immediately. No planning, just act.",
+        "key_phrase": "Just do it now",
+        "when": "When a task looks quick (email, file rename, Slack reply)",
+        "why": "Your brain’s activation energy is low; acting now avoids the mental cost of resuming later.",
+        "example": "Colleague: “Can you send me the latest sales figure?” You: open the spreadsheet, copy the number, paste into chat, hit send—all in under two minutes.",
+        "mistake": "Putting off tiny tasks until “later,” which creates hidden backlog."
+      },
+      "ar": {
+        "title": "ابدأ أي مهمة بقاعدة الـ2 دقيقة",
+        "hook": "أنت بتتصفح الفيسبوك وتلاقي مهمة بسيطة زي رد على رسالة. معظم الناس بيؤجلوها وتتكوم.",
+        "action": "لو المهمة هتاخد دقايق قليلة (≤2 دقيقة) اعملها فورًا، من غير تخطيط.",
+        "key_phrase": "اعملها دلوقتي",
+        "when": "لما تكون المهمة واضحة وسريعة (إيميل قصير، تعديل ملف، رد سلاك)",
+        "why": "العقل بيحتاج طاقة قليلة للتنفيذ الفوري، فبتتجنب تكلفة الرجوع لاحقًا.",
+        "example": "زميل: “ممكن تبعتلي آخر رقم مبيعات؟” انت: تفتح الإكسل، تنسخ الرقم، تحطه في الشات وتبعت—في أقل من دقيقتين.",
+        "mistake": "تأجيل المهام الصغيرة لوقت “لاحقًا” وتراكمها سريًا."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A teammate asks you for a quick sales figure that you can copy‑paste in under a minute. What do you do?",
+          "options": [
+            "Send the figure right away",
+            "Ask for clarification first",
+            "Promise to send it later",
+            "Ignore the request"
+          ],
+          "explanation": "Sending it immediately follows the 2‑minute rule, eliminating the mental load of remembering it later. Asking for clarification or delaying adds unnecessary friction."
+        },
+        "ar": {
+          "question": "زميل طلب منك رقم مبيعات سريع تقدر تنسخه وتلزقه في دقيقة. تعمل إيه؟",
+          "options": [
+            "تبعت الرقم فورًا",
+            "تطلب توضيح أولًا",
+            "تعده تبعته بعدين",
+            "متتجاهل الطلب"
+          ],
+          "explanation": "إرسال الرقم فورًا يطبق قاعدة الـ2 دقيقة، وبيقلل العبء الذهني إنك تفتكر الطلب لاحقًا. طلب توضيح أو تأجيل بيضيف تعقيد غير ضروري."
+        }
+      }
+    },
+    {
+      "id": "2026-12-21_decision_making_10sec_pause",
+      "created_at": "2026-12-21T14:23:11.340000+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "choice",
+        "pause"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Pause 10 seconds before deciding",
+        "hook": "You’ve almost hit ‘send’ on an angry email—then you remember the 10‑second pause that saved many mishaps.",
+        "action": "Count silently to ten before replying, approving, or committing. If the urge fades, you’ve avoided a rash move.",
+        "key_phrase": "Hold on, let me think",
+        "when": "Any moment you’re about to send a message, sign a document, or make a quick choice",
+        "why": "The brief pause shifts processing from fast, emotional System 1 to slower, analytical System 2, reducing impulsive errors.",
+        "example": "Boss emails: “Need your feedback now.” You count to ten, then write a concise, thoughtful reply instead of a snap reaction.",
+        "mistake": "Answering instantly based on emotion, which often leads to regret."
+      },
+      "ar": {
+        "title": "قف 10 ثواني قبل ما تاخد قرار",
+        "hook": "على وشك إنك تبعت إيميل غاضب، تفتكر وقفة الـ10 ثواني اللي أنقذت كتير من المواقف.",
+        "action": "عدّ في دماغك لحد عشرة قبل ما تبعت أو توافق أو تلتزم بحاجة.",
+        "key_phrase": "استنى شوية، هفكر",
+        "when": "قبل ما تبعت رسالة، توقع مستند، أو تاخد قرار سريع",
+        "why": "الوقفة القصيرة بتنقل دماغك من النظام السريع والعاطفي للنظام البطيء والتحليلي، فبتقلل الأخطاء الاندفاعية.",
+        "example": "المدير بعتلك إيميل: “عايز رأيك دلوقتي.” إنت تعدّ لعشرة، وبعدين تكتب رد مختصر ومفكر بدل رد عاطفي سريع.",
+        "mistake": "الرد فورًا من غير تفكير، والندم بعد كده."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "Your boss asks for immediate feedback on a proposal. What’s the best move?",
+          "options": [
+            "Reply instantly with your first thought",
+            "Forward the email to a colleague",
+            "Count to ten, then reply thoughtfully",
+            "Ignore the request"
+          ],
+          "explanation": "Counting to ten forces a brief analytical pause, leading to a clearer, more considered response. Instant replies stay in System 1 and can be rash."
+        },
+        "ar": {
+          "question": "مديرك عايز رأيك فورًا على اقتراح. إيه أحسن رد؟",
+          "options": [
+            "ترد على طول بأول فكرة",
+            "تحول الإيميل لزميل",
+            "تعدّ لعشرة وبعدين ترد بتفكير",
+            "متتجاهل الطلب"
+          ],
+          "explanation": "العد لعشرة بيخلق وقفة تحليلية قصيرة، وبالتالي رد أوضح وأكتر تفكيرًا. الرد الفوري يبقى من النظام السريع وبيكون متسرع."
+        }
+      }
+    }
+  ]
+}
