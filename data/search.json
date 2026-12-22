@@ -1,5 +1,125 @@
 [
   {
+    "id": "2026-12-22_persuasion_because-justification",
+    "number": 505,
+    "patch_number": 107,
+    "topic": "persuasion",
+    "level": "beginner",
+    "tags": [
+      "persuasion",
+      "psychology",
+      "influence"
+    ],
+    "created_at": "2026-12-22T13:33:32.050724+00:00",
+    "file": "cards/2026/2026-12-22_auto_01.json",
+    "en": {
+      "title": "Add the Word 'Because' to Double Your Agreement Rate",
+      "hook": "You ask someone for a quick favor and they hesitate. Give them even a simple reason, and compliance spikes instantly.",
+      "key_phrase": "Could I jump ahead, because I have a quick copy to make and I'm in a rush?"
+    },
+    "ar": {
+      "title": "استخدم كلمة 'عشان' عشان تزود فرصة موافقة اللي قدامك",
+      "hook": "بتطلب طلب من حد وبيلف ويرجع؟ ضيف سبب بسيط بكلمة 'عشان' وهتشوف إزاي نسبة موافقته هتزيد على طول.",
+      "key_phrase": "ممكن أعدي أطبع الورقتين دول قبلك، عشان عندي اجتماع كمان خمس دقائق ومستعجل؟"
+    }
+  },
+  {
+    "id": "2026-12-22_negotiation_ackerman-model",
+    "number": 504,
+    "patch_number": 107,
+    "topic": "negotiation",
+    "level": "advanced",
+    "tags": [
+      "negotiation",
+      "pricing",
+      "deals"
+    ],
+    "created_at": "2026-12-22T13:33:32.050724+00:00",
+    "file": "cards/2026/2026-12-22_auto_01.json",
+    "en": {
+      "title": "Use Non-Round Numbers to Make Your Offer Unshakeable",
+      "hook": "When you ask for $10,000, people automatically try to bargain down. But ask for $9,845, and suddenly they stop.",
+      "key_phrase": "Based on our exact calculations, the precise final figure is $9,845."
+    },
+    "ar": {
+      "title": "استخدم أرقام غير مدورة عشان تضغط في الفصال",
+      "hook": "لما تطلب 10,000 جنيه، الزبون فوراً بيحاول ينزل المبلغ. بس لو طلبت 9,845 جنيه، فجأة هيفكر مرتين قبل ما يفصل!",
+      "key_phrase": "بعد الحسبة الدقيقة بالورقة والقلم، المبلغ النهائي هو 9,845 جنيه."
+    }
+  },
+  {
+    "id": "2026-12-22_money_72-hour-rule",
+    "number": 503,
+    "patch_number": 107,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "money",
+      "budgeting",
+      "habits"
+    ],
+    "created_at": "2026-12-22T13:33:32.050724+00:00",
+    "file": "cards/2026/2026-12-22_auto_01.json",
+    "en": {
+      "title": "Kill Impulse Buying with the 72-Hour Cooling Period",
+      "hook": "You see a cool tech gadget online, buy it instantly, and two weeks later it sits in a drawer gathering dust.",
+      "key_phrase": "I like this, but I'll add it to my list and decide in 72 hours."
+    },
+    "ar": {
+      "title": "افرم الشراء العاطفي بقاعدة الـ 72 ساعة",
+      "hook": "بتشوف جهاز أو لبس يعجبك أونلاين تشريه في ساعتها، وبعد أسبوعين تلاقيه مرمي في الدرج ومحدش بيلمسه؟",
+      "key_phrase": "الحاجة دي عجبتني، هحطها في الليستة وأقرر بعد 72 ساعة."
+    }
+  },
+  {
+    "id": "2026-12-22_meetings_agenda-anchor",
+    "number": 502,
+    "patch_number": 107,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "meetings",
+      "productivity",
+      "management"
+    ],
+    "created_at": "2026-12-22T13:33:32.050724+00:00",
+    "file": "cards/2026/2026-12-22_auto_01.json",
+    "en": {
+      "title": "End Meetings 5 Minutes Early with the 'Reverse Agenda'",
+      "hook": "You're 45 minutes into a meeting and still on item two. Everyone is fatigued, and the real decision hasn't been made.",
+      "key_phrase": "Before we start, what is the single decision we must leave this room with?"
+    },
+    "ar": {
+      "title": "انهي الاجتماع بدري 5 دقايق بالطريقة العكسية",
+      "hook": "عدى 45 دقيقة في الاجتماع ولسه في تاني نقطة؟ الكل هرب منه التركيز والقرار المظبوط ماتاخدش.",
+      "key_phrase": "قبل ما نبدأ، إيه القرار الوحيد اللي لازم نخرج بيه من القعدة دي؟"
+    }
+  },
+  {
+    "id": "2026-12-22_learning_feynman-technique",
+    "number": 501,
+    "patch_number": 107,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "learning",
+      "feynman",
+      "memory"
+    ],
+    "created_at": "2026-12-22T13:33:32.050724+00:00",
+    "file": "cards/2026/2026-12-22_auto_01.json",
+    "en": {
+      "title": "Test Your Knowledge by Teaching an 8-Year-Old",
+      "hook": "You read a whole book and felt like a genius, but two days later you couldn't explain the main concept to a friend.",
+      "key_phrase": "If I had to explain this concept to an 8-year-old, I'd say..."
+    },
+    "ar": {
+      "title": "اختبر فهمك بإنك تشرح الفكرة لطفل عنده 8 سنين",
+      "hook": "قريت كتاب كامل وحاسس إنك فهمت كل حاجة، بس بعد يومين جيت تشرحه لصاحبك لقيت نفسك مش عارف تقول جملتين؟",
+      "key_phrase": "لو هشرح الفكرة دي لطفل عنده 8 سنين، هقوله..."
+    }
+  },
+  {
     "id": "2026-12-21_psychology_ben-franklin-effect",
     "number": 500,
     "patch_number": 106,

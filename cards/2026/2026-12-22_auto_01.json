@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-22_auto_01",
+  "created_at": "2026-12-22T13:33:32.050724+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-22_meetings_agenda-anchor",
+      "created_at": "2026-12-22T13:33:32.050724+00:00",
+      "topic": "meetings",
+      "tags": [
+        "meetings",
+        "productivity",
+        "management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "End Meetings 5 Minutes Early with the 'Reverse Agenda'",
+        "hook": "You're 45 minutes into a meeting and still on item two. Everyone is fatigued, and the real decision hasn't been made.",
+        "action": "Start the meeting by stating the exact final outcome needed, then work backward. Ask what single decision must be made before anyone leaves.",
+        "key_phrase": "Before we start, what is the single decision we must leave this room with?",
+        "when": "At the very beginning of any decision-making meeting.",
+        "why": "It anchors focus on the required output instead of letting discussion drift into passive updates.",
+        "example": "Manager: 'Before we review slides, what's the one decision we need today?' Team: 'Approve the budget cap.' Manager: 'Great, let me jump straight to those numbers.'",
+        "mistake": "Going through the agenda chronologically without defining the required decision first."
+      },
+      "ar": {
+        "title": "انهي الاجتماع بدري 5 دقايق بالطريقة العكسية",
+        "hook": "عدى 45 دقيقة في الاجتماع ولسه في تاني نقطة؟ الكل هرب منه التركيز والقرار المظبوط ماتاخدش.",
+        "action": "ابدأ الاجتماع بإنك تحدد القرار النهائي المطلوب بالظبط الأول، وبعدين ارجع لورا. اسأل إيه القرار الوحيد اللي لازم نخرج بيه.",
+        "key_phrase": "قبل ما نبدأ، إيه القرار الوحيد اللي لازم نخرج بيه من القعدة دي؟",
+        "when": "في أول دقيقة من أي اجتماع محتاج اتخاذ قرار.",
+        "why": "بتركّز الانتباه على النتيجة المطلوبة بدل ما الوقت يضيع في رغاي وتحديثات ملهاش لازمة.",
+        "example": "المدير: 'قبل ما نعرض السلايدات، إيه القرار اللي محتاجينه النهارده؟' التيم: 'نعتمد الميزانية.' المدير: 'تمام، ندخل في الأرقام على طول.'",
+        "mistake": "إنك تمشي في الأجندة بالترتيب من غير ما تحدد الهدف النهائي الأول."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You have a 30-minute decision meeting that usually runs over. What is the best opening line?",
+          "options": [
+            "Let's quickly go through all 10 slides on the presentation list.",
+            "Before we look at anything, what decision must we agree on before leaving?",
+            "Does anyone have any general updates from last week before we start?",
+            "Let's spend 20 minutes brainstorming all possible ideas first."
+          ],
+          "explanation": "Starting with the desired output anchors the conversation on the final decision, preventing passive updates from swallowing time."
+        },
+        "ar": {
+          "question": "عندك اجتماع 30 دقيقة لاتخاذ قرار ودايماً بياخد وقت أطول. إيه أفضل جملة تبدأ بيها؟",
+          "options": [
+            "يلا نعدي بسرعة على الـ 10 سلايدات اللي معانا في العرض.",
+            "قبل ما نبص على أي حاجة، إيه القرار اللي لازم نخرج بيه النهارده؟",
+            "حد عنده أي أخبار جديدة من الأسبوع اللي فات قبل ما نبدأ؟",
+            "عايزين ناخد 20 دقيقة نطلع أفكار جديدة الأول."
+          ],
+          "explanation": "البداية بالنتيجة المطلوبة بتركّز المجهود على القرار النهائي، وبتحمي الوقت من الرغي والتفاصيل الفاضية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-22_learning_feynman-technique",
+      "created_at": "2026-12-22T13:33:32.050724+00:00",
+      "topic": "learning",
+      "tags": [
+        "learning",
+        "feynman",
+        "memory"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Test Your Knowledge by Teaching an 8-Year-Old",
+        "hook": "You read a whole book and felt like a genius, but two days later you couldn't explain the main concept to a friend.",
+        "action": "Explain a new concept out loud using simple, everyday language without using jargon or technical buzzwords.",
+        "key_phrase": "If I had to explain this concept to an 8-year-old, I'd say...",
+        "when": "Right after learning a complex concept or finishing an educational chapter.",
+        "why": "Jargon hides gaps in understanding. Simplifying forces your brain to build genuine mental models.",
+        "example": "Instead of saying 'we leverage asynchronous data transfer', say 'we send the message and keep working while waiting for the reply'.",
+        "mistake": "Re-reading notes repeatedly, which creates an illusion of competence without actual recall."
+      },
+      "ar": {
+        "title": "اختبر فهمك بإنك تشرح الفكرة لطفل عنده 8 سنين",
+        "hook": "قريت كتاب كامل وحاسس إنك فهمت كل حاجة، بس بعد يومين جيت تشرحه لصاحبك لقيت نفسك مش عارف تقول جملتين؟",
+        "action": "اشرح المفهوم الجديد بصوت عالي باستخدام كلام بسيط جداً من غير ما تستخدم أي مصطلحات معقدة أو مكلكعة.",
+        "key_phrase": "لو هشرح الفكرة دي لطفل عنده 8 سنين، هقوله...",
+        "when": "بعد ما تتعلم فكرة معقدة أو تخلص فصل في كتاب على طول.",
+        "why": "المصطلحات الكبيرة بتداري الفجوات اللي في فهمك. التبسيط بيجبر عقلك يستوعب الأصل.",
+        "example": "بدل ما تقول 'إحنا بنعمل مزامنة غير متزامنة للبيانات'، قول 'إحنا بنبعت الرسالة ونكمل شغل لحد ما الرد ييجي'.",
+        "mistake": "إعادة قراءة الملاحظات كذا مرة، وده بيدي إحساس كاذب بالفهم."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "How do you confirm you actually understood a complex new topic?",
+          "options": [
+            "Re-read the highlighting in your textbook twice.",
+            "Memorize the dictionary definition word for word.",
+            "Explain it out loud using plain language without jargon.",
+            "Nod along while listening to an expert explain it again."
+          ],
+          "explanation": "Translating complex ideas into plain language reveals exact gaps in understanding that jargon usually masks."
+        },
+        "ar": {
+          "question": "إزاي تتأكد إنك فهمت موضوع معقد جديد بجد مش مجرد وهم؟",
+          "options": [
+            "تقرأ الجزء المحدد بالهايلايتر مرتين كمان.",
+            "تحفظ التعريف من القاموس كلمة بكلمة.",
+            "تشرحه بصوت عالي بكلام بسيط من غير مصطلحات مكلكعة.",
+            "تهز رأسك وأنت بتسمع خبير بيشرحه تاني."
+          ],
+          "explanation": "تحويل الأفكار الصعبة للغة بسيطة بيكشف فجوات الفهم اللي المصطلحات المعقدة بتداريها."
+        }
+      }
+    },
+    {
+      "id": "2026-12-22_negotiation_ackerman-model",
+      "created_at": "2026-12-22T13:33:32.050724+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "pricing",
+        "deals"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Use Non-Round Numbers to Make Your Offer Unshakeable",
+        "hook": "When you ask for $10,000, people automatically try to bargain down. But ask for $9,845, and suddenly they stop.",
+        "action": "State your specific anchor or counter-offer using precise, non-round numbers rather than rounded figures.",
+        "key_phrase": "Based on our exact calculations, the precise final figure is $9,845.",
+        "when": "Making your final offer or counter-proposal in price discussions.",
+        "why": "Precise numbers signal painstaking calculation, making counterparties feel there is no hidden margin left to negotiate.",
+        "example": "Buyer: 'Can you do $10,000?' Seller: 'After checking our exact delivery costs, our bottom figure is $9,780.' Buyer: 'Okay, deal.'",
+        "mistake": "Offering clean, round figures like $10,000 or $5,000 that look like arbitrary guesses."
+      },
+      "ar": {
+        "title": "استخدم أرقام غير مدورة عشان تضغط في الفصال",
+        "hook": "لما تطلب 10,000 جنيه، الزبون فوراً بيحاول ينزل المبلغ. بس لو طلبت 9,845 جنيه، فجأة هيفكر مرتين قبل ما يفصل!",
+        "action": "قول العرض بتاعك بأرقام دقيقة جداً ومش متقربة بدل ما تقول أرقام مقفولة زي 10 آلاف أو 5 آلاف.",
+        "key_phrase": "بعد الحسبة الدقيقة بالورقة والقلم، المبلغ النهائي هو 9,845 جنيه.",
+        "when": "وأنت بتقدم عرضك النهائي أو بتمسك سعر في التفاوض.",
+        "why": "الأرقام المحددة بتوصل إنك حاسب كل قرش بدقة، فالتاني بيحس إن مفيش مساحة للفصال.",
+        "example": "العميل: 'ماتخليها 10 آلاف؟' البائع: 'بعد حساب تكاليف الشحن بالضبط، آخرنا 9,780 جنيه.' العميل: 'تمام، متفقين.'",
+        "mistake": "إنك تقول رقم مقفول وسهل زي 10,000، فيبان إنه رقم عشوائي وحاطط فيه هامش فصال كبير."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Which counter-offer price communicates that you have reached your absolute limit?",
+          "options": [
+            "$4,875",
+            "$5,000",
+            "$4,500",
+            "$5,000 flat"
+          ],
+          "explanation": "Precise, non-round numbers like $4,875 signal rigorous underlying calculation rather than a round, flexible estimate."
+        },
+        "ar": {
+          "question": "أنهي سعر في عروض الرد بيوصل للعميل إنك جبت آحرك ومش هتقدر تنزل تاني؟",
+          "options": [
+            "4,875 جنيه",
+            "5,000 جنيه",
+            "4,500 جنيه",
+            "5 آلاف بالضبط"
+          ],
+          "explanation": "الأرقام المحددة ومش متقربة زي 4,875 بتعبر عن حسبة دقيقة مش مجرد رقم تقريبي قابل للفصال."
+        }
+      }
+    },
+    {
+      "id": "2026-12-22_persuasion_because-justification",
+      "created_at": "2026-12-22T13:33:32.050724+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "psychology",
+        "influence"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Add the Word 'Because' to Double Your Agreement Rate",
+        "hook": "You ask someone for a quick favor and they hesitate. Give them even a simple reason, and compliance spikes instantly.",
+        "action": "Whenever making a request, explicitly add a reason starting with 'because', even if the reason seems self-evident.",
+        "key_phrase": "Could I jump ahead, because I have a quick copy to make and I'm in a rush?",
+        "when": "Asking someone to grant a favor, make a concession, or skip a step.",
+        "why": "The word 'because' triggers an automatic compliance shortcut in human brains, satisfying the subconscious need for justification.",
+        "example": "Option A: 'Can I cut in line?' (Rejected). Option B: 'Can I cut in line because I need to print 2 pages before my meeting?' (Accepted).",
+        "mistake": "Making a request without offering any explicit reason, assuming the recipient will guess your motivation."
+      },
+      "ar": {
+        "title": "استخدم كلمة 'عشان' عشان تزود فرصة موافقة اللي قدامك",
+        "hook": "بتطلب طلب من حد وبيلف ويرجع؟ ضيف سبب بسيط بكلمة 'عشان' وهتشوف إزاي نسبة موافقته هتزيد على طول.",
+        "action": "لما تطلب أي حاجة من حد، حط سبب واضح بتبدأ بكلمة 'عشان'، حتى لو السبب يبان بديهي جداً.",
+        "key_phrase": "ممكن أعدي أطبع الورقتين دول قبلك، عشان عندي اجتماع كمان خمس دقائق ومستعجل؟",
+        "when": "لما تكون محتاج خدمة سريعة أو موافقة على طلب استثنائي.",
+        "why": "كلمة 'عشان' بتشغّل رد فعل تلقائي في المخ بالتقبل، عشان البني آدم بيحب يحس إن في سبب للطلب.",
+        "example": "علي: 'ممكن أعدي قبلك؟' (رفض). علي: 'ممكن أعدي قبلك عشان الورق ده محتاجه حالا للعميل؟' (موافقة).",
+        "mistake": "إنك تطلب الطلب حاف من غير ما تقول أي سبب، وتفترض إن القدامك فاهم ظروفك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You need to ask a coworker to review your report before lunch. What is the most persuasive phrasing?",
+          "options": [
+            "Please check this report right now.",
+            "Can you review this report? It is important.",
+            "I need this report checked immediately.",
+            "Could you review this report now, because my manager needs it by 1 PM?"
+          ],
+          "explanation": "Including the explicit reason word 'because' triggers higher compliance by providing immediate psychological justification."
+        },
+        "ar": {
+          "question": "محتاج تطلب من زميلك يراجع تقرير قبل الغدا. إيه أكتر طريقة مقنعة للطلب؟",
+          "options": [
+            "يا ريت تبص على التقرير ده حالاً.",
+            "ممكن تراجع التقرير ده؟ عشان موضوع مهم.",
+            "أنا محتاج مراجعة التقرير ده فوراً.",
+            "ممكن تراجع التقرير ده دلوقت، عشان المدير محتاجه الساعة 1 الضهر؟"
+          ],
+          "explanation": "استخدام كلمة 'عشان' مع إعطاء سبب واضح بيخلي المخ يتقبل الطلب بشكل أسرع وأسهل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-22_money_72-hour-rule",
+      "created_at": "2026-12-22T13:33:32.050724+00:00",
+      "topic": "money",
+      "tags": [
+        "money",
+        "budgeting",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Kill Impulse Buying with the 72-Hour Cooling Period",
+        "hook": "You see a cool tech gadget online, buy it instantly, and two weeks later it sits in a drawer gathering dust.",
+        "action": "When tempted by a non-essential purchase, save it to a wishlist and force yourself to wait exactly 72 hours before buying.",
+        "key_phrase": "I like this, but I'll add it to my list and decide in 72 hours.",
+        "when": "Right before hitting 'Buy Now' on unplanned, non-essential items.",
+        "why": "Emotional dopamine spikes fade within 48-72 hours, returning your brain to rational cost-benefit analysis.",
+        "example": "You see a $150 smartwatch deal. You put it in cart, set a reminder for 3 days. 3 days later: 'I don't really need this gadget.'",
+        "mistake": "Buying immediately during the emotional high of seeing a discount or cool feature."
+      },
+      "ar": {
+        "title": "افرم الشراء العاطفي بقاعدة الـ 72 ساعة",
+        "hook": "بتشوف جهاز أو لبس يعجبك أونلاين تشريه في ساعتها، وبعد أسبوعين تلاقيه مرمي في الدرج ومحدش بيلمسه؟",
+        "action": "لما تعجبك حاجة مش أساسية، حطها في قائمة الأمنيات وأجبر نفسك تستنى 72 ساعة بالظبط قبل ما تشتري.",
+        "key_phrase": "الحاجة دي عجبتني، هحطها في الليستة وأقرر بعد 72 ساعة.",
+        "when": "أول ما تيجى تدوس 'شراء الآن' على حاجة مش محتاجها ضروري.",
+        "why": "هرمون الدوبامين والرغبة اللحظية بيبدأوا يقلوا بعد 48 لـ 72 ساعة، وعقلك بيرجع يفكر بمنطق وحسابات صح.",
+        "example": "شفت ساعة سمارت عليها خصم، حطيتها في السلة وظبطت منبه بعد 3 أيام. بعد 3 أيام: 'أنا مش محتاجها فعلاً، كبر مخك.'",
+        "mistake": "الشراء الفوري وأنت تحت تأثير الاندفاع والإحساس العاطفي بالخصم."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You see an online flash sale on headphones you hadn't planned to buy. What is the smartest impulse-control move?",
+          "options": [
+            "Buy them immediately before the discount timer expires.",
+            "Save them to a list and wait 72 hours to see if you still want them.",
+            "Ask a friend if they think you should buy them right now.",
+            "Buy two pairs to save even more money on shipping."
+          ],
+          "explanation": "Waiting 72 hours allows the emotional urge to buy to dissipate, leaving clear, rational judgment."
+        },
+        "ar": {
+          "question": "شفت عرض سريع أونلاين على سماعة مكنتش مخطط تشتريها. إيه أذكى تصرف عشان تسيطر على نفسك؟",
+          "options": [
+            "تشتريها فوراً قبل ما وقت الخصم يخلص.",
+            "تحطها في الليستة وتستنى 72 ساعة تشوف هتبقى لسه عايزها ولا لأ.",
+            "تسأل صاحبك لو شايف إنك تشتريها دلوقتي.",
+            "تشتري اثنين عشان توفر في مصاريف الشحن."
+          ],
+          "explanation": "الانتظار 72 ساعة بيهدي حماس الرغبة اللحظية، وبيخليك تقرر بعقلك وبشكل منطقي."
+        }
+      }
+    }
+  ]
+}
