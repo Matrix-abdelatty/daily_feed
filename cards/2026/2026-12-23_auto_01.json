@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-23_auto_01",
+  "created_at": "2026-12-23T13:11:05.255026+00:00",
+  "source": "groq:openai/gpt-oss-120b",
+  "cards": [
+    {
+      "id": "2026-12-23_meetings_agenda_preview",
+      "created_at": "2026-12-23T13:11:05.255026+00:00",
+      "topic": "meetings",
+      "tags": [
+        "meetings",
+        "agenda",
+        "focus"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Start every meeting with a 2‑minute agenda preview",
+        "hook": "Ever sit down and realize nobody knows why they’re there? One sentence can fix that.",
+        "action": "Say, “In the next two minutes I’ll outline our agenda and the decision we need.” Then list the three key points.",
+        "key_phrase": "In the next two minutes I’ll outline our agenda and the decision we need.",
+        "when": "First two minutes of any scheduled meeting",
+        "why": "Sets expectations, primes focus and stops wandering talk before anyone knows the goal.",
+        "example": "Facilitator: “In the next two minutes I’ll outline our agenda and the decision we need. First, sales numbers; second, product roadmap; third, launch date.” Team nods and stays on track.",
+        "mistake": "Jumping straight into discussion without a clear agenda."
+      },
+      "ar": {
+        "title": "ابدأ أي اجتماع بمراجعة جدول الدقايق الـ2",
+        "hook": "قعدت في اجتماع ومحدش عارف هو جاي ليه؟ جملة واحدة تحل المشكلة.",
+        "action": "قول: \"هشرحلكم جدول الاجتماع خلال دقيقتين والقرار اللي محتاجينه.\" بعد كده اذكر 3 نقاط أساسية.",
+        "key_phrase": "هشرحلكم جدول الاجتماع خلال دقيقتين والقرار اللي محتاجينه",
+        "when": "أول دقيقتين من أي اجتماع متحدد",
+        "why": "بيحدد التوقعات وبيخلي الكل يركز من البداية بدل ما يضيع وقت في كلام عشوائي",
+        "example": "المسؤول: \"هشرحلكم جدول الاجتماع خلال دقيقتين والقرار اللي محتاجينه. أولاً، أرقام المبيعات؛ ثانياً، خريطة المنتج؛ ثالثاً، تاريخ الإطلاق.\" الكل يوافق ويبقى على المسار.",
+        "mistake": "تبدأ النقاش من غير ما توضح جدول الاجتماع."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "During a meeting participants start debating before the agenda is clear. What should you do?",
+          "options": [
+            "Summarize the agenda now (correct)",
+            "Let them continue and clarify later",
+            "Cancel the meeting",
+            "Send an email summary after"
+          ],
+          "explanation": "Summarizing the agenda stops wandering talk and aligns everyone. Waiting or canceling wastes time, and an email later doesn’t fix the current confusion."
+        },
+        "ar": {
+          "question": "في اجتماع يبدأ الناس يناقشوا قبل ما يكون جدول واضح. إيه اللي تعمل؟",
+          "options": [
+            "تلخص جدول الاجتماع الآن (صح)",
+            "تخليهم يكملوا وتوضح بعدين",
+            "تلغي الاجتماع",
+            "تبعت إيميل ملخص بعد كده"
+          ],
+          "explanation": "تلخيص الجدول فورًا يوقف الكلام العشوائي ويخلي الكل متفق. الانتظار أو الإلغاء بيضيع وقت، وإرسال إيميل بعد كده ما يحلش المشكلة حالًا."
+        }
+      }
+    },
+    {
+      "id": "2026-12-23_pricing_anchor_premium",
+      "created_at": "2026-12-23T13:11:05.255026+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "anchoring",
+        "sales"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Anchor with a high‑value package before the standard price",
+        "hook": "Show a premium option first, then the regular one—suddenly the usual price feels like a bargain.",
+        "action": "Present two options: a premium package at $X and a standard package at $Y (lower). Let the client compare and choose.",
+        "key_phrase": "Our premium package includes...",
+        "when": "When quoting price to a new client",
+        "why": "Anchoring a higher price makes the lower price look like a discount, increasing acceptance.",
+        "example": "Salesperson: “Our premium solution is $12,000 and includes 24/7 support. Our standard package is $8,000, covering the core features you need.” Client leans toward the $8,000 option as a good deal.",
+        "mistake": "Only showing a single price without a reference point."
+      },
+      "ar": {
+        "title": "اعرض باقة قيمة عالية قبل السعر العادي",
+        "hook": "أول ما توري العميل باقة فاخرة، السعر العادي يبقى شبه تخفيض فجأة.",
+        "action": "اعرض خيارين: باقة مميزة بـ12,000 جنيه وتضمن دعم 24/7، وباقة أساسية بـ8,000 جنيه. خلى العميل يقارن ويختار.",
+        "key_phrase": "الباقة المميزة تشمل...",
+        "when": "لما تسعر عميل جديد",
+        "why": "المرساة بسعر أعلى بتخلي السعر الأقل يبقى شكله خصم، وبالتالي بيقبلوه أسرع.",
+        "example": "المندوب: \"الباقة المميزة 12,000 جنيه فيها دعم 24/7. الباقة الأساسية 8,000 جنيه فيها المميزات الأساسية اللي محتاجها.\" العميل يختار الـ8,000 لأنه حسّها صفقة كويسة.",
+        "mistake": "إنك تعرض سعر واحد بس من غير مرساة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A client says the price is too high. What’s the best reply?",
+          "options": [
+            "Lower the price immediately",
+            "Offer a premium package first then the standard one (correct)",
+            "Say you can’t change the price",
+            "Walk away from the deal"
+          ],
+          "explanation": "Showing a premium option creates an anchor; the standard price then feels reasonable. Dropping price straight away gives up margin, and walking away loses the sale."
+        },
+        "ar": {
+          "question": "العميل بيقول السعر غالي. إيه الرد الأنسب؟",
+          "options": [
+            "تخفض السعر فورًا",
+            "تقدم باقة مميزة أولاً ثم العادية (صح)",
+            "تقول ما تقدرش تغير السعر",
+            "تسيب الصفقة"
+          ],
+          "explanation": "عرض باقة أعلى يخلق مرساة، والسعر العادي يبقى يبدو معقول. خفض السعر مباشرة يضيع هامش الربح، والانسحاب يخسر الصفقة."
+        }
+      }
+    }
+  ]
+}

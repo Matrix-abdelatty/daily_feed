@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-23_auto_02",
+  "created_at": "2026-12-23T13:27:02.055285+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-23_meetings_agenda-decision-focus",
+      "created_at": "2026-12-23T13:27:02.055285+00:00",
+      "topic": "meetings",
+      "tags": [
+        "meetings",
+        "productivity",
+        "management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Frame Agenda Items as Questions, Not Topics",
+        "hook": "A meeting titled 'Q3 Budget' usually turns into 45 minutes of mindless rambling. Change one word, and people actually solve the problem.",
+        "action": "Rephrase every agenda bullet point from a generic noun into a clear question that requires a specific decision.",
+        "key_phrase": "Instead of 'Marketing Budget', write 'Should we increase Q3 ad spend by 15%?'",
+        "when": "When creating or circulating a meeting agenda.",
+        "why": "Questions force the brain to search for answers and reach conclusions rather than just sharing background info.",
+        "example": "Leader: 'Today's agenda isn't Office Relocation. It's: Do we renew our current lease by Friday or sign the downtown offer? We leave when we vote.'",
+        "mistake": "Listing vague topic nouns like 'Project Update' or 'Team Feedback'."
+      },
+      "ar": {
+        "title": "خلي بنود الاجتماع أسئلة مش مواضيع عايمة",
+        "hook": "اجتماع اسمه 'ميزانية الربع التالت' غالبًا بيتنفخ فيه 45 دقيقة رغي. غيّر طريقة كتابته وهتلاقي الناس بتخلص القرار.",
+        "action": "بدل ما تكتب عنوان عايم، اكتب كل بند على هيئة سؤال محدد محتاج قرار واضح.",
+        "key_phrase": "بدل ما تكتب 'ميزانية التسويق'، اكتب 'هل نزود صرف الإعلانات 15% الربع ده؟'",
+        "when": "وأنت بتجهز أجندة أي اجتماع جديد.",
+        "why": "العقل لما بيشوف سؤال بيبدأ يدور على إجابة وقرار، مش مجرد فضفضة ومعلومات عامة.",
+        "example": "المدير: 'النهاردة مش جايين نتكلم عن المقر الجديد. السؤال: هل نجدد العقد الحالي قبل الجمعة ولا ننقل وسط البلد؟ هنخلص أول ما نأخد القرار.'",
+        "mistake": "إنك تحط عناوين واسعة زي 'تحديثات المشروع' أو 'ملاحظات الفريق'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You are leading a meeting about remote work policy. How should you phrase the agenda item?",
+          "options": [
+            "Remote Work Discussion",
+            "Should we allow 2 days of working from home per week?",
+            "HR Policy Updates",
+            "Pros and Cons of Remote Work"
+          ],
+          "explanation": "Phrased as a decision-driven question, it focuses the team on agreeing or disagreeing rather than general chatting."
+        },
+        "ar": {
+          "question": "بتدير اجتماع عن سياسة العمل من البيت. تكتب بند الأجندة إزاي؟",
+          "options": [
+            "مناقشة العمل من المنزل",
+            "هل ننزل قرار بسماح يومين عمل من البيت أسبوعيًا؟",
+            "تحديثات سياسات الموارد البشرية",
+            "مميزات وعيوب العمل عن بعد"
+          ],
+          "explanation": "لما تحط الموضوع في صورة سؤال محدد القرار، الفريق بيركز يوصل لإجابة بدل ما يرغوا في كلام عام."
+        }
+      }
+    },
+    {
+      "id": "2026-12-23_negotiation_accusation-audit",
+      "created_at": "2026-12-23T13:27:02.055285+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "communication",
+        "psychology"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Disarm Opponents by Listing Their Worst Fears First",
+        "hook": "You're about to deliver bad news or ask for a huge favor. If you wait for them to complain, you lose leverage.",
+        "action": "State all the negative things the other side might think about you before they can say them.",
+        "key_phrase": "You're probably going to think I'm being completely unreasonable here...",
+        "when": "Before making a difficult request, raising prices, or delivering disappointing news.",
+        "why": "Voicing their unspoken suspicions neutralizes emotional hostility and makes them want to reassure you instead.",
+        "example": "You: 'Before I share the new timeline, you're probably going to feel like we dropped the ball and didn't prioritize your account.' Client: 'Well, let's hear it first, I know you guys are busy.'",
+        "mistake": "Defending yourself before they even attack or trying to sugarcoat bad news."
+      },
+      "ar": {
+        "title": "انزع سلاح اللي قدامك باستعراض خوفه الأول",
+        "hook": "رايح تقول خبر وحش أو تطلب طلب تقيل؟ لو استنيت لما يشتكوا، هتفقد السيطرة على القعدة.",
+        "action": "قول كل الأفكار السلبية اللي ممكن تيجي في بال الشخص التاني عنك قبل ما هو ينطق بيها.",
+        "key_phrase": "غالباً هتشوف إن طلبي ده غير منطقي بالمرة وممكن تزعل مني...",
+        "when": "قبل ما تطلب طلب صعب، ترفع أسعارك، أو تقول خبر مش حلو.",
+        "why": "لما بتقول الخوف اللي جواه بصوت عالي، بتسحب منه الشحنة الغاضبة وبيتحول لموقف الدفاع أو التهدئة.",
+        "example": "أنت: 'قبل ما أقولك الميعاد الجديد، أنت غالبًا هتحس إننا قصرنا ومعملناش شغلنا صح.' العميل: 'طب قول الأول، أنا عارف إن الضغط كبير عليكم.'",
+        "mistake": "إنك تدافع عن نفسك من قبل ما يهاجموك، أو تلف وتدور عشان تجمّل الخبر الوحش."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You need to inform a client about a 2-week deadline delay. What's the best Accusation Audit opening?",
+          "options": [
+            "Great news! We are making progress despite a tiny delay.",
+            "We had technical issues so the project is delayed.",
+            "You are probably going to think we are irresponsible and unreliable for delaying this.",
+            "Please don't be mad, but we need two more weeks."
+          ],
+          "explanation": "Stating the absolute worst fear directly strips away its emotional power and makes the client less defensive."
+        },
+        "ar": {
+          "question": "محتاج تبلغ العميل بتأخير تسليم المشروع أسبوعين. إيه أفضل بداية بإستراتيجية 'نزع السلاح'؟",
+          "options": [
+            "أخبار حلوة! بنتقدم جامد رغم التأخير البسيط ده.",
+            "حصلت مشكلات تقنية عشان كده اتأخرنا.",
+            "غالباً هتحس إننا مستهترين ومش قد الكلمة بسبب التأخير ده.",
+            "متزعلش مني بس محتاجين أسبوعين كمان."
+          ],
+          "explanation": "تسمية الأفكار السلبية الصريحة قبل ما يتكلموا بتفرّغ شحنة الغضب وتخليهم يتعاملوا بهدوء أكتر."
+        }
+      }
+    },
+    {
+      "id": "2026-12-23_persuasion_giving-a-because",
+      "created_at": "2026-12-23T13:27:02.055285+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "psychology",
+        "influence"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Add 'Because' to Instantly Increase Compliance",
+        "hook": "Famous Harvard research showed that adding one specific word makes people 34% more likely to let you cut in line.",
+        "action": "Always attach a reason to your request using the word 'because', even if the reason seems obvious.",
+        "key_phrase": "Can I take this spot because I need to finish this urgently?",
+        "when": "Asking for favors, fast-track approvals, or quick schedule shifts.",
+        "why": "Human brains trigger automatic compliance when they hear a reason format, prioritizing structure over deep evaluation.",
+        "example": "You: 'Can you review this deck today because the client asked for an update by tomorrow morning?' Colleague: 'Sure, leave it on my desk.'",
+        "mistake": "Making raw demands without providing a structural justification."
+      },
+      "ar": {
+        "title": "زود كلمة 'عشان' عشان الناس توافق على طلبك",
+        "hook": "تجربة مشهورة أثبتت إن مجرد ما تقول كلمة واحدة زيادة، نسبة موافقة الناس على طلبك بتزيد بأكثر من 30%.",
+        "action": "لما تطلب أي طلب، ارفق معاه سببه واكتُب كلمة 'عشان'، حتى لو السبب يبان بديهي.",
+        "key_phrase": "ممكن أعدي أدامك عشان مستعجل ولازم ألحق ميعادي؟",
+        "when": "لما تطلب خدمة، موافقة سريعة، أو إن حد يقدّم دورك في حاجة.",
+        "why": "المخ البشري مبرمج يتجاوب تلقائيًا أول ما يسمع كلمة 'عشان'، كإشارة إن الطلب مبرر ومش عشوائي.",
+        "example": "أنت: 'ممكن تبص على العرض ده النهاردة عشان العميل طالب التحديث الصبح بدري؟' زميلك: 'تمام، سيبه على مكتبي.'",
+        "mistake": "إنك تطلب الحاجة حاف من غير ما تدي مبرر أو سبب واضح."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You need a co-worker to print a document for you immediately. What is the most persuasive phrasing?",
+          "options": [
+            "Could you print this now because I have a meeting in 5 minutes?",
+            "Print this for me right now please.",
+            "Are you busy using the printer?",
+            "I really need this printed standard high quality."
+          ],
+          "explanation": "Using 'because' with a reason activates the cognitive shortcut for compliance."
+        },
+        "ar": {
+          "question": "محتاج زميلك يطبعلك ورقة فورًا. إيه أكتر طريقة تقنعه؟",
+          "options": [
+            "ممكن تطبعلي دي دقيقة عشان اجتماعي يبدأ كمان 5 دقايق؟",
+            "اطبعلي دي دلوقتي لو سمحت.",
+            "أنت بتستخدم البرنتر ولا فاضية؟",
+            "أنا محتاج الطباعة دي ضروري جدًا."
+          ],
+          "explanation": "استخدام كلمة 'عشان' متبوعة بسبَب بيخلي المخ يتقبل الطلب ويزود احتمال الموافقة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-23_pricing_three-tier-anchor",
+      "created_at": "2026-12-23T13:27:02.055285+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "sales",
+        "business"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use Branded Tiering to Protect Your Base Price",
+        "hook": "Offer a client one price and they ask for a discount. Offer them three options and they ask which option fits best.",
+        "action": "Always present three pricing tiers (Premium, Core, Basic) where your desired sale price sits right in the middle.",
+        "key_phrase": "Option A is complete hands-on, Option B is our recommended standard, and Option C is basic setup.",
+        "when": "Sending proposals, quotes, or service packages to prospects.",
+        "why": "The expensive top option anchors value high, making the middle option feel safe and economical while preventing direct rejection.",
+        "example": "Seller: 'Package A includes daily management ($5k). Package B is setup with weekly checks ($2.5k). Package C is setup only ($1k).' Client: 'Package B sounds perfect.'",
+        "mistake": "Sending a single take-it-or-leave-it price quote that forces a yes/no binary decision."
+      },
+      "ar": {
+        "title": "قسّم أسعارك لـ 3 باقات عشان تثبّت قيمتك",
+        "hook": "لو بعت للعميل سعر واحد هيطلب خصم. بعتله 3 اختيارات؟ هيقعد يفكر أني باقة أنسب ليه.",
+        "action": "ديماً اعرض 3 فئات للأسعار (فاخرة، أساسية، اقتصادية) وخلي السعر اللي أنت عايزه في النص.",
+        "key_phrase": "الباقة الأولى فيها كل حاجة، التانية هي الموصى بيها، والتالتة دي للأساسيات فقط.",
+        "when": "وأنت بتبعث عروض الأسعار أو المقترحات للعملاء.",
+        "why": "الخيار الغالي في الأول بيثبت قيمة عالية في دماغ العميل، فـ الاختيار اللي في النص يبان لقطة وأمان.",
+        "example": "البائع: 'الباقة أ بـ 50 ألف وتأمين كامل. الباقة ب بـ 25 ألف ومتابعة أسبوعية. الباقة ج بـ 10 آلاف فقط.' العميل: 'الباقة ب مناسبة جدًا لينا.'",
+        "mistake": "إنك تتبعث سعر واحد صريح يا يرفضه يا يطلب خصم عليه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "Why is offering three price options more effective than giving one price?",
+          "options": [
+            "It confuses the client into buying the most expensive option.",
+            "It forces the client to negotiate on the basic tier.",
+            "Clients always pick the cheapest option.",
+            "It shifts the decision from 'should I buy?' to 'which one should I buy?'"
+          ],
+          "explanation": "Multiple tiers change the question in the buyer's mind from a yes/no decision to choosing the best relative option."
+        },
+        "ar": {
+          "question": "ليه تقديم 3 خيارات أسعار أفضّل من تقديم سعر واحد؟",
+          "options": [
+            "عشان بتلخبط العميل فبيشتري أغلى حاجة.",
+            "عشان بتجبر العميل يفاصل في الباقة الاقتصادية.",
+            "العميل دايماً بيختار أرخص باقة.",
+            "عشان بتغيّر تفكير العميل من 'أشتري ولا لأ؟' لـ 'أني باقة أنسب لي؟'"
+          ],
+          "explanation": "تعدد الباقات بيخلي التفكير يتحول من خيار 'نعم أو لا' لاختيار الباقة الأكثر ملاءمة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-23_productivity_two-minute-triage",
+      "created_at": "2026-12-23T13:27:02.055285+00:00",
+      "topic": "productivity",
+      "tags": [
+        "productivity",
+        "time-management",
+        "workflow"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Clear Inbox Friction with the Two-Minute Rule",
+        "hook": "Small tasks don't take time; managing small tasks takes time. Storing a 30-second email costs more energy than answering it.",
+        "action": "If an incoming task takes less than 2 minutes to finish, complete it immediately instead of putting it on a to-do list.",
+        "key_phrase": "If it takes under two minutes, do it now.",
+        "when": "Processing emails, Slack messages, or quick admin requests during your triage sessions.",
+        "why": "Tracking small tasks creates cognitive load and calendar clutter that far exceeds the time required to do them.",
+        "example": "You open an email asking for a document link. Instead of starring it for later, you copy-paste the link and reply immediately. Task done in 40 seconds.",
+        "mistake": "Adding micro-tasks (like forwarding a file or confirming a meeting) to a long to-do list."
+      },
+      "ar": {
+        "title": "انجز المهام السريعة فوراً بقاعدة الدقيقتين",
+        "hook": "المهام الصغيرة مش بتاخد وقت، اللي بياخد وقت هو إدارة وتسجيل المهام دي. تخزين إيميل بسيط بياكل طاقة أكتر من الرد عليه.",
+        "action": "لو في مهمة جاتلك وهيتاخد أقل من دقيقتين عشان تخلص، اعملها فوراً ومن غير ما تحطها في قائمة المهام.",
+        "key_phrase": "لو هتاخد أقل من دقيقتين، خلصها دلوقتي.",
+        "when": "وأنت بتشوف الإيميلات أو الرسائل السريعة في بداية يومك أو وقفات الشغل.",
+        "why": "كتابة وتتبع المهام الهبلة بيرهق المخ وينسيك المهم، وتكلفتها الذهنية أكبر من وقت تنفيذها.",
+        "example": "جالك إيميل بطلب لينك ملف. بدل ما تعلم عليه عشان تفتكره بعدين، انسخ اللينك وابعته فوراً. العملية أخدت 30 ثانية والملف اتقفل.",
+        "mistake": "إنك تسجل حاجات بسيطة (زي تحويل ملف أو تأكيد ميعاد) في لستة المهام بتاعتك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "An email arrives asking you to approve a leave request (takes 45 seconds). What should you do?",
+          "options": [
+            "Add it to your end-of-week task list.",
+            "Approve it immediately right now.",
+            "Schedule a calendar reminder for tomorrow.",
+            "Flag it as unread so you remember it later."
+          ],
+          "explanation": "Under the 2-minute rule, taking action now eliminates tracking overhead and clears mental bandwidth."
+        },
+        "ar": {
+          "question": "جالك إيميل محتاج منك موافقة على إجازة زميلك (الموضوع بياخد 45 ثانية). تصرفك الصح إيه؟",
+          "options": [
+            "تضيفها للقائمة اللي بتراجعها آخر الأسبوع.",
+            "توافق عليها فوراً في ساعتها.",
+            "تحط تذكير في الكاليندر لبكرة.",
+            "تسيب الإيميل غير مقروء عشان تفتكره بعدين."
+          ],
+          "explanation": "حسب قاعدة الدقيقتين، إنهاء المهمة دلوقتي بيوفر مجهود متابعتها ويريح دماغك فوراً."
+        }
+      }
+    }
+  ]
+}

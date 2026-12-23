@@ -1,5 +1,266 @@
 [
   {
+    "id": "2026-12-23_sales_next_step",
+    "number": 516,
+    "patch_number": 110,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "followup",
+      "momentum"
+    ],
+    "created_at": "2026-12-23T13:32:23.447839+00:00",
+    "file": "cards/2026/2026-12-23_auto_03.json",
+    "en": {
+      "title": "Ask for the next step right after the demo",
+      "hook": "You just finished a flawless demo, but you sit silent waiting for the client to speak.",
+      "key_phrase": "What’s the next step you’d like to take?"
+    },
+    "ar": {
+      "title": "اسأل عن الخطوة الجاية فورًا بعد العرض",
+      "hook": "خلصت عرضك بنجاح وقاعد مستني العميل يبتدي يتكلم.",
+      "key_phrase": "إيه الخطوة الجاية اللي تحب تاخدها؟"
+    }
+  },
+  {
+    "id": "2026-12-23_decision_making_one_minute_pause",
+    "number": 515,
+    "patch_number": 110,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "focus",
+      "clarity",
+      "productivity"
+    ],
+    "created_at": "2026-12-23T13:32:23.447839+00:00",
+    "file": "cards/2026/2026-12-23_auto_03.json",
+    "en": {
+      "title": "Use the 2‑Minute Pause to Choose Better",
+      "hook": "Ever notice you jump on decisions and regret it minutes later? I stopped that with a simple pause.",
+      "key_phrase": "Give me two minutes to think."
+    },
+    "ar": {
+      "title": "استخدم وقفة الـ2 دقيقة لتختار أحسن",
+      "hook": "عمرك قررت بسرعة وبعدين ندم؟ وقفت دقيقة أو اتنين غير اللعبة.",
+      "key_phrase": "ديني دقيقتين أفكر."
+    }
+  },
+  {
+    "id": "2026-12-23_career_3min_brag",
+    "number": 514,
+    "patch_number": 110,
+    "topic": "career",
+    "level": "intermediate",
+    "tags": [
+      "interview",
+      "storytelling"
+    ],
+    "created_at": "2026-12-23T13:32:23.447839+00:00",
+    "file": "cards/2026/2026-12-23_auto_03.json",
+    "en": {
+      "title": "Leverage the 3‑minute brag in interviews",
+      "hook": "Interviewers love stories, but you only have minutes to shine.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "استخدم قصة الـ3 دقائق في المقابلات",
+      "hook": "المقابلين بيحبوا القصص، لكن عندك دقائق قليلة تتألق فيها.",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2026-12-23_business_8020_audit",
+    "number": 513,
+    "patch_number": 110,
+    "topic": "business",
+    "level": "advanced",
+    "tags": [
+      "profit",
+      "focus"
+    ],
+    "created_at": "2026-12-23T13:32:23.447839+00:00",
+    "file": "cards/2026/2026-12-23_auto_03.json",
+    "en": {
+      "title": "Use the 80/20 profit audit",
+      "hook": "Your profit margin feels stuck, but 20% of your products might be stealing 80% of your profit.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "اعمل تدقيق 80/20 للربحية",
+      "hook": "هامش الربح واقف معاك، لكن 20% من منتجاتك ممكن تكون بتسرق 80% من ربحك.",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2026-12-23_productivity_two-minute-triage",
+    "number": 512,
+    "patch_number": 109,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "time-management",
+      "workflow"
+    ],
+    "created_at": "2026-12-23T13:27:02.055285+00:00",
+    "file": "cards/2026/2026-12-23_auto_02.json",
+    "en": {
+      "title": "Clear Inbox Friction with the Two-Minute Rule",
+      "hook": "Small tasks don't take time; managing small tasks takes time. Storing a 30-second email costs more energy than answering it.",
+      "key_phrase": "If it takes under two minutes, do it now."
+    },
+    "ar": {
+      "title": "انجز المهام السريعة فوراً بقاعدة الدقيقتين",
+      "hook": "المهام الصغيرة مش بتاخد وقت، اللي بياخد وقت هو إدارة وتسجيل المهام دي. تخزين إيميل بسيط بياكل طاقة أكتر من الرد عليه.",
+      "key_phrase": "لو هتاخد أقل من دقيقتين، خلصها دلوقتي."
+    }
+  },
+  {
+    "id": "2026-12-23_pricing_three-tier-anchor",
+    "number": 511,
+    "patch_number": 109,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "sales",
+      "business"
+    ],
+    "created_at": "2026-12-23T13:27:02.055285+00:00",
+    "file": "cards/2026/2026-12-23_auto_02.json",
+    "en": {
+      "title": "Use Branded Tiering to Protect Your Base Price",
+      "hook": "Offer a client one price and they ask for a discount. Offer them three options and they ask which option fits best.",
+      "key_phrase": "Option A is complete hands-on, Option B is our recommended standard, and Option C is basic setup."
+    },
+    "ar": {
+      "title": "قسّم أسعارك لـ 3 باقات عشان تثبّت قيمتك",
+      "hook": "لو بعت للعميل سعر واحد هيطلب خصم. بعتله 3 اختيارات؟ هيقعد يفكر أني باقة أنسب ليه.",
+      "key_phrase": "الباقة الأولى فيها كل حاجة، التانية هي الموصى بيها، والتالتة دي للأساسيات فقط."
+    }
+  },
+  {
+    "id": "2026-12-23_persuasion_giving-a-because",
+    "number": 510,
+    "patch_number": 109,
+    "topic": "persuasion",
+    "level": "beginner",
+    "tags": [
+      "persuasion",
+      "psychology",
+      "influence"
+    ],
+    "created_at": "2026-12-23T13:27:02.055285+00:00",
+    "file": "cards/2026/2026-12-23_auto_02.json",
+    "en": {
+      "title": "Add 'Because' to Instantly Increase Compliance",
+      "hook": "Famous Harvard research showed that adding one specific word makes people 34% more likely to let you cut in line.",
+      "key_phrase": "Can I take this spot because I need to finish this urgently?"
+    },
+    "ar": {
+      "title": "زود كلمة 'عشان' عشان الناس توافق على طلبك",
+      "hook": "تجربة مشهورة أثبتت إن مجرد ما تقول كلمة واحدة زيادة، نسبة موافقة الناس على طلبك بتزيد بأكثر من 30%.",
+      "key_phrase": "ممكن أعدي أدامك عشان مستعجل ولازم ألحق ميعادي؟"
+    }
+  },
+  {
+    "id": "2026-12-23_negotiation_accusation-audit",
+    "number": 509,
+    "patch_number": 109,
+    "topic": "negotiation",
+    "level": "advanced",
+    "tags": [
+      "negotiation",
+      "communication",
+      "psychology"
+    ],
+    "created_at": "2026-12-23T13:27:02.055285+00:00",
+    "file": "cards/2026/2026-12-23_auto_02.json",
+    "en": {
+      "title": "Disarm Opponents by Listing Their Worst Fears First",
+      "hook": "You're about to deliver bad news or ask for a huge favor. If you wait for them to complain, you lose leverage.",
+      "key_phrase": "You're probably going to think I'm being completely unreasonable here..."
+    },
+    "ar": {
+      "title": "انزع سلاح اللي قدامك باستعراض خوفه الأول",
+      "hook": "رايح تقول خبر وحش أو تطلب طلب تقيل؟ لو استنيت لما يشتكوا، هتفقد السيطرة على القعدة.",
+      "key_phrase": "غالباً هتشوف إن طلبي ده غير منطقي بالمرة وممكن تزعل مني..."
+    }
+  },
+  {
+    "id": "2026-12-23_meetings_agenda-decision-focus",
+    "number": 508,
+    "patch_number": 109,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "meetings",
+      "productivity",
+      "management"
+    ],
+    "created_at": "2026-12-23T13:27:02.055285+00:00",
+    "file": "cards/2026/2026-12-23_auto_02.json",
+    "en": {
+      "title": "Frame Agenda Items as Questions, Not Topics",
+      "hook": "A meeting titled 'Q3 Budget' usually turns into 45 minutes of mindless rambling. Change one word, and people actually solve the problem.",
+      "key_phrase": "Instead of 'Marketing Budget', write 'Should we increase Q3 ad spend by 15%?'"
+    },
+    "ar": {
+      "title": "خلي بنود الاجتماع أسئلة مش مواضيع عايمة",
+      "hook": "اجتماع اسمه 'ميزانية الربع التالت' غالبًا بيتنفخ فيه 45 دقيقة رغي. غيّر طريقة كتابته وهتلاقي الناس بتخلص القرار.",
+      "key_phrase": "بدل ما تكتب 'ميزانية التسويق'، اكتب 'هل نزود صرف الإعلانات 15% الربع ده؟'"
+    }
+  },
+  {
+    "id": "2026-12-23_pricing_anchor_premium",
+    "number": 507,
+    "patch_number": 108,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "anchoring",
+      "sales"
+    ],
+    "created_at": "2026-12-23T13:11:05.255026+00:00",
+    "file": "cards/2026/2026-12-23_auto_01.json",
+    "en": {
+      "title": "Anchor with a high‑value package before the standard price",
+      "hook": "Show a premium option first, then the regular one—suddenly the usual price feels like a bargain.",
+      "key_phrase": "Our premium package includes..."
+    },
+    "ar": {
+      "title": "اعرض باقة قيمة عالية قبل السعر العادي",
+      "hook": "أول ما توري العميل باقة فاخرة، السعر العادي يبقى شبه تخفيض فجأة.",
+      "key_phrase": "الباقة المميزة تشمل..."
+    }
+  },
+  {
+    "id": "2026-12-23_meetings_agenda_preview",
+    "number": 506,
+    "patch_number": 108,
+    "topic": "meetings",
+    "level": "beginner",
+    "tags": [
+      "meetings",
+      "agenda",
+      "focus"
+    ],
+    "created_at": "2026-12-23T13:11:05.255026+00:00",
+    "file": "cards/2026/2026-12-23_auto_01.json",
+    "en": {
+      "title": "Start every meeting with a 2‑minute agenda preview",
+      "hook": "Ever sit down and realize nobody knows why they’re there? One sentence can fix that.",
+      "key_phrase": "In the next two minutes I’ll outline our agenda and the decision we need."
+    },
+    "ar": {
+      "title": "ابدأ أي اجتماع بمراجعة جدول الدقايق الـ2",
+      "hook": "قعدت في اجتماع ومحدش عارف هو جاي ليه؟ جملة واحدة تحل المشكلة.",
+      "key_phrase": "هشرحلكم جدول الاجتماع خلال دقيقتين والقرار اللي محتاجينه"
+    }
+  },
+  {
     "id": "2026-12-22_persuasion_because-justification",
     "number": 505,
     "patch_number": 107,

@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-23_auto_03",
+  "created_at": "2026-12-23T13:32:23.447839+00:00",
+  "source": "groq:openai/gpt-oss-120b",
+  "cards": [
+    {
+      "id": "2026-12-23_sales_next_step",
+      "created_at": "2026-12-23T13:32:23.447839+00:00",
+      "topic": "sales",
+      "tags": [
+        "followup",
+        "momentum"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask for the next step right after the demo",
+        "hook": "You just finished a flawless demo, but you sit silent waiting for the client to speak.",
+        "action": "Immediately ask, “What’s the next step you’d like to take?”",
+        "key_phrase": "What’s the next step you’d like to take?",
+        "when": "Right after you’ve shown the product and the prospect looks interested.",
+        "why": "It creates momentum and forces a decision point, preventing the conversation from fizzling.",
+        "example": "You: ‘That’s the live view you asked for. What’s the next step you’d like to take?’\nClient: ‘Let’s set up a pilot for two weeks.’\nYou schedule the pilot on the spot.",
+        "mistake": "Waiting for the prospect to suggest next steps, which often leads to silence."
+      },
+      "ar": {
+        "title": "اسأل عن الخطوة الجاية فورًا بعد العرض",
+        "hook": "خلصت عرضك بنجاح وقاعد مستني العميل يبتدي يتكلم.",
+        "action": "اسأل فورًا: “إيه الخطوة الجاية اللي تحب تاخدها؟”",
+        "key_phrase": "إيه الخطوة الجاية اللي تحب تاخدها؟",
+        "when": "بعد ما تورّي المنتج والعميل باين عليه مهتم.",
+        "why": "بيدّي دفعة للحوار وبيخلي القرار ييجي بسرعة بدل ما يبقى صمت.",
+        "example": "أنت: “ده العرض اللي طلبته. إيه الخطوة الجاية اللي تحب تاخدها؟”\nالعميل: “خلينا نجربه أسبوعين.”\nأنت تحجز التجربة فورًا.",
+        "mistake": "تستنى العميل يحدد الخطوة الجاية، وغالبًا السكات يطول."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "The client says, “I need to think about it.” What’s the best reply?",
+          "options": [
+            "Offer a 10% discount now",
+            "Ask for a referral",
+            "Schedule a specific follow‑up call for next week",
+            "Say “Okay, let me know when you’re ready”"
+          ],
+          "explanation": "Scheduling a concrete follow‑up keeps momentum and gives the client a clear next action. Offering a discount or vague promises can undermine value, and just saying okay lets the decision stall."
+        },
+        "ar": {
+          "question": "العميل بيقول: “أنا محتاج أفكر في الموضوع.” إيه أنسب رد؟",
+          "options": [
+            "اعرض خصم 10% فورًا",
+            "اسأله عن حد يرشحه",
+            "حدد ميعاد متابعة محدد الأسبوع الجاي",
+            "قول “ماشي، قولّي لما تكون جاهز”"
+          ],
+          "explanation": "تحديد ميعاد متابعة واضح بيحافظ على الزخم وبيخلّي العميل يتحرك. الخصم أو الوعود العامة ممكن تقلل من القيمة، والرد بس “ماشي” بيسيب القرار معلق."
+        }
+      }
+    },
+    {
+      "id": "2026-12-23_business_8020_audit",
+      "created_at": "2026-12-23T13:32:23.447839+00:00",
+      "topic": "business",
+      "tags": [
+        "profit",
+        "focus"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 80/20 profit audit",
+        "hook": "Your profit margin feels stuck, but 20% of your products might be stealing 80% of your profit.",
+        "action": "List every SKU, calculate its profit margin, and cut or renegotiate the bottom 20% that contribute less than 5% profit.",
+        "key_phrase": "",
+        "when": "During your quarterly financial review.",
+        "why": "Focusing on high‑margin items concentrates resources where they generate the most return, lifting overall profitability.",
+        "example": "Quarterly report shows 120 SKUs. The bottom 24 SKUs each earn <5% margin. You negotiate better terms with suppliers for 15 of them and discontinue the rest, raising overall margin by 3%.",
+        "mistake": "Trying to boost all products equally instead of targeting the low‑margin few."
+      },
+      "ar": {
+        "title": "اعمل تدقيق 80/20 للربحية",
+        "hook": "هامش الربح واقف معاك، لكن 20% من منتجاتك ممكن تكون بتسرق 80% من ربحك.",
+        "action": "اعمل قائمة بكل SKU، احسب هامش ربح كل واحد، وقص أو عدل الشروط للـ20% الأقل اللي بيدخلوا أقل من 5% ربح.",
+        "key_phrase": "",
+        "when": "أثناء مراجعة الأرباح ربع السنوية.",
+        "why": "لما تركز على المنتجات ذات الهامش العالي، بتستثمر مواردك في اللي بيجيب أعلى عائد، وبالتالي بيرتفع الربح الكلي.",
+        "example": "في الربع الأخير عندك 120 منتج. أسفل 24 منتج كل واحد فيهم ربحهم أقل من 5%. بتفاوض على شروط أحسن مع الموردين لـ15 منهم وتوقف الباقيين، وده بيزود الهامش الكلي بـ3%.",
+        "mistake": "تحاول تزود كل المنتجات بنفس الطريقة بدل ما تستهدف القليل اللي ربحهم ضعيف."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "During the profit audit, which items should you prioritize for removal?",
+          "options": [
+            "Those with the lowest sales volume",
+            "Those with the lowest profit margin",
+            "Those with the highest inventory turnover",
+            "Those that are most popular"
+          ],
+          "explanation": "Low profit margin items erode overall profitability even if they sell well. Removing or renegotiating them improves the bottom line, whereas the other criteria don’t directly address profit."
+        },
+        "ar": {
+          "question": "أثناء تدقيق الربحية، أي منتجات لازم تركز على إزالتها؟",
+          "options": [
+            "اللي مبيعاتها قليلة",
+            "اللي هامش ربحها منخفض",
+            "اللي دوران مخزونها عالي",
+            "اللي مشهور بين العملاء"
+          ],
+          "explanation": "المنتجات اللي هامش ربحها منخفض بتقلل من ربحية الشركة حتى لو مبيعاتها عالية. إزالتها أو تعديل شروطها بيحسن الصافي، بينما باقي المعايير مش بتأثر مباشرة على الربح."
+        }
+      }
+    },
+    {
+      "id": "2026-12-23_career_3min_brag",
+      "created_at": "2026-12-23T13:32:23.447839+00:00",
+      "topic": "career",
+      "tags": [
+        "interview",
+        "storytelling"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Leverage the 3‑minute brag in interviews",
+        "hook": "Interviewers love stories, but you only have minutes to shine.",
+        "action": "Prepare a 3‑sentence story—challenge, action, result—and insert it whenever a success question appears.",
+        "key_phrase": "",
+        "when": "Whenever asked about a past achievement.",
+        "why": "A concise, result‑focused narrative sticks in memory and proves you can deliver impact quickly.",
+        "example": "Interviewer: “Tell me about a time you solved a problem.”\nYou: “Our checkout page crashed during a sale (challenge). I led a rapid bug‑fix sprint, coordinating dev and QA (action). We restored service in 30 minutes and salvaged $150K in sales (result).”",
+        "mistake": "Rambling or giving vague duties instead of a clear outcome."
+      },
+      "ar": {
+        "title": "استخدم قصة الـ3 دقائق في المقابلات",
+        "hook": "المقابلين بيحبوا القصص، لكن عندك دقائق قليلة تتألق فيها.",
+        "action": "حضّر قصة من 3 جمل: التحدي، الإجراء، النتيجة، واستخدمها كل ما يطلب منك تحكي عن نجاح.",
+        "key_phrase": "",
+        "when": "لما يسألك عن إنجاز سابق.",
+        "why": "قصة مختصرة ومركّزة على النتيجة بتثبت إنك قادر على إحداث تأثير سريع وبتفضل في دماغ المقابل.",
+        "example": "المقابل: “احكيلي عن مرة حليت فيها مشكلة.”\nأنت: “صفحة الدفع كانت بتقفل أثناء حملة تخفيضات (التحدي). أنا قادت فريق صيانة سريع، نسّقنا بين المطورين والـ QA (الإجراء). رجعنا الخدمة خلال 30 دقيقة وحافظنا على مبيعات قيمتها 150 ألف دولار (النتيجة).”",
+        "mistake": "تطويل الكلام أو ذكر مهام عامة من غير نتيجة واضحة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "When the interviewer asks “Tell me about a time you solved a problem,” what’s the best reply?",
+          "options": [
+            "List all your daily tasks",
+            "Give a vague statement about teamwork",
+            "Deliver a 3‑sentence challenge‑action‑result story",
+            "Say you don’t have a relevant example"
+          ],
+          "explanation": "The concise challenge‑action‑result story demonstrates impact and fits the time limit. The other answers are either too broad or non‑committal."
+        },
+        "ar": {
+          "question": "لما يسألك المقابل “احكيلي عن مرة حليت فيها مشكلة”، إيه أنسب رد؟",
+          "options": [
+            "أذكر كل مهامك اليومية",
+            "أقول كلام عام عن teamwork",
+            "أحكي قصة من 3 جمل: التحدي‑الإجراء‑النتيجة",
+            "أقول ما عنديش مثال مناسب"
+          ],
+          "explanation": "قصة مختصرة من نوع التحدي‑الإجراء‑النتيجة بتظهر إنجازك بوضوح وتناسب الوقت. باقي الخيارات إما عامة أو غير ملتزمة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-23_decision_making_one_minute_pause",
+      "created_at": "2026-12-23T13:32:23.447839+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "focus",
+        "clarity",
+        "productivity"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 2‑Minute Pause to Choose Better",
+        "hook": "Ever notice you jump on decisions and regret it minutes later? I stopped that with a simple pause.",
+        "action": "When faced with a choice, silently count to 120 seconds before speaking. In those two minutes, list the top pro and con in your head, then pick the option that aligns with your goal.",
+        "key_phrase": "Give me two minutes to think.",
+        "when": "When you need to answer a request, email, or meeting agenda on the spot.",
+        "why": "The brief delay interrupts the brain's impulse system, letting the prefrontal cortex weigh options and cut bias.",
+        "example": "Boss: \"Can we launch the ad today?\" You: \"Give me two minutes to think, then I'll get back to you.\" After counting, you realize the timing clashes with the product rollout, so you suggest a later date.",
+        "mistake": "Answering instantly based on first impression"
+      },
+      "ar": {
+        "title": "استخدم وقفة الـ2 دقيقة لتختار أحسن",
+        "hook": "عمرك قررت بسرعة وبعدين ندم؟ وقفت دقيقة أو اتنين غير اللعبة.",
+        "action": "لما يجيلك قرار، عد بصمت لحد 120 ثانية قبل ما ترد. في الوقت ده فكّر في أهم إيجاب وسلبي، واختار اللي يناسب هدفك.",
+        "key_phrase": "ديني دقيقتين أفكر.",
+        "when": "لما يطلب منك رد فورى على إيميل أو طلب في الاجتماع.",
+        "why": "الوقفة القصيرة بتقلل رد الفعل السريع وبتخلي دماغك تفكر بوضوح وتقلل التحيز.",
+        "example": "المدير: عايز نطلق الإعلان دلوقتي؟ انت: ديني دقيقتين أفكر، هرد عليك بعدين. بعد ما عدّيت، لقيت إن الإطلاق هيتعارض مع إطلاق المنتج، فاقترحت موعد تاني.",
+        "mistake": "الرد فورًا من غير تفكير"
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Your boss asks you to approve a risky budget change right now. What’s the best reply?",
+          "options": [
+            "Agree immediately.",
+            "Say you'll need 2 minutes to think.",
+            "Ask for more data later.",
+            "Decline without comment."
+          ],
+          "explanation": "Taking a brief pause lets you evaluate the risk and respond thoughtfully; jumping in may lock you into a bad decision. The 2‑minute pause is the technique."
+        },
+        "ar": {
+          "question": "مديرك عايزك توافق على تعديل ميزانية مخاطرة دلوقتي. أنهي رد هو الأنسب؟",
+          "options": [
+            "أوافق على طول.",
+            "أقول محتاج دقيقتين أفكر.",
+            "أطلب بيانات أكتر بعدين.",
+            "أرفض من غير توضيح."
+          ],
+          "explanation": "الوقفة القصيرة بتخليك تراجع المخاطرة وترد بوعي؛ الرد الفوري ممكن يوقعك في مشكلة."
+        }
+      }
+    }
+  ]
+}

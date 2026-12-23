@@ -1,11 +1,78 @@
 {
-  "generated_at": "2026-12-22T13:50:56.610283+00:00",
-  "total_files": 107,
-  "total_patches": 107,
-  "total_cards": 505,
+  "generated_at": "2026-12-23T13:41:53.430653+00:00",
+  "total_files": 110,
+  "total_patches": 110,
+  "total_cards": 516,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-23_auto_03",
+      "path": "cards/2026/2026-12-23_auto_03.json",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23T13:32:23.447839+00:00",
+      "source": "groq:openai/gpt-oss-120b",
+      "card_count": 4,
+      "card_ids": [
+        "2026-12-23_sales_next_step",
+        "2026-12-23_business_8020_audit",
+        "2026-12-23_career_3min_brag",
+        "2026-12-23_decision_making_one_minute_pause"
+      ],
+      "patch_number": 110,
+      "card_numbers": [
+        513,
+        514,
+        515,
+        516
+      ],
+      "min_number": 513,
+      "max_number": 516
+    },
+    {
+      "batch_id": "2026-12-23_auto_02",
+      "path": "cards/2026/2026-12-23_auto_02.json",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23T13:27:02.055285+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-23_meetings_agenda-decision-focus",
+        "2026-12-23_negotiation_accusation-audit",
+        "2026-12-23_persuasion_giving-a-because",
+        "2026-12-23_pricing_three-tier-anchor",
+        "2026-12-23_productivity_two-minute-triage"
+      ],
+      "patch_number": 109,
+      "card_numbers": [
+        508,
+        509,
+        510,
+        511,
+        512
+      ],
+      "min_number": 508,
+      "max_number": 512
+    },
+    {
+      "batch_id": "2026-12-23_auto_01",
+      "path": "cards/2026/2026-12-23_auto_01.json",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23T13:11:05.255026+00:00",
+      "source": "groq:openai/gpt-oss-120b",
+      "card_count": 2,
+      "card_ids": [
+        "2026-12-23_meetings_agenda_preview",
+        "2026-12-23_pricing_anchor_premium"
+      ],
+      "patch_number": 108,
+      "card_numbers": [
+        506,
+        507
+      ],
+      "min_number": 506,
+      "max_number": 507
+    },
     {
       "batch_id": "2026-12-22_auto_01",
       "path": "cards/2026/2026-12-22_auto_01.json",
