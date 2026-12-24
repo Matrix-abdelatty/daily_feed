@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-24_auto_02",
+  "created_at": "2026-12-24T13:28:29.317869+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-24_learning_blank-sheet-retrieval",
+      "created_at": "2026-12-24T13:28:29.317869+00:00",
+      "topic": "learning",
+      "tags": [
+        "learning",
+        "memory",
+        "retrieval",
+        "study-hacks"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Test Your Memory with the 60-Second Blank Sheet Test",
+        "hook": "You just read 20 pages and feel smart. But 10 minutes later, can you actually recall a single main idea without peeking?",
+        "action": "Close your book or course immediately after a session. Grab a blank page and write down every key concept you remember in 60 seconds.",
+        "key_phrase": "What are the 3 main things I just learned without looking back?",
+        "when": "Immediately after finishing a reading session, lecture, or online lesson.",
+        "why": "Forced retrieval signals to your brain that this information is vital, cementing memory far better than re-reading.",
+        "example": "After watching a 15-minute tutorial, close the tab and write down the 3 core steps from memory on a sticky note.",
+        "mistake": "Re-reading or highlighting text, which creates a false sense of mastery without building recall."
+      },
+      "ar": {
+        "title": "اختبر ذاكرتك باختبار الورقة الفاضية في دقيقة",
+        "hook": "لسة مخلص قراءة الفصل وحاسس إنك فاهم كل حاجة؟ كمان 10 دقائق مش هتفتكر نص المعلومات دي لو ما اختبرتش نفسك حالا.",
+        "action": "أول ما تخلص قراءة أو كورس، اقفل كل حاجة واكتب على ورقة فاضية كل المبادئ الأساسية اللي فاكرها في 60 ثانية.",
+        "key_phrase": "إيه هم الـ 3 حاجات الأساسية اللي اتعلمتهم من غير ما أبص تاني؟",
+        "when": "فوراً بعد ما تخلص قراءة كتاب، أو تحضر محاضرة، أو تخلص فيديو كورس.",
+        "why": "لما بتجبر مخك يسترجع المعلومة بنفسه، بتدي إشارة قوية إن المعلومة دي مهمة، وده بيبني الذاكرة أقوى بكثير من مجرد إعادة القراءة.",
+        "example": "بعد ما تتفرج على فيديو تعليمي 15 دقيقة، اقفل الصفحة واكتب على ورقة صغيرة أهم 3 خطوات عملها المحاضر من ذاكرتك.",
+        "mistake": "إعادة قراءة الملاحظات أو التظليل بالهايلايتر، وده بيدي إحساس زائف بالحفظ من غير ما يثبت المعلومة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "What is the best way to ensure you retain information right after studying?",
+          "options": [
+            "Re-read the chapter two more times quickly",
+            "Highlight all the key phrases in neon yellow",
+            "Close the materials and write key takeaways from memory",
+            "Take a break immediately without reflecting"
+          ],
+          "explanation": "Active retrieval forces the brain to construct neural pathways for memory, whereas re-reading or highlighting creates an illusion of competence."
+        },
+        "ar": {
+          "question": "إيه أفضل طريقة تضمن بيها إنك تفتكر المعلومات بعد مذاكرتها مباشرة؟",
+          "options": [
+            "تعيد قراءة الفصل مرتين كمان بسرعة",
+            "تظلل الجمل المهمة كلها بقلم هايلايتر",
+            "تقفل الكتب وتكتب النقاط الأساسية من ذاكرتك",
+            "تاخد بريك على طول من غير ما تفكر في اللي قريته"
+          ],
+          "explanation": "الاسترجاع النشط بيجبر المخ إنه يبني مسارات عصبيّة قوية للذاكرة، بينما إعادة القراءة والتظليل بتديك مجرد إحساس وهمي بالفهم."
+        }
+      }
+    },
+    {
+      "id": "2026-12-24_money_hourly-cost-conversion",
+      "created_at": "2026-12-24T13:28:29.317869+00:00",
+      "topic": "money",
+      "tags": [
+        "money",
+        "budgeting",
+        "spending",
+        "mindset"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Translate Every Impulse Purchase into Working Hours",
+        "hook": "That $100 jacket looks cheap until you realize it costs you 5 full hours of sitting at your desk.",
+        "action": "Divide the price of any non-essential item by your hourly net income before buying it.",
+        "key_phrase": "Is this item worth X hours of my work life?",
+        "when": "Whenever you feel the urge to buy something non-essential or on impulse.",
+        "why": "Money is abstract, but time spent working is tangible and painful, making impulse buying instantly unappealing.",
+        "example": "You earn $20/hour net. You see a $200 gadget. Ask yourself: 'Am I willing to work 10 full hours just to own this?'",
+        "mistake": "Evaluating purchases against your bank balance instead of your effort to earn that money."
+      },
+      "ar": {
+        "title": "احسب مشترياتك بساعات الشغل مش بالفلوس",
+        "hook": "الجاكيت ده بـ 1000 جنيه شكله مغري، بس تفتكر هيفضل مغري لو عرفت إنه هيكلفك يومين شغل كاملين؟",
+        "action": "اقسم سعر أي حاجة مش ضرورية على صافي دخلك في الساعة قبل ما تطلع الكارت وتشتري.",
+        "key_phrase": "هل الحاجة دي تستاهل إني أشتغل عشانها X ساعة من عمري؟",
+        "when": "أول ما تجيلك رغبة مفاجئة تشتري حاجة مش أساسية أو رفاهية.",
+        "why": "الفلوس حاجة مجردة وممكن تتبخر بسهولة، بس الوقت والمجهود في الشغل حاجة ملموسة ومكلفة، فده بيكسر الرغبة الشرائية اللحظية.",
+        "example": "أنت بتكسب 50 جنيه في الساعة صافي. شفت ساعة بـ 1500 جنيه. اسأل نفسك: 'هل مستعد أشتغل 30 ساعة كاملين عشان الساعة دي؟'",
+        "mistake": "إنك تقيم الشروة بناءً على الفلوس اللي في محفظتك بدل المجهود اللي بذلته عشان تكسبها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You earn $25 net per hour and want a $150 designer shirt. How should you evaluate it?",
+          "options": [
+            "Check if you have $150 remaining in your checking account",
+            "Ask if the shirt is worth 6 hours of work effort",
+            "Wait until it goes on sale for 10% off",
+            "Buy it on credit so you don't spend cash right now"
+          ],
+          "explanation": "Translating costs into 6 hours of effort anchors the price to your personal energy, making impulse spending harder."
+        },
+        "ar": {
+          "question": "أنت بتكسب 25 جنيه صافي في الساعة، وعجبك قميص بـ 150 جنيه. تقيمه إزاي صح؟",
+          "options": [
+            "تشوف هل باقي معاك 150 جنيه في الحساب ولا لأ",
+            "تسأل نفسك هل القميص ده يستاهل 6 ساعات شغل من مجهودك",
+            "تستنى لما ينزل عليه خصم 10%",
+            "تشتري بالفيزاقسط عشان ما تدفعش كاش دلوقتي"
+          ],
+          "explanation": "تحويل التكلفة لـ 6 ساعات مجهود بيربط السعر بطاقتك الشخصية، وده بيصعّب الشراء العاطفي أو السريع."
+        }
+      }
+    },
+    {
+      "id": "2026-12-24_negotiation_accusation-audit",
+      "created_at": "2026-12-24T13:28:29.317869+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "communication",
+        "psychology",
+        "deals"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Defuse Objections Early with an Accusation Audit",
+        "hook": "If you know the client thinks you're too expensive or too fast, don't wait for them to attack. Say it first.",
+        "action": "List every negative thought the other party might have about you or your offer, and speak it aloud right at the start.",
+        "key_phrase": "You probably think we're overcharging and trying to rush this deal...",
+        "when": "At the beginning of a tough negotiation or high-stakes pitch.",
+        "why": "Voicing their hidden fears disarms their defenses and makes them feel understood rather than targeted.",
+        "example": "'Before we begin, you might think our agency is too small for a brand like yours.' Client replies: 'Well, actually we like boutique teams!'",
+        "mistake": "Hoping the other side won't notice your obvious flaws or weak points."
+      },
+      "ar": {
+        "title": "نزّع سلاح العميل بتنبؤ المخاوف من الأول",
+        "hook": "لو عارف إن العميل شايف سعرك غالي أو خايف من التأخير، بلاش تستنى لما يهاجمك. قولها أنت الأول!",
+        "action": "اجمع كل الأفكار السلبية أو المخاوف اللي ممكن تكون عند الطرف التاني، وقولها بلسانك في أول القعدة.",
+        "key_phrase": "أنت غالباً شايف إن سعرنا عالي وإننا مستعجلين ننفذ...",
+        "when": "في بداية أي تفاوض صعب أو عرض لعميل مهم.",
+        "why": "لما بتقول مخاوفهم المستخبية بنفسك، أنت بتمتص غضبهم وبتخليهم يحسوا إنك فاهمهم ومفيش حاجة مخبيها.",
+        "example": "'قبل ما نبدأ، أنت ممكن تفكر إن شركتنا صغيرة على مشروع كبير زي ده.' رد العميل: 'بالعکس، إحنا بنفضل الشركات الصغيره عشان بتهتم بالتفاصيل!'",
+        "mistake": "إنك تدعي إن مفيش مشاكل وتتمنى العميل ما يلاحظش عيوب عرضك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You are selling a premium service and suspect the client thinks you are overpriced. What is the Accusation Audit approach?",
+          "options": [
+            "State upfront: 'You probably think our fee is way too high for this project.'",
+            "Wait for them to complain about the price, then give a discount",
+            "Avoid mentioning price until the very last slide of the pitch",
+            "Aggressively justify your price before they ask any questions"
+          ],
+          "explanation": "Labeling the negative assumption upfront strips it of its tension and positions you as honest and empathetic."
+        },
+        "ar": {
+          "question": "أنت بتقدم خدمة بسعر غالي وشاكك إن العميل مستغلي السعر. إزاي تطبق أسلوب 'الاعتراف بالمخاوف'؟",
+          "options": [
+            "تقول في الأول: 'أنت غالباً شايف إن سعرنا عالي جداً بالنسبة للمشروع ده.'",
+            "تستنى لما يشتكي من السعر وبعدين تديله خصم",
+            "تتجنب كلام الفلوس لحد آخر سلايد في العرض",
+            "تقعد تدافع عن سعرك وتبرره بغشامة من قبل ما يسأل"
+          ],
+          "explanation": "لما بتقول الفكرة السلبية بلسانك الأول، بتسحب التوتر من القعدة وبتبان شخص صريح وفاهم العميل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-24_persuasion_because-reason-bridge",
+      "created_at": "2026-12-24T13:28:29.317869+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "communication",
+        "influence",
+        "psychology"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Increase Compliance by Adding a Clear 'Because' Bridge",
+        "hook": "Asking people to do a favor works okay, but adding one single word makes them twice as likely to say yes.",
+        "action": "Whenever you make a request, always follow it up immediately with 'because' and a clear, logical reason.",
+        "key_phrase": "Could you help me with X, because I need to finish Y before deadline?",
+        "when": "When asking colleagues, clients, or team members to prioritize your request.",
+        "why": "The human brain is wired to accept requests that contain a rationale, as it signals legitimacy and respect.",
+        "example": "Don't say: 'Send me the report now.' Say: 'Can you send me the report now because management moved up our review meeting?'",
+        "mistake": "Making demands without providing context, making you sound bossy and arbitrary."
+      },
+      "ar": {
+        "title": "زود نسبة موافقة الناس بربط طلبك بكلمة 'عشان'",
+        "hook": "لما تطلب طلب من حد العادي إنه يكسل، بس لو ضفت كلمة واحدة بس هتخليه يوافق بسهولة من غير تردد.",
+        "action": "أول ما تطلب طلب من أي حد، كمل جملتك فوراً بكلمة 'عشان' واديله سبب واضح ومنطقي.",
+        "key_phrase": "ممكن تساعدني في X، عشان محتاج أخلص Y قبل ميعاد التسليم؟",
+        "when": "لما تطلب خدمة أو أولوية في الشغل من زميلك، عميلك، أو فريقك.",
+        "why": "مخ الإنسان مبرمج إنه يقبل الطلبات اللي معاها سبب، لأن ده بيدي إيحاء بالجدية والاحترام وبيقلل المقاومة.",
+        "example": "بلاش تقول: 'ابعتلي التقرير دلوقتي'. قول: 'ممكن تبعتلي التقرير دلوقتي عشان الإدارة قدّمت ميعاد الاجتماع؟'",
+        "mistake": "إنك ترمي الأوامر من غير ما تشرح الأسباب، فتبان متسلط والناس تقاوم طلبك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "Which request to cut in line for a printer is most persuasive?",
+          "options": [
+            "Can I use the printer first?",
+            "I need to print 5 pages right now.",
+            "Let me print first, it won't take long.",
+            "May I use the printer first because I have a meeting in 5 minutes?"
+          ],
+          "explanation": "Including 'because' accompanied by a reason gives the brain a logical justification to trigger automatic compliance."
+        },
+        "ar": {
+          "question": "أنهي طريقة أسلوب من دول تضمن موافقة زميلك إنك تطبع ورقك قبله على الطابعة؟",
+          "options": [
+            "ممكن أطبع أنا الأول؟",
+            "أنا محتاج أطبع 5 ورقًا دلوقتي ضروري.",
+            "خليني أطبع الأول ومش هاخد وقت.",
+            "ممكن أطبع الأول عشان عندي اجتماع كمان 5 دقائق؟"
+          ],
+          "explanation": "استخدام كلمة 'عشان' متبوعة ببرهان بيدي مخ الطرف التاني مبرر منطقي يخليه يوافق بشكل تلقائي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-24_pricing_daily-breakdown-frame",
+      "created_at": "2026-12-24T13:28:29.317869+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "sales",
+        "anchoring",
+        "copywriting"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Reframe High Annual Prices into Daily Coffee Change",
+        "hook": "A $365 annual subscription sounds like a big commitment. But $1 a day sounds like minor pocket change.",
+        "action": "Break down large recurring fees or high total service costs into their equivalent daily micro-unit cost.",
+        "key_phrase": "It's essentially less than the price of a cup of coffee a day.",
+        "when": "When presenting premium subscriptions, annual maintenance, or ongoing retainers to price-sensitive buyers.",
+        "why": "Micro-costs bypass the brain's pain-of-paying threshold by anchoring the price to harmless daily routine expenses.",
+        "example": "Instead of quoting '$1,200/year for software,' say: 'For just $3.30 a day—less than your morning coffee—you get total peace of mind.'",
+        "mistake": "Presenting a massive lump-sum annual number upfront without giving a daily reference point."
+      },
+      "ar": {
+        "title": "صغّر السعر الكبير وتقسيمه لمبلغ يومي تافه",
+        "hook": "اشتراك سنوي بـ 3600 جنيه ممكن يخلي العميل يتردد، بس 10 جنيه في اليوم تحسسه إن الموضوع مجرد فكة.",
+        "action": "قسّم المبالغ الكبيرة أو الاشتراكات السنوية لتكلفة يومية صغيرة جداً يقدر يقارنها بمصاريفه اليومية العادية.",
+        "key_phrase": "الموضوع كأنه بيكلفك أقل من ثمن فنجان قهوة في اليوم.",
+        "when": "لما تيجي تقدم اشتراكات سنوية أو خدمات مستمرة لعميل خايف من السعر الكلي.",
+        "why": "المبالغ الصغيرة جداً ما بتعملش صدمة الدفع في المخ، وبيشوفها العميل كأنها مصاريف جانبية لا تذكر.",
+        "example": "بدل ما تقول: 'البرنامج بـ 12000 جنيه في السنة'، قول: 'بـ 33 جنيه بس في اليوم—أقل من ثمن القهوة—هتأمن شغلك بالكامل.'",
+        "mistake": "إنك ترمي السعر السنوي الضخم مرة واحدة في وش العميل من غير ما تقسطه ذهنياً لنسبة بسيطة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "What is the best way to present a $730 annual software subscription to a hesitant prospect?",
+          "options": [
+            "Give them a 50% discount right away before they ask",
+            "Frame it as 'Only $2 a day, less than a cup of coffee'",
+            "Emphasize that $730 is a bargain compared to competitors",
+            "Demand payment upfront without explaining the daily breakdown"
+          ],
+          "explanation": "Framing total cost into daily micro-units drastically lowers perceived risk and pain of paying."
+        },
+        "ar": {
+          "question": "إيه أفضل طريقة تعرض بيها اشتراك برنامج بـ 7300 جنيه في السنة لعميل متردد؟",
+          "options": [
+            "تديله خصم 50% فوراً من غير ما يطلب",
+            "تعرضها على إنها '20 جنيه بس في اليوم، يعني أقل من ثمن القهوة'",
+            "تأكد له إن 7300 جنيه سعر لقطة مقارنة بالمنافسين",
+            "تطلب المبلغ كاش كامل من غير ما توضح التقسيمة اليومية"
+          ],
+          "explanation": "تقسيم السعر الكلي لمبالغ يومية صغيرة بتقلل جداً من ألم الدفع وإحساس العميل بالمخاطرة."
+        }
+      }
+    }
+  ]
+}

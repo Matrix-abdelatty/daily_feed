@@ -1,5 +1,375 @@
 [
   {
+    "id": "2026-12-24_sales_isolate-price-objection",
+    "number": 531,
+    "patch_number": 113,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "objections",
+      "negotiation",
+      "deals"
+    ],
+    "created_at": "2026-12-24T13:32:07.373713+00:00",
+    "file": "cards/2026/2026-12-24_auto_03.json",
+    "en": {
+      "title": "Test client hesitation with a soft isolation question",
+      "hook": "The prospect says 'your price is too high' and goes silent. Most reps instantly offer a discount and ruin their margin.",
+      "key_phrase": "If price weren't an issue, is this the exact solution you'd choose?"
+    },
+    "ar": {
+      "title": "اعزل السبب الحقيقي قبل ما تدي خصم للعميل",
+      "hook": "العميل يقولك 'سعركم غالي أوي' ويختفي، تقوم أنت جاري تترجاه وتديله خصم وتخسر هامش ربحك على الفاضي!",
+      "key_phrase": "لو حيدنا نقطة السعر على جنب، هل ده الحل المثالي اللي حضرتك تدور عليه؟"
+    }
+  },
+  {
+    "id": "2026-12-24_productivity_close-open-loops",
+    "number": 530,
+    "patch_number": 113,
+    "topic": "productivity",
+    "level": "intermediate",
+    "tags": [
+      "focus",
+      "context-switching",
+      "time-management"
+    ],
+    "created_at": "2026-12-24T13:32:07.373713+00:00",
+    "file": "cards/2026/2026-12-24_auto_03.json",
+    "en": {
+      "title": "Close open cognitive loops before switching tasks",
+      "hook": "You switch from writing a report to an urgent Slack message, and 20 minutes later you stare at your screen wondering what you were doing.",
+      "key_phrase": "Next step when I return: line 42, fix variable name."
+    },
+    "ar": {
+      "title": "اقفل الفكرة في ورقة قبل ما تسيب شغلك المفتوح",
+      "hook": "تبقى شغال في تقرير، يجيلك رسالة مستعجلة، ترجع لشغلك تنح قدام الشاشة مش فاكر أصلًا أنت كنت بتعمل إيه!",
+      "key_phrase": "الخطوة الجاية لما ارجع: هعدل الأرقام في الجدول رقم 2."
+    }
+  },
+  {
+    "id": "2026-12-24_leadership_intent-proposal",
+    "number": 529,
+    "patch_number": 113,
+    "topic": "leadership",
+    "level": "advanced",
+    "tags": [
+      "delegation",
+      "autonomy",
+      "management"
+    ],
+    "created_at": "2026-12-24T13:32:07.373713+00:00",
+    "file": "cards/2026/2026-12-24_auto_03.json",
+    "en": {
+      "title": "Shift team reliance by requiring 'I intend to' proposals",
+      "hook": "Your team constantly asks 'What should I do here?' keeping you trapped answering micro-questions all day.",
+      "key_phrase": "Tell me what you intend to do and why, then I'll sign off."
+    },
+    "ar": {
+      "title": "خلّي فريقك يجيلك بالحل مش بـ المشكلة",
+      "hook": "كل شوية حد يدخل عليك يقولك 'أعمل إيه هنا؟' وتلاقي نفسك شغال مدير تفاصيل ومحدش بيتحرك من غيرك!",
+      "key_phrase": "قولي أنت ناوي تعمل إيه وليه، وأنا معاك."
+    }
+  },
+  {
+    "id": "2026-12-24_decision_making_10-10-10-rule",
+    "number": 528,
+    "patch_number": 113,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "clarity",
+      "perspective",
+      "problem-solving"
+    ],
+    "created_at": "2026-12-24T13:32:07.373713+00:00",
+    "file": "cards/2026/2026-12-24_auto_03.json",
+    "en": {
+      "title": "Evaluate tough choices across three time horizons",
+      "hook": "You are agonizing over whether to send an uncomfortable feedback email, terrified of creating awkwardness.",
+      "key_phrase": "Will this 10-minute discomfort matter in 10 months?"
+    },
+    "ar": {
+      "title": "قيم قرارك الصعب على 3 أزمنة مختلفة",
+      "hook": "خايف تبعت إيميل فيه ملاحظات شديدة لزميلك ومتردد عشان خايف من الإحراج والتوتر اللي هيحصل!",
+      "key_phrase": "هل إحراج الـ 10 دقايق ده هيفرق معايا بعد 10 شهور؟"
+    }
+  },
+  {
+    "id": "2026-12-24_communication_bottom-line-first",
+    "number": 527,
+    "patch_number": 113,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "writing",
+      "email",
+      "clarity"
+    ],
+    "created_at": "2026-12-24T13:32:07.373713+00:00",
+    "file": "cards/2026/2026-12-24_auto_03.json",
+    "en": {
+      "title": "Put your core request in the very first sentence",
+      "hook": "You wrote a detailed 4-paragraph email, but the reply only answered a minor side comment, ignoring your real question.",
+      "key_phrase": "ACTION NEEDED: Please approve the $2k design budget by 3 PM."
+    },
+    "ar": {
+      "title": "حط طلبك الأساسي في أول جملة في الإيميل",
+      "hook": "كاتب إيميل 4 فقرات ومظبطه، وتلاقي الرد جالك على نقطة هامشية ملهاش لازمة ونسيوا طلبك المهم!",
+      "key_phrase": "مطلوب موافقة: محتاجين نعتمد ميزانية الإعلانات قبل الساعة 3."
+    }
+  },
+  {
+    "id": "2026-12-24_pricing_daily-breakdown-frame",
+    "number": 526,
+    "patch_number": 112,
+    "topic": "pricing",
+    "level": "advanced",
+    "tags": [
+      "pricing",
+      "sales",
+      "anchoring",
+      "copywriting"
+    ],
+    "created_at": "2026-12-24T13:28:29.317869+00:00",
+    "file": "cards/2026/2026-12-24_auto_02.json",
+    "en": {
+      "title": "Reframe High Annual Prices into Daily Coffee Change",
+      "hook": "A $365 annual subscription sounds like a big commitment. But $1 a day sounds like minor pocket change.",
+      "key_phrase": "It's essentially less than the price of a cup of coffee a day."
+    },
+    "ar": {
+      "title": "صغّر السعر الكبير وتقسيمه لمبلغ يومي تافه",
+      "hook": "اشتراك سنوي بـ 3600 جنيه ممكن يخلي العميل يتردد، بس 10 جنيه في اليوم تحسسه إن الموضوع مجرد فكة.",
+      "key_phrase": "الموضوع كأنه بيكلفك أقل من ثمن فنجان قهوة في اليوم."
+    }
+  },
+  {
+    "id": "2026-12-24_persuasion_because-reason-bridge",
+    "number": 525,
+    "patch_number": 112,
+    "topic": "persuasion",
+    "level": "intermediate",
+    "tags": [
+      "persuasion",
+      "communication",
+      "influence",
+      "psychology"
+    ],
+    "created_at": "2026-12-24T13:28:29.317869+00:00",
+    "file": "cards/2026/2026-12-24_auto_02.json",
+    "en": {
+      "title": "Increase Compliance by Adding a Clear 'Because' Bridge",
+      "hook": "Asking people to do a favor works okay, but adding one single word makes them twice as likely to say yes.",
+      "key_phrase": "Could you help me with X, because I need to finish Y before deadline?"
+    },
+    "ar": {
+      "title": "زود نسبة موافقة الناس بربط طلبك بكلمة 'عشان'",
+      "hook": "لما تطلب طلب من حد العادي إنه يكسل، بس لو ضفت كلمة واحدة بس هتخليه يوافق بسهولة من غير تردد.",
+      "key_phrase": "ممكن تساعدني في X، عشان محتاج أخلص Y قبل ميعاد التسليم؟"
+    }
+  },
+  {
+    "id": "2026-12-24_negotiation_accusation-audit",
+    "number": 524,
+    "patch_number": 112,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "communication",
+      "psychology",
+      "deals"
+    ],
+    "created_at": "2026-12-24T13:28:29.317869+00:00",
+    "file": "cards/2026/2026-12-24_auto_02.json",
+    "en": {
+      "title": "Defuse Objections Early with an Accusation Audit",
+      "hook": "If you know the client thinks you're too expensive or too fast, don't wait for them to attack. Say it first.",
+      "key_phrase": "You probably think we're overcharging and trying to rush this deal..."
+    },
+    "ar": {
+      "title": "نزّع سلاح العميل بتنبؤ المخاوف من الأول",
+      "hook": "لو عارف إن العميل شايف سعرك غالي أو خايف من التأخير، بلاش تستنى لما يهاجمك. قولها أنت الأول!",
+      "key_phrase": "أنت غالباً شايف إن سعرنا عالي وإننا مستعجلين ننفذ..."
+    }
+  },
+  {
+    "id": "2026-12-24_money_hourly-cost-conversion",
+    "number": 523,
+    "patch_number": 112,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "money",
+      "budgeting",
+      "spending",
+      "mindset"
+    ],
+    "created_at": "2026-12-24T13:28:29.317869+00:00",
+    "file": "cards/2026/2026-12-24_auto_02.json",
+    "en": {
+      "title": "Translate Every Impulse Purchase into Working Hours",
+      "hook": "That $100 jacket looks cheap until you realize it costs you 5 full hours of sitting at your desk.",
+      "key_phrase": "Is this item worth X hours of my work life?"
+    },
+    "ar": {
+      "title": "احسب مشترياتك بساعات الشغل مش بالفلوس",
+      "hook": "الجاكيت ده بـ 1000 جنيه شكله مغري، بس تفتكر هيفضل مغري لو عرفت إنه هيكلفك يومين شغل كاملين؟",
+      "key_phrase": "هل الحاجة دي تستاهل إني أشتغل عشانها X ساعة من عمري؟"
+    }
+  },
+  {
+    "id": "2026-12-24_learning_blank-sheet-retrieval",
+    "number": 522,
+    "patch_number": 112,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "learning",
+      "memory",
+      "retrieval",
+      "study-hacks"
+    ],
+    "created_at": "2026-12-24T13:28:29.317869+00:00",
+    "file": "cards/2026/2026-12-24_auto_02.json",
+    "en": {
+      "title": "Test Your Memory with the 60-Second Blank Sheet Test",
+      "hook": "You just read 20 pages and feel smart. But 10 minutes later, can you actually recall a single main idea without peeking?",
+      "key_phrase": "What are the 3 main things I just learned without looking back?"
+    },
+    "ar": {
+      "title": "اختبر ذاكرتك باختبار الورقة الفاضية في دقيقة",
+      "hook": "لسة مخلص قراءة الفصل وحاسس إنك فاهم كل حاجة؟ كمان 10 دقائق مش هتفتكر نص المعلومات دي لو ما اختبرتش نفسك حالا.",
+      "key_phrase": "إيه هم الـ 3 حاجات الأساسية اللي اتعلمتهم من غير ما أبص تاني؟"
+    }
+  },
+  {
+    "id": "2026-12-24_money_72-hour-rule",
+    "number": 521,
+    "patch_number": 111,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "money",
+      "spending",
+      "habits",
+      "budgeting"
+    ],
+    "created_at": "2026-12-24T13:19:33.479315+00:00",
+    "file": "cards/2026/2026-12-24_auto_01.json",
+    "en": {
+      "title": "Cool down impulse spending with the 72-hour rule",
+      "hook": "You see a gadget online late at night, buy it instantly, and regret it two days later when it arrives.",
+      "key_phrase": "I'll put this on my 72-hour list before clicking buy."
+    },
+    "ar": {
+      "title": "وقّف الشراء الاندفاعي بقاعدة الـ 72 ساعة",
+      "hook": "تكون قاعد بالليل بتفر في التليفون، تشوف حاجة تعجبك تطلبها في ساعتها، وبعد يومين لما توصلك تندم وتقول 'أنا إيه اللي خلاني اشتريها؟'.",
+      "key_phrase": "هسيب الحتة دي في القائمة 72 ساعة وبعدين أقرر."
+    }
+  },
+  {
+    "id": "2026-12-24_meetings_single-decision-agenda",
+    "number": 520,
+    "patch_number": 111,
+    "topic": "meetings",
+    "level": "beginner",
+    "tags": [
+      "meetings",
+      "productivity",
+      "time-management",
+      "decisions"
+    ],
+    "created_at": "2026-12-24T13:19:33.479315+00:00",
+    "file": "cards/2026/2026-12-24_auto_01.json",
+    "en": {
+      "title": "Start every meeting with the exact decision that must be made",
+      "hook": "You join a 45-minute sync, people talk in circles about updates, and the meeting ends with 'Let me schedule another call.'",
+      "key_phrase": "By minute 30, our sole objective is deciding between Option A and Option B."
+    },
+    "ar": {
+      "title": "ابتدِ أي اجتماع بتحديد القرار المطلوب الخروج بيه",
+      "hook": "تتدخل اجتماع مدته 45 دقيقة، الناس تقعد تتكلم وتلف وتدور في تحديثات الأخبار، ويخلص الاجتماع بـ 'طب نعمل اجتماع تاني عشان نحدد بقى!'.",
+      "key_phrase": "هدفنا الوحيد من الاجتماع ده إننا نطلع بقرار واضح بين الخيار أ والخيار ب."
+    }
+  },
+  {
+    "id": "2026-12-24_learning_explain-to-ten-year-old",
+    "number": 519,
+    "patch_number": 111,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "learning",
+      "study",
+      "feynman",
+      "mental-models"
+    ],
+    "created_at": "2026-12-24T13:19:33.479315+00:00",
+    "file": "cards/2026/2026-12-24_auto_01.json",
+    "en": {
+      "title": "Test your understanding by explaining it to a 10-year-old",
+      "hook": "You read a whole book, feel super smart, and then someone asks you to explain it... and you freeze.",
+      "key_phrase": "How would I explain this concept without using any buzzwords?"
+    },
+    "ar": {
+      "title": "اختبر فهمك للموضوع بأنك تشرحه لطفل عنده 10 سنين",
+      "hook": "تقرا كتاب كامل وتحس إنك بقيت خبير، وأول ما حد يقولك 'فهماني الحوار ده إيه؟' تلاقي نفسك اتلخبطت ومش عارف تقول جملتين على بعض.",
+      "key_phrase": "إزاي أشرح المفهوم ده من غير ما استخدم أي مصطلحات معقدة؟"
+    }
+  },
+  {
+    "id": "2026-12-24_leadership_delegate-outcomes",
+    "number": 518,
+    "patch_number": 111,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "leadership",
+      "delegation",
+      "management",
+      "autonomy"
+    ],
+    "created_at": "2026-12-24T13:19:33.479315+00:00",
+    "file": "cards/2026/2026-12-24_auto_01.json",
+    "en": {
+      "title": "Delegate the outcome you want, not the micro-steps to get there",
+      "hook": "You spend an hour explaining 15 exact steps for a task, and your employee comes back every 10 minutes asking 'what step is next?'",
+      "key_phrase": "Here is what success looks like, and here are the constraints. How you get there is up to you."
+    },
+    "ar": {
+      "title": "فوّض النتيجة المطلوبة مش الخطوات التفصيلية",
+      "hook": "تقعد ساعة تشرح 15 خطوة بالتفصيل لمهمة معينة، وتلاقي الموظف راجعلك كل 10 دقايق يسألك: 'أعمل إيه في الخطوة اللي بعدها؟'.",
+      "key_phrase": "دي النتيجة اللي عايزين نوصلها، ودي الشروط الأساسية. طريقة التنفيذ متروكة ليك."
+    }
+  },
+  {
+    "id": "2026-12-24_communication_yes-and-pivot",
+    "number": 517,
+    "patch_number": 111,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "communication",
+      "persuasion",
+      "tact",
+      "conversations"
+    ],
+    "created_at": "2026-12-24T13:19:33.479315+00:00",
+    "file": "cards/2026/2026-12-24_auto_01.json",
+    "en": {
+      "title": "Replace 'Yes, but...' with 'Yes, and...' to disagree constructively",
+      "hook": "You present a great idea in a meeting, and someone immediately says 'Yes, but that won't work,' killing all momentum.",
+      "key_phrase": "Yes, and to make that fit our budget, we can phase it over two quarters."
+    },
+    "ar": {
+      "title": "استبدل 'تمام، بس...' بـ 'تمام، وممكن كمان...' عشان متخشش في جدال",
+      "hook": "تقول فكرة ممتازة في اجتماع، فتلاقي زميلك رد فوراً: 'تمام، بس دي مش هتظبط عشان الميزانية'، فيقتل الشغف وينهي الموضوع.",
+      "key_phrase": "تمام، وممكن كمان عشان نراعي الميزانية دي نطبق الفكرة على مرحلتين."
+    }
+  },
+  {
     "id": "2026-12-23_sales_next_step",
     "number": 516,
     "patch_number": 110,

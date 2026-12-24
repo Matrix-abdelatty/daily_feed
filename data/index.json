@@ -1,11 +1,86 @@
 {
-  "generated_at": "2026-12-23T13:41:53.430653+00:00",
-  "total_files": 110,
-  "total_patches": 110,
-  "total_cards": 516,
+  "generated_at": "2026-12-24T13:38:58.644956+00:00",
+  "total_files": 113,
+  "total_patches": 113,
+  "total_cards": 531,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-24_auto_03",
+      "path": "cards/2026/2026-12-24_auto_03.json",
+      "date": "2026-12-24",
+      "created_at": "2026-12-24T13:32:07.373713+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-24_productivity_close-open-loops",
+        "2026-12-24_sales_isolate-price-objection",
+        "2026-12-24_communication_bottom-line-first",
+        "2026-12-24_decision_making_10-10-10-rule",
+        "2026-12-24_leadership_intent-proposal"
+      ],
+      "patch_number": 113,
+      "card_numbers": [
+        527,
+        528,
+        529,
+        530,
+        531
+      ],
+      "min_number": 527,
+      "max_number": 531
+    },
+    {
+      "batch_id": "2026-12-24_auto_02",
+      "path": "cards/2026/2026-12-24_auto_02.json",
+      "date": "2026-12-24",
+      "created_at": "2026-12-24T13:28:29.317869+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-24_learning_blank-sheet-retrieval",
+        "2026-12-24_money_hourly-cost-conversion",
+        "2026-12-24_negotiation_accusation-audit",
+        "2026-12-24_persuasion_because-reason-bridge",
+        "2026-12-24_pricing_daily-breakdown-frame"
+      ],
+      "patch_number": 112,
+      "card_numbers": [
+        522,
+        523,
+        524,
+        525,
+        526
+      ],
+      "min_number": 522,
+      "max_number": 526
+    },
+    {
+      "batch_id": "2026-12-24_auto_01",
+      "path": "cards/2026/2026-12-24_auto_01.json",
+      "date": "2026-12-24",
+      "created_at": "2026-12-24T13:19:33.479315+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-24_learning_explain-to-ten-year-old",
+        "2026-12-24_money_72-hour-rule",
+        "2026-12-24_communication_yes-and-pivot",
+        "2026-12-24_leadership_delegate-outcomes",
+        "2026-12-24_meetings_single-decision-agenda"
+      ],
+      "patch_number": 111,
+      "card_numbers": [
+        517,
+        518,
+        519,
+        520,
+        521
+      ],
+      "min_number": 517,
+      "max_number": 521
+    },
     {
       "batch_id": "2026-12-23_auto_03",
       "path": "cards/2026/2026-12-23_auto_03.json",

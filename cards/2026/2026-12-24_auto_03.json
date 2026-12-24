@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-24_auto_03",
+  "created_at": "2026-12-24T13:32:07.373713+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-24_productivity_close-open-loops",
+      "created_at": "2026-12-24T13:32:07.373713+00:00",
+      "topic": "productivity",
+      "tags": [
+        "focus",
+        "context-switching",
+        "time-management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Close open cognitive loops before switching tasks",
+        "hook": "You switch from writing a report to an urgent Slack message, and 20 minutes later you stare at your screen wondering what you were doing.",
+        "action": "Before switching tasks mid-way, take 5 seconds to write down your exact current stopping point and the immediate next step.",
+        "key_phrase": "Next step when I return: line 42, fix variable name.",
+        "when": "When an urgent distraction or call interrupts you during deep work.",
+        "why": "It unloads working memory so your brain stops running the previous task in the background, reducing cognitive fatigue.",
+        "example": "Your boss calls mid-analysis. You quickly write: 'Done: Q3 revenue. Next: compare with Q2.' Now you answer stress-free and return seamlessly.",
+        "mistake": "Switching tabs immediately and relying on raw memory to pick up where you left off."
+      },
+      "ar": {
+        "title": "اقفل الفكرة في ورقة قبل ما تسيب شغلك المفتوح",
+        "hook": "تبقى شغال في تقرير، يجيلك رسالة مستعجلة، ترجع لشغلك تنح قدام الشاشة مش فاكر أصلًا أنت كنت بتعمل إيه!",
+        "action": "قبل ما تسيب اللي في إيدك وترد على حد، اكتب في 5 ثواني إنت وقفت فين والخطوة الجاية إيه بالظبط.",
+        "key_phrase": "الخطوة الجاية لما ارجع: هعدل الأرقام في الجدول رقم 2.",
+        "when": "لما حد يقاطعك فجأة وفيه حاجة مستعجلة ظهرت وأنت في قمة تركيزك.",
+        "why": "عشان تخف الحمل عن عقلك وما يفضلش يفكر في القديم وأنت بتعمل الجديد، فما تستهلكش طاقتك الذهنية.",
+        "example": "مديرك طلبك فجأة؟ قبل ما ترد اكتب: 'خلصت الجزء الأول، فاضل الميزانية'. ارجع تلاقي نفسك جاهز كأنك ما قطعتش شغلك.",
+        "mistake": "إنك تقفل الشاشة بسرعة وتعتمد على ذاكرتك إنك هافتكر لما ترجع."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You get interrupted mid-task by an urgent message. What is the best immediate action?",
+          "options": [
+            "Drop everything and answer the message instantly.",
+            "Write down your stopping point and next step before switching.",
+            "Ignore the message completely until the end of the day.",
+            "Open a new tab and try to do both simultaneously."
+          ],
+          "explanation": "Writing your stopping point closes the cognitive loop, allowing you to return to the task easily without brain fog."
+        },
+        "ar": {
+          "question": "حد قاطعك برسالة مستعجلة وأنت شغال في حاجة محتاجة تركيز. تصرفك الصح إيه؟",
+          "options": [
+            "تسيب كل حاجة وترد في نفس اللحظة.",
+            "تكتب وقفت فين والخطوة الجاية إيه قبل ما تبص على الرسالة.",
+            "تطنش الرسالة خالص لحد آخر اليوم.",
+            "تفتح الرسالة وتحاول تعمل الحاجتين مع بعض في نفس الوقت."
+          ],
+          "explanation": "كتابة نقطة التوقف بتفضي المساحة الذهنية في مخك، وتخليك ترجع تفتكر شغل بسرعة من غير تشتيت."
+        }
+      }
+    },
+    {
+      "id": "2026-12-24_sales_isolate-price-objection",
+      "created_at": "2026-12-24T13:32:07.373713+00:00",
+      "topic": "sales",
+      "tags": [
+        "objections",
+        "negotiation",
+        "deals"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Test client hesitation with a soft isolation question",
+        "hook": "The prospect says 'your price is too high' and goes silent. Most reps instantly offer a discount and ruin their margin.",
+        "action": "Ask if price is the absolute only obstacle holding them back before offering any concessions.",
+        "key_phrase": "If price weren't an issue, is this the exact solution you'd choose?",
+        "when": "When a prospect pushes back on price or delays signing the contract.",
+        "why": "It isolates real budget issues from polite excuses so you don't negotiate against yourself.",
+        "example": "Client: 'You are over our budget.' You: 'Understood. If price wasn't a factor, is this the product you'd choose?' Client: 'Honestly, we also doubt the timeline.' Now you know the real blocker.",
+        "mistake": "Slashing your price immediately without verifying if they actually want the product."
+      },
+      "ar": {
+        "title": "اعزل السبب الحقيقي قبل ما تدي خصم للعميل",
+        "hook": "العميل يقولك 'سعركم غالي أوي' ويختفي، تقوم أنت جاري تترجاه وتديله خصم وتخسر هامش ربحك على الفاضي!",
+        "action": "قبل ما تقلل قرش واحد، اسأله سؤال واحد يوضح هل السعر فعلاً هو العقبة الوحيدة ولا فيه حاجة تانية مستخبية.",
+        "key_phrase": "لو حيدنا نقطة السعر على جنب، هل ده الحل المثالي اللي حضرتك تدور عليه؟",
+        "when": "أول ما العميل يعترض على السعر أو يماطل في التوقيع.",
+        "why": "عشان تعرف الاعتراض ده حقيقي ولا مجرد حجة بيخلع بيها، وما تضغطش على نفسك وتخفض السعر ع الباطل.",
+        "example": "العميل: 'سعركم أعلى من ميزانيتنا.' أنت: 'مفهوم، بس لو السعر مناسِب، هل الخطة دي هي اللي هتحقق هدفك؟' العميل: 'بصراحة، إحنا كمان خايفين من موعد التسليم.'",
+        "mistake": "إنك تندفع وتقدم خصم فوراً من غير ما تفهم السبب الحقيقي وراء تردد العميل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A prospect says 'Your price is way above our budget.' What is your best response?",
+          "options": [
+            "Offer a 20% discount right away to keep them interested.",
+            "Re-explain all product features from the beginning.",
+            "End the call because they clearly cannot afford you.",
+            "Ask if price is the only thing stopping them from moving forward."
+          ],
+          "explanation": "Asking if price is the only blocker isolates the objection and prevents you from giving unearned discounts."
+        },
+        "ar": {
+          "question": "عميل قالك 'سعركم أعلى بكثير من ميزانيتنا.' أفضل رد عليه يكون إيه؟",
+          "options": [
+            "تعرض عليه خصم 20% فوراً عشان ما يضيعش منك.",
+            "تعيد شرح كل مميزات المنتج من الأول خالص.",
+            "تقفل المكالمة وتعتبره عميل غير مناسب.",
+            "تسأله لو السعر اتظبط، هل ده الحل الوحيد اللي محتاجه ولا فيه تحفظات تانية."
+          ],
+          "explanation": "السؤال ده بيعزل المشكلة وبيعرفك هل السعر هو العائق الفعلي ولا مجرد حجة، فما تقدمش تنازلات بلا داعي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-24_communication_bottom-line-first",
+      "created_at": "2026-12-24T13:32:07.373713+00:00",
+      "topic": "communication",
+      "tags": [
+        "writing",
+        "email",
+        "clarity"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Put your core request in the very first sentence",
+        "hook": "You wrote a detailed 4-paragraph email, but the reply only answered a minor side comment, ignoring your real question.",
+        "action": "Place the direct action or decision needed at the top of your message, followed by supporting details below.",
+        "key_phrase": "ACTION NEEDED: Please approve the $2k design budget by 3 PM.",
+        "when": "Requesting approvals, answers, or decisions from busy colleagues or leadership.",
+        "why": "Busy readers scan headers and first lines; immediate clarity gets faster responses than story-first emails.",
+        "example": "'DECISION NEEDED: Do we launch Tuesday or Thursday? Context below: [3 paragraphs of data]'. Result: Immediate decision.",
+        "mistake": "Burying your main question at the bottom of a long wall of text."
+      },
+      "ar": {
+        "title": "حط طلبك الأساسي في أول جملة في الإيميل",
+        "hook": "كاتب إيميل 4 فقرات ومظبطه، وتلاقي الرد جالك على نقطة هامشية ملهاش لازمة ونسيوا طلبك المهم!",
+        "action": "اكتب الطلب المباشر أو القرار المطلوب في أول سطر بالظبط، وبعدين حط باقي الشرح والتفاصيل تحته.",
+        "key_phrase": "مطلوب موافقة: محتاجين نعتمد ميزانية الإعلانات قبل الساعة 3.",
+        "when": "لما تكون بتطلب قرار أو موافقة من حد وقته ضيق أو مش فاضي يقرأ كتير.",
+        "why": "الناس بتعمل مسح سريع لأول سطر، لما بيعرفوا المطلوب فوراً بياخدوا أكشن أسرع بدل ما يأجلوا الإيميل.",
+        "example": "'قرار مطلوب: هننزل بالحملة التلات ولا الخميس؟ التفاصيل تحت: [...].' الرد هيجيلك في ثواني.",
+        "mistake": "إنك تحكي القصة كلها وتدفن الطلب المهم في آخر فقرة خالص."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "How should you structure a Slack message asking a busy manager for an urgent budget sign-off?",
+          "options": [
+            "State the requested budget decision and deadline in the very first sentence.",
+            "Write a detailed background history of the project first, then ask at the end.",
+            "Send a brief 'Hi' and wait for them to respond before typing the request.",
+            "Send a 3-minute voice note explaining the context."
+          ],
+          "explanation": "Putting the bottom line up front guarantees the manager sees the urgent decision without scrolling."
+        },
+        "ar": {
+          "question": "إزاي تبعت رسالة لمديرك المشغول تطلب منه موافقة سريعة على ميزانية؟",
+          "options": [
+            "تكتب القرار المطلوب والميعاد النهائي في أول جملة في الرسالة.",
+            "تحكي تاريخ المشروع والتفاصيل الأول وبعدين تطلب في الآخر.",
+            "تبعت 'أزيك' وتستنى لما يرد عليك بعدين تكتب طلبك.",
+            "تبعت فويس نوت 3 دقايق تشرح فيه الموقف من الأول."
+          ],
+          "explanation": "وضوح الطلب في أول جملة بيخلي المدير يفهم المطلوب فوراً وبياخد القرار من غير تضييع وقت."
+        }
+      }
+    },
+    {
+      "id": "2026-12-24_decision_making_10-10-10-rule",
+      "created_at": "2026-12-24T13:32:07.373713+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "clarity",
+        "perspective",
+        "problem-solving"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Evaluate tough choices across three time horizons",
+        "hook": "You are agonizing over whether to send an uncomfortable feedback email, terrified of creating awkwardness.",
+        "action": "Evaluate the outcome by asking how you will feel about the choice in 10 minutes, 10 months, and 10 years.",
+        "key_phrase": "Will this 10-minute discomfort matter in 10 months?",
+        "when": "Stuck in analysis paralysis over short-term social discomfort or emotional anxiety.",
+        "why": "It separates temporary emotional noise from long-term value and objective impact.",
+        "example": "Hesitating to replace an underperforming vendor? In 10 mins: awkward. In 10 months: project success rate doubles. In 10 years: completely forgotten.",
+        "mistake": "Letting immediate 10-minute awkwardness block 10-month progress."
+      },
+      "ar": {
+        "title": "قيم قرارك الصعب على 3 أزمنة مختلفة",
+        "hook": "خايف تبعت إيميل فيه ملاحظات شديدة لزميلك ومتردد عشان خايف من الإحراج والتوتر اللي هيحصل!",
+        "action": "اسأل نفسك نفس السؤال: هحس بإيه ناحية القرار ده بعد 10 دقايق، 10 شهور، و10 سنين؟",
+        "key_phrase": "هل إحراج الـ 10 دقايق ده هيفرق معايا بعد 10 شهور؟",
+        "when": "لما تبقى محتار ومش عارف تاخد قرار بسبب الكسوف أو الخوف من المواجهة اللحظية.",
+        "why": "الأسلوب ده بيفصل المشاعر والكسوف المباشر عن المكاسب الحقيقية طويلة الأمد.",
+        "example": "متردد تغير مورد مقصر؟ بعد 10 دقايق: موقف بثر بالكسوف. بعد 10 شهور: الشغل ماشى زي الفل. بعد 10 سنين: ولا هتفتكر أساسًا.",
+        "mistake": "إنك تخلي إحراج الـ 10 دقايق يضيع عليك راحة الـ 10 شهور الجاية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You are hesitant to address a underperforming team member due to fear of confrontation. How should you frame this decision?",
+          "options": [
+            "Avoid giving feedback to preserve current team harmony.",
+            "Focus strictly on how bad the conversation will feel right now.",
+            "Compare the 10-minute discomfort with the positive 10-month impact.",
+            "Delegate the conversation to someone else."
+          ],
+          "explanation": "Looking at 10 months ahead highlights the long-term benefit of resolving performance issues now."
+        },
+        "ar": {
+          "question": "متردد تدي ملاحظات شغل شديدة لموظف مقصر عشان خايف من الإحراج. تفكر في القرار ده إزاي؟",
+          "options": [
+            "تطنش الموضوع خالص عشان تحافظ على هدوء الفريق.",
+            "تركز بس على مدى صعوبة وإحراج المكالمة دلوقتي.",
+            "تقارن بين إحراج الـ 10 دقايق دلوقتي والنتيجة الممتازة بعد 10 شهور.",
+            "تكلف حد تاني يعمل المواجهة دي بدالك."
+          ],
+          "explanation": "مقارنة الـ 10 دقايق بالـ 10 شهور بتوضحلك إن الإحراج اللحظي ملوش قيمة قصاد النجاح على المدى الطويل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-24_leadership_intent-proposal",
+      "created_at": "2026-12-24T13:32:07.373713+00:00",
+      "topic": "leadership",
+      "tags": [
+        "delegation",
+        "autonomy",
+        "management"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Shift team reliance by requiring 'I intend to' proposals",
+        "hook": "Your team constantly asks 'What should I do here?' keeping you trapped answering micro-questions all day.",
+        "action": "Stop giving answers immediately. Require them to state their recommendation and reasoning first.",
+        "key_phrase": "Tell me what you intend to do and why, then I'll sign off.",
+        "when": "Direct reports bring you daily obstacles without thinking of solutions.",
+        "why": "Shifts their mindset from passive task-followers to accountable decision-makers while retaining your oversight.",
+        "example": "Employee: 'Client wants a customized plan.' You: 'What do you intend to do?' Employee: 'Offer Plan B with a 5% add-on fee.' You: 'Approved.'",
+        "mistake": "Solving every problem yourself immediately, creating complete dependency on you."
+      },
+      "ar": {
+        "title": "خلّي فريقك يجيلك بالحل مش بـ المشكلة",
+        "hook": "كل شوية حد يدخل عليك يقولك 'أعمل إيه هنا؟' وتلاقي نفسك شغال مدير تفاصيل ومحدش بيتحرك من غيرك!",
+        "action": "بطل تدي إجابات فورية. اطلب منهم ينطقوا الحل المقترح والأسباب الأول قبل ما تعتمد القرار.",
+        "key_phrase": "قولي أنت ناوي تعمل إيه وليه، وأنا معاك.",
+        "when": "لما حد من فريقك يجيبلك مشكلة ويرميها في ملعبك من غير ما يفكر في حل.",
+        "why": "بتخليهم يتحولوا من مجرد منفذين لأناس بيفكروا وبياخدوا مسؤولية، وفي نفس الوقت أنت صاحب القرار النهائي.",
+        "example": "الموظف: 'المورد تأخر في التسليم.' أنت: 'أنت ناوي تعمل إيه؟' الموظف: 'هنطلب شحنة طوارئ من مورد تاني.' أنت: 'تمام، ينفذ.'",
+        "mistake": "إنك تحل كل حاجة بنفسك على طول، فتربي فريق مابيعرفش ياخد خطوة من غيرك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A team member asks: 'The client rejected our proposal, what should I do?' How should a leader respond?",
+          "options": [
+            "Take over the client communication completely.",
+            "Ask: 'What do you intend to do next, and why?'",
+            "Tell them step-by-step exactly what to reply.",
+            "Reprimand them for sending a weak proposal."
+          ],
+          "explanation": "Asking what they intend to do builds critical thinking and accountability instead of dependency."
+        },
+        "ar": {
+          "question": "حد من فريقك جالك قالك: 'العميل رفض العرض، أعمل إيه دلوقتي؟' تصرفك القيادي الصح إيه؟",
+          "options": [
+            "تاخد الملف منه وتتكلم أنت مع العميل.",
+            "تسأله: 'أنت ناوي تعمل إيه خطوتك الجاية، وليه؟'",
+            "تمليه الخطوات بالحرف الواحدة عشان ينفذها.",
+            "تأنبه وتضايق منه عشان بعت عرض مش كويس."
+          ],
+          "explanation": "لما تسأله عن نيته وحله المقترح، بتعوده يفكر وياخد مسؤولية بدل ما يتكل عليك في كل صغيرة وكبيرة."
+        }
+      }
+    }
+  ]
+}
