@@ -1,5 +1,375 @@
 [
   {
+    "id": "2026-12-25_sales_cost-of-inaction",
+    "number": 546,
+    "patch_number": 116,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "closing",
+      "b2b",
+      "persuasion"
+    ],
+    "created_at": "2026-12-25T13:22:11.785980+00:00",
+    "file": "cards/2026/2026-12-25_auto_03.json",
+    "en": {
+      "title": "Ask about the cost of doing nothing to break deal paralysis",
+      "hook": "A prospect loved our pitch, praised our tool, then went radio silent for three weeks.",
+      "key_phrase": "What happens to your quarterly targets if you stay with the current setup for another six months?"
+    },
+    "ar": {
+      "title": "اسأل عن تكلفة السكوت عشان تحرك العميل اللي متردد",
+      "hook": "العميل عجبته الفكرة جداً ومدح في المنتج، وفجأة اختفى وما بقاش يرد بقاله 3 أسابيع.",
+      "key_phrase": "إيه اللي هيحصل لأهدافك السنة دي لو كملتوا بالوضع الحالي 6 شهور كمان؟"
+    }
+  },
+  {
+    "id": "2026-12-25_decision_making_10-10-10",
+    "number": 545,
+    "patch_number": 116,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "decision_making",
+      "clarity",
+      "stress",
+      "productivity"
+    ],
+    "created_at": "2026-12-25T13:22:11.785980+00:00",
+    "file": "cards/2026/2026-12-25_auto_03.json",
+    "en": {
+      "title": "Use the 10-10-10 rule to filter out short-term emotional panic",
+      "hook": "I once stayed awake until 3 AM agonizing over a slightly uncomfortable email reply I had to send to a partner.",
+      "key_phrase": "How will I feel about this choice in 10 minutes? In 10 months? In 10 years?"
+    },
+    "ar": {
+      "title": "استخدم قاعدة 10-10-10 عشان تتخلص من التوتر السريع في القرارات",
+      "hook": "قعدت مرة صاحي لحد الساعة 3 الفجر بفكر في إيميل محرج لازم أبعته لشريك في العمل.",
+      "key_phrase": "هحس بإيه ناحية القرار ده بعد 10 دقائق؟ و10 شهور؟ و10 سنين؟"
+    }
+  },
+  {
+    "id": "2026-12-25_communication_labeling",
+    "number": 544,
+    "patch_number": 116,
+    "topic": "communication",
+    "level": "advanced",
+    "tags": [
+      "communication",
+      "conflict-resolution",
+      "empathy",
+      "negotiation"
+    ],
+    "created_at": "2026-12-25T13:22:11.785980+00:00",
+    "file": "cards/2026/2026-12-25_auto_03.json",
+    "en": {
+      "title": "Label underlying emotions to instantly disarm angry colleagues or clients",
+      "hook": "A client crossed their arms, slammed a file on the table, and yelled: 'This budget estimate is ridiculous!'",
+      "key_phrase": "It seems like you feel we didn't account for your strict budget limits on this phase."
+    },
+    "ar": {
+      "title": "سمّ المشاعر المستخبية عشان تهدّي أي شخص زعلان في ثواني",
+      "hook": "العميل خبط الفولدر على الترابيزة وقال بعصبية: 'الأسعار دي جنونية ومفيش منطق!'",
+      "key_phrase": "شكل حضرتك حاسس إننا ما راعيناش ميزانية الشركة في المرحلة دي."
+    }
+  },
+  {
+    "id": "2026-12-25_career_brag-snippet",
+    "number": 543,
+    "patch_number": 116,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "career",
+      "visibility",
+      "promotion",
+      "communication"
+    ],
+    "created_at": "2026-12-25T13:22:11.785980+00:00",
+    "file": "cards/2026/2026-12-25_auto_03.json",
+    "en": {
+      "title": "Send a weekly 3-bullet snippet to make your work visible without self-boasting",
+      "hook": "My colleague worked quietly for a year and got passed over for promotion by someone who just talked louder.",
+      "key_phrase": "Quick status update for this week: Shipped X (saved Y hours), currently working on Z."
+    },
+    "ar": {
+      "title": "ابعت تلخيص أسبوعي من 3 نقاط عشان مجهودك يبان من غير ما تتباهى",
+      "hook": "زميلي قعد يشتغل في صمت سنة كاملة، وفي الآخر اترقى زميل تاني لمجرد إنه صوت عالي وبيحكي كتير.",
+      "key_phrase": "ملخص سريع للأسبوع: خلصت كذا (وفّر وقت كذا)، وحالياً شغال على كذا."
+    }
+  },
+  {
+    "id": "2026-12-25_business_pre-mortem",
+    "number": 542,
+    "patch_number": 116,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "business",
+      "risk-management",
+      "strategy",
+      "projects"
+    ],
+    "created_at": "2026-12-25T13:22:11.785980+00:00",
+    "file": "cards/2026/2026-12-25_auto_03.json",
+    "en": {
+      "title": "Run a Pre-Mortem before launching to catch hidden project fatal flaws",
+      "hook": "We spent six months building a new app feature that crashed on day one because nobody checked server limits.",
+      "key_phrase": "Assume it's six months from today and this project completely bombed. What went wrong?"
+    },
+    "ar": {
+      "title": "اعمل جلسة 'قبل الموت' عشان تكشف الكوارث المستخبية قبل إطلاق مشروعك",
+      "hook": "قعدنا 6 شهور بنبني ميزة جديدة في التطبيق، ووقعت في أول يوم عشان محدش فكر يفحص قدرة السيرفرات.",
+      "key_phrase": "تخيلوا إننا بعد 6 شهور من النهاردة والمشروع ده فشل تماماً.. إيه اللي بوظه؟"
+    }
+  },
+  {
+    "id": "2026-12-25_psychology_ben-franklin-effect-25",
+    "number": 541,
+    "patch_number": 115,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "psychology",
+      "relationships",
+      "rapport",
+      "influence"
+    ],
+    "created_at": "2026-12-25T13:15:28.861675+00:00",
+    "file": "cards/2026/2026-12-25_auto_02.json",
+    "en": {
+      "title": "Ask someone for a small favor to make them like you more",
+      "hook": "Logic says helping people wins them over. Counterintuitively, asking them to help *you* works far better.",
+      "key_phrase": "Could I get your advice on this small issue for 2 minutes?"
+    },
+    "ar": {
+      "title": "اطلب خدمة صغيرة من حد عشان تخليه يحبك ويرتاحلك اكتر",
+      "hook": "المنطق بيقول إنك لما تخدم الناس هيحبوك، بس علم النفس بيثبت إنك لما تطلب منهُم هما الخدمة، بيحبوك أكتر!",
+      "key_phrase": "ممكن أخد رأيك في المشكلة الصغيرة دي سريعا؟"
+    }
+  },
+  {
+    "id": "2026-12-25_productivity_if-then-triggers",
+    "number": 540,
+    "patch_number": 115,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "habits",
+      "execution",
+      "focus"
+    ],
+    "created_at": "2026-12-25T13:15:28.861675+00:00",
+    "file": "cards/2026/2026-12-25_auto_02.json",
+    "en": {
+      "title": "Use 'If-Then' planning to eliminate task procrastination",
+      "hook": "You write 'write monthly report' on your to-do list. The day ends and you haven't opened the document.",
+      "key_phrase": "When [Situation X occurs], I will immediately [Do Action Y]."
+    },
+    "ar": {
+      "title": "استخدم معادلة (لما يحصل كذا.. هعمل كذا) عشان تقضي على التسويف",
+      "hook": "بتكتب في قائمة مهامك 'أكتب التقرير' ويفوت اليوم كله ومن غير ما تفتح حتى ملف الوورد؟",
+      "key_phrase": "أول ما [يحصل الموقف المحدد]، هقوم فوراً [أعمل الخطوة دي]."
+    }
+  },
+  {
+    "id": "2026-12-25_pricing_anchor-framing",
+    "number": 539,
+    "patch_number": 115,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "sales",
+      "business",
+      "negotiation"
+    ],
+    "created_at": "2026-12-25T13:15:28.861675+00:00",
+    "file": "cards/2026/2026-12-25_auto_02.json",
+    "en": {
+      "title": "Quote your premium package first to make standard pricing look cheap",
+      "hook": "Tell a client your fee is $3,000 and they gasp. Mention your $15,000 tier first, and $3,000 feels like a bargain.",
+      "key_phrase": "Our complete enterprise package is $15,000, but for your specific scope, our core plan is $3,000."
+    },
+    "ar": {
+      "title": "اعرض السعر الغالي الأول عشان السعر العادي يبان لقطة",
+      "hook": "لو قولت لعميل الشغلانه بـ 10 تلاف جنيه ممكن يستغلاها، بس لو سمع 50 ألف الأول، الـ 10 تلاف هتبان يا بلاش!",
+      "key_phrase": "الباقة الشاملة عندنا بـ 50 ألف، بس عشان احتياجك المحدد، الخطط الأساسية بتكلف 10 تلاف بس."
+    }
+  },
+  {
+    "id": "2026-12-25_persuasion_freedom-framing",
+    "number": 538,
+    "patch_number": 115,
+    "topic": "persuasion",
+    "level": "beginner",
+    "tags": [
+      "persuasion",
+      "sales",
+      "communication",
+      "influence"
+    ],
+    "created_at": "2026-12-25T13:15:28.861675+00:00",
+    "file": "cards/2026/2026-12-25_auto_02.json",
+    "en": {
+      "title": "Remind people they can say no to double your success rate",
+      "hook": "Ever pushed someone so hard to say yes that their immediate reaction was to resist?",
+      "key_phrase": "...but obviously, feel completely free to say no."
+    },
+    "ar": {
+      "title": "فكر القدامك إن من حقه يرفض عشان تضاعف فرصة موافقته",
+      "hook": "عمرك ضغطت على حد عشان يوافق على حاجة، فلقيته قفل منك وصمم يرفض لمجرد إنه حس بالضغط؟",
+      "key_phrase": "...بس طبعاً براحتك خالص، لو مش مناسبة معاك قول لي لأ عادي."
+    }
+  },
+  {
+    "id": "2026-12-25_negotiation_accusation-audit",
+    "number": 537,
+    "patch_number": 115,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "persuasion",
+      "communication",
+      "psychology"
+    ],
+    "created_at": "2026-12-25T13:15:28.861675+00:00",
+    "file": "cards/2026/2026-12-25_auto_02.json",
+    "en": {
+      "title": "State their negative thoughts about you before they do",
+      "hook": "You need to ask for a deadline extension or a bigger budget, but you know the other person is going to be furious.",
+      "key_phrase": "You're probably going to think I'm completely disorganized and taking advantage of your patience..."
+    },
+    "ar": {
+      "title": "قول الأفكار السلبية اللي عندهم عنك قبل ما هما يقولوها",
+      "hook": "عايز تطلب مد للميعاد أو زيادة في الميزانية، وعارف إن العميل أو المدير هينفجر فيك؟",
+      "key_phrase": "إنت غالباً هتفتكرني مفيش نظام عندي وبستغل طيبة قلبك..."
+    }
+  },
+  {
+    "id": "2026-12-25_psychology_ben-franklin-effect",
+    "number": 536,
+    "patch_number": 114,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "rapport",
+      "relationships",
+      "persuasion"
+    ],
+    "created_at": "2026-12-25T13:08:23.601921+00:00",
+    "file": "cards/2026/2026-12-25_auto_01.json",
+    "en": {
+      "title": "Ask a Small Favor to Make People Like You",
+      "hook": "Doing favors for people doesn't build rapport as fast as asking them for a small favor.",
+      "key_phrase": "Could you give me a quick recommendation for a good note-taking app?"
+    },
+    "ar": {
+      "title": "اطلب خدمة صغيرة عشان تخلّي الناس تحبك",
+      "hook": "فاكر إنك لما تعمل خدمات للناس هيحبوك؟ العكس: لما تطلب منهم هما خدمة صغيرة هيحبوك أكتر!",
+      "key_phrase": "ممكن ترشحلي أبلكيشن كويس للنوتس بتستخدمه؟"
+    }
+  },
+  {
+    "id": "2026-12-25_productivity_five-minute-rule",
+    "number": 535,
+    "patch_number": 114,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "procrastination",
+      "focus",
+      "habits"
+    ],
+    "created_at": "2026-12-25T13:08:23.601921+00:00",
+    "file": "cards/2026/2026-12-25_auto_01.json",
+    "en": {
+      "title": "Use the 5-Minute Rule to Crush Procrastination",
+      "hook": "You've been staring at a blank slide for 40 minutes, checking social media every 30 seconds.",
+      "key_phrase": "I'll just work on this for 5 minutes, then I can stop."
+    },
+    "ar": {
+      "title": "جرب قاعدة الـ 5 دقائق عشان تخلص من التأجيل",
+      "hook": "بقالك 40 دقيقة باصص في الشاشة الفاضية وكل شوية تفتح الموبايل تتصفح وخلاص.",
+      "key_phrase": "هشتغل 5 دقائق بس ودلوقتي، ولو حبيت أوقف هوقف."
+    }
+  },
+  {
+    "id": "2026-12-25_money_pay-yourself-first",
+    "number": 534,
+    "patch_number": 114,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "savings",
+      "budgeting",
+      "personal-finance"
+    ],
+    "created_at": "2026-12-25T13:08:23.601921+00:00",
+    "file": "cards/2026/2026-12-25_auto_01.json",
+    "en": {
+      "title": "Automate Savings with the Pay-Yourself-First Rule",
+      "hook": "No matter how much your income increases, your bank account hits zero every month.",
+      "key_phrase": "My savings are automatically moved the day I get paid."
+    },
+    "ar": {
+      "title": "ادفع لنفسك الأول قبل ما تصرف جنيه",
+      "hook": "تلاحظ إن مهما مرتبك زاد، بيجي آخر الشهر وتلاقي الحساب فضي برضه؟",
+      "key_phrase": "أول ما المرتب يدخل، نسبة التوفير بتتحول أوتوماتيك."
+    }
+  },
+  {
+    "id": "2026-12-25_decision_making_10-10-10-rule",
+    "number": 533,
+    "patch_number": 114,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "clarity",
+      "perspective",
+      "anxiety"
+    ],
+    "created_at": "2026-12-25T13:08:23.601921+00:00",
+    "file": "cards/2026/2026-12-25_auto_01.json",
+    "en": {
+      "title": "Use the 10-10-10 Rule to Reduce Decision Regret",
+      "hook": "You are paralyzed trying to decide whether to negotiate a salary or accept a scary project.",
+      "key_phrase": "How will I feel about this choice 10 months from now?"
+    },
+    "ar": {
+      "title": "اتأخذ قراراتك الصعبة بقاعدة 10-10-10",
+      "hook": "متحير ومتردد ومش عارف تاخد قرار خايف منه، وكل ما تفكر تتوتر أكتـر؟",
+      "key_phrase": "يا ترى القرار ده هيأثر عليا إزاي بعد 10 شهور من دلوقتي؟"
+    }
+  },
+  {
+    "id": "2026-12-25_business_minimum-viable-offer",
+    "number": 532,
+    "patch_number": 114,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "validation",
+      "sales",
+      "entrepreneurship"
+    ],
+    "created_at": "2026-12-25T13:08:23.601921+00:00",
+    "file": "cards/2026/2026-12-25_auto_01.json",
+    "en": {
+      "title": "Validate Your Product Before Building It",
+      "hook": "An entrepreneur spent 6 months creating a course nobody bought. A simple pre-order page would have saved him.",
+      "key_phrase": "I'm launching a pilot cohort next month. Book today for a 30% discount."
+    },
+    "ar": {
+      "title": "بيع الفكرة قبل ما تبنيها وتخسر وقتك",
+      "hook": "واحد قعد 6 شهور يعمل كورس وفي الآخر محدش اشتراه.. كان ممكن يختبر السوق في ساعتين بس!",
+      "key_phrase": "أنا هبدأ أول دفعة الشهر الجاي، لو حجزت النهارده ليك خصم 30%."
+    }
+  },
+  {
     "id": "2026-12-24_sales_isolate-price-objection",
     "number": 531,
     "patch_number": 113,

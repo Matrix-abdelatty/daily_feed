@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-25_auto_03",
+  "created_at": "2026-12-25T13:22:11.785980+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-25_sales_cost-of-inaction",
+      "created_at": "2026-12-25T13:22:11.785980+00:00",
+      "topic": "sales",
+      "tags": [
+        "sales",
+        "closing",
+        "b2b",
+        "persuasion"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask about the cost of doing nothing to break deal paralysis",
+        "hook": "A prospect loved our pitch, praised our tool, then went radio silent for three weeks.",
+        "action": "Shift the conversation from product ROI to the daily expense of keeping their current broken process.",
+        "key_phrase": "What happens to your quarterly targets if you stay with the current setup for another six months?",
+        "when": "When a warm lead agrees your solution is great but hesitates to sign off.",
+        "why": "Loss aversion is twice as powerful as potential gain; people fear losing standard operational baseline more than missing out on future growth.",
+        "example": "Sales Rep: 'I know shifting vendors takes effort. But what does staying on the old manual tracking cost your team each month in lost hours?' Prospect: 'Honestly? About 40 hours of overtime.'",
+        "mistake": "Discounting the price or bombarding them with more feature slides."
+      },
+      "ar": {
+        "title": "اسأل عن تكلفة السكوت عشان تحرك العميل اللي متردد",
+        "hook": "العميل عجبته الفكرة جداً ومدح في المنتج، وفجأة اختفى وما بقاش يرد بقاله 3 أسابيع.",
+        "action": "حول كلامك من الفوايد والمميزات بتاعة منتجك لتكلفة الخسارة اليومية اللي بيتحملها لو فضل على وضعه القديم.",
+        "key_phrase": "إيه اللي هيحصل لأهدافك السنة دي لو كملتوا بالوضع الحالي 6 شهور كمان؟",
+        "when": "لما العميل يكون معجب بالحل بتاعك بس خايف ياخد خطوة التعاقد.",
+        "why": "الخوف من الخسارة دايماً دافع أقوى مرتين من الطمع في مكسب جديد، فالناس بتتحرك أسرع لما تحس إن وضعها الحالي بيكلفها.",
+        "example": "الماكير: 'عارف إن تغيير النظام بياخد مجهود، بس تفتكر الفواتير اليدوية بتخسر الشركة كام ساعة شغل كل شهر؟' العميل: 'بصراحة؟ أكتر من 40 ساعة وقت ضايع.'",
+        "mistake": "إنك تقدم خصم فوراً أو تبعت ملفات شرح إضافية للمميزات."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A enterprise client says, 'Your software looks awesome, but we're doing fine with Excel for now.' How do you respond?",
+          "options": [
+            "Offer a 20% discount if they sign by Friday.",
+            "Ask: 'How many sales reps left last quarter because of tracking errors in Excel?'",
+            "Send them a comparison chart of Excel vs. your platform features.",
+            "Tell them Excel is outdated and dangerous for corporate security."
+          ],
+          "explanation": "Option B exposes the hidden, painful cost of inaction without being aggressive, making the status quo feel riskier than changing."
+        },
+        "ar": {
+          "question": "عميل شركة بيقولك: 'البرنامج بتاعك ممتاز، بس إحنا شغالين بإكسيل ومشيين حالنا حالياً.' ترد تقوله إيه؟",
+          "options": [
+            "تعرض عليه خصم 20% لو مضى العقد قبل يوم الجمعة.",
+            "تسأله: 'كم بياع مشي من الفريق الترم اللي فات بسبب أخطاء متابعة إكسيل؟'",
+            "تبعتله جدول مقارنة بين مميزات إكسيل ومميزات البرنامج بتاعك.",
+            "تقوله إن إكسيل نظام قديم جداً وبتخاطر بشركتك لو كملت بيه."
+          ],
+          "explanation": "الخيار الثاني بيكشف التكلفة الخفية والمؤلمة للسكوت، فيخلي البقاء على الوضع الحالي مخاطرة أكبر من التغيير."
+        }
+      }
+    },
+    {
+      "id": "2026-12-25_business_pre-mortem",
+      "created_at": "2026-12-25T13:22:11.785980+00:00",
+      "topic": "business",
+      "tags": [
+        "business",
+        "risk-management",
+        "strategy",
+        "projects"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Run a Pre-Mortem before launching to catch hidden project fatal flaws",
+        "hook": "We spent six months building a new app feature that crashed on day one because nobody checked server limits.",
+        "action": "Gather the team prior to launch, state that the project failed completely, and have everyone list every reason why it broke.",
+        "key_phrase": "Assume it's six months from today and this project completely bombed. What went wrong?",
+        "when": "During project kickoff or two weeks before any high-stakes business launch.",
+        "why": "Prospective hindsight removes social pressure to stay silent and activates critical thinking before confirmation bias locks in.",
+        "example": "PM: 'Let me be clear: it's December, and our new payment checkout failed entirely. Why?' Dev: 'Because we never load-tested third-party payment gateways for black friday volume.'",
+        "mistake": "Asking 'Does anyone have concerns?' which gets quiet nods because nobody wants to sound negative."
+      },
+      "ar": {
+        "title": "اعمل جلسة 'قبل الموت' عشان تكشف الكوارث المستخبية قبل إطلاق مشروعك",
+        "hook": "قعدنا 6 شهور بنبني ميزة جديدة في التطبيق، ووقعت في أول يوم عشان محدش فكر يفحص قدرة السيرفرات.",
+        "action": "جمع فريقك قبل الإطلاق، وافرض إن المشروع فشل بنسبة 100%، واطلب من كل واحد يكتب الأسباب اللي أدت للفشل ده.",
+        "key_phrase": "تخيلوا إننا بعد 6 شهور من النهاردة والمشروع ده فشل تماماً.. إيه اللي بوظه؟",
+        "when": "في بداية أي مشروع جديد أو قبل أسبوعين من إطلاق منتج مهم.",
+        "why": "التفكير في الفشل كحدث تم بالفعل بيشيل الإحراج الاجتماعي ويخلي الناس تتكلم بصراحة من غير خوف إنهم يظهروا بسوداوية.",
+        "example": "مدير المشروع: 'تخيلوا إننا في ديسمبر وبوابة الدفع الجديدة اتعطلت والعملاء مشيوا. ليه؟' المهندس: 'عشان ما جربناش الضغط العالي في مواسم التخفيضات.'",
+        "mistake": "إنك تسأل 'حد عنده أي مخاوف؟' فكله يسكت عشان محدش يبان محبط."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You are leading a major product launch. What is the most effective way to identify blind spots in your plan?",
+          "options": [
+            "Ask the team to write a list of all the strengths of the product.",
+            "Hire an external consultant to present an optimism report to investors.",
+            "Instruct the team: 'Assume it is one year later and the project was a total disaster. Write down how it died.'",
+            "Require everyone to sign a commitment pledge to stay focused on execution."
+          ],
+          "explanation": "Option C forces team members to search for vulnerabilities freely without fear of sounding like a party-pooper."
+        },
+        "ar": {
+          "question": "أنت بتقود إطلاق منتج كبير. إيه أفضل طريقة تكشف بيها نقاط الضعف المستخبية في خطتك؟",
+          "options": [
+            "تطلب من الفريق يكتب قائمة بكل نقاط القوة في المنتج.",
+            "تأجر استشاري خارجي يعمل تقرير تفاؤلي للمستثمرين.",
+            "تقول للفريق: 'تخيلوا إننا بعد سنة والمشروع فشل تماماً. كل واحد يكتب السبب اللي موته.'",
+            "تخلي الكل يوقع تعهد بالتزام وتفاؤل تام بالتنفيذ."
+          ],
+          "explanation": "الخيار الثالث بيحرر الفريق من الخوف، وبيخليهم يدوروا على المشاكل الحقيقية بذكاء ومن غير إحراج."
+        }
+      }
+    },
+    {
+      "id": "2026-12-25_career_brag-snippet",
+      "created_at": "2026-12-25T13:22:11.785980+00:00",
+      "topic": "career",
+      "tags": [
+        "career",
+        "visibility",
+        "promotion",
+        "communication"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Send a weekly 3-bullet snippet to make your work visible without self-boasting",
+        "hook": "My colleague worked quietly for a year and got passed over for promotion by someone who just talked louder.",
+        "action": "Send your manager a Friday afternoon bullet-list covering: key win + business metric, active priority, and blocker.",
+        "key_phrase": "Quick status update for this week: Shipped X (saved Y hours), currently working on Z.",
+        "when": "Every Friday afternoon via Slack, Teams, or email.",
+        "why": "Managers forget 90% of what you do; consistent micro-visibility builds proof of impact long before annual review season.",
+        "example": "Subject: Weekly Snippet - [Your Name]\n• Done: Resolved 14 onboarding tickets (reduced response latency by 20%)\n• Next: Automated report generation\n• Blocker: Awaiting design signoff",
+        "mistake": "Waiting for your annual review to list every accomplishment you achieved 11 months ago."
+      },
+      "ar": {
+        "title": "ابعت تلخيص أسبوعي من 3 نقاط عشان مجهودك يبان من غير ما تتباهى",
+        "hook": "زميلي قعد يشتغل في صمت سنة كاملة، وفي الآخر اترقى زميل تاني لمجرد إنه صوت عالي وبيحكي كتير.",
+        "action": "ابعت لمديرك كل يوم جمعة رسالة قصيرة فيها: إنجاز الأسبوع برقم، الأولوية الجاية، والعطلة اللي تواجهك.",
+        "key_phrase": "ملخص سريع للأسبوع: خلصت كذا (وفّر وقت كذا)، وحالياً شغال على كذا.",
+        "when": "كل يوم جمعة بعد الظهر على Slack أو Teams أو الإيميل.",
+        "why": "المديرين بينسوا 90% من مجهودك اليومي؛ الظهور الذكي المستمر بيبني إثبات لقيمتك قبل وقت التقييم السنوي.",
+        "example": "عنوان: ملخص الأسبوع - [اسمك]\n• تم: حل 14 مشكلة فنية (قلل وقت الإجابة 20%)\n• الجاي: ميكنة التقارير\n• المحتاج دعم: موافقة التصميم تأخرت",
+        "mistake": "إنك تستنى لحد التقييم السنوي عشان تفتكر إنجازات عملتها من 11 شهر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "How should you communicate your daily progress to senior managers to build long-term career growth?",
+          "options": [
+            "Send a weekly concise 3-bullet summary focusing on metrics, upcoming priorities, and current blockers.",
+            "Routinely forward every customer compliment email directly to the executive chat channel.",
+            "Wait until the end-of-year self-appraisal form to write a massive list of everything you did.",
+            "CC your boss on every single routine email you send so they see how hard you work."
+          ],
+          "explanation": "Option A delivers high signal with low noise, making you look organized and accountable without spamming."
+        },
+        "ar": {
+          "question": "إزاي تعرض تقدمك في الشغل لمديرك عشان تبني مستقبلك المهني بذكاء؟",
+          "options": [
+            "تبعث ملخص أسبوعي مركز من 3 نقاط فيه الأرقام، الأولوية الجاية، والعقبات.",
+            "تعمل فوروارد لكل إيميل شكر من عميل على الجروب العام للشركة أول بأول.",
+            "تستنى لاستمارة التقييم السنوي وتكتب تقرير طويل فيه كل حاجة عملتها.",
+            "تحط مديرك CC في كل إيميل يومي تبعته عشان يشوف قد إيه أنت بتشتغل."
+          ],
+          "explanation": "الخيار الأول بيدي معلومة مفيدة ومباشرة في وقت قليل، وبيظهرك كشخص منظم ومسؤول من غير ما تزعج حد."
+        }
+      }
+    },
+    {
+      "id": "2026-12-25_communication_labeling",
+      "created_at": "2026-12-25T13:22:11.785980+00:00",
+      "topic": "communication",
+      "tags": [
+        "communication",
+        "conflict-resolution",
+        "empathy",
+        "negotiation"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Label underlying emotions to instantly disarm angry colleagues or clients",
+        "hook": "A client crossed their arms, slammed a file on the table, and yelled: 'This budget estimate is ridiculous!'",
+        "action": "Name their unspoken feeling calmly starting with 'It seems like...' or 'It sounds like...' without defending yourself.",
+        "key_phrase": "It seems like you feel we didn't account for your strict budget limits on this phase.",
+        "when": "When someone is agitated, defensive, or accusing you of something unfair.",
+        "why": "Labeling negative emotions neutralizes the amygdala's threat response, replacing emotional fight-or-flight with rational problem solving.",
+        "example": "Client: 'You guys are overcharging us again!' You: 'It sounds like you're worried this project will blow past the quarterly budget.' Client: 'Exactly! We can't exceed $10k.'",
+        "mistake": "Saying 'Calm down' or immediately jumping into a bullet-point justification of your pricing."
+      },
+      "ar": {
+        "title": "سمّ المشاعر المستخبية عشان تهدّي أي شخص زعلان في ثواني",
+        "hook": "العميل خبط الفولدر على الترابيزة وقال بعصبية: 'الأسعار دي جنونية ومفيش منطق!'",
+        "action": "اتكلم بهدوء وسمي الشعور اللي هو حاسس بيه وابدأ بـ 'شكلك حاسس إن...' من غير ما تدافع عن نفسك.",
+        "key_phrase": "شكل حضرتك حاسس إننا ما راعيناش ميزانية الشركة في المرحلة دي.",
+        "when": "لما تلاقي اللي قدامك منفعل، أو بيهجم عليك، أو حاسس بظلم.",
+        "why": "تسمية المشاعر السلبية بتهدّي منطقة الخوف والإنذار في المخ، وبتنقل الشخص من الانفعال للتفكير العقلاني.",
+        "example": "العميل: 'أنتم بتستغلونا والأسعار غالية!' أنت: 'شكلك حاسس إن التكلفة دي هتعمل مشكلة في ميزانية القسم.' العميل: 'بالظبط! أنا آخري 10 آلاف جنيه.'",
+        "mistake": "إنك تقول 'اهدى حضرتك' أو تبدأ تدافع وتبرر الأسعار فوراً."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A stakeholder interrupts your presentation shouting: 'This new timeline completely ruins our product roadmap!' What is your best response?",
+          "options": [
+            "Say: 'Please calm down so we can go through the slides logically.'",
+            "Say: 'Our team worked nights on this, so the timeline is non-negotiable.'",
+            "Say: 'Let us take this offline and talk when you are less emotional.'",
+            "Say: 'It seems like you feel this delay puts your team under severe deadline pressure.'"
+          ],
+          "explanation": "Option D labels their underlying anxiety directly, making them feel understood so they can lower their defense."
+        },
+        "ar": {
+          "question": "مدير قسم قاطع عرضك وقال بغضب: 'الجدول الزمني الجديد ده هيدمر شغل قسمي بالكامل!' ترد تقوله إيه؟",
+          "options": [
+            "تقوله: 'اهدى بس حضرتك عشان نعرف نشرح السلايدز بالمنطق.'",
+            "تقوله: 'الفريق تعب جداً في الخطة دي، والجدول ده غير قابل للتعديل.'",
+            "تقوله: 'ممكن نتكلم في موضوع تاني ولما تهدى نبقى نتناقش.'",
+            "تقوله: 'شكلك حاسس إن التأخير ده هيحط قسمك تحت ضغط وقت كبير.'"
+          ],
+          "explanation": "الخيار الرابع بيسمّي الخوف المستخبي عنده بشكل مباشر، فيخليه يحس إنه مسموع ويبدأ يهدى ويتكلم بعقل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-25_decision_making_10-10-10",
+      "created_at": "2026-12-25T13:22:11.785980+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "decision_making",
+        "clarity",
+        "stress",
+        "productivity"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 10-10-10 rule to filter out short-term emotional panic",
+        "hook": "I once stayed awake until 3 AM agonizing over a slightly uncomfortable email reply I had to send to a partner.",
+        "action": "Evaluate tough choices by writing down the consequences across three time horizons: 10 minutes, 10 months, and 10 years.",
+        "key_phrase": "How will I feel about this choice in 10 minutes? In 10 months? In 10 years?",
+        "when": "When facing an uncomfortable decision like firing a bad fit, saying no, or taking a risky opportunity.",
+        "why": "Immediate anxiety overestimates short-term social friction and obscures long-term strategic compounding.",
+        "example": "Choice: Rejecting a toxic high-paying client.\n• 10 mins: Nervous and guilty.\n• 10 months: Relieved, with capacity for 2 great clients.\n• 10 years: A footnote that saved the company culture.",
+        "mistake": "Making decisions based entirely on avoiding the awkwardness of the next 10 minutes."
+      },
+      "ar": {
+        "title": "استخدم قاعدة 10-10-10 عشان تتخلص من التوتر السريع في القرارات",
+        "hook": "قعدت مرة صاحي لحد الساعة 3 الفجر بفكر في إيميل محرج لازم أبعته لشريك في العمل.",
+        "action": "قيم أي قرار صعب عن طريق إنك تكتب نتائجه على 3 أزمنة: بعد 10 دقائق، بعد 10 شهور، وبعد 10 سنين.",
+        "key_phrase": "هحس بإيه ناحية القرار ده بعد 10 دقائق؟ و10 شهور؟ و10 سنين؟",
+        "when": "لما تكون متردد في قرار محرج زي رفد حد مش مناسب، أو قول 'لأ' لطلب ثقيل.",
+        "why": "القلق الفوري بيخليك تبالغ في حجم الكسوف أو الإحراج اللحظي، وبيعميك عن الفايدة الكبيرة على المدى الطويل.",
+        "example": "القرار: رفض عميل بيتعامل بأسلوب سيء بس بيمول الشغل.\n• 10 دقائق: توتر وشعور بالذنب.\n• 10 شهور: ارتياح وفرصة لجلب عميلين أحسن.\n• 10 سنين: قرار عادي حمى ثقافة الشركة.",
+        "mistake": "إنك تاخد قرارك بناءً على الخوف من إحراج الـ 10 دقائق الجايين بس."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You need to decline a high-profile request from a senior colleague because your team is over capacity. You feel intense anxiety. How should you evaluate it?",
+          "options": [
+            "Agree immediately to avoid tension, then figure out overtime later.",
+            "Apply 10-10-10: Accept 10 minutes of awkwardness to protect 10 months of team bandwidth and delivery quality.",
+            "Delay responding for two weeks until they find someone else.",
+            "Ask your team to work weekends so nobody feels uncomfortable."
+          ],
+          "explanation": "Option B trades short-term social awkwardness (10 minutes) for long-term health and focus (10 months)."
+        },
+        "ar": {
+          "question": "محتاج ترفض طلب من مدير كبير عشان فريقك مضغوط جداً، وخايف من الأحراج. نفكر في القرار ده إزاي؟",
+          "options": [
+            "توافق فوراً عشان تتجنب التوتر، وتصرف نفسك في الساعات الإضافية بعدين.",
+            "تطبق 10-10-10: تتحمل 10 دقائق إحراج مقابل حماية 10 شهور من إنتاجية وصحة الفريق.",
+            "تطنش الرد أسبوعين لحد ما هو يدور على حد تاني.",
+            "تخلي الفريق يشتغل السبت والأحد عشان محدش يزعل."
+          ],
+          "explanation": "الخيار الثاني بيخليك تضحي بإحراج بسيط لحظي (10 دقائق) عشان تحمي نجاح وصحة فريقك على المدى الطويل (10 شهور)."
+        }
+      }
+    }
+  ]
+}

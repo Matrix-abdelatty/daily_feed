@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-25_auto_01",
+  "created_at": "2026-12-25T13:08:23.601921+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-25_productivity_five-minute-rule",
+      "created_at": "2026-12-25T13:08:23.601921+00:00",
+      "topic": "productivity",
+      "tags": [
+        "procrastination",
+        "focus",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 5-Minute Rule to Crush Procrastination",
+        "hook": "You've been staring at a blank slide for 40 minutes, checking social media every 30 seconds.",
+        "action": "Tell yourself you only have to work on the task for exactly 5 minutes. Set a timer. When it rings, you are free to quit with zero guilt.",
+        "key_phrase": "I'll just work on this for 5 minutes, then I can stop.",
+        "when": "Facing a daunting task you keep putting off.",
+        "why": "Starting creates mental friction. Once momentum builds, low initial friction keeps you going automatically.",
+        "example": "You hate writing reports. Set a 5-minute timer to write raw bullet points. When the alarm rings, you're in the flow and keep writing.",
+        "mistake": "Waiting for motivation or energy before starting a hard task."
+      },
+      "ar": {
+        "title": "جرب قاعدة الـ 5 دقائق عشان تخلص من التأجيل",
+        "hook": "بقالك 40 دقيقة باصص في الشاشة الفاضية وكل شوية تفتح الموبايل تتصفح وخلاص.",
+        "action": "قول لنفسك هشتغل على المهمة دي لمدة 5 دقائق بس. اضبط تايمر. لما يرن، ليك كامل الحرية تقفل وتوقف من غير أي ذنب.",
+        "key_phrase": "هشتغل 5 دقائق بس ودلوقتي، ولو حبيت أوقف هوقف.",
+        "when": "لما تكون قدام مهمة ثقيلة ومش قادر تبدأ فيها خالص.",
+        "why": "البداية هي أصعب حتة. مخك لما بيعدي حاجز البداية البسيط، بيتحمس يكمل من غير مجهود.",
+        "example": "وراك تقرير غلس. ظبطت التايمر 5 دقائق وفتحت الفايل تكتبي أفكار سريعة. لقيت نفسك اندمجت وكملت نص ساعة من غير ما تحس.",
+        "mistake": "إنك تستنى الشغف أو المزاج يظبط الأول قبل ما تبدأ."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You have a report due today and zero motivation. What is the best practical move?",
+          "options": [
+            "Wait until after lunch when your energy might return",
+            "Commit to writing for just 5 minutes with total permission to stop",
+            "Force yourself to sit still until the entire report is done",
+            "Delegate the entire task to a colleague"
+          ],
+          "explanation": "Lowering the barrier to just 5 minutes breaks psychological resistance. Most people continue working once they pass the starting friction."
+        },
+        "ar": {
+          "question": "وراك تقرير ولازم يسلم النهاردة ومفيش طاقة تبدأ خالص. تعمل إيه؟",
+          "options": [
+            "تستنى لما تاكل وتستريح ويمكن المزاج يظبط بعدين",
+            "توعد نفسك تشتغل 5 دقائق بس ولما يرن التايمر تقوم لو عايز",
+            "تغصب على نفسك تقعد لحد ما تخلص الـ 10 صفحات كلهم",
+            "ترمي الشغل كله على زميلك"
+          ],
+          "explanation": "تقليل حاجز البداية لـ 5 دقائق بيكسر الخوف والكسل. أول ما تبدأ، المخ بيستمر في الشغل أسهل بكثير."
+        }
+      }
+    },
+    {
+      "id": "2026-12-25_psychology_ben-franklin-effect",
+      "created_at": "2026-12-25T13:08:23.601921+00:00",
+      "topic": "psychology",
+      "tags": [
+        "rapport",
+        "relationships",
+        "persuasion"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask a Small Favor to Make People Like You",
+        "hook": "Doing favors for people doesn't build rapport as fast as asking them for a small favor.",
+        "action": "Ask a colleague for a tiny, effort-free favor, like borrowing a pen or asking for a fast recommendation.",
+        "key_phrase": "Could you give me a quick recommendation for a good note-taking app?",
+        "when": "Trying to break the ice or warm up a cold work relationship.",
+        "why": "Cognitive dissonance forces their brain to justify helping you: 'I helped them, so I must like them.'",
+        "example": "To build rapport with a distant teammate, ask: 'Could I borrow that book on your desk overnight?' They gladly help and feel closer to you.",
+        "mistake": "Trying to buy people's approval by constantly doing free favors for them."
+      },
+      "ar": {
+        "title": "اطلب خدمة صغيرة عشان تخلّي الناس تحبك",
+        "hook": "فاكر إنك لما تعمل خدمات للناس هيحبوك؟ العكس: لما تطلب منهم هما خدمة صغيرة هيحبوك أكتر!",
+        "action": "اطلب من زميلك حاجة بسيطة مش مجهدة خالص، زي يسلّفك قلم أو يرشحلك أبلكيشن سريع.",
+        "key_phrase": "ممكن ترشحلي أبلكيشن كويس للنوتس بتستخدمه؟",
+        "when": "لما تكون عايز تقرب المسافات مع زميل جديد أو حد واخد منك موقف جاف.",
+        "why": "مخ الشخص الثاني بيبرر تصرفه لنفسه تلقائياً: 'أنا ساعدته، يبقى أنا أكيد بحترمه وبحبه.'",
+        "example": "عايز تحسن علاقتك بزميل ساكت. تسأله: 'ممكن استعير كتابك ده يومين؟' يوافق ويحس بالقرب منك فوراً.",
+        "mistake": "إنك تفتكر إنك هتأسب الناس لما تجيب هدايا وتعمل خدمات طول الوقت."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "How can you use cognitive dissonance to build rapport with a distant coworker?",
+          "options": [
+            "Buy them coffee every morning until they open up",
+            "Ignore them so they feel your absence",
+            "Ask them for a 2-minute piece of advice on a minor problem",
+            "Excessively compliment their work in front of everyone"
+          ],
+          "explanation": "Asking for small help makes their brain rationalize that they are helping you because they like and respect you."
+        },
+        "ar": {
+          "question": "إزاي تستغل التنافر المعرفي عشان تحسن علاقتك بزميل في الفريق معاملته جافة معاك؟",
+          "options": [
+            "تعزمه على قهوة كل يوم لحد ما يحن عليك",
+            "تتجاهله تماماً عشان يحس بقيمتك",
+            "تطلب منه نصيحة سريعة في دقيقتين في مشكلة بسيطة",
+            "تفضل تجامل في شغله قدام الناس كل يوم"
+          ],
+          "explanation": "طلب خدمة بسيطة بيخلي عقل الشخص التاني يبرر إنه بيساعدك لأنه بيعزك ويحترمك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-25_business_minimum-viable-offer",
+      "created_at": "2026-12-25T13:08:23.601921+00:00",
+      "topic": "business",
+      "tags": [
+        "validation",
+        "sales",
+        "entrepreneurship"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Validate Your Product Before Building It",
+        "hook": "An entrepreneur spent 6 months creating a course nobody bought. A simple pre-order page would have saved him.",
+        "action": "Pitch your offer to 5 target clients before creating it. Take small deposits or pre-orders to verify demand.",
+        "key_phrase": "I'm launching a pilot cohort next month. Book today for a 30% discount.",
+        "when": "Testing a new product or service idea without risking upfront capital.",
+        "why": "Compliments are free, but financial commitment is the only true proof of market demand.",
+        "example": "Before writing an ebook, create an outline landing page. If 10 people pre-order, write the book. If zero pay, adjust the topic.",
+        "mistake": "Spending months perfecting a product before knowing if anyone will pay for it."
+      },
+      "ar": {
+        "title": "بيع الفكرة قبل ما تبنيها وتخسر وقتك",
+        "hook": "واحد قعد 6 شهور يعمل كورس وفي الآخر محدش اشتراه.. كان ممكن يختبر السوق في ساعتين بس!",
+        "action": "اعرض فكرتك على 5 عملاء محتملين قبل ما تصرف جنيه. خد حجوزات مبدئية أو عربون عشان تتأكد إن الناس بجد عايزاها.",
+        "key_phrase": "أنا هبدأ أول دفعة الشهر الجاي، لو حجزت النهارده ليك خصم 30%.",
+        "when": "لما تكون عايز تتأكد إن فكرة مشروعك الجديد ليها زبون بجد.",
+        "why": "الكلام الحلو ببلاش، لكن لما الزبون يدفع عربون ده الإثبات الحقيقي إن الخدمة ليها قيمة في السوق.",
+        "example": "بدل ما تكتب كتاب كامل، اعمل صفحة بسيطة تشرح الفكرة واطلب حجز مقدم. لو 10 دفعوا اكتبه، لو محدش دفع غير الفكرة.",
+        "mistake": "إنك تضيع شهور وفلوس في منتج كامل ومثالي اكتشفت في الآخر إن محدش محتاجه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You have an idea for a online masterclass. What is the smartest first move?",
+          "options": [
+            "Pre-sell 5 spots to interested buyers before filming content",
+            "Spend 3 months filming 4K videos and editing lessons",
+            "Hire a branding agency to design logos and slides",
+            "Ask friends on social media if they think it's a good idea"
+          ],
+          "explanation": "Pre-selling confirms real cash intent. Verbal interest from friends is rarely reliable proof of purchase behavior."
+        },
+        "ar": {
+          "question": "عندك فكرة ورشة عمل أونلاين ومتحمس ليها. إيه أضمن خطوة تعملها الأول؟",
+          "options": [
+            "تبيع 5 أماكن مقدمًا لعملاء مهتمين قبل ما تصور المحتوى",
+            "تقعد 3 شهور تصوير وتدفع مبالغ في المونتاج",
+            "تأجر شركة ديزاين تعملك لوجو وهوية بصرية غالية",
+            "تسأل صحابك على فيسبوك: 'لو عملت الكورس ده هتشتروه؟'"
+          ],
+          "explanation": "الدفع المسبق هو الدليل الوحيد على وجود سوق. كلام الأصحاب وتشجيعهم مجرد مجاملة مش إثبات خرِوج فلوس."
+        }
+      }
+    },
+    {
+      "id": "2026-12-25_decision_making_10-10-10-rule",
+      "created_at": "2026-12-25T13:08:23.601921+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "clarity",
+        "perspective",
+        "anxiety"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 10-10-10 Rule to Reduce Decision Regret",
+        "hook": "You are paralyzed trying to decide whether to negotiate a salary or accept a scary project.",
+        "action": "Ask how you will feel about your choice in 10 minutes, 10 months, and 10 years.",
+        "key_phrase": "How will I feel about this choice 10 months from now?",
+        "when": "Overwhelmed by acute anxiety when faced with a tough choice.",
+        "why": "Short-term emotion distorts perception. Zooming out forces the brain to evaluate long-term value over temporary fear.",
+        "example": "Scared to pitch an idea to your boss. In 10 mins: nervous. In 10 months: respected for initiative. In 10 years: a vital career turning point. Pitch it.",
+        "mistake": "Making life-changing choices purely to avoid immediate discomfort."
+      },
+      "ar": {
+        "title": "اتأخذ قراراتك الصعبة بقاعدة 10-10-10",
+        "hook": "متحير ومتردد ومش عارف تاخد قرار خايف منه، وكل ما تفكر تتوتر أكتـر؟",
+        "action": "اسأل نفسك: إيه شعوري ناحية القرار ده بعد 10 دقائق؟ وبعد 10 شهور؟ وبعد 10 سنين؟",
+        "key_phrase": "يا ترى القرار ده هيأثر عليا إزاي بعد 10 شهور من دلوقتي؟",
+        "when": "لما تحس بالخوف أو التوتر اللحظي وأنت بتاخد قرار كبير في حياتك.",
+        "why": "الخوف اللحظي بيعمي عينيك. لما تبعد بالفكر لورا بتشوف الصورة الكبيرة وتعرف قيمة القرار الحقيقية.",
+        "example": "خايف تطلب زيادة مرتبك عشان الكسوف. بعد 10 دقائق: احراج. بعد 10 شهور: مرتب أعلى. بعد 10 سنين: خطوة جبارة في شغلك. اطلب فوراً!",
+        "mistake": "إنك تاخد قرار أو تتهرب منه عشان خايف من أحراج لحظي مدته 5 دقائق."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You are terrified of giving tough feedback to a client. How does 10-10-10 help?",
+          "options": [
+            "It guarantees the client will accept the feedback gracefully",
+            "It forces you to wait 10 months before speaking up",
+            "It reminds you that in 10 minutes you won't care about your work",
+            "It shows that 10 months later, temporary awkwardness is tiny compared to solving the project issue"
+          ],
+          "explanation": "Looking 10 months ahead contextualizes short-term awkwardness as a small price for long-term clarity."
+        },
+        "ar": {
+          "question": "خايف تدي فيدباك صعب لعميل غلس. قاعدة 10-10-10 بتساعدك إزاي هنا؟",
+          "options": [
+            "بتضمنلك إن العميل هيتقبل الكلام بصدر رحب في ساعتها",
+            "بتخليك تأجل الموضوع 10 شهور لحد ما الظروف تتحسن",
+            "بتفكرك إنك بعد 10 دقائق هتنسى شغلك خالص ومستقبلك",
+            "بتوضحلك إن الاحراج اللحظي مش هيبقى ليه قيمة بعد 10 شهور قصاد نجاح المشروع"
+          ],
+          "explanation": "النظر لـ 10 شهور قدام بيخليك تشوف إن الكسوف المؤقت لا يذكر قصاد حل المشكلة الأساسية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-25_money_pay-yourself-first",
+      "created_at": "2026-12-25T13:08:23.601921+00:00",
+      "topic": "money",
+      "tags": [
+        "savings",
+        "budgeting",
+        "personal-finance"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Automate Savings with the Pay-Yourself-First Rule",
+        "hook": "No matter how much your income increases, your bank account hits zero every month.",
+        "action": "Set up an automatic bank transfer of 10-20% into savings on payday. Live on whatever is left.",
+        "key_phrase": "My savings are automatically moved the day I get paid.",
+        "when": "Managing monthly income and building an emergency fund.",
+        "why": "Spending expands to consume all visible resources. Moving money immediately forces your habits to adapt.",
+        "example": "Salary arrives on the 1st. On the 1st, 15% moves to investments automatically. You spend the remaining 85% with zero anxiety.",
+        "mistake": "Trying to save 'whatever is left over' at the end of the month."
+      },
+      "ar": {
+        "title": "ادفع لنفسك الأول قبل ما تصرف جنيه",
+        "hook": "تلاحظ إن مهما مرتبك زاد، بيجي آخر الشهر وتلاقي الحساب فضي برضه؟",
+        "action": "أول ما المرتب ينزل، حول 10% أو 20% منه فوراً لحساب توفير مقفول. واصرف الباقي براحتك باقي الشهر.",
+        "key_phrase": "أول ما المرتب يدخل، نسبة التوفير بتتحول أوتوماتيك.",
+        "when": "لما تكون عايز تبني حوشة أو تحمي نفسك من الطوارئ ومش عارف توفر إزاي.",
+        "why": "مصاريفك دايماً بتوسع على قد الفلوس المتاحة قدام عينك. لما تخفي جزء الأول، مخك بيظبط نفسه على الباقي تلقائياً.",
+        "example": "المرتب ينزل يوم 1 في الشهر، يوم 1 بيتحول 1000 جنيه لحساب التوفير أوتوماتيك. بتكمل باقي الشهر بالباقي عادي من غير زنقة.",
+        "mistake": "إنك تستنى لآخر الشهر عشان تحوش 'اللي يفيض' (واللي دايماً بيبقى صفر)."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Why does trying to save 'whatever money is left at month-end' usually fail?",
+          "options": [
+            "Banks charge extra fees on month-end transfers",
+            "Expenses naturally expand to consume whatever money is visually accessible",
+            "Inflation destroys all saved money instantly",
+            "Automatic savings transfers are blocked by most financial institutions"
+          ],
+          "explanation": "Parkinson's Law of Money: humans naturally increase spending to match available liquid balances."
+        },
+        "ar": {
+          "question": "ليه محاولة توفير 'اللي يفيض في آخر الشهر' بتفشل دايماً؟",
+          "options": [
+            "البنوك بتاخد عمولة أكبر لو حولت الفلوس آخر الشهر",
+            "المصاريف طبيعي بتوسع وتزيد على قد الفلوس المتاحة قدام عينك",
+            "التضخم بياكل الفلوس أول بأول بياكل أي توفير",
+            "البنوك بتمتع التحويلات الأوتوماتيكية في آخر الشهر"
+          ],
+          "explanation": "طبيعة السلوك البشري بتخلي المصاريف تزيد تلقائياً على قد الرقم الظاهر في حسابك."
+        }
+      }
+    }
+  ]
+}
