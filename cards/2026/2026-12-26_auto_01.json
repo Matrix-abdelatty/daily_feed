@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-26_auto_01",
+  "created_at": "2026-12-26T12:31:02.878803+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-26_learning_feynman-shortcut",
+      "created_at": "2026-12-26T12:31:02.878803+00:00",
+      "topic": "learning",
+      "tags": [
+        "learning",
+        "memory",
+        "productivity",
+        "study"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 10-Year-Old Test to Retain Hard Concepts",
+        "hook": "You read a 300-page book on strategy, but two days later, you can't explain a single framework to a colleague.",
+        "action": "Explain the concept out loud using simple, everyday language as if speaking to a 10-year-old child.",
+        "key_phrase": "If I had to explain this to a fifth-grader, I'd say...",
+        "when": "Immediately after reading a complex report, book chapter, or attending a dense lecture.",
+        "why": "Translating jargon into basic vocabulary exposes hidden gaps in your understanding instantly.",
+        "example": "Instead of saying 'we leverage synergistic core competencies', say 'we combine our design team and their delivery network to ship twice as fast'.",
+        "mistake": "Re-reading highlighted notes, which creates an illusion of competence without real comprehension."
+      },
+      "ar": {
+        "title": "اختبر فهمك للمواضيع الصعبة بطريقة الطفل",
+        "hook": "تقرأ كتاب كامل عن التخطيط والاستراتيجية، وبعد يومين تيجي تشرحه لحد تلاقي نفسك مش فاكر أي حاجة!",
+        "action": "اشرح المفهوم بصوت عالي باستخدام كلمات بسيطة جداً وكأنك بتشرح لطفل عنده 10 سنين.",
+        "key_phrase": "لو هشرح الفكرة دي لطالب في ابتدائي، هقول...",
+        "when": "أول ما تخلص قراءة تقرير معقد، أو فصل في كتاب، أو محاضرة تقيلة.",
+        "why": "تحويل المصطلحات المعقدة لكلام بسيط بيكشف لك فوراً الأجزاء اللي أنت مش فاهمها كويس.",
+        "example": "بدل ما تقول 'إحنا بنستغل التكامل بين الكفاءات الجوهرية'، قول 'إحنا بندمج فريق التصميم بتاعنا مع شبكة التوصيل بتاعتهم عشان ننسلم بالسرعة الضعف'.",
+        "mistake": "إعادة قراءة الكلام المظلل بالهايلايتر، وده بيدي إحساس كاذب بالفهم."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You just finished reading a technical proposal. What's the best way to test if you fully grasp it?",
+          "options": [
+            "Re-read the document three times slowly.",
+            "Explain the core idea to a peer in plain, non-technical language.",
+            "Highlight all key buzzwords and save them in a note.",
+            "Memorize the executive summary sentence by sentence."
+          ],
+          "explanation": "Explaining without jargon tests true active comprehension, while re-reading or memorizing leads to an illusion of mastery."
+        },
+        "ar": {
+          "question": "خلصت قراءة عرض فني معقد. إيه أفضل طريقة تتأكد بيها إنك فهمته تماماً؟",
+          "options": [
+            "تعيد قراءة الملف 3 مرات بالبطيء.",
+            "تشرح الفكرة الأساسية لزميلك بكلام بسيط ومن غير مصطلحات معقدة.",
+            "تظلل على الكلمات الصعبة وتحفظها في نوتة.",
+            "تحفظ الملخص التنفيذي كلمة بكلمة."
+          ],
+          "explanation": "الشرح بلغة بسيطة بيختبر الفهم الحقيقي، لكن إعادة القراءة والحفظ بيدي إحساس كاذب بالفهم."
+        }
+      }
+    },
+    {
+      "id": "2026-12-26_sales_labeling-objections",
+      "created_at": "2026-12-26T12:31:02.878803+00:00",
+      "topic": "sales",
+      "tags": [
+        "sales",
+        "objections",
+        "persuasion",
+        "deals"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Call Out Hesitation Before the Client Mentions It",
+        "hook": "You're presenting a high-ticket offer, and you notice the client's hands fold and their eyes drift away.",
+        "action": "Preemptively state their exact unsaid fear out loud before they turn it into an objection.",
+        "key_phrase": "It feels like you might be worried this project will take too much of your team's time.",
+        "when": "During a pitch when you sense subtle resistance or right before revealing high pricing.",
+        "why": "Naming hidden objections diffuses anxiety and turns defense mode into collaborative problem-solving.",
+        "example": "You: 'It seems like you're thinking this platform is too heavy for your current setup.' Client: 'Honestly, yes! We don't have IT support.' You: 'That's exactly why we handle full setup for you.'",
+        "mistake": "Ignoring non-verbal hesitation signals and rushing to finish your presentation slides."
+      },
+      "ar": {
+        "title": "قول التخوف المخفي قبل ما العميل ينطق بيه",
+        "hook": "شغال في بريزنتيشن لخدمة غالية، وفجأة لقيت العميل ربع إيده وبدأ يبص بعيد!",
+        "action": "صرّح بالتخوف اللي في بال العميل بوضوح قبل ما هو يقوله كاعتراض يوقّع البيعة.",
+        "key_phrase": "شكلك قلقان إن المشروع ده ياخد وقت كبير من فريقك، صح؟",
+        "when": "وأنت بتعرض الفكرة وحسيت بمقاومة غير ملموسة، أو قبل ما تقول السعر الكبير.",
+        "why": "لما تسمي الاعتراض المخفي بصوت عالي، بتقلل التوتر وبتحول الموقف من دفاع لتعاون.",
+        "example": "أنت: 'حاسس إنك خايف النظام ده يكون تقيل على تيمك.' العميل: 'بصراحة اه، معندناش تيم IT.' أنت: 'عشان كده بالظبط إحنا بنعمل الإعداد الكامل بنفسنا.'",
+        "mistake": "إنك تطنش علامات التردد وتكمل قراءة السلايدز وخلاص."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "During a sales call, the prospect suddenly goes quiet when pricing is introduced. What should you do?",
+          "options": [
+            "Lower the price immediately by 20% to save the deal.",
+            "Continue pitching more features to justify the high price.",
+            "Label their silence directly by asking if the price exceeds their expected budget.",
+            "End the meeting quickly and send a follow-up email."
+          ],
+          "explanation": "Labeling the silence addresses the elephant in the room directly without desperately slashing prices or rambling."
+        },
+        "ar": {
+          "question": "في مكالمة مبيعات، العميل سكت فجأة أول ما قلت السعر. تعمل إيه؟",
+          "options": [
+            "تخصم 20% فوراً عشان تلحق البيعة.",
+            "تكمل كلام عن مميزات أكتر عشان تبرر السعر.",
+            "تسمي السكوت ده وتسأله بوضوح هل السعر معدي الميزانية اللي كانوا متوقعينها.",
+            "تنهي المكالمة بسرعة وتبعت له إيميل متابعة."
+          ],
+          "explanation": "تسمية السكوت بتدخل في الموضوع مباشرة وبشكل احترافي من غير ما تقلل من قيمة عرضك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-26_career_brag-sheet-habit",
+      "created_at": "2026-12-26T12:31:02.878803+00:00",
+      "topic": "career",
+      "tags": [
+        "career",
+        "promotion",
+        "resume",
+        "growth"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Build a Weekly Win-Log to Win Promotions Easily",
+        "hook": "Performance review season arrives, and suddenly you can't recall what you achieved six months ago.",
+        "action": "Spend 3 minutes every Friday writing down 2 concrete results achieved with real metrics.",
+        "key_phrase": "Saved X hours by automating Y, or increased revenue by Z% through...",
+        "when": "At the end of every workweek before closing your laptop.",
+        "why": "People forget achievements quickly; hard evidence makes performance reviews objective and undeniable.",
+        "example": "Log entry: 'Optimized support queue response time by 35% using automated macros, clearing 200 overdue tickets in week 3.'",
+        "mistake": "Relying on memory or expecting your manager to track all your daily accomplishments."
+      },
+      "ar": {
+        "title": "اعمل سجل إنجازات أسبوعي عشان تضمن الترقية",
+        "hook": "يجي وقت التقييم السنوي، وتكتشف إنك مش فاكر عملت إيه من 6 شهور!",
+        "action": "خصص 3 دقائق كل يوم جمعة واكتب نتيجتين ملموسين حققتهم خلال الأسبوع بالأرقام.",
+        "key_phrase": "وفرت X ساعات عن طريق أوتوماتة Y، أو زودت المبيعات بنسبة Z% عن طريق...",
+        "when": "آخر كل أسبوع شغل قبل ما تقفل اللابتوب بتاعك.",
+        "why": "الناس بتنسى الإنجازات بسرعة، والأرقام والأدلة بتخلي تقييمك موضوعي ومحدش يقدر يفاصل فيه.",
+        "example": "تسجيل الأسبوع: 'قللت وقت الرد على تذاكر الدعم 35% باستخدام الردود التلقائية، وجاوبنا على 200 تذكرة متأخرة.'",
+        "mistake": "الاعتماد على الذاكرة أو التوقع إن مديرك متابع ومسجل كل إنجازاتك اليومية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Your manager asks you to list your accomplishments for an upcoming raise review. What provides the strongest case?",
+          "options": [
+            "A document with monthly tracked metrics, impact figures, and specific completed projects.",
+            "An enthusiastic email stating how hard you worked throughout the entire year.",
+            "A request to ask your teammates how reliable you are.",
+            "A list of training courses you attended over the last twelve months."
+          ],
+          "explanation": "Specific metrics and tangible outcomes provide undeniable proof of value compared to subjective claims."
+        },
+        "ar": {
+          "question": "مديرك طلب منك قائمة بإنجازاتك عشان تقييم الزيادة. إيه أكتر حاجة تقوي موقفك؟",
+          "options": [
+            "ملف فيه أرقام ومقاييس شهرية موثقة بآثار إنجازاتك والمشاريع اللي خلصتها.",
+            "إيميل حماسي بتشرح فيه قد إيه تعبت واشتغلت بجد طول السنة.",
+            "إنك تطلب منه يسأل زمايلك عن مدى التزامك.",
+            "قائمة بالكورسات والدورات التدريبية اللي حضرتها السنة دي."
+          ],
+          "explanation": "الأرقام والنتائج الملموسة هي الدليل القاطع على قيمتك، أفضل بكتير من الكلام الإنشي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-26_communication_no-hello-slack",
+      "created_at": "2026-12-26T12:31:02.878803+00:00",
+      "topic": "communication",
+      "tags": [
+        "communication",
+        "chat",
+        "workplace",
+        "clarity"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Stop Sending 'Hi' Without the Question",
+        "hook": "You type 'Hi Ahmed' on chat, press enter, and wait. Ahmed sees it, feels anxious, and delays replying.",
+        "action": "Always combine your greeting, context, and exact request into a single initial message.",
+        "key_phrase": "Hi [Name], could you check the Q3 spreadsheet link when you get a chance? Here is the link: ...",
+        "when": "Starting any work-related chat message on platforms like Slack, Teams, or WhatsApp.",
+        "why": "Holding conversations hostage with a naked greeting forces context switching and creates unnecessary waiting.",
+        "example": "Instead of: 'Hi' ... (5 min pause) ... 'Are you free?', send: 'Hi Sara! When you have 5 mins, could you approve PR #42? Link here: ... Thanks!'",
+        "mistake": "Sending 'Hello' or 'Got a minute?' and waiting for a response before revealing what you want."
+      },
+      "ar": {
+        "title": "بطل تبعت 'أزيك' وتسكت في الشات",
+        "hook": "تبعت لزميلك 'أزيك يا أحمد' وتستنى.. أحمد يشوف الرسالة، يقلق، ويتأخر في الرد!",
+        "action": "اجمع التحية، والموضوع، والطلب المحدد اللي محتاجه في رسالة واحدة من أول مرة.",
+        "key_phrase": "أزيك يا [الاسم]، لما تفضى ممكن تراجع شيت كيو 3؟ ده اللينك: ...",
+        "when": "لما تبدأ أي محادثة شغل على سلاك، تيمز، أو واتساب.",
+        "why": "لما تبعت تحية فاضية بتعطل الشخص التاني وبتعمل توتر ملوش لازمة وانتظار مالوش داعي.",
+        "example": "بدل: 'أزيك' ... (انتظار 5 دقايق) ... 'فاضي؟'، ابعت: 'أزيك يا سارة! أول ما تفضي ممكن تبصي على التقرير ده؟ اللينك اهو... شكراً!'",
+        "mistake": "إنك تبعت 'صباح الخير' أو 'فضيلك دقيقة؟' وتستنى رد الطرف التاني عشان تقول عايزه في إيه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You need urgent info from a colleague on another team via chat. How should you message them?",
+          "options": [
+            "Send 'Hi, are you there?' and wait for them to respond.",
+            "Call their direct line repeatedly without messaging first.",
+            "Send a message saying 'Urgent ping' with no details.",
+            "Send a single message with greeting, the specific question, and any helpful context/links."
+          ],
+          "explanation": "Including greeting, context, and request in one message lets the recipient respond faster with zero phone-tag."
+        },
+        "ar": {
+          "question": "محتاج معلومة ضرورية من زميل في تيم تاني عن طريق الشات. تبعت له إزاي؟",
+          "options": [
+            "تبعت 'أزيك، أنت هنا؟' وتستنى لما يرد.",
+            "ترن عليه فون كذا مرة ورا بعض من غير رسالة.",
+            "تبعت رسالة فيها 'موضوع عاجل' من غير تفاصيل.",
+            "تبعت رسالة واحدة فيها السلام، والطلب المحدد، واللينك أو السياق المطلوب."
+          ],
+          "explanation": "رسالة واحدة مباشرة ومحددة بتمكّن زميلك إنه يرد عليك فوراً بالمعلومة المطلوبة من غير ضياع وقت."
+        }
+      }
+    },
+    {
+      "id": "2026-12-26_leadership_intent-based-delegation",
+      "created_at": "2026-12-26T12:31:02.878803+00:00",
+      "topic": "leadership",
+      "tags": [
+        "leadership",
+        "delegation",
+        "management",
+        "autonomy"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Shift Delegation from 'Do X' to 'I Intend To...'",
+        "hook": "Your team comes to your office every ten minutes asking, 'What should I do next?'",
+        "action": "Train team members to present problems along with their proposed solution using 'I intend to...'",
+        "key_phrase": "I intend to switch to Supplier B because they are 20% cheaper and faster. Approval needed.",
+        "when": "A team member brings a challenge or bottleneck to your attention.",
+        "why": "Forces proactive critical thinking and ownership, moving them from passive execution to active decision-making.",
+        "example": "Team member: 'The server crashed.' Manager: 'Don't just state the problem. Tell me: I intend to restart node 2 because X.' Team member adopts the pattern.",
+        "mistake": "Giving direct step-by-step instructions immediately whenever someone presents a problem."
+      },
+      "ar": {
+        "title": "حول التفويض من 'اعمل كذا' لـ 'أنا ناوي أعمل كذا'",
+        "hook": "فريقك كل 10 دقايق يخبط على بابك ويسألك: 'أعمل إيه هنا يا ريس؟'",
+        "action": "درب فريقك إنهم لما ييجوا بمشكلة، ييجوا معاها بالحل المقترح بأسلوب 'أنا ناوي أعمل...'",
+        "key_phrase": "أنا ناوي أغير المورد لشركة B عشان أرخص 20% وأسرع، محتاج موافقتك بس.",
+        "when": "لما حد من فريقك يجيب لك مشكلة أو تعطيل في الشغل.",
+        "why": "الأسلوب ده بينقل التيم من دور المنفذ السلبي لدور صانع القرار الجريء والمتحمل للمسؤولية.",
+        "example": "الموظف: 'السيرفر وقع!' المدير: 'ما تقوليش المشكلة وبس، قول لي: أنا ناوي أعمل ريستارت للسيرفر عشان كذا.' الموظف يتعلم يفكر الأول.",
+        "mistake": "إنك تديهم تعليمات خطوة بخطوة فوراً أول ما ييجوا يسألوك على أي مشكلة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A team member approaches you saying a key project vendor missed a deadline. How should a great leader reply?",
+          "options": [
+            "Take over the vendor communications personally to fix it immediately.",
+            "Ask: 'What do you intend to do about it, and what is your recommended plan?'",
+            "Reprimand them for not spotting the deadline delay earlier.",
+            "Tell them exactly step-by-step how to resolve the crisis."
+          ],
+          "explanation": "Asking what they intend to do pushes ownership back to the team member while mentoring their decision-making skills."
+        },
+        "ar": {
+          "question": "حد من فريقك جه قالك إن المورد تأخر عن ميعاد التسليم. المدير الشاطر يرد إزاي؟",
+          "options": [
+            "ياخد الملف منه ويتكلم هو مع المورد فوراً.",
+            "يسأله: 'أنت ناوي تعمل إيه في الموقف ده، وإيه الخطة المقترحة عندك؟'",
+            "يزعق له إنه ما خدش باله من التأخير من بدري.",
+            "يقوله بالضبط الخطوات 1 و 2 و 3 اللي يعملها عشان يحل المشكلة."
+          ],
+          "explanation": "سؤال الموظف عن نيته وخطته بينقل المسؤولية ليه وبيدربه يفكر كصانع قرار مش مجرد منفذ."
+        }
+      }
+    }
+  ]
+}

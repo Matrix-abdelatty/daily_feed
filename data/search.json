@@ -1,5 +1,380 @@
 [
   {
+    "id": "2026-12-26_leadership_intent-based-delegation-35",
+    "number": 561,
+    "patch_number": 119,
+    "topic": "leadership",
+    "level": "advanced",
+    "tags": [
+      "delegation",
+      "autonomy",
+      "team-management",
+      "ownership"
+    ],
+    "created_at": "2026-12-26T12:46:05.942117+00:00",
+    "file": "cards/2026/2026-12-26_auto_03.json",
+    "en": {
+      "title": "Replace 'What Should I Do?' with 'I Intent To...'",
+      "hook": "My team was asking me approval for every tiny detail. I was working 14-hour days while they waited around.",
+      "key_phrase": "Tell me what you intend to do, not what the problem is."
+    },
+    "ar": {
+      "title": "استبدل 'أعمل إيه؟' بـ 'أنا ناوي أعمل كذا'",
+      "hook": "فريقي كان بيسألني عن كل صغيرة وكبيرة، بقيت بشتغل 14 ساعة في اليوم وهم قاعدين مستنيين موافقتي!",
+      "key_phrase": "قولي أنت ناوي تعمل إيه، مش إيه هي المشكلة."
+    }
+  },
+  {
+    "id": "2026-12-26_decision_making_10-10-10-rule",
+    "number": 560,
+    "patch_number": 119,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "mental-models",
+      "anxiety",
+      "focus",
+      "clarity"
+    ],
+    "created_at": "2026-12-26T12:46:05.942117+00:00",
+    "file": "cards/2026/2026-12-26_auto_03.json",
+    "en": {
+      "title": "Use the 10/10/10 Rule to Cut Through Short-Term Anxiety",
+      "hook": "I was terrified to give tough feedback to a senior peer, paralyzed by how awkward the next 10 minutes would feel.",
+      "key_phrase": "How will I feel about this decision 10 months from now?"
+    },
+    "ar": {
+      "title": "استخدم قاعدة 10/10/10 عشان تتغلب على الخوف",
+      "hook": "كنت خايف جداً أقول نقد مباشر لزميلي القديم، ومتردد عشان أحساس المحرجة اللي هحس بيه أول 10 دقائق.",
+      "key_phrase": "هكون حاسس بإيه تجاه القرار ده بعد 10 شهور من دلوقتي؟"
+    }
+  },
+  {
+    "id": "2026-12-26_communication_no-naked-hello",
+    "number": 559,
+    "patch_number": 119,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "messaging",
+      "slack",
+      "etiquette",
+      "productivity"
+    ],
+    "created_at": "2026-12-26T12:46:05.942117+00:00",
+    "file": "cards/2026/2026-12-26_auto_03.json",
+    "en": {
+      "title": "Never Send a Naked 'Hi' in Professional Chat",
+      "hook": "You text someone 'Hey Sarah...' and wait. Now Sarah feels anxious for 20 minutes wondering what you want.",
+      "key_phrase": "Hi [Name], quick question about [Topic]: [Question]?"
+    },
+    "ar": {
+      "title": "بلاش تبعت 'أهلاً' وتسكت في الشات",
+      "hook": "تبعت لزميلك 'صباح الخير يا أحمد...' وتسكت. أحمد يفضل قلقان 20 دقيقة مستني يعرف أنت عاوز إيه!",
+      "key_phrase": "أهلاً [الاسم]، سؤال سريع بخصوص [الموضوع]: [السؤال]؟"
+    }
+  },
+  {
+    "id": "2026-12-26_career_weekly-impact-email",
+    "number": 558,
+    "patch_number": 119,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "visibility",
+      "promotions",
+      "management",
+      "career-growth"
+    ],
+    "created_at": "2026-12-26T12:46:05.942117+00:00",
+    "file": "cards/2026/2026-12-26_auto_03.json",
+    "en": {
+      "title": "Send a 3-Bullet Weekly Impact Email to Your Boss",
+      "hook": "I thought hard work spoke for itself. During evaluation, my manager had forgotten 80% of what I did that year.",
+      "key_phrase": "Here is a quick status update on key wins and priorities for next week."
+    },
+    "ar": {
+      "title": "ابعت إيميل من 3 نقط لمديرك كل جمعة",
+      "hook": "كنت فاكر أن شغلي بيتكلم عن نفسه، لحد ما جه التقييم ولقيت المدير ناسي 80% من الإنجازات اللي عملتها طول السنة.",
+      "key_phrase": "ملخص سريع لإنجازات الأسبوع وأولويات الأسبوع الجاي."
+    }
+  },
+  {
+    "id": "2026-12-26_business_value-first-pricing",
+    "number": 557,
+    "patch_number": 119,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "sales",
+      "proposals",
+      "value-stack"
+    ],
+    "created_at": "2026-12-26T12:46:05.942117+00:00",
+    "file": "cards/2026/2026-12-26_auto_03.json",
+    "en": {
+      "title": "State the Financial Outcome Before Mentioning Your Price",
+      "hook": "I lost a $20k deal because I opened with my fee. The client saw a big expense instead of a massive return.",
+      "key_phrase": "Based on saving your team 15 hours a week, the investment is..."
+    },
+    "ar": {
+      "title": "اذكر المكسب قبل ما تقول السعر",
+      "hook": "خسرت صفقة بـ 20 ألف دولار زمان عشان أول حاجة قلتها كانت سعري. العميل شافها مصاريف مش استثمار.",
+      "key_phrase": "عشان نوفر لفريقك 15 ساعة أسبوعياً، الاستثمار هيكون..."
+    }
+  },
+  {
+    "id": "2026-12-26_sales_labeling-negative-emotions",
+    "number": 556,
+    "patch_number": 118,
+    "topic": "sales",
+    "level": "advanced",
+    "tags": [
+      "sales",
+      "negotiation",
+      "objections",
+      "communication"
+    ],
+    "created_at": "2026-12-26T12:37:33.722936+00:00",
+    "file": "cards/2026/2026-12-26_auto_02.json",
+    "en": {
+      "title": "Label objections before the client brings them up",
+      "hook": "You know your price is higher than competitors, and you spend the whole pitch terrified they will bring it up.",
+      "key_phrase": "You might be thinking our price looks higher than other options on the market..."
+    },
+    "ar": {
+      "title": "قول اعتراض العميل بنفسك قبل ما هو يقوله",
+      "hook": "عارف إن سعرك أعلى من السوق، وقاعد مرعوب طول العرض إن العميل يقولك في الآخر 'انتو غاليين أوى'.",
+      "key_phrase": "ممكن تكون بتفكر دلوقتي إن سعرنا شكله أعلى من باقي الناس في السوق..."
+    }
+  },
+  {
+    "id": "2026-12-26_psychology_ben-franklin-effect",
+    "number": 555,
+    "patch_number": 118,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "psychology",
+      "rapport",
+      "influence",
+      "relationships"
+    ],
+    "created_at": "2026-12-26T12:37:33.722936+00:00",
+    "file": "cards/2026/2026-12-26_auto_02.json",
+    "en": {
+      "title": "Ask for a tiny favor to build fast rapport",
+      "hook": "You want a distant coworker to like you, but non-stop compliments only get you cold nod responses.",
+      "key_phrase": "Could I borrow your charger for 5 minutes? Yours is the only fast one here."
+    },
+    "ar": {
+      "title": "اطلب خدمة صغيرة عشان تكسب أي حد بسرعة",
+      "hook": "نفسك زميلك اللي معاملته جافة يحبك، وبقالك شهور بتجامل فيه وبرضه بيرد بنظرة باردة.",
+      "key_phrase": "ممكن أستعير منك الشاحن 5 دقائق بعد إذنك؟"
+    }
+  },
+  {
+    "id": "2026-12-26_money_impulse-buy-pause",
+    "number": 554,
+    "patch_number": 118,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "money",
+      "budgeting",
+      "psychology",
+      "habits"
+    ],
+    "created_at": "2026-12-26T12:37:33.722936+00:00",
+    "file": "cards/2026/2026-12-26_auto_02.json",
+    "en": {
+      "title": "The 24-hour cooling rule for impulse purchases",
+      "hook": "You see a sleek gadget on sale, buy it instantly, and two weeks later it gathers dust on your desk.",
+      "key_phrase": "I'll leave this in my cart and check back tomorrow at this exact time."
+    },
+    "ar": {
+      "title": "قاعدة الـ 24 ساعة للسيطرة على الشراء العاطفي",
+      "hook": "تشوف جهاز شكله حلو عليه خصم، تشتريه في ساعتها، وبعد أسبوعين تلاقيه مرمي على المكتب ومحدش بيلمسه.",
+      "key_phrase": "هسيبها في السلة وهبص عليها بكرة في نفس الوقت."
+    }
+  },
+  {
+    "id": "2026-12-26_meetings_parking-lot-technique",
+    "number": 553,
+    "patch_number": 118,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "meetings",
+      "productivity",
+      "time-management",
+      "facilitation"
+    ],
+    "created_at": "2026-12-26T12:37:33.722936+00:00",
+    "file": "cards/2026/2026-12-26_auto_02.json",
+    "en": {
+      "title": "Use a parking lot to stop meeting tangents",
+      "hook": "Your 30-minute meeting is at minute 25, and two colleagues are arguing about a detail nobody else cares about.",
+      "key_phrase": "That's a great point—let's put it in the parking lot so we stick to today's main goal."
+    },
+    "ar": {
+      "title": "استخدم \"الجراج\" عشان تمنع التوهان في الاجتماعات",
+      "hook": "الاجتماع مدته نص ساعة وفي الدقيقة 25 تلاقي اتنين بيتخانقوا في تفصيلة محدش مهتم بيها غيرهم.",
+      "key_phrase": "نقطة ممتازة، تعال نحطها في الجراج عشان نلتزم بأجندة النهاردة ونرجع لها بعدين."
+    }
+  },
+  {
+    "id": "2026-12-26_learning_feynman-technique-toddler",
+    "number": 552,
+    "patch_number": 118,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "learning",
+      "study",
+      "memory",
+      "feynman"
+    ],
+    "created_at": "2026-12-26T12:37:33.722936+00:00",
+    "file": "cards/2026/2026-12-26_auto_02.json",
+    "en": {
+      "title": "Test your knowledge by teaching a 10-year-old",
+      "hook": "You think you understand a topic until someone asks you a basic question and your brain goes blank.",
+      "key_phrase": "How would I explain this without using technical words?"
+    },
+    "ar": {
+      "title": "اختبر فهمك بتدريسه لطفل عنده 10 سنين",
+      "hook": "بتحس إنك فاهم الموضوع كويس، لحد ما حد يسألك سؤال بسيط تلاقي دماغك وقفت ومانتش عارف تشرح.",
+      "key_phrase": "إزاي أشرح ده من غير ما استخدم كلمات معقدة؟"
+    }
+  },
+  {
+    "id": "2026-12-26_sales_labeling-objections",
+    "number": 551,
+    "patch_number": 117,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "objections",
+      "persuasion",
+      "deals"
+    ],
+    "created_at": "2026-12-26T12:31:02.878803+00:00",
+    "file": "cards/2026/2026-12-26_auto_01.json",
+    "en": {
+      "title": "Call Out Hesitation Before the Client Mentions It",
+      "hook": "You're presenting a high-ticket offer, and you notice the client's hands fold and their eyes drift away.",
+      "key_phrase": "It feels like you might be worried this project will take too much of your team's time."
+    },
+    "ar": {
+      "title": "قول التخوف المخفي قبل ما العميل ينطق بيه",
+      "hook": "شغال في بريزنتيشن لخدمة غالية، وفجأة لقيت العميل ربع إيده وبدأ يبص بعيد!",
+      "key_phrase": "شكلك قلقان إن المشروع ده ياخد وقت كبير من فريقك، صح؟"
+    }
+  },
+  {
+    "id": "2026-12-26_learning_feynman-shortcut",
+    "number": 550,
+    "patch_number": 117,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "learning",
+      "memory",
+      "productivity",
+      "study"
+    ],
+    "created_at": "2026-12-26T12:31:02.878803+00:00",
+    "file": "cards/2026/2026-12-26_auto_01.json",
+    "en": {
+      "title": "Use the 10-Year-Old Test to Retain Hard Concepts",
+      "hook": "You read a 300-page book on strategy, but two days later, you can't explain a single framework to a colleague.",
+      "key_phrase": "If I had to explain this to a fifth-grader, I'd say..."
+    },
+    "ar": {
+      "title": "اختبر فهمك للمواضيع الصعبة بطريقة الطفل",
+      "hook": "تقرأ كتاب كامل عن التخطيط والاستراتيجية، وبعد يومين تيجي تشرحه لحد تلاقي نفسك مش فاكر أي حاجة!",
+      "key_phrase": "لو هشرح الفكرة دي لطالب في ابتدائي، هقول..."
+    }
+  },
+  {
+    "id": "2026-12-26_leadership_intent-based-delegation",
+    "number": 549,
+    "patch_number": 117,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "leadership",
+      "delegation",
+      "management",
+      "autonomy"
+    ],
+    "created_at": "2026-12-26T12:31:02.878803+00:00",
+    "file": "cards/2026/2026-12-26_auto_01.json",
+    "en": {
+      "title": "Shift Delegation from 'Do X' to 'I Intend To...'",
+      "hook": "Your team comes to your office every ten minutes asking, 'What should I do next?'",
+      "key_phrase": "I intend to switch to Supplier B because they are 20% cheaper and faster. Approval needed."
+    },
+    "ar": {
+      "title": "حول التفويض من 'اعمل كذا' لـ 'أنا ناوي أعمل كذا'",
+      "hook": "فريقك كل 10 دقايق يخبط على بابك ويسألك: 'أعمل إيه هنا يا ريس؟'",
+      "key_phrase": "أنا ناوي أغير المورد لشركة B عشان أرخص 20% وأسرع، محتاج موافقتك بس."
+    }
+  },
+  {
+    "id": "2026-12-26_communication_no-hello-slack",
+    "number": 548,
+    "patch_number": 117,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "communication",
+      "chat",
+      "workplace",
+      "clarity"
+    ],
+    "created_at": "2026-12-26T12:31:02.878803+00:00",
+    "file": "cards/2026/2026-12-26_auto_01.json",
+    "en": {
+      "title": "Stop Sending 'Hi' Without the Question",
+      "hook": "You type 'Hi Ahmed' on chat, press enter, and wait. Ahmed sees it, feels anxious, and delays replying.",
+      "key_phrase": "Hi [Name], could you check the Q3 spreadsheet link when you get a chance? Here is the link: ..."
+    },
+    "ar": {
+      "title": "بطل تبعت 'أزيك' وتسكت في الشات",
+      "hook": "تبعت لزميلك 'أزيك يا أحمد' وتستنى.. أحمد يشوف الرسالة، يقلق، ويتأخر في الرد!",
+      "key_phrase": "أزيك يا [الاسم]، لما تفضى ممكن تراجع شيت كيو 3؟ ده اللينك: ..."
+    }
+  },
+  {
+    "id": "2026-12-26_career_brag-sheet-habit",
+    "number": 547,
+    "patch_number": 117,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "career",
+      "promotion",
+      "resume",
+      "growth"
+    ],
+    "created_at": "2026-12-26T12:31:02.878803+00:00",
+    "file": "cards/2026/2026-12-26_auto_01.json",
+    "en": {
+      "title": "Build a Weekly Win-Log to Win Promotions Easily",
+      "hook": "Performance review season arrives, and suddenly you can't recall what you achieved six months ago.",
+      "key_phrase": "Saved X hours by automating Y, or increased revenue by Z% through..."
+    },
+    "ar": {
+      "title": "اعمل سجل إنجازات أسبوعي عشان تضمن الترقية",
+      "hook": "يجي وقت التقييم السنوي، وتكتشف إنك مش فاكر عملت إيه من 6 شهور!",
+      "key_phrase": "وفرت X ساعات عن طريق أوتوماتة Y، أو زودت المبيعات بنسبة Z% عن طريق..."
+    }
+  },
+  {
     "id": "2026-12-25_sales_cost-of-inaction",
     "number": 546,
     "patch_number": 116,

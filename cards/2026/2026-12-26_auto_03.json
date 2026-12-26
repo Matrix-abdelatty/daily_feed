@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-26_auto_03",
+  "created_at": "2026-12-26T12:46:05.942117+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-26_business_value-first-pricing",
+      "created_at": "2026-12-26T12:46:05.942117+00:00",
+      "topic": "business",
+      "tags": [
+        "pricing",
+        "sales",
+        "proposals",
+        "value-stack"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "State the Financial Outcome Before Mentioning Your Price",
+        "hook": "I lost a $20k deal because I opened with my fee. The client saw a big expense instead of a massive return.",
+        "action": "Always state the estimated financial value or time saved right before you drop your price number.",
+        "key_phrase": "Based on saving your team 15 hours a week, the investment is...",
+        "when": "Presenting proposals or pricing quotes to clients.",
+        "why": "It anchors the brain on the value gained rather than the money leaving their bank account.",
+        "example": "Instead of 'Our fee is $5,000,' say: 'To generate an estimated $40,000 in new revenue this quarter, the total investment is $5,000.'",
+        "mistake": "Dropping the price tag in isolation without framing the return on investment first."
+      },
+      "ar": {
+        "title": "اذكر المكسب قبل ما تقول السعر",
+        "hook": "خسرت صفقة بـ 20 ألف دولار زمان عشان أول حاجة قلتها كانت سعري. العميل شافها مصاريف مش استثمار.",
+        "action": "دايماً اذكر القيمة المالية أو الوقت اللي هتوفره للعميل مباشرة قبل ما تنطق بالسعر.",
+        "key_phrase": "عشان نوفر لفريقك 15 ساعة أسبوعياً، الاستثمار هيكون...",
+        "when": "لما تقدم عرض سعر أو بروبوزال للعميل.",
+        "why": "المخ بيركز على المكسب اللي داخل بدال الفلوس اللي خارجة من جيبه.",
+        "example": "بدال ما تقول: 'تكلفة الخدمة 5 آلاف جنيه'، قول: 'عشان نحقق مبيعات متوقعة بـ 40 ألف الجاي، الاستثمار كله 5 آلاف.'",
+        "mistake": "أنك ترمي السعر كده حاف من غير ما تربطه بالعائد اللي راجع للعميل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A client asks, 'How much will this software setup cost?' How should you respond?",
+          "options": [
+            "It costs $3,000 for the full package.",
+            "To cut your processing errors by 80%, the total setup investment is $3,000.",
+            "We usually charge $3,000, but I can give you a discount.",
+            "It depends on your budget, how much do you have?"
+          ],
+          "explanation": "Option B frames the price around the specific high-value result ($3,000 to solve an 80% error problem), making the cost feel justified immediately."
+        },
+        "ar": {
+          "question": "عميل بيسألك: 'تكلفة تطبيق السيستم ده كام؟' ترد عليه تقول إيه؟",
+          "options": [
+            "سفره بـ 3000 جنيه للباكيج كاملة.",
+            "عشان نِقلل أخطاء الشغل عندكم بنسبة 80%، الاستثمار في السيستم هيكون 3000 جنيه.",
+            "هو بنعمله بـ 3000 بس ممكن أعملك خصم.",
+            "على حسب ميزانيتك، أنت عامل حسابك على كام؟"
+          ],
+          "explanation": "الإجابة الثانية بتربط السعر بالنتيجة الكبيرة اللي هتتحقق (تقليل الأخطاء 80%)، فالسعر يبان استثمار مجدي مش مجرد مصاريف."
+        }
+      }
+    },
+    {
+      "id": "2026-12-26_career_weekly-impact-email",
+      "created_at": "2026-12-26T12:46:05.942117+00:00",
+      "topic": "career",
+      "tags": [
+        "visibility",
+        "promotions",
+        "management",
+        "career-growth"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Send a 3-Bullet Weekly Impact Email to Your Boss",
+        "hook": "I thought hard work spoke for itself. During evaluation, my manager had forgotten 80% of what I did that year.",
+        "action": "Every Friday afternoon, send your manager a 3-bullet email outlining wins, next steps, and blockers.",
+        "key_phrase": "Here is a quick status update on key wins and priorities for next week.",
+        "when": "Every Friday before logging off.",
+        "why": "Managers are busy; creating a paper trail of impact guarantees visibility and makes performance reviews trivial.",
+        "example": "Subject: Friday Update - Alex\n- Shipped feature X 2 days early.\n- Fixed critical bug Y saving 5 support hours.\n- Priority next week: Client onboarding.",
+        "mistake": "Assuming your manager notices and remembers everything you accomplish throughout the year."
+      },
+      "ar": {
+        "title": "ابعت إيميل من 3 نقط لمديرك كل جمعة",
+        "hook": "كنت فاكر أن شغلي بيتكلم عن نفسه، لحد ما جه التقييم ولقيت المدير ناسي 80% من الإنجازات اللي عملتها طول السنة.",
+        "action": "كل نهاية أسبوع، ابعت لمديرك إيميل قصير جداً فيه 3 نقط: إيه اللي خلصته، إيه الخطة الجاية، وإيه المعطل.",
+        "key_phrase": "ملخص سريع لإنجازات الأسبوع وأولويات الأسبوع الجاي.",
+        "when": "كل يوم خميس أو جمعة قبل ما تقفل شغلك.",
+        "why": "المدير مش فاكر كل حاجة؛ لما تعمل أرشيف لإنجازاتك بيدك، بتضمن ان حقك ميروحش وقت الترقية.",
+        "example": "عنوان الإيميل: تحديث الخميس - أحمد\n- سلمت مشروع X قبل الميعاد بيومين.\n- حليت مشكلة Y ووفرنا 5 ساعات دعم.\n- الأسبوع الجاي: البدء في تدريب الفريق.",
+        "mistake": "أنك تفترض إن مديرك مركز في كل تفصيلة بتعملها وهيفكرها في آخر السنة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "What is the primary career objective of sending a weekly 3-bullet status email to your manager?",
+          "options": [
+            "To show off to your teammates.",
+            "To ask for permission for every small daily task.",
+            "To build a continuous paper trail of your achievements for promotions.",
+            "To complain about how much work you have."
+          ],
+          "explanation": "Regular, concise updates build high visibility and document your value over time without coming across as arrogant or needy."
+        },
+        "ar": {
+          "question": "إيه الهدف الأساسي لمهنتك لما تبعت إيميل ملخص من 3 نقط لمديرك أسبوعياً؟",
+          "options": [
+            "عشان تتباهى قدام زمايلك في الفريق.",
+            "عشان تاخد إذنه في كل صغيرة وكبيرة بتعملها.",
+            "عشان تبني توثيق مستمر لإنجازاتك يسهل ترقيتك ورَفْع مرتبك.",
+            "عشان تشتكي من حجم الشغل الضخم اللي عليك."
+          ],
+          "explanation": "التحديثات السريعة والمنتظمة بتبني ظهور قوي لشغلك وبتوثق قيمتك مع الوقت من غير ما تبان مغرور أو مزعج."
+        }
+      }
+    },
+    {
+      "id": "2026-12-26_communication_no-naked-hello",
+      "created_at": "2026-12-26T12:46:05.942117+00:00",
+      "topic": "communication",
+      "tags": [
+        "messaging",
+        "slack",
+        "etiquette",
+        "productivity"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Never Send a Naked 'Hi' in Professional Chat",
+        "hook": "You text someone 'Hey Sarah...' and wait. Now Sarah feels anxious for 20 minutes wondering what you want.",
+        "action": "Always combine your greeting, context, and question into a single message.",
+        "key_phrase": "Hi [Name], quick question about [Topic]: [Question]?",
+        "when": "Messaging colleagues or clients on Slack, Teams, or WhatsApp.",
+        "why": "Naked greetings create anxiety and force unnecessary async ping-pong back and forth.",
+        "example": "Instead of: 'Hi Omar' ... (10 mins later) 'Are you free?' ... Say: 'Hi Omar, do you have 5 mins today to check the Q3 design deck?'",
+        "mistake": "Sending just a greeting and waiting for a response before revealing your actual topic."
+      },
+      "ar": {
+        "title": "بلاش تبعت 'أهلاً' وتسكت في الشات",
+        "hook": "تبعت لزميلك 'صباح الخير يا أحمد...' وتسكت. أحمد يفضل قلقان 20 دقيقة مستني يعرف أنت عاوز إيه!",
+        "action": "دايماً اكتب السلام والموضوع والطلب المباشر في نفس الرسالة على طول.",
+        "key_phrase": "أهلاً [الاسم]، سؤال سريع بخصوص [الموضوع]: [السؤال]؟",
+        "when": "لما تبعت رسالة شغل على سلاك أو تيمز أو واتساب.",
+        "why": "الرسائل الناقصة بتسبب قلق وبضيع وقت في كلام رايح جاي ملوش لازمة.",
+        "example": "بدل ما تقول: 'صباح الخير يا عمر' وتستناه يرد، قول: 'صباح الخير يا عمر، فاضي 5 دقائق النهاردة نراجع تصميمات البروجكت؟'",
+        "mistake": "كتابة التحية فقط وانتظار الطرف الثاني يرد قبل ما تقول عايز إيه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You need an urgent update on a project from a colleague on Slack. What should you send?",
+          "options": [
+            "Hi Sara, do you have the status of the Q2 report? Trying to finalize it by 3 PM.",
+            "Hi Sara!",
+            "Hey Sara, are you there?",
+            "Sara, please call me right now without context."
+          ],
+          "explanation": "Option A respects their time by giving greeting, context, and request in one actionable message."
+        },
+        "ar": {
+          "question": "محتاج تحديث عاجل في شغل من زميلتك على سلاك. تبعتلها تقول إيه؟",
+          "options": [
+            "صباح الخير يا سارة، إيه أخبار تقرير الكوارتر التاني؟ بنقفل الشغل قبل الساعة 3.",
+            "صباح الخير يا سارة!",
+            "أهلاً سارة، أنتِ فاضية؟",
+            "سارة كلميني فوراً من غير ما توضح السبب."
+          ],
+          "explanation": "الاختيار الأول بيحترم وقت الشخص الآخر لأنه بيقدم السلام والموضوع والهدف في رسالة واحدة واضحة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-26_decision_making_10-10-10-rule",
+      "created_at": "2026-12-26T12:46:05.942117+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "mental-models",
+        "anxiety",
+        "focus",
+        "clarity"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 10/10/10 Rule to Cut Through Short-Term Anxiety",
+        "hook": "I was terrified to give tough feedback to a senior peer, paralyzed by how awkward the next 10 minutes would feel.",
+        "action": "Before deciding, evaluate how you will feel about the outcome in 10 minutes, 10 months, and 10 years.",
+        "key_phrase": "How will I feel about this decision 10 months from now?",
+        "when": "Stuck on a stressful or emotionally uncomfortable decision.",
+        "why": "It forces your brain to zoom out from temporary emotional discomfort to long-term impact.",
+        "example": "Saying 'no' to a low-paying client feels uncomfortable for 10 minutes, relieved in 10 months, and irrelevant in 10 years.",
+        "mistake": "Making decisions based on avoiding immediate discomfort rather than long-term value."
+      },
+      "ar": {
+        "title": "استخدم قاعدة 10/10/10 عشان تتغلب على الخوف",
+        "hook": "كنت خايف جداً أقول نقد مباشر لزميلي القديم، ومتردد عشان أحساس المحرجة اللي هحس بيه أول 10 دقائق.",
+        "action": "قبل ما تاخد قرار صَعب، اسأل نفسك هتحس بإيه بعد 10 دقائق، 10 شهور، و 10 سنين.",
+        "key_phrase": "هكون حاسس بإيه تجاه القرار ده بعد 10 شهور من دلوقتي؟",
+        "when": "لما تكون محتار أو خايف تاخد قرار إداري أو شخصي صعب.",
+        "why": "القاعدة دي بتبعد عقلك عن التوتر الآني وتخليك تشوف الصورة الكبيرة والأثر الطويل المدى.",
+        "example": "رفض عميل بيدي سعر قليل هيضايقك 10 دقائق، بس هيريحك بعد 10 شهور لما تلاقي عميل أحسن، ومش ه تفتكره بعد 10 سنين.",
+        "mistake": "اتخاذ القرارات بناءً على تجنب المحرجة اللحظية على حساب مصلحتك المستقبلية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You are hesitating to fire an underperforming contractor because you hate confrontation. How does 10/10/10 help?",
+          "options": [
+            "It reminds you that in 10 years, the company won't exist.",
+            "It tells you to delay the decision for 10 months.",
+            "It forces you to hire 10 more contractors.",
+            "It highlights that 10 minutes of discomfort now prevents 10 months of wasted resources."
+          ],
+          "explanation": "Option D frames short-term awkwardness against medium-term operational drag, making the correct decision obvious."
+        },
+        "ar": {
+          "question": "أنت متردد تنهي التعاقد مع مقاول مقصر عشان بتكره المواجهة. قاعدة 10/10/10 هتساعدك إزاي؟",
+          "options": [
+            "بتفكرك إن بعد 10 سنين الشركة مش هتكون موجودة.",
+            "بتقولك أجل القرار 10 شهور كمان.",
+            "بتخليك تعين 10 مقاولين تانيين.",
+            "بتوضحلك إن 10 دقائق كسوف دلوقتي هت وفر عليك 10 شهور من إهدار الموارد."
+          ],
+          "explanation": "الاختيار الرابع بيقارن الإحراج اللحظي بالخسارة المستمرة لـ 10 شهور، فبيخلي القرار الصح واضح وسهل اتخاذه."
+        }
+      }
+    },
+    {
+      "id": "2026-12-26_leadership_intent-based-delegation-35",
+      "created_at": "2026-12-26T12:46:05.942117+00:00",
+      "topic": "leadership",
+      "tags": [
+        "delegation",
+        "autonomy",
+        "team-management",
+        "ownership"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Replace 'What Should I Do?' with 'I Intent To...'",
+        "hook": "My team was asking me approval for every tiny detail. I was working 14-hour days while they waited around.",
+        "action": "Require your team members to state their proposed solution and intention rather than asking for instructions.",
+        "key_phrase": "Tell me what you intend to do, not what the problem is.",
+        "when": "Team members come to you with a problem seeking permission or step-by-step directions.",
+        "why": "Shifts ownership from boss to team member, building critical thinking and proactive behavior.",
+        "example": "Instead of: 'The server is down, what do I do?' -> 'The server is down. I intend to reboot node B and switch traffic to C. Do you approve?'",
+        "mistake": "Answering team questions directly instead of prompting them to propose a solution."
+      },
+      "ar": {
+        "title": "استبدل 'أعمل إيه؟' بـ 'أنا ناوي أعمل كذا'",
+        "hook": "فريقي كان بيسألني عن كل صغيرة وكبيرة، بقيت بشتغل 14 ساعة في اليوم وهم قاعدين مستنيين موافقتي!",
+        "action": "اطلب من فريقك لما يجوا بمشكلة، يوضحوا الحل اللي ناهيين ينفذوه بدل ما يسألوا تعمل إيه.",
+        "key_phrase": "قولي أنت ناوي تعمل إيه، مش إيه هي المشكلة.",
+        "when": "لما حد من فريقك يجيبلك مشكلة ويطلب منك تقوله يعمل إيه بالظبط.",
+        "why": "الطريقة دي بتنقل المسئولية والتفكير للتيم، وبتعلمهم ياخدوا قرارات بدال الاعتماد الكلي عليك.",
+        "example": "بدال: 'السيرفر وقع، أعمل إيه يا ريس؟' -> 'السيرفر وقع، أنا ناوي أرستر نود B وأحول الترافيك على C، تمام؟'",
+        "mistake": "أنك تدي إجابات وتعليمات جاهزة على طول بدال ما تخليهم يفكروا في الحل بنفسهم."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "An employee comes to you saying: 'The client refused our deadline extension. What should we do?' How do you respond as an intent-based leader?",
+          "options": [
+            "Call the client yourself immediately and fix it.",
+            "Ask: 'What options do we have, and which one do you intend to take?'",
+            "Tell them step-by-step exactly how to write the apology email.",
+            "Ignore the issue and hope it resolves itself."
+          ],
+          "explanation": "Option B trains the employee to evaluate solutions and own the recommendation, freeing up the leader."
+        },
+        "ar": {
+          "question": "موظف جايلك بيقول: 'العميل رفض يمد المهلة. أعمل إيه دلوقتي؟' كقائد بيعتمد على أسلوب النية (Intent-Based)، ترد تقول إيه؟",
+          "options": [
+            "تتصل بالعميل بنفسك فوراً وتصلح الموضوع.",
+            "تسأله: 'إيه الحلول المتاحة قدامنا، وأنت ناوي تختار أنهي واحد فيهم؟'",
+            "تقولهم خطوة بخطوة يكتبوا إيميل الاعتذار إزاي.",
+            "تطنش المشكلة وتتمنى إنها تتحل لوحدها."
+          ],
+          "explanation": "الاختيار الثاني يدرب الموظف إنه يحلل المشكلة ويقترح الحل بنفسه، وده بيخليه يتحمل المسؤولية ويوفر وقت القائد."
+        }
+      }
+    }
+  ]
+}

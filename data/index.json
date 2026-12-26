@@ -1,11 +1,86 @@
 {
-  "generated_at": "2026-12-25T13:28:37.859531+00:00",
-  "total_files": 116,
-  "total_patches": 116,
-  "total_cards": 546,
+  "generated_at": "2026-12-26T12:54:41.327250+00:00",
+  "total_files": 119,
+  "total_patches": 119,
+  "total_cards": 561,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-26_auto_03",
+      "path": "cards/2026/2026-12-26_auto_03.json",
+      "date": "2026-12-26",
+      "created_at": "2026-12-26T12:46:05.942117+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-26_business_value-first-pricing",
+        "2026-12-26_career_weekly-impact-email",
+        "2026-12-26_communication_no-naked-hello",
+        "2026-12-26_decision_making_10-10-10-rule",
+        "2026-12-26_leadership_intent-based-delegation-35"
+      ],
+      "patch_number": 119,
+      "card_numbers": [
+        557,
+        558,
+        559,
+        560,
+        561
+      ],
+      "min_number": 557,
+      "max_number": 561
+    },
+    {
+      "batch_id": "2026-12-26_auto_02",
+      "path": "cards/2026/2026-12-26_auto_02.json",
+      "date": "2026-12-26",
+      "created_at": "2026-12-26T12:37:33.722936+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-26_learning_feynman-technique-toddler",
+        "2026-12-26_meetings_parking-lot-technique",
+        "2026-12-26_money_impulse-buy-pause",
+        "2026-12-26_psychology_ben-franklin-effect",
+        "2026-12-26_sales_labeling-negative-emotions"
+      ],
+      "patch_number": 118,
+      "card_numbers": [
+        552,
+        553,
+        554,
+        555,
+        556
+      ],
+      "min_number": 552,
+      "max_number": 556
+    },
+    {
+      "batch_id": "2026-12-26_auto_01",
+      "path": "cards/2026/2026-12-26_auto_01.json",
+      "date": "2026-12-26",
+      "created_at": "2026-12-26T12:31:02.878803+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-26_learning_feynman-shortcut",
+        "2026-12-26_sales_labeling-objections",
+        "2026-12-26_career_brag-sheet-habit",
+        "2026-12-26_communication_no-hello-slack",
+        "2026-12-26_leadership_intent-based-delegation"
+      ],
+      "patch_number": 117,
+      "card_numbers": [
+        547,
+        548,
+        549,
+        550,
+        551
+      ],
+      "min_number": 547,
+      "max_number": 551
+    },
     {
       "batch_id": "2026-12-25_auto_03",
       "path": "cards/2026/2026-12-25_auto_03.json",

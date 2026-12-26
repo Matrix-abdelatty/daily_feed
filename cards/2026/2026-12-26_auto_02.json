@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-26_auto_02",
+  "created_at": "2026-12-26T12:37:33.722936+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-26_learning_feynman-technique-toddler",
+      "created_at": "2026-12-26T12:37:33.722936+00:00",
+      "topic": "learning",
+      "tags": [
+        "learning",
+        "study",
+        "memory",
+        "feynman"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Test your knowledge by teaching a 10-year-old",
+        "hook": "You think you understand a topic until someone asks you a basic question and your brain goes blank.",
+        "action": "Write down the concept using zero jargon as if explaining it to a 10-year-old child. Where you struggle, go back and re-read.",
+        "key_phrase": "How would I explain this without using technical words?",
+        "when": "After reading a book chapter or studying a complex concept.",
+        "why": "Jargon masks poor understanding; simplifying forces your brain to build clear mental models.",
+        "example": "Instead of saying 'we leverage asynchronous API calls', say 'we ask the server for data and keep working while we wait for the reply.'",
+        "mistake": "Re-reading highlighted textbook pages repeatedly without testing self-recall."
+      },
+      "ar": {
+        "title": "اختبر فهمك بتدريسه لطفل عنده 10 سنين",
+        "hook": "بتحس إنك فاهم الموضوع كويس، لحد ما حد يسألك سؤال بسيط تلاقي دماغك وقفت ومانتش عارف تشرح.",
+        "action": "اكتب الشرح بأبسط كلمات ممكنة من غير أي مصطلحات معقدة كأنك بتشرح لطفل. الحتة اللي تعطل فيها، ارجع ادرسها تاني.",
+        "key_phrase": "إزاي أشرح ده من غير ما استخدم كلمات معقدة؟",
+        "when": "بعد ما تقرأ فصل في كتاب أو تدرس موضوع صعب.",
+        "why": "المصطلحات الكبيرة بتغطي على نقط الضعف في الفهم، وتبسيط الفكرة بيجبر عقلك يرتب المعلومات صح.",
+        "example": "بدل ما تقول 'إحنا بننفذ عمليات غير متزامنة'، قول 'إحنا بنطلب البيانات ونفضل شغالين لحد ما الرد يوصل'.",
+        "mistake": "إعادة قراءة الكلام المظلل بالهايلايتر وخلاص من غير ما تختبر نفسك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You just read a dense article about blockchain. What is the best way to verify you truly understand it?",
+          "options": [
+            "Highlight the key buzzwords and read them 3 times.",
+            "Write a 3-sentence summary of blockchain using simple everyday analogies.",
+            "Memorize the exact Wikipedia definition.",
+            "Share the article on LinkedIn with a generic caption."
+          ],
+          "explanation": "Translating complex ideas into plain language forces you to identify missing gaps in your understanding."
+        },
+        "ar": {
+          "question": "قرأت مقال معقد عن البلوكشين. إيه أفضل طريقة تتأكد بيها إنك فهمته بجد؟",
+          "options": [
+            "تظلل الكلمات الصعبة وتقرأها 3 مرات.",
+            "تكتب ملخص من 3 جمل بيشرح البلوكشين بأمثلة بسيطة من الحياة اليومية.",
+            "تحفظ التعريف النظري زي ما هو بالضبط.",
+            "تشير المقال على لينكد إن وتكتب كلمتين وخلاص."
+          ],
+          "explanation": "تحويل المفاهيم المعقدة للغة بسيطة بيجبرك تكتشف الحتت اللي انت مش فاهمها كويس."
+        }
+      }
+    },
+    {
+      "id": "2026-12-26_meetings_parking-lot-technique",
+      "created_at": "2026-12-26T12:37:33.722936+00:00",
+      "topic": "meetings",
+      "tags": [
+        "meetings",
+        "productivity",
+        "time-management",
+        "facilitation"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use a parking lot to stop meeting tangents",
+        "hook": "Your 30-minute meeting is at minute 25, and two colleagues are arguing about a detail nobody else cares about.",
+        "action": "Intercept off-topic debates immediately by creating a visible 'Parking Lot' list for unrelated ideas to address later.",
+        "key_phrase": "That's a great point—let's put it in the parking lot so we stick to today's main goal.",
+        "when": "When a participant derails a meeting with an off-topic question or debate.",
+        "why": "It acknowledges the speaker's idea without letting it hijack everyone else's time.",
+        "example": "Sarah: 'Wait, should we redesign the app icon too?' Facilitator: 'Important point, Sarah! I'm adding icon redesign to our Parking Lot for Friday.'",
+        "mistake": "Letting off-topic debates run wild or rudely dismissing someone's point without capturing it."
+      },
+      "ar": {
+        "title": "استخدم \"الجراج\" عشان تمنع التوهان في الاجتماعات",
+        "hook": "الاجتماع مدته نص ساعة وفي الدقيقة 25 تلاقي اتنين بيتخانقوا في تفصيلة محدش مهتم بيها غيرهم.",
+        "action": "اقطع النقاشات الجانبية فوراً واقترح تحطوا الفكرة الفرعية في قائمة \"الجراج\" للنقاش في وقت تاني.",
+        "key_phrase": "نقطة ممتازة، تعال نحطها في الجراج عشان نلتزم بأجندة النهاردة ونرجع لها بعدين.",
+        "when": "لما تلاقي حد دخل في موضوع جانبي ملوش علاقة بأهداف الاجتماع.",
+        "why": "الطريقة دي بتحترم رأي الشخص ومن غير ما تضيع وقت بقية المجموعه.",
+        "example": "سارة: 'لحظة، هو إحنا المفروض نغير شكل الأيقونة كمان؟' الميسر: 'نقطة مهمة يا سارة! هسجل تعديل الأيقونة في الجراج ونناقشها يوم الجمعة.'",
+        "mistake": "تسيب الناس تسرح في مواضيع جانبية أو تقطع كلامهم بقلة ذوق من غير ما تسجل نقطتهم."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "In a strategy meeting, a colleague starts arguing about server hardware pricing. What should you do?",
+          "options": [
+            "Let them argue for 15 minutes to be polite.",
+            "Tell them sharply that nobody cares about hardware right now.",
+            "Acknowledge the topic and add it to a 'Parking Lot' note to review later.",
+            "Cancel the meeting entirely."
+          ],
+          "explanation": "The Parking Lot technique captures valuable off-topic points without derailing the immediate agenda."
+        },
+        "ar": {
+          "question": "في اجتماع استراتيجية، زميل بدأ يتكلم وينقاش في أسعار السيرفرات والتفاصيل الفنية. تعمل إيه؟",
+          "options": [
+            "تسيبهم يتناقشوا 15 دقيقة عشان الذوق.",
+            "تقول له بحدة إن محدش مهتم بالسيرفرات دلوقتي.",
+            "تعترف بأهمية النقطة وتكتبها في قائمة 'الجراج' عشان تتراجع في وقت منفصل.",
+            "تلغي الاجتماع خالص."
+          ],
+          "explanation": "تقنية الجراج بتحفظ الفكرة الفرعية من غير ما تضيع الهدف الأساسي من الاجتماع الحالي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-26_money_impulse-buy-pause",
+      "created_at": "2026-12-26T12:37:33.722936+00:00",
+      "topic": "money",
+      "tags": [
+        "money",
+        "budgeting",
+        "psychology",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "The 24-hour cooling rule for impulse purchases",
+        "hook": "You see a sleek gadget on sale, buy it instantly, and two weeks later it gathers dust on your desk.",
+        "action": "Delay any non-essential purchase over your set limit (e.g., $50) for exactly 24 hours before checking out.",
+        "key_phrase": "I'll leave this in my cart and check back tomorrow at this exact time.",
+        "when": "Whenever you feel an urgent impulse to buy something online or in a store.",
+        "why": "Shopping triggers a temporary dopamine rush; waiting 24 hours lets your rational brain regain control.",
+        "example": "You add a $120 smartwatch to your cart at midnight. You set a timer for midnight tomorrow. By next night, the excitement faded and you delete it.",
+        "mistake": "Buying immediately because of fear of missing out on a limited-time discount."
+      },
+      "ar": {
+        "title": "قاعدة الـ 24 ساعة للسيطرة على الشراء العاطفي",
+        "hook": "تشوف جهاز شكله حلو عليه خصم، تشتريه في ساعتها، وبعد أسبوعين تلاقيه مرمي على المكتب ومحدش بيلمسه.",
+        "action": "أي حاجة مش أساسية سعرها يعدي مبلغ معين، أخر شرائها بالضبط 24 ساعة قبل ما تدفع.",
+        "key_phrase": "هسيبها في السلة وهبص عليها بكرة في نفس الوقت.",
+        "when": "لما تحس برغبة مفاجئة ومستعجلة إنك تشتري حاجة أونلاين أو من المحل.",
+        "why": "التسوق بيفرز دوبامين بيحسسك بإلحاح وهمي، والـ 24 ساعة بتدي فرصة لعقلك المنطقي يرجع يتحكم.",
+        "example": "ضفت ساعة سمارت بـ 2000 جنيه في السلة الساعة 12 بالليل. ظبطت تايمر لـ 12 بالليل بكرة. بكرة جيت لقيت الحماس قل وخلاص مش محتاجها.",
+        "mistake": "الشراء الفوري بسبب الخوف إن الخصم يفوتك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You spot a designer jacket on sale for 40% off and feel a strong urge to click 'Buy Now'. What is the smartest move?",
+          "options": [
+            "Save it in your cart and wait 24 hours before deciding.",
+            "Buy it right away before the stock runs out.",
+            "Ask 5 friends on WhatsApp if they like the color.",
+            "Buy two jackets to get free shipping."
+          ],
+          "explanation": "A 24-hour delay breaks the immediate dopamine trigger and tests whether you genuinely need the item."
+        },
+        "ar": {
+          "question": "شفت جاكيت ماركة عليه خصم 40% وحسيت برغبة قوية إنك تشتري فورا. إيه أذكى تصرف؟",
+          "options": [
+            "تسيبه في السلة وتستنى 24 ساعة قبل ما تاخد القرار.",
+            "تشتريه في ساعتها قبل ما المخزون يخلص.",
+            "تسأل 5 من صحابك على الواتساب إيه رأيهم في اللون.",
+            "تشتري جاكيتين عشان تاخد شحن مجاني."
+          ],
+          "explanation": "انتظار 24 ساعة بيكسر اندفاع الدوبامين المؤقت وبيخليك تقيم احتیاجك الحقيقي للمنتج."
+        }
+      }
+    },
+    {
+      "id": "2026-12-26_psychology_ben-franklin-effect",
+      "created_at": "2026-12-26T12:37:33.722936+00:00",
+      "topic": "psychology",
+      "tags": [
+        "psychology",
+        "rapport",
+        "influence",
+        "relationships"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask for a tiny favor to build fast rapport",
+        "hook": "You want a distant coworker to like you, but non-stop compliments only get you cold nod responses.",
+        "action": "Ask them for a tiny, low-effort favor, such as borrowing a pen or asking for a quick book recommendation.",
+        "key_phrase": "Could I borrow your charger for 5 minutes? Yours is the only fast one here.",
+        "when": "When trying to warm up a relationship with someone who seems distant or standoffish.",
+        "why": "Cognitive dissonance forces their brain to justify helping you: 'I helped them, so I must like them.'",
+        "example": "Instead of flattering a senior lead, ask: 'Which podcast helped you most when learning SQL?' They feel valued and view you favorably.",
+        "mistake": "Showering someone with fake praise to try and gain their approval."
+      },
+      "ar": {
+        "title": "اطلب خدمة صغيرة عشان تكسب أي حد بسرعة",
+        "hook": "نفسك زميلك اللي معاملته جافة يحبك، وبقالك شهور بتجامل فيه وبرضه بيرد بنظرة باردة.",
+        "action": "اطلب منه خدمة بسيطة جداً ومش مكلفة، زي إنه يعيرك شاحن أو يوصيلك بكتاب قرأه.",
+        "key_phrase": "ممكن أستعير منك الشاحن 5 دقائق بعد إذنك؟",
+        "when": "لما تكون عايز تكسر الجليد مع حد معاملته معاك ناشفة أو رسمية بزيادة.",
+        "why": "التناقض المعرفي بيخلي عقله يبرر المساعدة: 'أنا ساعدته، يبقى أكيد أنا برتاح له'.",
+        "example": "بدل ما تبالغ في مجاملة مديرك، اسأله: 'إيه أكتر كتاب فادك لما بدأت في المجال؟' هيحس بتقدير وهيحب يساعدك.",
+        "mistake": "المبالغة في المجاملات الزائفة عشان تخليه يحبك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You want to build rapport with a new peer who seems quiet and reserved. Which action works best?",
+          "options": [
+            "Offer to complete their entire work project for them.",
+            "Give them three extravagant compliments on their outfit.",
+            "Avoid talking to them until they initiate.",
+            "Ask if you can borrow their notebook or ask for a quick recommendation."
+          ],
+          "explanation": "Asking for a small favor activates the Ben Franklin Effect, making the person subconsciously feel more warmly towards you."
+        },
+        "ar": {
+          "question": "عايز تبني علاقة كويسة مع زميل جديد هادي ومتحفظ. إيه أفضل تصرف؟",
+          "options": [
+            "تعرض عليه تعمل له شغله كله بداله.",
+            "تجامل لبسه بشدة 3 مرات في اليوم.",
+            "تتجنب الكلام معاه خالص لحد ما هو يبدأ.",
+            "تطلب منه يستعير منك كشكول أو تسأله عن ترشيح سريع لكتاب."
+          ],
+          "explanation": "طلب خدمة صغيرة بيشغل تأثير 'بنجامين فرانكلين'، وبيخلي الشخص يحس بشكل غير واع إنه بيحب يتعامل معاك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-26_sales_labeling-negative-emotions",
+      "created_at": "2026-12-26T12:37:33.722936+00:00",
+      "topic": "sales",
+      "tags": [
+        "sales",
+        "negotiation",
+        "objections",
+        "communication"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Label objections before the client brings them up",
+        "hook": "You know your price is higher than competitors, and you spend the whole pitch terrified they will bring it up.",
+        "action": "State the client's biggest hesitation upfront before they have a chance to use it as a surprise objection.",
+        "key_phrase": "You might be thinking our price looks higher than other options on the market...",
+        "when": "Presenting a proposal where you have an obvious weak spot (e.g., high price, long timeline).",
+        "why": "Calling out negative assumptions diffuses their emotional charge and instantly establishes transparency.",
+        "example": "'Before we start, you're probably worried our implementation takes 6 weeks instead of 2. Let me explain why that protects your data.'",
+        "mistake": "Hiding known weaknesses and hoping the client will not notice."
+      },
+      "ar": {
+        "title": "قول اعتراض العميل بنفسك قبل ما هو يقوله",
+        "hook": "عارف إن سعرك أعلى من السوق، وقاعد مرعوب طول العرض إن العميل يقولك في الآخر 'انتو غاليين أوى'.",
+        "action": "قول الاعتراض الواضح اللي شاغل بال العميل بصوت عالي قبل ما هو يطلعه في وشك.",
+        "key_phrase": "ممكن تكون بتفكر دلوقتي إن سعرنا شكله أعلى من باقي الناس في السوق...",
+        "when": "وانت بتعرض عرض سعر أو فكرة وعندك نقطة ضعف واضحة (زي السعر أو وقت التسليم).",
+        "why": "لما بتسمي المخاوف بنفسك، بتسحب القوة النفسية للاعتراض وبتظهر بمظهر الشخص الصادق والموثوق.",
+        "example": "'قبل ما نبدأ، غالباً بتفكروا ليه التنفيذ بياخد 6 أسابيع مش أسبوعين. خليني أقولكم إزاي ده بيحمي بياناتكم.'",
+        "mistake": "تخفي نقط الضعف وتدعي ربنا إن العميل ما ياخدش باله منها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You are selling software that is noticeably more expensive than your main rival. How should you frame the pitch?",
+          "options": [
+            "Never mention price until they ask for the invoice.",
+            "Bring up the high price first and explain why it reflects higher security and support.",
+            "Pretend your price is actually cheaper if you count 5-year ROI.",
+            "Lower your price immediately before they even complain."
+          ],
+          "explanation": "Proactively labeling the elephant in the room disarms the client's defense mechanisms and builds trust."
+        },
+        "ar": {
+          "question": "بتبيع برنامج سعره أغلى بوضوح من المنافس الرئيسي. إيه أفضل طريقة تفتح بيها الموضوع؟",
+          "options": [
+            "ماتجيبش سيرة السعر خالص لحد ما يطلبوا الفاتورة.",
+            "تبدأ بنفسك وتقول إن السعر أعلى وبتشرح ليه ده بيضمن أمان ودعم أكبر.",
+            "تدعي إن السعر أرخص لو حسبناها على مدار 5 سنين.",
+            "تخفض السعر من نفسك قبل ما هم يشتكوا أساساً."
+          ],
+          "explanation": "ذكر الاعتراض بنفسك مسبقاً بيكسر دفاعات العميل وبيجبره يشوفك شخص صريح وموثوق."
+        }
+      }
+    }
+  ]
+}
