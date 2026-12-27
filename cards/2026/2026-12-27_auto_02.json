@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-27_auto_02",
+  "created_at": "2026-12-27T12:52:19.359044+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-27_negotiation_trade-offs",
+      "created_at": "2026-12-27T12:52:19.359044+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "deals",
+        "pricing-strategy"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Never discount without removing a deliverable",
+        "hook": "A client asks for 20% off. Slashing your price instantly proves you were overcharging in the first place.",
+        "action": "Agree to their lower price, but immediately remove a corresponding deliverable or tighten payment terms to protect your margin.",
+        "key_phrase": "We can meet that budget. Which feature should we remove?",
+        "when": "When a prospect pushes for a discount before signing the contract.",
+        "why": "Unconditional price drops destroy credibility. Tying price directly to scope teaches clients that concessions cost something.",
+        "example": "Client: 'Can you do this for $4,000 instead of $5,000?' You: 'We can definitely hit $4,000. To do that, should we take out the weekend support or reduce revisions to one round?'",
+        "mistake": "Giving immediate discounts just to be liked, training the buyer to push for more."
+      },
+      "ar": {
+        "title": "متنزلش في السعر من غير ما تشيل قصاده شغل",
+        "hook": "العميل طلب منك خصم 20%؟ لو وافقت فوراً، أنت كده بتعترف إنك كنت مزود السعر ومشتغله من الأول.",
+        "action": "وافق عادي على ميزانية العميل الأقل، بس في نفس اللحظة شيل جزء موازي من الشغل أو اطلب ميزة تانية زي الدفع مقدماً.",
+        "key_phrase": "نقدر ننزل للميزانية دي، تحب نشيل أنهي ميزة قصادها؟",
+        "when": "أول ما العميل يطلب تخفيض في السعر قبل ما يمضي العقد.",
+        "why": "الخصم السريع المجاني بيضيع هيبتك، ويثبت للعميل إنك بتفاصل؛ ربط السعر بحجم الشغل بيحافظ على قيمتك.",
+        "example": "العميل: 'مفيش طريقة نخلص المشروع ده بـ 40 ألف بدل 50؟' أنت: 'نقدر نوصل للرقم ده! عشان نناسب الميزانية، نشيل الدعم الفني في الويك إند ولا نخلي التعديلات جولة واحدة؟'",
+        "mistake": "إنك تقدم تخفيض مباشر وسريع لمجرد إنك ترضي العميل وخايف الديل يطير."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A prospect says: 'Your $10,000 quote is out of budget, we can only pay $8,000.' What is your best response?",
+          "options": [
+            "We value this partnership, so I'll make an exception and accept $8,000.",
+            "We can make $8,000 work! Let's review the scope to see what we can take off the table.",
+            "Sorry, our rates are fixed and we never negotiate under any circumstances.",
+            "Can you do $9,000 if we split the difference?"
+          ],
+          "explanation": "Option B protects your value by linking price to scope. Option A damages your credibility by revealing your initial quote was flexible for no reason."
+        },
+        "ar": {
+          "question": "عميل قالك: 'العرض بتاعك بـ 100 ألف غالي، ميزانيتنا آخرهـا 80 ألف.' ترد بإيه؟",
+          "options": [
+            "عشان خاطر الشراكة دي، أنا هوافق استثنائياً على الـ 80 ألف.",
+            "نقدر نعمل ده بـ 80 ألف! تعال نراجع نطاق الشغل ونشوف إيه اللي نقدر نستغنى عنه.",
+            "للأسف أسعارنا ثابتة ومبنزلش قرش واحد لأي سبب.",
+            "طب إيه رأيك نقسم الفرق ونخليها 90 ألف؟"
+          ],
+          "explanation": "الإجابة التانية بتحمي قيمتك لأنها ربطت السعر بحجم الخدمة. الإجابة الأولى بتبين إنك كنت حاطط سعر وهمي ومبالغ فيه."
+        }
+      }
+    },
+    {
+      "id": "2026-12-27_persuasion_byaf-technique",
+      "created_at": "2026-12-27T12:52:19.359044+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "influence",
+        "communication"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 'But You Are Free' autonomy trigger",
+        "hook": "Tell someone what to do, and their brain resists. Tell them they have complete freedom, and they are twice as likely to agree.",
+        "action": "Make your request clearly, then explicitly state that they are entirely free to choose or decline.",
+        "key_phrase": "Obviously, you are completely free to say no.",
+        "when": "When pitching an idea, asking for a big favor, or closing a soft proposal.",
+        "why": "Humans experience psychological reactance when freedom feels threatened. Granting autonomy eliminates defensive walls.",
+        "example": "Pitch: 'I really think upgrading to the annual plan saves your team headache and cash, but obviously the choice is completely yours. Do you want to try it?'",
+        "mistake": "Backing people into a corner with high-pressure tactics that trigger instant skepticism."
+      },
+      "ar": {
+        "title": "ادي اللي قدامك حرية الرفض عشان يوافق",
+        "hook": "لما تجبر حد على حاجة مخه بيقاوم تلقائياً، بس لو أكدت له إنه حر يرفض، احتمالية موافقته بتزيد للضعف.",
+        "action": "اطلب طلبك أو اعرض فكرتك بوضوح، واختم بجملة صريحة إن القرار بتاعه تماماً ومن حقه يرفض براحته.",
+        "key_phrase": "طبعاً القرار كله في إيدك، وحقك الكامل ترفض.",
+        "when": "وأنت بتطلب خدمة تقيلة، أو بتعرض فكرة مشروع على مديرك أو عميلك.",
+        "why": "طبيعة البني آدم بيكره الإجبار؛ أول ما يحس إن حريته مش مهددة، دفاعاته النفسية بتقع وبيفكر بموضوعية.",
+        "example": "'أنا شايف إن الخطة السنوية هتوفر لفريقك وقت ومصاريف، بس طبعاً في الأول والآخر القرار يرجعلك تماماً، تحب نبدأ بيها؟'",
+        "mistake": "الزن والضغط العالي اللي بيحسس الطرف التاني إنه محشور في زاوية فيقفل منك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You want your colleague to cover a weekend shift. Which message is most persuasive?",
+          "options": [
+            "You owe me one from last month, so you need to take this shift.",
+            "Please say yes, you are the only one who can help me right now.",
+            "Could you cover my shift this Saturday? Totally fine if you can't, no pressure at all.",
+            "I already put your name down, let me know if there's any problem."
+          ],
+          "explanation": "Giving them full autonomy to say no removes psychological reactance, making them significantly more willing to say yes."
+        },
+        "ar": {
+          "question": "عايز زميلك ينزل مكانك نبطشية يوم السبت. أنهي طريقة طلب هي الأكثر إقناعاً؟",
+          "options": [
+            "أنت فاكر لما شيلت مكانك الشهر اللي فات؟ لازم تردها لي السبت ده.",
+            "أبوس إيدك وافق، مفيش حد غيرك يقدر يحل المشكلة دي دلوقتي.",
+            "تقدر تشيل مكاني السبت الجاي؟ وطبعاً لو مش مناسبك تماماً ومفيش أي ضغط خالص.",
+            "أنا بلغت المدير إنك نازل بدالي، عرفني بس لو عندك مانع."
+          ],
+          "explanation": "لما تديله مساحة حقيقية يرفض من غير إحراج، بتكسر الحاجز الدفاعي جواه وبتخليه يساعدك عن طيب خاطر."
+        }
+      }
+    },
+    {
+      "id": "2026-12-27_pricing_decoy-tier",
+      "created_at": "2026-12-27T12:52:19.359044+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "sales",
+        "business"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use an anchor tier to sell the middle package",
+        "hook": "People rarely buy the most expensive option, but seeing an expensive tier makes everything else look cheap.",
+        "action": "Present three options: a basic version, your target mid-tier, and a premium tier priced 2x higher with premium add-ons.",
+        "key_phrase": "Most clients find our Professional package hits the sweet spot.",
+        "when": "When structuring proposals, rate cards, or SaaS subscription pages.",
+        "why": "Extremeness aversion pushes buyers toward the safe middle option, while the top tier acts as a high reference price.",
+        "example": "Tier 1: $500 (Basic). Tier 2: $1,200 (Standard - Target). Tier 3: $3,500 (VIP). Buyers compare the $1,200 package against $3,500, making it feel like incredible value.",
+        "mistake": "Offering only one single flat price, forcing the client into a binary 'yes or no' decision."
+      },
+      "ar": {
+        "title": "حط باقة غالية في العرض عشان تبيع الباقة الوسط",
+        "hook": "نادراً ما حد بيشتري أغلى باقة، بس وجود خيار غالي جداً في العرض بيخلي السعر اللي في النص يبان لقطة.",
+        "action": "قدم دايماً تلات اختيارات: باقة أساسية، باقة وسط (دي اللي عايز تبيعها)، وباقة VIP سعرها عالي جداً.",
+        "key_phrase": "أغلب العملاء بيختاروا الباقة دي لأنها بتديك أعلى قيمة مقابل السعر.",
+        "when": "وأنت بتكتب عروض الأسعار (Proposals) أو بتبني باقات اشتراك لخدمتك.",
+        "why": "علم النفس بيوضح إن الناس بتهرب من الأطراف (الأرخص والأغلى) وبترتاح للحل الوسطي الآمن.",
+        "example": "باقة أساسية: 5,000 ج. باقة احترافية: 12,000 ج. باقة VIP شاملة: 35,000 ج. العميل هيشوف الـ 12 ألف معقولة جداً مقارنة بالـ 35 ألف.",
+        "mistake": "إنك تقدم سعر واحد بس، فتقلب البيعة في مخ العميل لقرار 'أشتري ولا مشتريش'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You want to sell your main consulting service for $3,000. How should you present your proposal tiers?",
+          "options": [
+            "Tier 1 at $1,500, Tier 2 at $3,000 (Target), Tier 3 at $7,500 with full custom access.",
+            "Only present the $3,000 offer so the client does not get confused.",
+            "Tier 1 at $2,800, Tier 2 at $2,900, Tier 3 at $3,000.",
+            "Tier 1 at $3,000 and Tier 2 at $3,200."
+          ],
+          "explanation": "A wide spread with an anchor at $7,500 makes the target $3,000 package feel like a reasonable, high-value middle choice."
+        },
+        "ar": {
+          "question": "عايز تبيع استشارتك بسعر 30 ألف جنيه وهو هدفك الأساسي. إزاي ترتب الباقات؟",
+          "options": [
+            "باقة أولى بـ 15 ألف، باقة تانية بـ 30 ألف (هدفك)، باقة تالتة بـ 75 ألف فيها خدمات مخصصة كاملة.",
+            "اعرض سعر الـ 30 ألف بس لوحده عشان متشتتش العميل.",
+            "باقة بـ 28 ألف، باقة بـ 29 ألف، باقة بـ 30 ألف.",
+            "باقة أولى بـ 30 ألف وباقة تانية بـ 32 ألف."
+          ],
+          "explanation": "وجود باقة مرتفعة بـ 75 ألف بيعمل مرساة (Anchor) في مخ العميل، فيحس إن باقة الـ 30 ألف متوازنة وقيمتها ممتازة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-27_productivity_5-minute-start",
+      "created_at": "2026-12-27T12:52:19.359044+00:00",
+      "topic": "productivity",
+      "tags": [
+        "productivity",
+        "habits",
+        "time-management"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 5-minute permission rule to break procrastination",
+        "hook": "Starting a massive task feels agonizing. Convincing yourself to work for only 300 seconds feels effortless.",
+        "action": "Set a timer for 5 minutes and tell yourself you are allowed to quit the moment it rings. No guilt.",
+        "key_phrase": "I'm only doing this for five minutes, then I can stop.",
+        "when": "When you are stuck procrastinating on a complex, boring, or intimidating project.",
+        "why": "Procrastination is emotional dread, not laziness. Once physical friction breaks, the Zeigarnik effect drives you to finish.",
+        "example": "Staring at a blank report for two days? Set a timer for 5 minutes just to write 3 ugly bullet points. 80% of the time, momentum keeps you writing for an hour.",
+        "mistake": "Waiting for inspiration or a large multi-hour block of free time before starting."
+      },
+      "ar": {
+        "title": "اكسر التسويف بقاعدة الـ 5 دقايق",
+        "hook": "البداية في شغل تقيل بتبقى كابوس، لكن لما تضحك على مخك وتقنعه إنك هتشتغل 300 ثانية بس، المقاومة بتختفي.",
+        "action": "شغل تايمر 5 دقايق، وادي لنفسك إذن كامل وصريح إنك تقفل وتقوم أول ما يرن لو مش طايق تكمل.",
+        "key_phrase": "أنا هشتغل خمس دقايق بس على الموضوع ده وبعدها هقفل.",
+        "when": "لما تلاقي نفسك عمال تسوف وتأجل في مهمة تقيلة أو تقرير ممل.",
+        "why": "التسويف مش كسل، ده خوف من حجم المهمة؛ أول ما تكسر عائق البداية، عقلك بيدخل في المود تلقائياً وبيحب يكمل اللي بدأه.",
+        "example": "بقالك يومين مأجل كتابة إيميل معقد؟ اضبط 5 دقايق واكتب حتى شوية نقط عشوائية. في أغلب المرات، هتدوس وتكمل نص ساعة شغل من غير ما تحس.",
+        "mistake": "إنك تفضل مستني 'الشغف' أو يفضالك 4 ساعات كاملين عشان تبدأ."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You have been dreading reviewing an 80-page contract. What is the most effective way to start?",
+          "options": [
+            "Block off an entire 6-hour Sunday session and force yourself to grind through it.",
+            "Wait until tomorrow morning when your mental energy is at its absolute peak.",
+            "Reward yourself with social media scrolling for an hour first to relax.",
+            "Set a 5-minute timer to read just the first 2 pages, with full permission to quit after."
+          ],
+          "explanation": "Option D eliminates the psychological friction of a massive task. Once you start, inertia usually carries you forward."
+        },
+        "ar": {
+          "question": "عندك مراجعة عقد من 80 صفحة وعمال تأجل فيه بقالك أسبوع. إيه أحسن خطوة تبدأ بيها؟",
+          "options": [
+            "تحجز يوم الجمعة 6 ساعات كاملين وتلزم نفسك تخلصه في قعدة واحدة.",
+            "تستنى بكرة الصبح عشان تكون في قمة طاقتك وتركيزك.",
+            "تفتح فيسبوك ساعة تكافئ نفسك الأول عشان تفصل.",
+            "تظبط تايمر 5 دقايق تقرأ صفحتين بس، ومعاك تصريح كامل توقف أول ما التايمر يرن."
+          ],
+          "explanation": "الخيار الأخير بيلغي الرعب النفسي من حجم العقد. أول ما تبدأ وتكسر الجمود، المخ بيتقبل الاستمرار بسهولة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-27_psychology_spotlight-effect",
+      "created_at": "2026-12-27T12:52:19.359044+00:00",
+      "topic": "psychology",
+      "tags": [
+        "psychology",
+        "mindset",
+        "public-speaking"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Beat meeting anxiety with the spotlight reality-check",
+        "hook": "You mispronounced a word in a meeting and replayed it in your head all day. In reality, nobody even registered it.",
+        "action": "When you make a minor mistake, do not over-apologize or highlight it; simply pause for one beat and continue your sentence.",
+        "key_phrase": "[Pause for 1 second, then continue speaking without apologizing]",
+        "when": "When you stumble over your words, blank on a slide, or drop a pen during a high-stakes presentation.",
+        "why": "The spotlight effect makes us assume everyone is analyzing our every move, when in reality people are busy thinking about themselves.",
+        "example": "You stumble on a budget slide: Instead of saying 'Oh gosh I'm so clumsy sorry guys,' pause, take a breath, and smoothly state: 'Moving to the Q3 projections, here are the numbers.'",
+        "mistake": "Over-apologizing for micro-mistakes, which draws everyone's attention directly to what they previously missed."
+      },
+      "ar": {
+        "title": "متلفتش النظر لغلطاتك الصغيرة في الاجتماعات",
+        "hook": "اتلجلجت في كلمة في ميتنج وقعدت تجلد نفسك طول اليوم؟ الحقيقة المريحة إن مفيش مخلوق ركز أو افتكر أصلاً.",
+        "action": "أول ما تغلط غلطة بسيطة وأنت بتتكلم، متعتذرش ومترتبكش؛ اسكت ثانية واحدة، خد نفس، وكمل كلامك عادي جداً.",
+        "key_phrase": "[سكتة لمدة ثانية واحدة، وتكمل كلامك من غير أي اعتذار]",
+        "when": "لما تتلخبط في كلمة أو تسقط منك نقطة وأنت بتعرض بريزنتيشن قدام ناس مهمة.",
+        "why": "ظاهرة 'تأثير كشاف النور' بتخلينا نتخيل إن كل العيون بتراقب هفواتنا، بينما الحقيقة كل واحد قاعد بيفكر في مشاكله هو.",
+        "example": "لخبطت في رقم وأنت بتشرح؟ بدل ما تقول: 'أنا آسف جداً يا جماعة ملخوم ومعلش مش مركز'، اسكت ثانية وكمل: 'الرقم الصحيح للربع التالت هو كذا، وننتقل للنقطة الجاية.'",
+        "mistake": "إنك تفضل تعتذر وتبين إحراجك، فتلفت نظر الحاضرين لغلطة مكانش حد واخد باله منها أصلاً."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You lose your train of thought for 3 seconds while presenting to senior leadership. What should you do?",
+          "options": [
+            "Say 'I'm so sorry, I'm really nervous today and didn't sleep well.'",
+            "Take a calm breath, glance at your notes, and continue calmly from the main point.",
+            "Make a self-deprecating joke about your terrible memory to ease tension.",
+            "Rush through the remaining slides at double speed to finish early."
+          ],
+          "explanation": "Pausing calmly looks intentional and authoritative. Apologizing turns a non-event into noticeable amateur behavior."
+        },
+        "ar": {
+          "question": "وأنت بتشرح قدام الإدارة العليا سكت فجأة 3 ثواني وتاهت منك الفكرة. تتصرف إزاي؟",
+          "options": [
+            "تقولهم: 'أنا آسف جداً، متوتر شوية ومنمتش كويس امبارح.'",
+            "تاخد نفس هادي، تبص بصة سريعة في نوتتك، وتكمل كلامك ببرود وثبات.",
+            "ترمي إفيه وتتريق على ذاكرتك الضعيفة عشان تكسر الإحراج.",
+            "تجري بسرعة الصاروخ في باقي السلايدات عشان تخلص وتستريح."
+          ],
+          "explanation": "السكتة الهادية بتبان للمستمع كأنها وقفة تأملية مقصودة واحترافية. كثرة الاعتذار هي اللي بتفضح ارتباكك."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-27_auto_01",
+  "created_at": "2026-12-27T12:43:44.596390+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-27_psychology_ben-franklin-effect",
+      "created_at": "2026-12-27T12:43:44.596390+00:00",
+      "topic": "psychology",
+      "tags": [
+        "persuasion",
+        "rapport",
+        "trust",
+        "psychology"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask for a Small Favor to Build Trust",
+        "hook": "Want a colleague who dislikes you to become your ally? Counterintuitively, don't do them a favor—ask them for one.",
+        "action": "Ask the person for a quick, low-effort piece of advice or small assistance that highlights their expertise.",
+        "key_phrase": "Could I get your quick advice on this section? You're great with this.",
+        "when": "When you need to break the ice with a cold or distant teammate.",
+        "why": "Cognitive dissonance forces their brain to justify helping you by deciding they must actually like you.",
+        "example": "Instead of offering help to a skeptical manager, say: 'Hey Mark, do you have 30 seconds to look at this chart? Your formatting is always spot on.'",
+        "mistake": "Overwhelming someone with favors trying to buy their goodwill."
+      },
+      "ar": {
+        "title": "اطلب خدمة صغيرة عشان تكسب ثقة أي حد",
+        "hook": "عايز زميل مش طايقك يبقى في صفك؟ الغريب إنك مش المفروض تعمل له خدمة.. اطلب منه هو خدمة!",
+        "action": "اطلب من الشخص نصيحة صغيرة جداً أو مساعدة سريعة بتعتمد على خبرته ومحتاجة دقيقة واحدة.",
+        "key_phrase": "ممكن أخد رأيك السريع في الجزئية دي؟ أنت شاطر فيها جداً.",
+        "when": "لما تكون عايز تكسر الجليد مع حد بارد معاك أو مش واثق فيك في الشغل.",
+        "why": "مخه بيعمل تنافر معرفي وبيقنع نفسه: 'أنا ساعدته، يبقى أكيد أنا بلطفه وبحبه'.",
+        "example": "بدل ما تقترح مساعدة على مديرك الشكاك، قول له: 'أستاذ أحمد، ممكن تبص 30 ثانية على الجدول ده؟ إخراجك للبيانات دايماً مظبوط.'",
+        "mistake": "إنك تفضل تحايل الشخص وتعمل له خدمات رايحة جاية عشان تكسب وده."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A senior developer seems skeptical of your work. How do you apply the Ben Franklin Effect?",
+          "options": [
+            "Buy them coffee every morning until they open up.",
+            "Offer to do their testing work so they rest.",
+            "Ask them for a 1-minute opinion on a specific code line.",
+            "Avoid talking to them until you finish your project."
+          ],
+          "explanation": "Asking for a small favor forces them to rationalize that they are helping you because they respect you, building rapport effortlessly."
+        },
+        "ar": {
+          "question": "مبرمج قديم معاك في الفريق معاملته جافة ومتشكك في شغلك. تطبق أسلوب بنجامين فرانكلين إزاي؟",
+          "options": [
+            "تشتري له قهوة كل يوم لحد ما يفك معاك.",
+            "تعرض عليه تعمل له شغله الصعب عشان يرتاح.",
+            "تطلب منه رأيه السريع في سطر كود محدد ياخد منه دقيقة.",
+            "تتجنب الكلام معاه خالص لحد ما تخلص مشروعك."
+          ],
+          "explanation": "طلب خدمة صغيرة بيخليه يبرر لنفسه إنه بيساعدك عشان بيقدرك، وده بيبني بينكم جسر تواصل بسرعة وبدون مجهود."
+        }
+      }
+    },
+    {
+      "id": "2026-12-27_business_decoy-pricing",
+      "created_at": "2026-12-27T12:43:44.596390+00:00",
+      "topic": "business",
+      "tags": [
+        "pricing",
+        "strategy",
+        "sales",
+        "business"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use a Decoy Tier to Boost Premium Sales",
+        "hook": "Why do cinema-goers almost always buy the largest popcorn? It is not an accident; it is an asymmetrical pricing decoy.",
+        "action": "Add an asymmetric third option close in price to your premium plan, but offering significantly less value.",
+        "key_phrase": "",
+        "when": "When structuring product tiers and attempting to nudge users to your highest margin offer.",
+        "why": "Humans struggle to calculate value in isolation, but easily spot relative bargains when an inferior option exists.",
+        "example": "Small Popcorn: $3. Medium: $6.50. Large: $7. Customers pick Large because for $0.50 more than Medium, it feels like a total steal.",
+        "mistake": "Only presenting two extreme choices (cheap vs. expensive) without an anchor for comparison."
+      },
+      "ar": {
+        "title": "استخدم الخيار الفخ عشان تبيع الباقة الأغلى",
+        "hook": "ليه معظم الناس بتشتري حجم الفشار الكبير في السينما؟ دي مش صدفة، ده فخ تسعير معمول بالمسطرة.",
+        "action": "ضيف خيار تالت سعره قريب جداً من السعر الغالي بس إمكانياته أقل بكتير عشان ينور القيمة العالية.",
+        "key_phrase": "",
+        "when": "لما تيجوا تحددوا أسعار خدماتكم وعايز تزود مبيعات أعتى باقة عندك.",
+        "why": "الناس مابتعرفش تقيم السعر مطلقاً، بس بياخدوا بالهم فوراً لما يقارنوا خيارين ببعض وتكون المقارنة لصالح السعر الأغلى.",
+        "example": "فشار صغير بـ 30ج. متوسط بـ 65ج. كبير بـ 70ج. الزبون بيشتري الكبير عشان حاسس إنه كسبان 5 جنيه وفر بين المتوسط والكبير!",
+        "mistake": "إنك تقدم خيارين بس (رخيص أوي وغالي أوي) من غير نقطة مقارنة تسحب الزبون."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You sell a SaaS tool. Basic is $10/mo and Enterprise is $50/mo. How do you create a decoy to boost Enterprise sales?",
+          "options": [
+            "Lower the Basic plan to $5/mo.",
+            "Add a Pro plan at $45/mo with half the features of Enterprise.",
+            "Raise Enterprise to $100/mo.",
+            "Remove the Basic plan completely."
+          ],
+          "explanation": "A $45 plan with half the benefits makes the $50 Enterprise plan look like an irresistible deal for just $5 more."
+        },
+        "ar": {
+          "question": "بتبيع برنامج. الباقة العادية بـ 100ج والاحترافية بـ 500ج. تعمل إيه عشان تبيع الاحترافية أكتر باستخدام الفخ؟",
+          "options": [
+            "تقلل الباقة العادية لـ 50ج.",
+            "تضيف باقة متوسطة بـ 450ج فيها نص مميزات الاحترافية.",
+            "ترفع الباقة الاحترافية لـ 1000ج.",
+            "تلغي الباقة العادية خالص."
+          ],
+          "explanation": "وجود باقة بـ 450ج بإمكانيات قليل بيخلي الباقة أبو 500ج تبان لقطة وبفرق 50ج بس بياخد كل حاجة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-27_career_the-brag-document",
+      "created_at": "2026-12-27T12:43:44.596390+00:00",
+      "topic": "career",
+      "tags": [
+        "career",
+        "promotion",
+        "productivity",
+        "management"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Maintain a Weekly Brag Sheet for Salary Reviews",
+        "hook": "When performance review time hits, do you freeze up trying to remember what you accomplished six months ago?",
+        "action": "Spend 5 minutes every Friday logging concrete metrics, resolved bugs, and positive feedback in a private document.",
+        "key_phrase": "Here is a summary of project impacts and positive stakeholder feedback I logged this quarter.",
+        "when": "Weekly during your routine wrap-up, and 2 weeks prior to performance or raise discussions.",
+        "why": "Recency bias makes bosses forget past efforts; cold facts eliminate emotional debate during compensation negotiations.",
+        "example": "During a review: 'Back in March, I automated report generation, saving the team 40 hours monthly, as documented here.'",
+        "mistake": "Relying on memory or assuming your manager remembers every wins you had."
+      },
+      "ar": {
+        "title": "اعمل ملف إنجازات عشان تاخد ترقية بسهولة",
+        "hook": "لما بييجي وقت التقييم السنوي، بتقعد تتفاجأ ومش فاكر انت عملت إيه من 6 شهور؟",
+        "action": "كل يوم جمعة، خد 5 دقائق وسجل الأرقام والإيميلات الإيجابية والمشاريع اللي خلصتها في ملف شخصي.",
+        "key_phrase": "ده ملخص سريع للأرقام والإيميلات الإيجابية اللي جمعتها على مدار الكوارتر اللي فات.",
+        "when": "أسبوعياً وأنت بتنهي شغلك، وبشكل خاص قبل ميعاد تقييم الأداء أو طلب الزيادة بأسبوعين.",
+        "why": "المدير بيفتكر بس آخر شهر (انحياز الحداثة)، والأرقام المكتوبة بتلغي أي كلام عاطفي عن استحقاقك للزيادة.",
+        "example": "في التقييم تقول: 'في شهر مارس اللي فات، أنا عملت سكربت وفر على الفريق 40 ساعة شغل يدوي شهرياً، وده مدون في الملف.'",
+        "mistake": "إنك تعتمد على ذاكرتك أو تستنى المدير هو اللي يفتكر لك إنجازاتك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Your annual review is next week and you want to justify a raise. What is the most effective approach?",
+          "options": [
+            "Present a documented log of quantifiable wins and client praise from throughout the year.",
+            "Tell your manager you need a raise because inflation has increased living costs.",
+            "Highlight only the big launch you completed last week.",
+            "Ask your colleagues to send emails to your manager praising you."
+          ],
+          "explanation": "A year-long paper trail of concrete impact removes memory bias and provides undeniable evidence of your value."
+        },
+        "ar": {
+          "question": "تقييمك السنوي الأسبوع الجاي وعايز تطلب زيادة. إيه أفضل تصرف؟",
+          "options": [
+            "تقدم ملف بالأرقام والإنجازات والإشادات اللي جمعتها على مدار السنة كلها.",
+            "تقول لمديرك إنك محتاج زيادة عشان أسعار المعيشة زادت عليك.",
+            "تركز بس على الشغلانة الكبيرة اللي سلمتها الأسبوع اللي فات.",
+            "تطلب من زمايلك يبعتوا إيميلات لمديرك يشكروا فيك."
+          ],
+          "explanation": "تقديم إثباتات ملموسة وموثقة على مدار السنة بيلغي نسين المدير وبيدي دليل قاطع على استحقاقك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-27_leadership_intent-based-delegation",
+      "created_at": "2026-12-27T12:43:44.596390+00:00",
+      "topic": "leadership",
+      "tags": [
+        "leadership",
+        "management",
+        "delegation",
+        "autonomy"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Replace 'What Should I Do?' with 'I Intend To...'",
+        "hook": "Tired of team members running to your desk with every minor issue, expecting step-by-step instructions?",
+        "action": "Require team members to state their proposed solution using the phrase 'I intend to...' before you approve or adjust.",
+        "key_phrase": "I intend to do X because of Y. Do you approve?",
+        "when": "Whenever a direct report comes to you with a non-emergency operational bottleneck.",
+        "why": "It forces employees to switch from passive order-seekers to active problem-solvers while retaining your authority.",
+        "example": "Employee: 'The client delayed feedback.' You: 'What do you intend to do?' Employee: 'I intend to send a reminder with a 24-hour deadline standard.'",
+        "mistake": "Handing out instant solutions immediately, creating learned helplessness."
+      },
+      "ar": {
+        "title": "حول فريقك من 'أعمل إيه؟' لـ 'أنا ناوي أعمل كذا'",
+        "hook": "تعبت من أفراد فريقك اللي بيجوا لك في كل صغيرة وكبيرة يسألوك تعمل إيه ومستنيين منك الخطوات؟",
+        "action": "اطلب منهم قبل ما يسألوك، يقولوا جملة 'أنا ناوي أعمل كذا...' ومعاها الحل المقترح بتاعهم.",
+        "key_phrase": "أنا ناوي أعمل كذا عشان السبب الفلاني، إيه رأيك؟",
+        "when": "لما حد من فريقك يجيلك بمشكلة عادية ومش طارئة وعايز حل.",
+        "why": "الطريقة دي بتجبر مخهم يتحول من متلقي أوامر لـ حلّال مشاكل، وفي نفس الوقت بتديك التحكم الأخير.",
+        "example": "الموظف: 'العميل تأخر في الرد'. أنت: 'ناوي تعمل إيه؟'. الموظف: 'أنا ناوي أبعت له تذكير مهلة 24 ساعة حسب اللائحة.'",
+        "mistake": "إنك تديهم الحل جاهز فوراً أول ما يسألوا، فتربي عندهم اتكالية كاملة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A team member asks: 'The supplier increased prices by 5%. What should I do?' How should a manager respond?",
+          "options": [
+            "Tell them to accept the price increase to save time.",
+            "Take over the negotiation yourself immediately.",
+            "Tell them to negotiate a 5% discount on the next order.",
+            "Ask: 'What do you intend to do about it?'"
+          ],
+          "explanation": "Asking what they intend to do shifts ownership of the solution to them, training critical thinking while maintaining final control."
+        },
+        "ar": {
+          "question": "حد من فريقك بيسألك: 'المورد غلا السعر 5%.. أعمل إيه؟' الرد الأفضل إيه كقائد؟",
+          "options": [
+            "تقول له وافق وخلاص عشان نخلص الوقت.",
+            "تاخد منه التفاوض وتكمله بنفسك فوراً.",
+            "تديه أمر مباشر يطلب خصم 5% المرة الجاية.",
+            "تسأله: 'أنت ناوي تعمل إيه في الموقف ده؟'"
+          ],
+          "explanation": "سؤالهم عن نيتهم بيحفزهم يفكروا في الحلول بنفسهم ويرفع عنك عبء التفاصيل، وبيعودهم على الاستقلالية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-27_learning_the-feynman-technique",
+      "created_at": "2026-12-27T12:43:44.596390+00:00",
+      "topic": "learning",
+      "tags": [
+        "learning",
+        "feynman",
+        "communication",
+        "skills"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Test True Understanding by Explaining to a Child",
+        "hook": "You think you understand a complex concept—until you try explaining it without industry jargon and instantly get stuck.",
+        "action": "Take a blank sheet and explain the concept using plain, everyday language as if teaching a 10-year-old.",
+        "key_phrase": "In simple terms, this concept works just like...",
+        "when": "When learning a complex new skill, framework, or technical topic.",
+        "why": "Jargon hides knowledge gaps. Forcing plain-language translation exposes weak links in your mental model.",
+        "example": "Instead of saying 'We use asynchronous event-driven architecture,' say 'It works like leaving a note in a mailbox instead of holding on the phone line.'",
+        "mistake": "Assuming familiarity with jargon equals genuine comprehension."
+      },
+      "ar": {
+        "title": "اختبر فهمك لأي موضوع صعب بطريقة فاينمان",
+        "hook": "فاكر نفسك فاهم الموضوع التقني ده كويس؟ جرب تشرحه لحد وتفرج إزاي هتتلخبط وتهبد مصطلحات معقدة!",
+        "action": "هات ورقة فاضية، واكتب اسم الفكرة، واشرحها بالبلدي خالص وبدون أي مصطلحات معقدة كأنك بتشرح لطفل عنده 10 سنين.",
+        "key_phrase": "بالبساطة كده، الفكرة دي شغال زاي بالضبط...",
+        "when": "لما تكون بتتعلم حاجة جديدة وصعبة، أو بتجهز عشان تشرح فكرة معقدة لحد.",
+        "why": "المصطلحات المعقدة بتستخبى وراها الفجوات اللي في فهمك، الشرح البسيط بيجبر مخك يفهم الجوهر بجد.",
+        "example": "بدل ما تقول 'إحنا بنستخدم معمارية غير متزامنة قائمة على الأحداث'، قول: 'زي لما ترمي جواب في البوسطة بدل ما تفضل مستني على التليفون.'",
+        "mistake": "إنك تفتكر نفسك فاهم الحاجة لمجرد إنك قريتها وعرفت شكل الكلمات."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You are learning blockchain technology. How do you apply the Feynman Technique to verify your mastery?",
+          "options": [
+            "Re-read the technical whitepaper three times.",
+            "Explain how it works to a non-tech friend using an analogy like a shared public notebook.",
+            "Memorize all the definitions of cryptography terms.",
+            "Write code for a blockchain network immediately."
+          ],
+          "explanation": "Explaining complex concepts using simple real-world analogies forces you to simplify and proves true conceptual mastery."
+        },
+        "ar": {
+          "question": "بتتعلم تقنية البلوك تشين. تطبق طريقة فاينمان إزاي عشان تتأكد إنك فاهمها صح؟",
+          "options": [
+            "تقرأ الكراسة التقنية للموضوع ثلاث مرات.",
+            "تشرح الفكرة لصاحبك اللي ملوش في التكنولوجيا بتشبيه بسيط زي كشكول الحسابات المفتوح للكل.",
+            "تحفظ التعريفات المعقدة بتاعة التشفير عن ظهر قلب.",
+            "تكتب كود برمجي للموضوع على طول."
+          ],
+          "explanation": "تبسيط المفاهيم المعقدة واستخدام تشبيهات من الحياة اليومية بيكشف الفجوات وبيأكد إنك فاهم الجوهر مش حافظ كلام."
+        }
+      }
+    }
+  ]
+}

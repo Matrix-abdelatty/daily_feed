@@ -1,5 +1,370 @@
 [
   {
+    "id": "2026-12-27_leadership_leader-speaks-last",
+    "number": 576,
+    "patch_number": 122,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "meetings",
+      "team-culture",
+      "bias-prevention"
+    ],
+    "created_at": "2026-12-27T12:57:52.505250+00:00",
+    "file": "cards/2026/2026-12-27_auto_03.json",
+    "en": {
+      "title": "Speak last in meetings to get honest ideas",
+      "hook": "The moment the leader gives their opinion, true brainstorming dies. Speak last, or your team will just echo your thoughts back to you.",
+      "key_phrase": "I have an opinion, but I want your unfiltered perspective first. Omar, walk us through how you would solve this."
+    },
+    "ar": {
+      "title": "خليك آخر واحد يتكلم في الاجتماع",
+      "hook": "أول ما المدير يقول رأيه في أول القعدة، الإبداع بيموت والكل بيهز راسه بالموافقة. اتكلم آخر واحد عشان تسمع الأفكار الحقيقية بدون مجاملة.",
+      "key_phrase": "أنا عندي رأي بس حابب أسمع تفكيركم إنتوا الأول من غير أي توجيه مني. يا عمر، شايف الحل إيه من وجهة نظرك؟"
+    }
+  },
+  {
+    "id": "2026-12-27_decision_making_two-way-door-test",
+    "number": 575,
+    "patch_number": 122,
+    "topic": "decision_making",
+    "level": "beginner",
+    "tags": [
+      "speed",
+      "frameworks",
+      "problem-solving"
+    ],
+    "created_at": "2026-12-27T12:57:52.505250+00:00",
+    "file": "cards/2026/2026-12-27_auto_03.json",
+    "en": {
+      "title": "Use the two-way door test to kill decision fatigue",
+      "hook": "Debating a landing page headline for three days kills company momentum. Categorize choices by reversibility, and decide in minutes.",
+      "key_phrase": "This is a two-way door decision. Let's pick option B today, launch, and revert if the metrics dip."
+    },
+    "ar": {
+      "title": "فرّق بين القرارات اللي ليها رجعة واللي مالهاش",
+      "hook": "لما تقعدوا ٣ أيام في اجتماع تختاروا عنوان إيميل أو لون زرار، إنتوا بتضيعوا سرعة البيزنس على الفاضي. اتعلم تفرق بين نوعين القرارات.",
+      "key_phrase": "ده قرار له رجعة، خلينا نجرّب الخيار ده النهاردة، ولو الأرقام منزلتش نكمل، لو منفعش نرجعه عادي."
+    }
+  },
+  {
+    "id": "2026-12-27_communication_label-and-silence",
+    "number": 574,
+    "patch_number": 122,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "conflict",
+      "active-listening",
+      "negotiation"
+    ],
+    "created_at": "2026-12-27T12:57:52.505250+00:00",
+    "file": "cards/2026/2026-12-27_auto_03.json",
+    "en": {
+      "title": "Label their unspoken emotion and shut your mouth",
+      "hook": "Defending yourself against an upset client only feeds their fire. Label their exact feeling, bite your tongue, and let them de-escalate.",
+      "key_phrase": "It feels like you're under intense pressure on this rollout and frustrated that our timing shifted."
+    },
+    "ar": {
+      "title": "سمّي مشاعر اللي قدامك واقفل بقك تماماً",
+      "hook": "دفاعك عن نفسك لما حد يكلمك وهو متعصب بيولع الموقف أكتر. سمّي شعوره الحقيقي بكلمة واضحة واسكت، وشوفه بيهدا إزاي.",
+      "key_phrase": "شكلك حاسس إنك مضغوط جداً في التسليم ده، وزعلان إن المواعيد اتغيرت فجأة."
+    }
+  },
+  {
+    "id": "2026-12-27_career_priority-tradeoff-script",
+    "number": 573,
+    "patch_number": 122,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "managing-up",
+      "workload",
+      "boundaries"
+    ],
+    "created_at": "2026-12-27T12:57:52.505250+00:00",
+    "file": "cards/2026/2026-12-27_auto_03.json",
+    "en": {
+      "title": "Use the priority trade-off script when overloaded",
+      "hook": "Saying 'I have too much work' sounds defensive and unhelpful. Framing it as a priority choice makes you look remarkably strategic.",
+      "key_phrase": "I can definitely take this on. To hit tomorrow's deadline, should I pause Project Alpha or deliver this new report first?"
+    },
+    "ar": {
+      "title": "رد بذكاء على مديرك لما يرمي عليك شغل فوق طاقتك",
+      "hook": "كلمة 'أنا عندي شغل كتير ومش ملاحق' بتبان شكوى وتذمر. لكن لما تخليه هو اللي يختار الأولويات، هتبان منظم ومحترف جداً.",
+      "key_phrase": "تمام أقدر أمسك دي، بس عشان ألحق أخلصها بكرة، تحب أوقف شغل على تقرير المبيعات ولا أخلص التقرير الأول؟"
+    }
+  },
+  {
+    "id": "2026-12-27_business_trojan-horse-offer",
+    "number": 572,
+    "patch_number": 122,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "sales-strategy",
+      "client-acquisition"
+    ],
+    "created_at": "2026-12-27T12:57:52.505250+00:00",
+    "file": "cards/2026/2026-12-27_auto_03.json",
+    "en": {
+      "title": "Sell a paid diagnostic before pitching a massive project",
+      "hook": "Pitching a $10,000 retainer to a cold lead triggers hesitation. Sell a $500 audit first, and they will ask you for the rest.",
+      "key_phrase": "Let's start with a focused diagnostic audit this week so you get clear data before committing to the full rollout."
+    },
+    "ar": {
+      "title": "بيع كشف المشكلة الأول بدل العقد الكبير",
+      "hook": "لما بتعرض مشروع بمية ألف جنيه على عميل جديد بيبدأ يماطل ويختفي. بيع له فحص مدفوع سريع، وهو بنفسه هيطلب يكمل المشروع.",
+      "key_phrase": "بدل ما نلتزم بمشروع كامل دلوقتي، تعال نعمل أوديت سريع الأسبوع ده يحدد المشاكل بالظبط وبعدها قرر براحتك."
+    }
+  },
+  {
+    "id": "2026-12-27_psychology_spotlight-effect",
+    "number": 571,
+    "patch_number": 121,
+    "topic": "psychology",
+    "level": "beginner",
+    "tags": [
+      "psychology",
+      "mindset",
+      "public-speaking"
+    ],
+    "created_at": "2026-12-27T12:52:19.359044+00:00",
+    "file": "cards/2026/2026-12-27_auto_02.json",
+    "en": {
+      "title": "Beat meeting anxiety with the spotlight reality-check",
+      "hook": "You mispronounced a word in a meeting and replayed it in your head all day. In reality, nobody even registered it.",
+      "key_phrase": "[Pause for 1 second, then continue speaking without apologizing]"
+    },
+    "ar": {
+      "title": "متلفتش النظر لغلطاتك الصغيرة في الاجتماعات",
+      "hook": "اتلجلجت في كلمة في ميتنج وقعدت تجلد نفسك طول اليوم؟ الحقيقة المريحة إن مفيش مخلوق ركز أو افتكر أصلاً.",
+      "key_phrase": "[سكتة لمدة ثانية واحدة، وتكمل كلامك من غير أي اعتذار]"
+    }
+  },
+  {
+    "id": "2026-12-27_productivity_5-minute-start",
+    "number": 570,
+    "patch_number": 121,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "habits",
+      "time-management"
+    ],
+    "created_at": "2026-12-27T12:52:19.359044+00:00",
+    "file": "cards/2026/2026-12-27_auto_02.json",
+    "en": {
+      "title": "Use the 5-minute permission rule to break procrastination",
+      "hook": "Starting a massive task feels agonizing. Convincing yourself to work for only 300 seconds feels effortless.",
+      "key_phrase": "I'm only doing this for five minutes, then I can stop."
+    },
+    "ar": {
+      "title": "اكسر التسويف بقاعدة الـ 5 دقايق",
+      "hook": "البداية في شغل تقيل بتبقى كابوس، لكن لما تضحك على مخك وتقنعه إنك هتشتغل 300 ثانية بس، المقاومة بتختفي.",
+      "key_phrase": "أنا هشتغل خمس دقايق بس على الموضوع ده وبعدها هقفل."
+    }
+  },
+  {
+    "id": "2026-12-27_pricing_decoy-tier",
+    "number": 569,
+    "patch_number": 121,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "sales",
+      "business"
+    ],
+    "created_at": "2026-12-27T12:52:19.359044+00:00",
+    "file": "cards/2026/2026-12-27_auto_02.json",
+    "en": {
+      "title": "Use an anchor tier to sell the middle package",
+      "hook": "People rarely buy the most expensive option, but seeing an expensive tier makes everything else look cheap.",
+      "key_phrase": "Most clients find our Professional package hits the sweet spot."
+    },
+    "ar": {
+      "title": "حط باقة غالية في العرض عشان تبيع الباقة الوسط",
+      "hook": "نادراً ما حد بيشتري أغلى باقة، بس وجود خيار غالي جداً في العرض بيخلي السعر اللي في النص يبان لقطة.",
+      "key_phrase": "أغلب العملاء بيختاروا الباقة دي لأنها بتديك أعلى قيمة مقابل السعر."
+    }
+  },
+  {
+    "id": "2026-12-27_persuasion_byaf-technique",
+    "number": 568,
+    "patch_number": 121,
+    "topic": "persuasion",
+    "level": "beginner",
+    "tags": [
+      "persuasion",
+      "influence",
+      "communication"
+    ],
+    "created_at": "2026-12-27T12:52:19.359044+00:00",
+    "file": "cards/2026/2026-12-27_auto_02.json",
+    "en": {
+      "title": "Use the 'But You Are Free' autonomy trigger",
+      "hook": "Tell someone what to do, and their brain resists. Tell them they have complete freedom, and they are twice as likely to agree.",
+      "key_phrase": "Obviously, you are completely free to say no."
+    },
+    "ar": {
+      "title": "ادي اللي قدامك حرية الرفض عشان يوافق",
+      "hook": "لما تجبر حد على حاجة مخه بيقاوم تلقائياً، بس لو أكدت له إنه حر يرفض، احتمالية موافقته بتزيد للضعف.",
+      "key_phrase": "طبعاً القرار كله في إيدك، وحقك الكامل ترفض."
+    }
+  },
+  {
+    "id": "2026-12-27_negotiation_trade-offs",
+    "number": 567,
+    "patch_number": 121,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "deals",
+      "pricing-strategy"
+    ],
+    "created_at": "2026-12-27T12:52:19.359044+00:00",
+    "file": "cards/2026/2026-12-27_auto_02.json",
+    "en": {
+      "title": "Never discount without removing a deliverable",
+      "hook": "A client asks for 20% off. Slashing your price instantly proves you were overcharging in the first place.",
+      "key_phrase": "We can meet that budget. Which feature should we remove?"
+    },
+    "ar": {
+      "title": "متنزلش في السعر من غير ما تشيل قصاده شغل",
+      "hook": "العميل طلب منك خصم 20%؟ لو وافقت فوراً، أنت كده بتعترف إنك كنت مزود السعر ومشتغله من الأول.",
+      "key_phrase": "نقدر ننزل للميزانية دي، تحب نشيل أنهي ميزة قصادها؟"
+    }
+  },
+  {
+    "id": "2026-12-27_psychology_ben-franklin-effect",
+    "number": 566,
+    "patch_number": 120,
+    "topic": "psychology",
+    "level": "intermediate",
+    "tags": [
+      "persuasion",
+      "rapport",
+      "trust",
+      "psychology"
+    ],
+    "created_at": "2026-12-27T12:43:44.596390+00:00",
+    "file": "cards/2026/2026-12-27_auto_01.json",
+    "en": {
+      "title": "Ask for a Small Favor to Build Trust",
+      "hook": "Want a colleague who dislikes you to become your ally? Counterintuitively, don't do them a favor—ask them for one.",
+      "key_phrase": "Could I get your quick advice on this section? You're great with this."
+    },
+    "ar": {
+      "title": "اطلب خدمة صغيرة عشان تكسب ثقة أي حد",
+      "hook": "عايز زميل مش طايقك يبقى في صفك؟ الغريب إنك مش المفروض تعمل له خدمة.. اطلب منه هو خدمة!",
+      "key_phrase": "ممكن أخد رأيك السريع في الجزئية دي؟ أنت شاطر فيها جداً."
+    }
+  },
+  {
+    "id": "2026-12-27_learning_the-feynman-technique",
+    "number": 565,
+    "patch_number": 120,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "learning",
+      "feynman",
+      "communication",
+      "skills"
+    ],
+    "created_at": "2026-12-27T12:43:44.596390+00:00",
+    "file": "cards/2026/2026-12-27_auto_01.json",
+    "en": {
+      "title": "Test True Understanding by Explaining to a Child",
+      "hook": "You think you understand a complex concept—until you try explaining it without industry jargon and instantly get stuck.",
+      "key_phrase": "In simple terms, this concept works just like..."
+    },
+    "ar": {
+      "title": "اختبر فهمك لأي موضوع صعب بطريقة فاينمان",
+      "hook": "فاكر نفسك فاهم الموضوع التقني ده كويس؟ جرب تشرحه لحد وتفرج إزاي هتتلخبط وتهبد مصطلحات معقدة!",
+      "key_phrase": "بالبساطة كده، الفكرة دي شغال زاي بالضبط..."
+    }
+  },
+  {
+    "id": "2026-12-27_leadership_intent-based-delegation",
+    "number": 564,
+    "patch_number": 120,
+    "topic": "leadership",
+    "level": "advanced",
+    "tags": [
+      "leadership",
+      "management",
+      "delegation",
+      "autonomy"
+    ],
+    "created_at": "2026-12-27T12:43:44.596390+00:00",
+    "file": "cards/2026/2026-12-27_auto_01.json",
+    "en": {
+      "title": "Replace 'What Should I Do?' with 'I Intend To...'",
+      "hook": "Tired of team members running to your desk with every minor issue, expecting step-by-step instructions?",
+      "key_phrase": "I intend to do X because of Y. Do you approve?"
+    },
+    "ar": {
+      "title": "حول فريقك من 'أعمل إيه؟' لـ 'أنا ناوي أعمل كذا'",
+      "hook": "تعبت من أفراد فريقك اللي بيجوا لك في كل صغيرة وكبيرة يسألوك تعمل إيه ومستنيين منك الخطوات؟",
+      "key_phrase": "أنا ناوي أعمل كذا عشان السبب الفلاني، إيه رأيك؟"
+    }
+  },
+  {
+    "id": "2026-12-27_career_the-brag-document",
+    "number": 563,
+    "patch_number": 120,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "career",
+      "promotion",
+      "productivity",
+      "management"
+    ],
+    "created_at": "2026-12-27T12:43:44.596390+00:00",
+    "file": "cards/2026/2026-12-27_auto_01.json",
+    "en": {
+      "title": "Maintain a Weekly Brag Sheet for Salary Reviews",
+      "hook": "When performance review time hits, do you freeze up trying to remember what you accomplished six months ago?",
+      "key_phrase": "Here is a summary of project impacts and positive stakeholder feedback I logged this quarter."
+    },
+    "ar": {
+      "title": "اعمل ملف إنجازات عشان تاخد ترقية بسهولة",
+      "hook": "لما بييجي وقت التقييم السنوي، بتقعد تتفاجأ ومش فاكر انت عملت إيه من 6 شهور؟",
+      "key_phrase": "ده ملخص سريع للأرقام والإيميلات الإيجابية اللي جمعتها على مدار الكوارتر اللي فات."
+    }
+  },
+  {
+    "id": "2026-12-27_business_decoy-pricing",
+    "number": 562,
+    "patch_number": 120,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "strategy",
+      "sales",
+      "business"
+    ],
+    "created_at": "2026-12-27T12:43:44.596390+00:00",
+    "file": "cards/2026/2026-12-27_auto_01.json",
+    "en": {
+      "title": "Use a Decoy Tier to Boost Premium Sales",
+      "hook": "Why do cinema-goers almost always buy the largest popcorn? It is not an accident; it is an asymmetrical pricing decoy.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "استخدم الخيار الفخ عشان تبيع الباقة الأغلى",
+      "hook": "ليه معظم الناس بتشتري حجم الفشار الكبير في السينما؟ دي مش صدفة، ده فخ تسعير معمول بالمسطرة.",
+      "key_phrase": ""
+    }
+  },
+  {
     "id": "2026-12-26_leadership_intent-based-delegation-35",
     "number": 561,
     "patch_number": 119,

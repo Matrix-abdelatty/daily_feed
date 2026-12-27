@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-27_auto_03",
+  "created_at": "2026-12-27T12:57:52.505250+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-27_business_trojan-horse-offer",
+      "created_at": "2026-12-27T12:57:52.505250+00:00",
+      "topic": "business",
+      "tags": [
+        "pricing",
+        "sales-strategy",
+        "client-acquisition"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Sell a paid diagnostic before pitching a massive project",
+        "hook": "Pitching a $10,000 retainer to a cold lead triggers hesitation. Sell a $500 audit first, and they will ask you for the rest.",
+        "action": "Carve out your discovery phase into a standalone, paid, fixed-scope audit. Deliver immediate findings, then offer implementation.",
+        "key_phrase": "Let's start with a focused diagnostic audit this week so you get clear data before committing to the full rollout.",
+        "when": "A prospective client likes your solution but freezes when facing a large, multi-month contract proposal.",
+        "why": "It shrinks purchase friction. Once money changes hands and you deliver value, you become an existing trusted vendor rather than a risky gamble.",
+        "example": "\"A six-month revamp feels like a leap right now. Why not do our 3-day database health audit for $400? You get the roadmap whether you hire us or not.\" The client signed within hours.",
+        "mistake": "Demanding a long-term contract immediately from an anxious lead instead of giving them a low-risk stepping stone."
+      },
+      "ar": {
+        "title": "بيع كشف المشكلة الأول بدل العقد الكبير",
+        "hook": "لما بتعرض مشروع بمية ألف جنيه على عميل جديد بيبدأ يماطل ويختفي. بيع له فحص مدفوع سريع، وهو بنفسه هيطلب يكمل المشروع.",
+        "action": "جزّء مرحلة الاستكشاف وخليها تقرير فحص مدفوع ومحدد بسعر بسيط. سلّمه النتيجة وخطة العلاج، وبعدها اعرض عليه تنفذها.",
+        "key_phrase": "بدل ما نلتزم بمشروع كامل دلوقتي، تعال نعمل أوديت سريع الأسبوع ده يحدد المشاكل بالظبط وبعدها قرر براحتك.",
+        "when": "لما تلاقي العميل معجب بفكرتك بس متردد وخايف يمضي عقد كبير بمبلغ ضخم.",
+        "why": "العميل بيخاف من المخاطرة. أول ما يدفعلك رقم صغير ويشوف شطارتك، بيتحول من مشتري قلقان لشخص واثق فيك ومستعد يكمل.",
+        "example": "\"عقد 6 شهور يعتبر التزام كبير في الأول. إيه رأيك نعمل فحص شامل للسيستم بـ 5000 جنيه الأول؟ هتاخد التقرير كامل سواء كملت معانا أو لا.\" العميل وافق في نفس اليوم.",
+        "mistake": "إنك تضغط عليه يمضي عقد سنوي ضخم من أول قعدة وهو لسه مجربكش ولا واثق فيك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A prospect wants your corporate training program but hesitates at the $8,000 price. What should you do?",
+          "options": [
+            "Cut your total price by 30% immediately to close them before they walk away.",
+            "Offer a paid, half-day discovery workshop that maps their team's skills and delivers an action plan.",
+            "Offer the entire training program completely free with a promise they pay later if they like it.",
+            "Send them an automated follow-up email every two days reminding them of the deadline."
+          ],
+          "explanation": "A small, paid diagnostic workshop lowers commitment barrier and proves your value without eroding your margins through sudden discounts."
+        },
+        "ar": {
+          "question": "عميل محتاج كورس تدريب لشركته بس متردد جداً وخايف يدفع الـ 50 ألف جنيه المطلوبة. تتصرف إزاي؟",
+          "options": [
+            "تنزل في السعر 30% فوراً عشان تلحقه قبل ما يغير رأيه ويمشي.",
+            "تعرض عليه ورشة عمل مدفوعة ليوم واحد تقيّم فيها أداء الفريق وتديله خطة تطوير واضحة.",
+            "تديله التدريب كامل ببلاش وتقوله ابقى ادفع بعدين لو الكورس عجبك.",
+            "تبعتله إيميل تذكير كل يومين عشان تزن عليه يوافق قبل نهاية الأسبوع."
+          ],
+          "explanation": "تقديم ورشة مدفوعة صغيرة بيكسر حاجز التردد ويثبت كفاءتك عملياً، من غير ما تحرق سعرك أو تخسر هيبتك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-27_career_priority-tradeoff-script",
+      "created_at": "2026-12-27T12:57:52.505250+00:00",
+      "topic": "career",
+      "tags": [
+        "managing-up",
+        "workload",
+        "boundaries"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the priority trade-off script when overloaded",
+        "hook": "Saying 'I have too much work' sounds defensive and unhelpful. Framing it as a priority choice makes you look remarkably strategic.",
+        "action": "Acknowledge the new request cheerfully, name your existing commitments, and ask your manager which project to pause.",
+        "key_phrase": "I can definitely take this on. To hit tomorrow's deadline, should I pause Project Alpha or deliver this new report first?",
+        "when": "Your manager assigns an urgent new task while your plate is already full of high-stakes deadlines.",
+        "why": "Managers often lose track of your current workload. Forcing a clear trade-off reveals constraints without you saying an aggressive 'no'.",
+        "example": "\"Boss: 'Need this audit deck done by 3 PM.' You: 'Understood. That means the quarterly budget draft will be delayed until Friday morning. Is that trade-off okay?' Boss: 'Good catch, keep the budget moving first.'\"",
+        "mistake": "Silently accepting every request, drowning in overwhelm, and missing deadlines across both assignments."
+      },
+      "ar": {
+        "title": "رد بذكاء على مديرك لما يرمي عليك شغل فوق طاقتك",
+        "hook": "كلمة 'أنا عندي شغل كتير ومش ملاحق' بتبان شكوى وتذمر. لكن لما تخليه هو اللي يختار الأولويات، هتبان منظم ومحترف جداً.",
+        "action": "وافق على الشغلانة الجديدة بمرونة، واذكر المهمة الأساسية اللي بتعملها، واسأله مين فيهم يتعطل عشان التانية تخلص.",
+        "key_phrase": "تمام أقدر أمسك دي، بس عشان ألحق أخلصها بكرة، تحب أوقف شغل على تقرير المبيعات ولا أخلص التقرير الأول؟",
+        "when": "أول ما مديرك يطلب منك شغلانة مستعجلة وإنت أصلاً غرقان في تسليمات مهمة مفيهاش تأخير.",
+        "why": "المديرين بيسقط منهم أوقات إنت شغال في إيه بالظبط. السؤال ده بيكشفله حقيقة وقتك من غير ما ترفض ولا تصدّر مشاكل.",
+        "example": "\"المدير: 'محتاج بريزنتيشن العملاء دي تخلص كمان ساعتين.' - 'تمام، ده معناه إن تسليم الميزانية هيتأخر لبكرة الصبح، موافق على الترتيب ده؟' - المدير: 'لا خلاص ركز في الميزانية الأول.'\"",
+        "mistake": "إنك تقول 'حاضر' وإنت ساكت ومضغوط، وفي الآخر تتأخر في كل الشغل وتتحمل النتيجة لوحدك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "Your boss assigns a surprise project due at 5 PM, but you are finishing an urgent client deliverable due at the same time. What is the best response?",
+          "options": [
+            "\"I can't do this. You gave me the other project first, so it's impossible.\"",
+            "Say \"Yes, no problem!\" and stay at the office until midnight trying to finish both.",
+            "\"Happy to handle this. Since the client delivery is also due at 5, which one should I prioritize today?\"",
+            "Ignore the new task until 4 PM, then send an email saying you ran out of time."
+          ],
+          "explanation": "Giving your manager the choice surfaces capacity realities diplomatically without refusing work or silently failing deadlines."
+        },
+        "ar": {
+          "question": "مديرك طلب منك شغلانة طارئة تتسلم الساعة 5، وإنت شغال في تقرير عميل مهم لازم يتسلم في نفس الميعاد. ترد بإيه؟",
+          "options": [
+            "\"مش هينفع خالص، إنت اللي مديني شغلانة العميل الأول ومش هلحق أعمل الاتنين.\"",
+            "تقوله \"تمام حاضر\" وتقعد سهران في المكتب لنص الليل تحاول تخلص الاتنين بالعافية.",
+            "\"تمام هعملها، بس بما إن تقرير العميل ميعاده الساعة 5 برضه، تحب أركز على مين فيهم الأول؟\"",
+            "تطنش الشغلانة الجديدة ولما تيجي الساعة 4 تقول له الوقت مساعفنيش."
+          ],
+          "explanation": "وضع الاختيار قدام المدير بيخليه يشوف الواقع من غير خناق أو صدام، وبيحميك من ضغط العمل وتأخير التسليمات."
+        }
+      }
+    },
+    {
+      "id": "2026-12-27_communication_label-and-silence",
+      "created_at": "2026-12-27T12:57:52.505250+00:00",
+      "topic": "communication",
+      "tags": [
+        "conflict",
+        "active-listening",
+        "negotiation"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Label their unspoken emotion and shut your mouth",
+        "hook": "Defending yourself against an upset client only feeds their fire. Label their exact feeling, bite your tongue, and let them de-escalate.",
+        "action": "Name the hidden frustration or pressure they are projecting using a neutral opener. Then remain completely quiet for at least four seconds.",
+        "key_phrase": "It feels like you're under intense pressure on this rollout and frustrated that our timing shifted.",
+        "when": "A counterpart enters a discussion angry, confrontational, or defensive.",
+        "why": "Accurately labeling an emotion deactivates the amygdala. Silence forces their brain to process the validation instead of building counter-arguments.",
+        "example": "\"Client: 'This whole process is a disorganized disaster!' Consultant: 'It seems like you feel unsupported and worried this will hurt your team's reputation.' [Consultant stayed silent for 5 seconds]. Client sighed: 'Yes, exactly. My VP is watching.'\"",
+        "mistake": "Arguing logistics and policy while the other party is riding an emotional adrenaline spike."
+      },
+      "ar": {
+        "title": "سمّي مشاعر اللي قدامك واقفل بقك تماماً",
+        "hook": "دفاعك عن نفسك لما حد يكلمك وهو متعصب بيولع الموقف أكتر. سمّي شعوره الحقيقي بكلمة واضحة واسكت، وشوفه بيهدا إزاي.",
+        "action": "استخدم جملة محايدة توصف بيها الضغط أو الزعل اللي عنده، وبعدها التزم الصمت التام لمدة 4 ثواني على الأقل من غير أي تبرير.",
+        "key_phrase": "شكلك حاسس إنك مضغوط جداً في التسليم ده، وزعلان إن المواعيد اتغيرت فجأة.",
+        "when": "أول ما تلاقي زميل أو عميل داخل فيك شمال ومتنرفز أو واخد موقف دفاعي حاد.",
+        "why": "تسمية المشاعر بدقة بتهدي مراكز الغضب في المخ. والسكوت بيجبره يستوعب كلامك ويحس إنه مفهوم بدل ما يفكر في رد يهاجمك بيه.",
+        "example": "\"العميل: 'الشغل ده فوضى وعك!' - الاستشاري: 'شكلك حاسس إن مفيش دعم كافي وخايف التأخير ده يأثر على شكلك قدام الإدارة.' (وسكت تماماً). العميل اتنفس براحة وقال: 'بصراحة أه، أنا في موقف حرج.'\"",
+        "mistake": "إنك تقاطعه وتدافع عن تفاصيل العقد والسياسات والشخص اللي قدامك في قمة غضبه ومشاعره سايقاه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A key partner storms into your office shouting: \"Your team failed to update me and ruined our launch!\" What is your best first move?",
+          "options": [
+            "\"It seems like you're feeling blindsided and worried this launch setback reflects poorly on you.\" (Then stay silent).",
+            "\"Actually, check your inbox. We sent you three detailed email updates last Tuesday.\"",
+            "\"Please lower your voice. Company policy requires professional behavior during discussions.\"",
+            "\"I'm so sorry! It's completely our fault, let me give you a full refund right now.\""
+          ],
+          "explanation": "Labeling their emotional trigger followed by dynamic silence defuses hostility fast. Arguing facts triggers defensiveness, while instantly groveling forfeits your standing."
+        },
+        "ar": {
+          "question": "شريكك في الشغل دخل عليك متعصب جداً وبيزعق: \"فريقك معبرنيش وضيعوا علينا إطلاق المشروع!\" تتصرف إزاي أول خطوة؟",
+          "options": [
+            "\"شكلك حاسس إنك اتفاجئت بالموقف، وخايف إن المشكلة دي تأثر على صورتك قدام الإدارة.\" (وتسكت خالص).",
+            "\"لو سمحت راجع إيميلك الأول، إحنا باعتينلك ٣ إيميلات بتفاصيل الموضوع يوم التلات.\"",
+            "\"وطي صوتك لو سمحت، قواعد الشغل هنا بتلزمنا نتكلم باحترام وهدوء.\"",
+            "\"أنا آسف جداً، الغلط كله عندنا وإحنا مستعدين نرجعلك كل فلوسك دلوقتي حالا!\""
+          ],
+          "explanation": "تسمية المشاعر مع الصمت التام بتمتص الغضب فوراً. الجدال بالحقائق بيزود العند، والاعتذار المبالغ فيه بيلبسك الغلط كله ويهز ثقتك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-27_decision_making_two-way-door-test",
+      "created_at": "2026-12-27T12:57:52.505250+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "speed",
+        "frameworks",
+        "problem-solving"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the two-way door test to kill decision fatigue",
+        "hook": "Debating a landing page headline for three days kills company momentum. Categorize choices by reversibility, and decide in minutes.",
+        "action": "Ask: 'If this choice backfires, can we reverse it in 48 hours for little cost?' If yes, decide immediately with roughly 70% certainty.",
+        "key_phrase": "This is a two-way door decision. Let's pick option B today, launch, and revert if the metrics dip.",
+        "when": "A group gets paralyzed debating low-consequence operational decisions or design details.",
+        "why": "Two-way door decisions carry low stakes. The cost of endless deliberation usually exceeds the cost of making a small, reversible error.",
+        "example": "\"The team argued for two hours whether to price a workshop at $49 or $59. The lead stepped in: 'This is a two-way door. We will run $49 this week, look at conversion, and adjust next Monday. Next topic.' Meeting wrapped in 2 minutes.\"",
+        "mistake": "Treating low-impact, reversible choices like permanent, one-way life commitments that require unanimous consensus."
+      },
+      "ar": {
+        "title": "فرّق بين القرارات اللي ليها رجعة واللي مالهاش",
+        "hook": "لما تقعدوا ٣ أيام في اجتماع تختاروا عنوان إيميل أو لون زرار، إنتوا بتضيعوا سرعة البيزنس على الفاضي. اتعلم تفرق بين نوعين القرارات.",
+        "action": "اسأل الفريق: 'لو القرار ده طلع غلط، نقدر نرجعه في 48 ساعة بتكلفة بسيطة؟' لو الإجابة آه، خدوا القرار فوراً في دقيقتين وبلاش مماطلة.",
+        "key_phrase": "ده قرار له رجعة، خلينا نجرّب الخيار ده النهاردة، ولو الأرقام منزلتش نكمل، لو منفعش نرجعه عادي.",
+        "when": "لما تلاقي المناقشات وقفت والناس عمالة تلف وتدور في تفاصيل عادية مش مصيرية.",
+        "why": "القرارات اللي ينفع ترجع فيها ملهاش مخاطرة كبيرة؛ تضييع الوقت والفلوس في كتر التفكير بيكلف أكتر بكتير من احتمالية الغلط وتصليحه.",
+        "example": "\"الفريق قعد ساعتين يتخانق هل سعر الورشة يبقى 500 ولا 600 جنيه. المدير دخل قال: 'ده قرار ليه رجعة. هننزلها بـ 500 الأسبوع ده ونقيس الإقبال، ولو محتاجين نرفع الأسبوع الجاي هنرفع. اللي بعده.' الاجتماع خلص في دقيقة.\"",
+        "mistake": "معاملة كل قرار صغير كأنه مصيري ولازم دراسات وموافقات وإجماع من كل الأطراف عشان يتحرك شبر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "Your product team has spent 90 minutes arguing over the background color of a newsletter signup banner. How should the team lead intervene?",
+          "options": [
+            "Commission a two-week user research study to interview 30 customers about their emotional reaction to colors.",
+            "Form a specialized sub-committee to produce a 10-page analysis of competitor color schemes.",
+            "Postpone the product launch until every single designer and developer reaches unanimous agreement.",
+            "Declare it a two-way door decision, select one option immediately, and monitor click-through data."
+          ],
+          "explanation": "Banner color changes take minutes to revert. Extensive research or debate on easily reversible choices drains momentum for zero added value."
+        },
+        "ar": {
+          "question": "فريق التطوير بقاله ساعة ونص بيتخانق على لون البانر بتاع الاشتراك في النشرة البريدية. قائد الفريق المفروض يتدخل إزاي؟",
+          "options": [
+            "يطلب دراسة بحثية مدتها أسبوعين ويقعد مع 30 عميل يسألهم عن انطباعهم النفسي عن الألوان.",
+            "يعمل لجنة مخصوصة تكتب تقرير من 10 صفحات يقارن ألوان الشركات المنافسة في السوق.",
+            "يأجل إطلاق النشرة البريدية لحد ما كل أعضاء الفريق يتفقوا بالإجماع على نفس اللون.",
+            "يوضح إنه قرار له رجعة ومفيش فيه مخاطرة، يختار لون فوراً، ويشوفوا أرقام التفاعل بعد يومين."
+          ],
+          "explanation": "تغيير لون البانر بياخد دقايق للتعديل لو منفعش. تضييع الوقت في نقاشات معقدة على قرار بسيط وسهل تغييره بيعطل الشغل على الفاضي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-27_leadership_leader-speaks-last",
+      "created_at": "2026-12-27T12:57:52.505250+00:00",
+      "topic": "leadership",
+      "tags": [
+        "meetings",
+        "team-culture",
+        "bias-prevention"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Speak last in meetings to get honest ideas",
+        "hook": "The moment the leader gives their opinion, true brainstorming dies. Speak last, or your team will just echo your thoughts back to you.",
+        "action": "Frame the problem clearly, ask junior team members to share their perspectives first, and withhold your own perspective until the end.",
+        "key_phrase": "I have an opinion, but I want your unfiltered perspective first. Omar, walk us through how you would solve this.",
+        "when": "Facilitating a problem-solving session, product review, or creative strategy meeting with your team.",
+        "why": "Authority bias makes subordinates discard contradictory insights to align with the boss. Speaking last creates psychological safety for raw, original solutions.",
+        "example": "\"Instead of opening with 'I think our retention drops because of onboarding', the VP said: 'Our retention is slipping. I will speak last—Nour, starting with you, what are the numbers telling you?' They uncovered a payment gateway flaw the VP never suspected.\"",
+        "mistake": "Pitching your favorite solution in the opening two minutes and then asking 'Does anyone have any thoughts?'"
+      },
+      "ar": {
+        "title": "خليك آخر واحد يتكلم في الاجتماع",
+        "hook": "أول ما المدير يقول رأيه في أول القعدة، الإبداع بيموت والكل بيهز راسه بالموافقة. اتكلم آخر واحد عشان تسمع الأفكار الحقيقية بدون مجاملة.",
+        "action": "اطرح المشكلة بس وسيب الحلول مفتوحة، وابدأ اسأل أصغر حد في التيم عن رأيه الأول. متقولش وجهة نظرك غير بعد ما الكل يخلص كلامه.",
+        "key_phrase": "أنا عندي رأي بس حابب أسمع تفكيركم إنتوا الأول من غير أي توجيه مني. يا عمر، شايف الحل إيه من وجهة نظرك؟",
+        "when": "في اجتماعات العصف الذهني أو لما تكونوا بتدوروا على حل لمشكلة صعبة ومش واضحة.",
+        "why": "رهبة منصب المدير بتخلي الموظف يخاف يقول فكرة مختلفة عشان يفضل في أمان. لما تسكت، بتديهم مساحة يقولوا أفكار حقيقية وجريئة مكنتش هتسمعها.",
+        "example": "\"بدل ما المدير يدخل يقول: 'أنا شايف العملاء بيهربوا عشان خدمة العملاء وحشة'، قال: 'نسبة العملاء بتقل، أنا هتكلم آخر واحد، يا نور ابدأي وقوليلنا شايفة الأرقام بتقول إيه؟' اكتشفوا إن المشكلة في بوابة الدفع وهو مكنش واخد باله خالص.\"",
+        "mistake": "إنك تبدأ الاجتماع برأيك وتقول: 'أنا شايف نعمل كذا وكذا، حد عنده أي تعليق؟' فتلاقي الكل بيقولك: 'تمام يا فندم فكرة ممتازة'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You are a team lead running a strategy session to fix a dropping conversion rate. How should you open the meeting?",
+          "options": [
+            "\"I believe the pricing page copy is our main issue. Let's go around the table to see if you agree.\"",
+            "\"Our conversion dropped 15%. I'll share my thoughts at the end. Layla, what patterns are you seeing in the logs?\"",
+            "\"Whoever brings the best idea in the next 10 minutes gets a cash bonus, so start pitching now.\"",
+            "Present a 20-slide deck outlining your complete step-by-step turnaround plan, then ask for a vote."
+          ],
+          "explanation": "Framing the problem and soliciting junior input before sharing your own opinion eliminates authority bias and invites genuine discovery."
+        },
+        "ar": {
+          "question": "إنت مدير فريق وعامل اجتماع لحل مشكلة انخفاض نسبة المبيعات الشهر ده. إزاي تبدأ الاجتماع صح؟",
+          "options": [
+            "\"أنا شايف إن المشكلة كلها في كلام صفحة البيع، خلينا نلف على الكل نشوف مين موافق ومين معترض.\"",
+            "\"المبيعات نزلت 15%. أنا هقول رأيي في الآخر، يا ليلى قوليلي إيه الملاحظات اللي طالعة معاكي في الأرقام؟\"",
+            "\"أحسن فكرة هسمعها في العشر دقايق الجاية صاحبها هياخد مكافأة كاش، وروني شطارتكم.\"",
+            "تعرض بريزنتيشن 20 سلايد فيها خطتك الكاملة لحل المشكلة وبعدين تطلب منهم يصوتوا عليها."
+          ],
+          "explanation": "عرض المشكلة بحيادية وسؤال الفريق الأول قبل ما تقول رأيك بيلغي مجاملة المدير وبيطلع أفكار حقيقية الفريق كان ممكن يخاف يقولها."
+        }
+      }
+    }
+  ]
+}
