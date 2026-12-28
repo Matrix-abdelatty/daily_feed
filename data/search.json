@@ -1,5 +1,371 @@
 [
   {
+    "id": "2026-12-28_sales_cost-of-inaction",
+    "number": 591,
+    "patch_number": 125,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "closing",
+      "persuasion"
+    ],
+    "created_at": "2026-12-28T16:01:39.508767+00:00",
+    "file": "cards/2026/2026-12-28_auto_03.json",
+    "en": {
+      "title": "Ask clients what happens if they do nothing",
+      "hook": "When a prospect says 'looks good, let me think about it,' they usually mean 'this isn't urgent enough.'",
+      "key_phrase": "If you decide not to change anything today, what does this problem cost you by next quarter?"
+    },
+    "ar": {
+      "title": "اسأل العميل: إيه اللي هيحصل لو مأخدتش قرار؟",
+      "hook": "لما العميل يقولك 'تمام، هفكر وأرجعلك'، في الغالب قصده 'الموضوع مش عاجل بالنسبة لي حالياً'.",
+      "key_phrase": "لو قررت ماتغيرش أي حاجة النهارده، المشكلة دي هتكلفك كام على الكوارتر الجاي؟"
+    }
+  },
+  {
+    "id": "2026-12-28_meetings_start-with-decision",
+    "number": 590,
+    "patch_number": 125,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "meetings",
+      "productivity",
+      "time-management"
+    ],
+    "created_at": "2026-12-28T16:01:39.508767+00:00",
+    "file": "cards/2026/2026-12-28_auto_03.json",
+    "en": {
+      "title": "Start meetings with the decision, not the updates",
+      "hook": "You spend 25 minutes listening to status updates, leaving 5 rushed minutes to decide the actual issue.",
+      "key_phrase": "We're here today to decide X. The background doc was sent earlier, so let's jump straight to the decision."
+    },
+    "ar": {
+      "title": "ابدأ الاجتماع بالقرار مش بالرغي",
+      "hook": "بتفضل قاعد 25 دقيقة تسمع تحديثات ملهاش لازمة، ويتبقالك 5 دقايق مستعجلة عشان تاخد قرار مهم؟",
+      "key_phrase": "إحنا هنا النهارده عشان نحدد X. الملف فيه التفاصيل اتبعت، يلا ندخل في القرار على طول."
+    }
+  },
+  {
+    "id": "2026-12-28_decision_making_ten-ten-ten-rule",
+    "number": 589,
+    "patch_number": 125,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "decision-making",
+      "emotional-intelligence",
+      "clarity"
+    ],
+    "created_at": "2026-12-28T16:01:39.508767+00:00",
+    "file": "cards/2026/2026-12-28_auto_03.json",
+    "en": {
+      "title": "Apply the 10/10/10 rule to break decision paralysis",
+      "hook": "Tough decisions trigger immediate emotional panic, making short-term discomfort feel like a catastrophe.",
+      "key_phrase": "How will I feel about this decision in 10 minutes? In 10 months? In 10 years?"
+    },
+    "ar": {
+      "title": "استخدم قاعدة 10/10/10 عشان تخلص من حيرة القرارات",
+      "hook": "القرارات الصعبة بتعمل توتر لحظي بيخلي الإحراج المؤقت يبان كأنه كارثة ملهاش حل.",
+      "key_phrase": "هكون حاسس بإيه بعد 10 دقايق؟ 10 شهور؟ 10 سنين؟"
+    }
+  },
+  {
+    "id": "2026-12-28_career_weekly-win-log",
+    "number": 588,
+    "patch_number": 125,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "career-growth",
+      "performance",
+      "documentation"
+    ],
+    "created_at": "2026-12-28T16:01:39.508767+00:00",
+    "file": "cards/2026/2026-12-28_auto_03.json",
+    "en": {
+      "title": "Maintain a weekly 5-minute achievement log",
+      "hook": "When performance review season arrives, you will forget 80% of the impact you created six months ago.",
+      "key_phrase": "This week: fixed checkout bug (saved $2k/day), onboarded 2 clients, streamlined weekly report."
+    },
+    "ar": {
+      "title": "اعمل مفكرة إنجازات أسبوعية مدتها 5 دقايق",
+      "hook": "وقت التقييم السنوي، هتكون نسيت 80% من الشغل الشديد اللي عملته من 6 شهور.",
+      "key_phrase": "الأسبوع ده: صلحت مشكلة الدفع (وفرنا 2000$ يومياً)، ودربت 2 موظفين جدد."
+    }
+  },
+  {
+    "id": "2026-12-28_business_premortem-routine",
+    "number": 587,
+    "patch_number": 125,
+    "topic": "business",
+    "level": "advanced",
+    "tags": [
+      "risk-management",
+      "strategy",
+      "execution"
+    ],
+    "created_at": "2026-12-28T16:01:39.508767+00:00",
+    "file": "cards/2026/2026-12-28_auto_03.json",
+    "en": {
+      "title": "Run a Premortem before launching any project",
+      "hook": "Post-mortems figure out why a project failed after damage is done. A pre-mortem prevents it entirely.",
+      "key_phrase": "Imagine it's 6 months from now and this launch tanked completely. What killed it?"
+    },
+    "ar": {
+      "title": "اعمل 'تحليل الفشل المسبق' قبل ما تبدأ أي مشروع",
+      "hook": "تحليل الفشل بعد المشروع بيعرفك السبب بعد فوات الأوان. لكن التحليل المسبق بيمنع الفشل من الأساس.",
+      "key_phrase": "تخيلوا إننا بعد 6 شهور والمشروع وقع خالص. إيه اللي موته؟"
+    }
+  },
+  {
+    "id": "2026-12-28_productivity_next-physical-action",
+    "number": 586,
+    "patch_number": 124,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "focus",
+      "procrastination",
+      "habits",
+      "task-management"
+    ],
+    "created_at": "2026-12-28T15:49:38.443589+00:00",
+    "file": "cards/2026/2026-12-28_auto_02.json",
+    "en": {
+      "title": "Break Paralysis with the Next Physical Action",
+      "hook": "Staring at 'Fix presentation' for 30 minutes and ending up on your phone? Your brain freezes because the task is too vague.",
+      "key_phrase": "What exact physical movement starts this task?"
+    },
+    "ar": {
+      "title": "اكسر التأجيل بـ 'أول حركة جسمانية'",
+      "hook": "بتفضل باصص لـ 'تخليص البريزينتيشن' وتلاقي نفسك مسكت الموبايل؟ مخك بيفرمل عشان المهمة مش واضحة.",
+      "key_phrase": "إيه أول حركة إيد هعملها عشان أفتح الشغلانة دي؟"
+    }
+  },
+  {
+    "id": "2026-12-28_productivity_if-then-implementation",
+    "number": 585,
+    "patch_number": 124,
+    "topic": "productivity",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "psychology",
+      "habits"
+    ],
+    "created_at": "2026-12-28T15:49:38.443589+00:00",
+    "file": "cards/2026/2026-12-28_auto_02.json",
+    "en": {
+      "title": "Crush Procrastination with 'If-Then' Rules",
+      "hook": "Saying 'I will write that report today' fails 80% of the time. Saying 'If it is 10 AM, then I open the document' works instantly.",
+      "key_phrase": "If it is 9:00 AM and I sit at my desk, then I will immediately write 3 lines of the proposal."
+    },
+    "ar": {
+      "title": "اخلص من التسويف بتكنيك 'لو حصل كذا.. هعمل كذا'",
+      "hook": "لما تقول 'أنا هكتب التقرير النهاردة' غالباً مش بتعمله. لكن لما تقول 'أول ما التايمر يجي 10، هفتح الوورد' بتنفذ فوراً.",
+      "key_phrase": "أول ما أقعد على مكتبي الساعة 9، هفتح على طول أكتب أول 3 سطور في العرض."
+    }
+  },
+  {
+    "id": "2026-12-28_pricing_anchor-premium-first",
+    "number": 584,
+    "patch_number": 124,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "sales",
+      "psychology"
+    ],
+    "created_at": "2026-12-28T15:49:38.443589+00:00",
+    "file": "cards/2026/2026-12-28_auto_02.json",
+    "en": {
+      "title": "Anchor High by Presenting Your Premium Tier First",
+      "hook": "Present your standard package first, and it feels expensive. Present your VIP tier first, and that same package looks like a bargain.",
+      "key_phrase": "We offer three packages, starting with our full end-to-end Enterprise package at $10,000."
+    },
+    "ar": {
+      "title": "حط أغلى سعر الأول عشان تخلي السعر العادي لقطة",
+      "hook": "لو عرضت الباقة العادية الأول، هيحسوها غالية. لو عرضت باقة الـ VIP الأول، نفس الباقة العادية هتبان ببلاش.",
+      "key_phrase": "عندنا 3 أنظمة للشغل، بنبدأ بالنظام الشامل وده تكلفته 10,000 دولار."
+    }
+  },
+  {
+    "id": "2026-12-28_negotiation_calibrated-how-question",
+    "number": 583,
+    "patch_number": 124,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "persuasion",
+      "sales"
+    ],
+    "created_at": "2026-12-28T15:49:38.443589+00:00",
+    "file": "cards/2026/2026-12-28_auto_02.json",
+    "en": {
+      "title": "Answer Unreasonable Demands with 'How Am I Supposed to Do That?'",
+      "hook": "When a client demands a 40% price cut, saying 'No' starts a fight. Saying 'Yes' burns cash. There is a third option.",
+      "key_phrase": "How am I supposed to cut the budget by 40% without sacrificing project quality?"
+    },
+    "ar": {
+      "title": "رد على الطلبات التعجيزية بـ 'أعمل كده إزاي؟'",
+      "hook": "لما العميل يطلب خصم 40%، كلمة 'لأ' بتعمل خناقة، و'أوكيه' بتخسرك فلوس. فيه حل تالت صايع هيخليه هو اللي يحل المشكلة.",
+      "key_phrase": "أعمل كده إزاي؟ يعني أنزل بالسعر 40% إزاي من غير ما أضر بجودة الشغل بتاعك؟"
+    }
+  },
+  {
+    "id": "2026-12-28_meetings_silent-agenda-read",
+    "number": 582,
+    "patch_number": 124,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "meetings",
+      "productivity",
+      "leadership"
+    ],
+    "created_at": "2026-12-28T15:49:38.443589+00:00",
+    "file": "cards/2026/2026-12-28_auto_02.json",
+    "en": {
+      "title": "Start Meetings with 5 Minutes of Silent Reading",
+      "hook": "You spend 30 minutes presenting slides while half the team checks Slack. Amazon solved this years ago with one quiet rule.",
+      "key_phrase": "We'll take the first 5 minutes to read the summary silently, then jump straight into decisions."
+    },
+    "ar": {
+      "title": "ابدأ اجتماعك بـ 5 دقائق سكوت وقراءة",
+      "hook": "بتقضي نص ساعة تعرض سلايدز وتكتشف إن نص الناس فاتحة فيسبوك أو بتصفي إيميلاتها؟ أمازون حلت المشكلة دي برول صايعة جداً.",
+      "key_phrase": "هنوفر أول 5 دقائق نقرأ الملخص ده في سرنا الأول، وبعدها ندخل في القرارات على طول."
+    }
+  },
+  {
+    "id": "2026-12-28_pricing_decoy-anchor",
+    "number": 581,
+    "patch_number": 123,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "sales",
+      "psychology",
+      "business"
+    ],
+    "created_at": "2026-12-28T15:41:10.221822+00:00",
+    "file": "cards/2026/2026-12-28_auto_01.json",
+    "en": {
+      "title": "Drive Premium Sales Using the Decoy Pricing Structure",
+      "hook": "Why do movie theaters sell Large popcorn for $8 when Medium is $7.50? Because nobody buys the Medium.",
+      "key_phrase": "Option A: Basic ($50). Option B: Medium ($90). Option C: Premium ($95)."
+    },
+    "ar": {
+      "title": "وزّع أسعارك بحيلة الطعم عشان تبيع الباقة الغالية",
+      "hook": "ليه الفشار الحجم الكبير في السينما بـ 80 جنيه والمتوسط بـ 75؟ عشان محدش يشتري المتوسط!",
+      "key_phrase": "باقة 1: الأساسية (500). باقة 2: المتوسطة (900). باقة 3: الشاملة (950)."
+    }
+  },
+  {
+    "id": "2026-12-28_persuasion_freedom-to-refuse",
+    "number": 580,
+    "patch_number": 123,
+    "topic": "persuasion",
+    "level": "beginner",
+    "tags": [
+      "persuasion",
+      "communication",
+      "influence",
+      "psychology"
+    ],
+    "created_at": "2026-12-28T15:41:10.221822+00:00",
+    "file": "cards/2026/2026-12-28_auto_01.json",
+    "en": {
+      "title": "Double Agreement Rates with the Freedom-to-Refuse Phrase",
+      "hook": "People hate feeling cornered. The moment they feel pushed, their natural defense is to say no.",
+      "key_phrase": "But of course, feel completely free to say no if it doesn't fit your schedule."
+    },
+    "ar": {
+      "title": "ضاعف موافقة الناس بعبارة براحتك تماماً ترفض",
+      "hook": "محدش بيحب يحس إنه مزنوق في زاوية. أول ما تحسس القدامك إنه مجبور، دفاعاته النفسية بتبني حيطة ضدك.",
+      "key_phrase": "وبس طبعاً براحتك خالص ترفض لو ده مش مناسب لوقتك."
+    }
+  },
+  {
+    "id": "2026-12-28_negotiation_accusation-audit",
+    "number": 579,
+    "patch_number": 123,
+    "topic": "negotiation",
+    "level": "advanced",
+    "tags": [
+      "negotiation",
+      "persuasion",
+      "communication",
+      "psychology"
+    ],
+    "created_at": "2026-12-28T15:41:10.221822+00:00",
+    "file": "cards/2026/2026-12-28_auto_01.json",
+    "en": {
+      "title": "Defuse Tension Instantly with an Accusation Audit",
+      "hook": "Ever enter a negotiation knowing the other party is angry or thinks you are overcharging?",
+      "key_phrase": "You're probably going to think we're being unreasonable and taking advantage of your tight timeline."
+    },
+    "ar": {
+      "title": "امتص غضب اللي قدامك في التفاوض بحيلة جرد الاتهامات",
+      "hook": "دخلت تفاوض قبل كده وعارف إن العميل متضايق منك أو شايفك غالي زيادة عن اللزوم؟",
+      "key_phrase": "غالباً حضرتَك شايف إن السعر ده مبالغ فيه وإحنا بنستغل ضيق الوقت عندك."
+    }
+  },
+  {
+    "id": "2026-12-28_money_hourly-rate-test",
+    "number": 578,
+    "patch_number": 123,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "money",
+      "budgeting",
+      "habits",
+      "psychology"
+    ],
+    "created_at": "2026-12-28T15:41:10.221822+00:00",
+    "file": "cards/2026/2026-12-28_auto_01.json",
+    "en": {
+      "title": "Kill Impulse Spending with the Working Hour Test",
+      "hook": "That $200 jacket doesn't cost $200. It costs 10 hours of your life sitting at your desk.",
+      "key_phrase": "Is this purchase really worth 15 hours of hard work at my desk?"
+    },
+    "ar": {
+      "title": "احسب مشترياتك بساعات شغلك عشان تفرمل الشراء المندفع",
+      "hook": "الجاكيت اللي بـ 2000 جنيه ده سعره مش 2000 جنيه.. سعره 20 ساعة من عمرك قاعدهم على مكتبك.",
+      "key_phrase": "هل الجزيرة دي تستاهل فعلاً 15 ساعة شغل وتعب من عمري؟"
+    }
+  },
+  {
+    "id": "2026-12-28_meetings_silent-brainstorming",
+    "number": 577,
+    "patch_number": 123,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "meetings",
+      "brainstorming",
+      "productivity",
+      "teamwork"
+    ],
+    "created_at": "2026-12-28T15:41:10.221822+00:00",
+    "file": "cards/2026/2026-12-28_auto_01.json",
+    "en": {
+      "title": "Stop Loud Voices Dominating Meetings with Silent Brainstorming",
+      "hook": "The loudest person in the room is rarely the smartest, but they usually control the entire meeting.",
+      "key_phrase": "Before we talk, everyone take 3 minutes to write down 2 ideas without looking at each other."
+    },
+    "ar": {
+      "title": "إزاي تمنع الصوت العالي إنه يسيطر على الاجتماع",
+      "hook": "الشخص المتكلم مش بالضرورة صاحب أحسن فكرة، بس هو دايماً اللي بيحدد اتجاه الاجتماع.",
+      "key_phrase": "قبل ما نتكلم، قدامنا 3 دقايق كل واحد يكتب فكرتين في صمت من غير ما نبص لبعض."
+    }
+  },
+  {
     "id": "2026-12-27_leadership_leader-speaks-last",
     "number": 576,
     "patch_number": 122,

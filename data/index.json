@@ -1,11 +1,86 @@
 {
-  "generated_at": "2026-12-27T12:59:41.681623+00:00",
-  "total_files": 122,
-  "total_patches": 122,
-  "total_cards": 576,
+  "generated_at": "2026-12-28T16:10:41.318139+00:00",
+  "total_files": 125,
+  "total_patches": 125,
+  "total_cards": 591,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-28_auto_03",
+      "path": "cards/2026/2026-12-28_auto_03.json",
+      "date": "2026-12-28",
+      "created_at": "2026-12-28T16:01:39.508767+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-28_meetings_start-with-decision",
+        "2026-12-28_sales_cost-of-inaction",
+        "2026-12-28_business_premortem-routine",
+        "2026-12-28_career_weekly-win-log",
+        "2026-12-28_decision_making_ten-ten-ten-rule"
+      ],
+      "patch_number": 125,
+      "card_numbers": [
+        587,
+        588,
+        589,
+        590,
+        591
+      ],
+      "min_number": 587,
+      "max_number": 591
+    },
+    {
+      "batch_id": "2026-12-28_auto_02",
+      "path": "cards/2026/2026-12-28_auto_02.json",
+      "date": "2026-12-28",
+      "created_at": "2026-12-28T15:49:38.443589+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-28_meetings_silent-agenda-read",
+        "2026-12-28_negotiation_calibrated-how-question",
+        "2026-12-28_pricing_anchor-premium-first",
+        "2026-12-28_productivity_if-then-implementation",
+        "2026-12-28_productivity_next-physical-action"
+      ],
+      "patch_number": 124,
+      "card_numbers": [
+        582,
+        583,
+        584,
+        585,
+        586
+      ],
+      "min_number": 582,
+      "max_number": 586
+    },
+    {
+      "batch_id": "2026-12-28_auto_01",
+      "path": "cards/2026/2026-12-28_auto_01.json",
+      "date": "2026-12-28",
+      "created_at": "2026-12-28T15:41:10.221822+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-28_meetings_silent-brainstorming",
+        "2026-12-28_negotiation_accusation-audit",
+        "2026-12-28_persuasion_freedom-to-refuse",
+        "2026-12-28_pricing_decoy-anchor",
+        "2026-12-28_money_hourly-rate-test"
+      ],
+      "patch_number": 123,
+      "card_numbers": [
+        577,
+        578,
+        579,
+        580,
+        581
+      ],
+      "min_number": 577,
+      "max_number": 581
+    },
     {
       "batch_id": "2026-12-27_auto_03",
       "path": "cards/2026/2026-12-27_auto_03.json",

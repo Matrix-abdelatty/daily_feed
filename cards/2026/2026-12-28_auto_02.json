@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-28_auto_02",
+  "created_at": "2026-12-28T15:49:38.443589+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-28_meetings_silent-agenda-read",
+      "created_at": "2026-12-28T15:49:38.443589+00:00",
+      "topic": "meetings",
+      "tags": [
+        "meetings",
+        "productivity",
+        "leadership"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Start Meetings with 5 Minutes of Silent Reading",
+        "hook": "You spend 30 minutes presenting slides while half the team checks Slack. Amazon solved this years ago with one quiet rule.",
+        "action": "Ditch bullet-point presentations. Send a 1-page memo before the meeting, and dedicate the first 5 minutes to silent reading together before talking.",
+        "key_phrase": "We'll take the first 5 minutes to read the summary silently, then jump straight into decisions.",
+        "when": "Starting strategy sessions, project kickoffs, or decision-making meetings.",
+        "why": "It guarantees everyone actually has the context, levels the playing field for introverts, and skips redundant talking.",
+        "example": "Leader: 'Welcome everyone. The proposal document is linked in the chat. Let's set a 5-minute timer to read silently. Add comments directly in the doc. Timer starts now.'",
+        "mistake": "Reading slide bullet points out loud for 20 minutes while attendees zone out."
+      },
+      "ar": {
+        "title": "ابدأ اجتماعك بـ 5 دقائق سكوت وقراءة",
+        "hook": "بتقضي نص ساعة تعرض سلايدز وتكتشف إن نص الناس فاتحة فيسبوك أو بتصفي إيميلاتها؟ أمازون حلت المشكلة دي برول صايعة جداً.",
+        "action": "الغي البريزينتيشن الطويلة. ابعت ملخص صفحة واحدة قبل الاجتماع، واقضوا أول 5 دقائق قراءة في سركم قبل ما تفتحوا أي مناقشة.",
+        "key_phrase": "هنوفر أول 5 دقائق نقرأ الملخص ده في سرنا الأول، وبعدها ندخل في القرارات على طول.",
+        "when": "أول ما تبدأ اجتماع تخطيط أو اتخاذ قرار أو بداية مشروع جديد.",
+        "why": "بتضمن إن الكل قرا نفس الكلام وفاهمه، وبتوفر الوقت اللي بيضيع في إعادة شرح البديهيات.",
+        "example": "المدير: 'صباح الخير، لينك التفاصيل موجود في الشات. هناخد 5 دقائق قراءة في سرنا ونعلم على النقط المهمة. التايمر بدأ دلوقتي.'",
+        "mistake": "إنك تقعد تقرأ من السلايدز بصوت عالي والناس سرحانة وبتقلب في تليفوناتها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Your team routinely misses key details because no one reads pre-meeting materials. What is the most effective fix?",
+          "options": [
+            "Send angry reminder emails 10 minutes before every meeting.",
+            "Start the meeting with 5 minutes of quiet time to read the memo together.",
+            "Read the entire document out loud during the presentation.",
+            "Cancel the meeting whenever someone hasn't read the file."
+          ],
+          "explanation": "Silent reading at the start guarantees 100% compliance without wasting time on dry presentations or ineffective email nags."
+        },
+        "ar": {
+          "question": "الفريق عندك مش بيقرا ورق الاجتماع قبل ما يبدأ وكل مرة بتضيع وقت في الإعادة. إيه أفضل تصرف؟",
+          "options": [
+            "تبعت إيميل تذكير شديد اللهجة قبل الاجتماع بـ 10 دقائق.",
+            "تبدأ الاجتماع بـ 5 دقائق قراءة صامتة للملخص مع بعض.",
+            "تقرأ الورقة كلها بصوت عالي طول البريزينتيشن.",
+            "تلغي الاجتماع كل ما تكتشف إن فيه حد مقراش."
+          ],
+          "explanation": "القراءة الصامتة في أول الاجتماع بتضمن إن الكل قرا في ساعتها من غير ما تضيع وقتك في قراءة النص بصوت عالي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-28_negotiation_calibrated-how-question",
+      "created_at": "2026-12-28T15:49:38.443589+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "persuasion",
+        "sales"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Answer Unreasonable Demands with 'How Am I Supposed to Do That?'",
+        "hook": "When a client demands a 40% price cut, saying 'No' starts a fight. Saying 'Yes' burns cash. There is a third option.",
+        "action": "Ask a calibrated 'How' question in a calm, genuine tone. Make them help solve the constraint they just created.",
+        "key_phrase": "How am I supposed to cut the budget by 40% without sacrificing project quality?",
+        "when": "When pushed into a corner by aggressive discounts, impossible deadlines, or scope creep.",
+        "why": "It grants the illusion of control to the other party while forcing them to confront your real operational limits.",
+        "example": "Client: 'We need this project in 2 weeks, not 6.' You: 'I want to deliver fast for you, but how am I supposed to skip testing without risking your system safety?' Client: 'Fair point... what if we split it into phases?'",
+        "mistake": "Defensively shouting 'That's impossible!' or immediately giving in and losing profit."
+      },
+      "ar": {
+        "title": "رد على الطلبات التعجيزية بـ 'أعمل كده إزاي؟'",
+        "hook": "لما العميل يطلب خصم 40%، كلمة 'لأ' بتعمل خناقة، و'أوكيه' بتخسرك فلوس. فيه حل تالت صايع هيخليه هو اللي يحل المشكلة.",
+        "action": "اسأل سؤال 'إزاي' بصوت هادي وبكل حسن نية. خليه هو اللي يقعد يفكر معاك يحل الورطة دي إزاي.",
+        "key_phrase": "أعمل كده إزاي؟ يعني أنزل بالسعر 40% إزاي من غير ما أضر بجودة الشغل بتاعك؟",
+        "when": "لما تنحصر في زاوية بطلبات غريبة زي فصال مبالغ فيه أو وقت ضيق جداً.",
+        "why": "السؤال ده بيخلي اللي قدامك يحس إنه مسيطر، وفي نفس الوقت بيخليه يشوف حدودك وإمكانياتك بالظبط بدل ما يعاند.",
+        "example": "العميل: 'عايز المشروع ده يخلص في أسبوعين بدل شهرين!' أنت: 'والله نفسي أساعدك، بس أعمل كده إزاي من غير ما نلغي مرحلة التستنج ونخاطر بالسيستم؟' العميل: 'هممم... طب إيه رأيك ننزل الجزء الأول بس الأول؟'",
+        "mistake": "إنك ترد بهجوم وتفتح صدرك وتقول 'مستحيل'، أو تستسلم على طول وتخسر مكسبك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A buyer demands a 50% discount right before signing. What is the best negotiation response?",
+          "options": [
+            "Accept it immediately so you don't lose the deal.",
+            "Refuse angrily: 'That is completely insulting to our work.'",
+            "Ask calmly: 'How am I supposed to offer that price without taking away core features?'",
+            "Offer a 25% discount right away as a compromise."
+          ],
+          "explanation": "Asking 'How am I supposed to do that?' forces the buyer to realize their demand is unreasonable without damaging the relationship."
+        },
+        "ar": {
+          "question": "المشتري طلب منك خصم 50% فجأة قبل ما يوقع العقد. إيه أفضل رد تفاوضي؟",
+          "options": [
+            "توافق على طول عشان الصفقة متضيعش منك.",
+            "ترد بغضب: 'ده كلام مش احترافي ومش مقبول.'",
+            "تسأله بهدوء: 'أعمل كده إزاي من غير ما أشيل مميزات أساسية من الخدمة؟'",
+            "تعرض عليه خصم 25% في ساعتها كحل وسط."
+          ],
+          "explanation": "سؤال 'أعمل كده إزاي؟' بيخلي المشتري يفهم إن طلبه مش منطقي من غير ما تطلع شكلك مهاجم أو ضيف."
+        }
+      }
+    },
+    {
+      "id": "2026-12-28_pricing_anchor-premium-first",
+      "created_at": "2026-12-28T15:49:38.443589+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "sales",
+        "psychology"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Anchor High by Presenting Your Premium Tier First",
+        "hook": "Present your standard package first, and it feels expensive. Present your VIP tier first, and that same package looks like a bargain.",
+        "action": "Structure proposals with 3 options, listing the most expensive option at the top or far left.",
+        "key_phrase": "We offer three packages, starting with our full end-to-end Enterprise package at $10,000.",
+        "when": "Sending proposals, creating pricing pages, or pitching service retainers.",
+        "why": "Anchor bias dictates that human brains rely heavily on the first number seen to judge reasonable value.",
+        "example": "Proposal shows: Tier 1 (VIP): $10k/mo. Tier 2 (Pro): $3.5k/mo. Tier 3 (Basic): $1.2k/mo. The client's eyes land on $10k first, making $3.5k feel extremely reasonable.",
+        "mistake": "Starting with your lowest price to 'not scare them away' and trying to upsell later."
+      },
+      "ar": {
+        "title": "حط أغلى سعر الأول عشان تخلي السعر العادي لقطة",
+        "hook": "لو عرضت الباقة العادية الأول، هيحسوها غالية. لو عرضت باقة الـ VIP الأول، نفس الباقة العادية هتبان ببلاش.",
+        "action": "اعرض عروضك دايماً في 3 باقات، وابدأ بأغلى واشمل باقة فوق خالص على الشمال أو في الأول.",
+        "key_phrase": "عندنا 3 أنظمة للشغل، بنبدأ بالنظام الشامل وده تكلفته 10,000 دولار.",
+        "when": "وأنت بتبعت بروبوزال، أو بتصمم صفحة أسعار منتجاتك، أو بتعرض خدماتك على عميل.",
+        "why": "مخ البني آدم بيمسك في أول رقم بيشوفه (Anchor) وبيقيس عليه كل الأسعار اللي بعد كده.",
+        "example": "البروبوزال فيه: باقة المؤسسات بـ 10 آلاف، الباقة الاحترافية بـ 3.5 ألف، الباقة الأساسية بـ 1.2 ألف. العميل يشوف الـ 10 آلاف الأول، فيحس إن الـ 3.5 ألف فرصة متبتعوضش.",
+        "mistake": "إنك تبدأ بأرخص سعر عشان 'ماتخضش العميل' وتكتشف إنه مش عارف تعلي السعر بعد كده."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You want to sell your $3,000 package. How should you present your options on the sales proposal?",
+          "options": [
+            "Show only the $3,000 package to keep things simple.",
+            "List a $1,000 option first, then $3,000, then $8,000.",
+            "Offer a discount on the $3,000 price right in the headline.",
+            "List the $8,000 Enterprise tier first, followed by the $3,000 Standard tier."
+          ],
+          "explanation": "Listing the high price ($8,000) first establishes a strong psychological anchor, making $3,000 feel affordable."
+        },
+        "ar": {
+          "question": "عايز تبيع باقة بـ 3,000 جنيه. إيه أفضل طريقة لترتيب الأسعار في البروبوزال؟",
+          "options": [
+            "تعرض الباقة الـ 3,000 جنيه بس عشان مالتشتتش العميل.",
+            "تحط باقة بـ 1,000 الأول، وبعدها 3,000، وبعدها 8,000.",
+            "تعمل خصم على الـ 3,000 من قبل ما يطلب.",
+            "تعرض الباقة الشاملة بـ 8,000 الأول، وبعدها الباقة الـ 3,000."
+          ],
+          "explanation": "عرض السعر الكبيرة (8,000) في الأول بيثبت مرساة ذهنية عالية، فيخلي الـ 3,000 تبان سعراً مناسب جداً."
+        }
+      }
+    },
+    {
+      "id": "2026-12-28_productivity_if-then-implementation",
+      "created_at": "2026-12-28T15:49:38.443589+00:00",
+      "topic": "productivity",
+      "tags": [
+        "productivity",
+        "psychology",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Crush Procrastination with 'If-Then' Rules",
+        "hook": "Saying 'I will write that report today' fails 80% of the time. Saying 'If it is 10 AM, then I open the document' works instantly.",
+        "action": "Never write vague to-dos. Attach every intent to an exact trigger: IF [time/place/event], THEN [immediate micro-action].",
+        "key_phrase": "If it is 9:00 AM and I sit at my desk, then I will immediately write 3 lines of the proposal.",
+        "when": "When struggling to start tedious, intimidating, or repetitive tasks.",
+        "why": "It delegates execution to your subconscious triggers, bypassing willpower friction and decision fatigue.",
+        "example": "Vague: 'I need to process sales leads.' If-Then: 'If I finish my morning coffee, then I will open the CRM and call lead #1.'",
+        "mistake": "Relying on motivation and writing generic task lists like 'Finish pitch deck'."
+      },
+      "ar": {
+        "title": "اخلص من التسويف بتكنيك 'لو حصل كذا.. هعمل كذا'",
+        "hook": "لما تقول 'أنا هكتب التقرير النهاردة' غالباً مش بتعمله. لكن لما تقول 'أول ما التايمر يجي 10، هفتح الوورد' بتنفذ فوراً.",
+        "action": "ماتكتبش تاسكات عايمة. اربط كل خطوة بمُحفز محدد: لو [الوقت/المكان/الحدث].. ساعتها [أكشن صغير جداً].",
+        "key_phrase": "أول ما أقعد على مكتبي الساعة 9، هفتح على طول أكتب أول 3 سطور في العرض.",
+        "when": "لما تكون مكسل تبدأ في تاسك ثقيل، ممل، أو بتأجله بقالك أيام.",
+        "why": "التكنيك ده بيبرمج مخك على التنفيذ التلقائي أول ما الشرط يتحقق من غير ما تستهلك طاقتك الذهنية في التفكير.",
+        "example": "عايم: 'لازم أكلم العملاء النهاردة'. لو-إذن: 'أول ما أخلص كباية القهوة، هفتح السيستم وأكلم أول عميل في القائمة.'",
+        "mistake": "الاعتماد على الحماس وكتابة تاسكات واسعة زي 'أخلص البروجكت النهاردة'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Which of the following goals is set up for high execution using Implementation Intentions?",
+          "options": [
+            "'I'll try to draft the quarterly marketing strategy sometime this afternoon.'",
+            "'If the clock hits 2 PM, then I will open the slide deck and write the intro slide.'",
+            "'I will work really hard on my deck as soon as I feel motivated.'",
+            "'I need to finish the marketing proposal today no matter what happens.'"
+          ],
+          "explanation": "Specific 'If-Then' triggers remove decision friction and trigger direct action without needing willpower."
+        },
+        "ar": {
+          "question": "أنهي هدف من دول محدد بتكنيك (If-Then) اللي بيضمن أعلى نسبة تنفيذ؟",
+          "options": [
+            "'هحاول أكتب خطة التسويق النهاردة بعد الضهر في أي وقت.'",
+            "'أول ما الساعة تيجى 2 الظهر، هفتح الملف وأكتب أول سلايد في الخطة.'",
+            "'هشتغل بجد على الملف أول ما يجيلي مزاج ومود للشغل.'",
+            "'لازم أخلص خطة التسويق النهاردة مهما حصل.'"
+          ],
+          "explanation": "تحديد الزرار (الساعة 2) والأكشن (فتح الملف وكتابة سلايد واحدة) بيشيل التردد وبيخلي البدء سهل جداً."
+        }
+      }
+    },
+    {
+      "id": "2026-12-28_productivity_next-physical-action",
+      "created_at": "2026-12-28T15:49:38.443589+00:00",
+      "topic": "productivity",
+      "tags": [
+        "focus",
+        "procrastination",
+        "habits",
+        "task-management"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Break Paralysis with the Next Physical Action",
+        "hook": "Staring at 'Fix presentation' for 30 minutes and ending up on your phone? Your brain freezes because the task is too vague.",
+        "action": "Whenever you procrastinate, rewrite the task as the absolute micro-step your body needs to take in the next 10 seconds.",
+        "key_phrase": "What exact physical movement starts this task?",
+        "when": "When you feel resistance or task freeze looking at your to-do list.",
+        "why": "The brain experiences friction with vague outcomes but executes low-effort physical movements effortlessly.",
+        "example": "Instead of writing 'Prepare Q3 Report', rewrite it as: 'Open Excel and save a blank file as Q3_Report.xlsx'. Once open, your brain naturally continues.",
+        "mistake": "Listing abstract end-goals on your daily list instead of immediate concrete actions."
+      },
+      "ar": {
+        "title": "اكسر التأجيل بـ 'أول حركة جسمانية'",
+        "hook": "بتفضل باصص لـ 'تخليص البريزينتيشن' وتلاقي نفسك مسكت الموبايل؟ مخك بيفرمل عشان المهمة مش واضحة.",
+        "action": "أول ما تحس إنك بتأجل مهمة، غير صياغتها لأصغر حركة جسمانية محتاج تعملها في الـ 10 ثواني الجايين.",
+        "key_phrase": "إيه أول حركة إيد هعملها عشان أفتح الشغلانة دي؟",
+        "when": "لما تلاقي نفسك بتأجل مهمة معينة ومستصعب تبدأ فيها.",
+        "why": "المخ بيفرمل قدام الأهداف العامة الكبيرة، لكنه بيستجيب بسهولة جداً للحركات الفيزيائية البسيطة.",
+        "example": "بدل ما تكتب 'تحضير تقرير المبيعات'، اكتب 'أفتح برنامج إكسيل وأسيف ملف فاضي باسم تقرير_المبيعات'. مجرد ما تفتحه، الحركة بتجيب حركة.",
+        "mistake": "إنك تكتب الأهداف النهائية الكبيرة في قائمة مهامك بدل الخطوات الملموسة البسيطة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You keep procrastinating on writing a complex proposal. How do you apply the Next Physical Action trick?",
+          "options": [
+            "Write 'Finish client proposal' at the top of your to-do list.",
+            "Block 4 solid hours on your calendar for high-focus writing tomorrow.",
+            "Change the task to 'Open a Word document and type the client's company name.'",
+            "Listen to a 10-minute motivational podcast to get into the flow state."
+          ],
+          "explanation": "Option 2 lowers initiation friction to almost zero by focusing on an immediate, effortless physical movement. Option 1 is too abstract, Option 2 delays action, and Option 4 is passive distraction."
+        },
+        "ar": {
+          "question": "عندك كتاية عرض سعر (proposal) كبير ومهم وعمال تأجل فيه. إيه أحسن تطبيق لأسلوب 'أول حركة جسمانية'؟",
+          "options": [
+            "تكتب 'أخلص عرض السعر' في أول قائمة مهامك.",
+            "تحجز 4 ساعات كاملة في نتيجتك بكرة عشان تقعد تكتب بتركيز.",
+            "تغير المهمة لـ 'أفتح ملف وورد جديد وأكتب اسم العميل فوق'.",
+            "تسمع بودكاست تحفيزي لمدة 10 دقائق عشان تدش في المود."
+          ],
+          "explanation": "الاختيار الثالث بيقلل مقاومة البداية للصفر تقريباً عن طريق التركيز على حركة جسمانية سهلة جداً. الاختيار الأول مبهم، والثاني بيأجل العمل، والرابع استهلاك غير مباشر."
+        }
+      }
+    }
+  ]
+}

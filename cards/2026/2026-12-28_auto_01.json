@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-28_auto_01",
+  "created_at": "2026-12-28T15:41:10.221822+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-28_meetings_silent-brainstorming",
+      "created_at": "2026-12-28T15:41:10.221822+00:00",
+      "topic": "meetings",
+      "tags": [
+        "meetings",
+        "brainstorming",
+        "productivity",
+        "teamwork"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Stop Loud Voices Dominating Meetings with Silent Brainstorming",
+        "hook": "The loudest person in the room is rarely the smartest, but they usually control the entire meeting.",
+        "action": "Spend the first 3 minutes of any problem-solving session in complete silence. Have everyone write ideas on sticky notes or a shared doc before anyone speaks.",
+        "key_phrase": "Before we talk, everyone take 3 minutes to write down 2 ideas without looking at each other.",
+        "when": "Starting a team meeting to solve a problem or generate new ideas.",
+        "why": "It eliminates anchor bias and social pressure, forcing quieter introverts to share brilliant ideas without getting spoken over.",
+        "example": "Manager: 'Okay team, don't open your mouth yet. You have 3 minutes on the clock to type your ideas in the doc.' Result: 12 diverse ideas instead of 2 loudest opinions.",
+        "mistake": "Asking 'Does anyone have ideas?' out loud right at the start."
+      },
+      "ar": {
+        "title": "إزاي تمنع الصوت العالي إنه يسيطر على الاجتماع",
+        "hook": "الشخص المتكلم مش بالضرورة صاحب أحسن فكرة، بس هو دايماً اللي بيحدد اتجاه الاجتماع.",
+        "action": "خلي أول 3 دقائق في أي اجتماع صمت تام. اطلب من كل واحد يكتب أفكاره على ورقة أو في ملف مشترك قبل ما حد ينطق بحرف.",
+        "key_phrase": "قبل ما نتكلم، قدامنا 3 دقايق كل واحد يكتب فكرتين في صمت من غير ما نبص لبعض.",
+        "when": "أول ما تبدأ اجتماع فريق عشان تحلوا مشكلة أو تطلعوا بأفكار جديدة.",
+        "why": "الحركة دي بتلغي تأثير الأفكار الأولى الخاطئة وبترفع الحرج، فتنطق الأفكار الذكية من الناس الهادية.",
+        "example": "المدير: 'يا شباب، مفيش حد يفتح بؤه دلوقتي. قدامكم 3 دقايق تكتبوا أفكاركم في الفايل ده.. ابدأوا.' النتيجة: طلعوا بـ 12 فكرة مختلفة بدل ما يمشوا ورى فكرة أول واحد اتكلم.",
+        "mistake": "إنك تسأل بصوت عالي 'مين عنده فكرة؟' فتسيب الساحة لأكتر واحد بيحب يتكلم يفرض أفكاره على الكل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You start a meeting to rename a product, but the senior lead immediately blurts out an okay idea, and everyone agrees out of habit. How should you have started?",
+          "options": [
+            "Ask the quietest person to critique the senior lead's idea first.",
+            "Enforce 3 minutes of silent written brainstorming before allowing verbal discussion.",
+            "Tell everyone to vote on a scale of 1 to 10 on the first idea.",
+            "Extend the meeting duration by 30 minutes to wait for more ideas."
+          ],
+          "explanation": "Silent writing prevents anchor bias (where the first idea controls the room) and ensures quieter members submit ideas without fear."
+        },
+        "ar": {
+          "question": "بدأت اجتماع لتسمية منتج جديد، والمدير القديم قال فكرة متوسطة فوراً والكل وافقوا عليها نفاقاً. كان المفروض تبدأ إزاي؟",
+          "options": [
+            "تطلب من أهدى واحد في القعدة ينتقد فكرة المدير الأول.",
+            "تفرض 3 دقايق كتابة في صمت تام للأفكار قبل ما أي حد يتكلم.",
+            "تخلي الكل يصوتوا على فكرة المدير من 1 لـ 10.",
+            "تطول وقت الاجتماع نص ساعة زيادة عشان تستنى أفكار تانية."
+          ],
+          "explanation": "الكتابة الصامتة بتمنع الانحياز للفكرة الأولى وبتمكن الهاديين إنهم يشاركوا أفكارهم الذكية من غير ضغط."
+        }
+      }
+    },
+    {
+      "id": "2026-12-28_negotiation_accusation-audit",
+      "created_at": "2026-12-28T15:41:10.221822+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "persuasion",
+        "communication",
+        "psychology"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Defuse Tension Instantly with an Accusation Audit",
+        "hook": "Ever enter a negotiation knowing the other party is angry or thinks you are overcharging?",
+        "action": "List every negative thought or criticism they might have about you before they can say it themselves.",
+        "key_phrase": "You're probably going to think we're being unreasonable and taking advantage of your tight timeline.",
+        "when": "Before giving bad news, pitching a high price, or dealing with an upset client.",
+        "why": "Expressing their secret negative feelings strips those feelings of emotional charge and makes you look deeply empathetic.",
+        "example": "You: 'Before I show the proposal, you'll probably think this price is higher than expected and that we're pushing your budget.' Client: 'Well, let's look at it first.' Tension defused.",
+        "mistake": "Hiding the obvious flaw or elephant in the room and praying they don't bring it up."
+      },
+      "ar": {
+        "title": "امتص غضب اللي قدامك في التفاوض بحيلة جرد الاتهامات",
+        "hook": "دخلت تفاوض قبل كده وعارف إن العميل متضايق منك أو شايفك غالي زيادة عن اللزوم؟",
+        "action": "ابدأ الكلام بإنك تذكر كل المخاوف والأفكار السلبية اللي غالباً بيفكر فيها عنك قبل ما هو يقولها بنفسه.",
+        "key_phrase": "غالباً حضرتَك شايف إن السعر ده مبالغ فيه وإحنا بنستغل ضيق الوقت عندك.",
+        "when": "قبل ما تقول خبر مش حلو، أو تقول سعر غالي، أو تتقابل مع عميل زعلان.",
+        "why": "لما تطلع الأفكار السلبية اللي في سرهم للنور بصوتك، بتسحب كل طاقتها السلبية وبتخليهم يشوفوك متفهم وموضوعي.",
+        "example": "إنت: 'قبل ما أوريك العرض، أنت غالباً حاسس إن السعر أعلى من الميزانية وإحنا بنضغط عليك.' العميل: 'لا مش للدرجادي، تعال نشوف التفاصيل.' وبكده التوتر اختفى.",
+        "mistake": "إنك تتجاهل المشكلة الكبيرة وتدعي إن العميل مش واخد باله منها وتتمنى ميتكلمش فيها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You are late on a client deliverable by two days. How do you start the call?",
+          "options": [
+            "Explain that your team was sick so it's not entirely your fault.",
+            "Offer a 50% discount immediately before they complain.",
+            "Say: 'You probably think we are irresponsible and unreliable for missing this deadline.'",
+            "Act as if nothing happened and send the files directly."
+          ],
+          "explanation": "Addressing their worst thoughts upfront (Accusation Audit) forces them to soften their stance and disarms their anger."
+        },
+        "ar": {
+          "question": "إنت اتأخرت يومين في تسليم مشروع لعميل. تبدأ المكالمة معاه إزاي؟",
+          "options": [
+            "تشرح له إن التيم كان عيان فالموضوع مش ذنبك بالكامل.",
+            "تعمل له خصم 50% فوراً قبل ما يلحق يشتكي.",
+            "تقول له: 'أكيد حضرتك شايفنا مش ملتزمين ومش أهل للثقة عشان اتأخرنا في الميعاد.'",
+            "تتعامل عادي ولا كأن حاجة حصلت وتبعث الملفات فوراً."
+          ],
+          "explanation": "لما بتقول الكلام السلبي اللي في سر العميل بنفسك، بتخليه يهدى دفاعياً وبتسحب الفتيل من غضبه."
+        }
+      }
+    },
+    {
+      "id": "2026-12-28_persuasion_freedom-to-refuse",
+      "created_at": "2026-12-28T15:41:10.221822+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "communication",
+        "influence",
+        "psychology"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Double Agreement Rates with the Freedom-to-Refuse Phrase",
+        "hook": "People hate feeling cornered. The moment they feel pushed, their natural defense is to say no.",
+        "action": "Explicitly tell the person they are completely free to refuse your request right after you make it.",
+        "key_phrase": "But of course, feel completely free to say no if it doesn't fit your schedule.",
+        "when": "Asking someone for a favor, a business intro, or an optional project.",
+        "why": "Reaffirming their autonomy removes psychological reactance, making them feel in control and far more willing to help.",
+        "example": "You: 'Could you review this report for me? But honestly, feel free to say no if you're swamped.' Colleague: 'Sure, I can look at it this afternoon!'",
+        "mistake": "Presupposing consent or guilt-tripping them, which triggers excuses to decline."
+      },
+      "ar": {
+        "title": "ضاعف موافقة الناس بعبارة براحتك تماماً ترفض",
+        "hook": "محدش بيحب يحس إنه مزنوق في زاوية. أول ما تحسس القدامك إنه مجبور، دفاعاته النفسية بتبني حيطة ضدك.",
+        "action": "بعد ما تطلب الطلب، أكد للطرف التاني بوضوح تام إنه حر تماماً يرفض بدون أي حرج.",
+        "key_phrase": "وبس طبعاً براحتك خالص ترفض لو ده مش مناسب لوقتك.",
+        "when": "لما تطلب خدمة من حد، أو تطلب ترشيح، أو مهمة إضافية مش إجبارية.",
+        "why": "تأكيدك على حريتهم بيشيل الخوف والتوجس، وبيحسسهم بالسيطرة فبيكونوا مستعدين يساعدوا بحب.",
+        "example": "إنت: 'ممكن تبص على التقرير ده؟ بس بجد براحتك خالص ترفض لو مضغوط.' زميلك: 'عادي يا عم، هبص عليه النهاردة بعد الظهر!'",
+        "mistake": "إنك تحسسه إن الطلب فرض عليه أو تبتزه عاطفياً، فيدور على أي حجة عشان يرفض."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You need a busy colleague to give feedback on your presentation. Which ask gets the highest chance of a 'Yes'?",
+          "options": [
+            "'Could you take 5 minutes to look at this? But feel completely free to say no if you're busy.'",
+            "'Please look at this, I really need your help and I have no one else.'",
+            "'I left my presentation on your desk, check it when you can.'",
+            "'Since you're good at this, you owe me a quick review!'"
+          ],
+          "explanation": "Explicitly telling someone they are free to say no removes psychological resistance and doubles compliance."
+        },
+        "ar": {
+          "question": "محتاج زميلك المشغول يديك رأيه في بريزنتيشن عملتها. أنهي أسلوب هيخليه يوافق بأعلى نسبة؟",
+          "options": [
+            "'ممكن تاخد 5 دقايق تبص على دي؟ بس طبعاً براحتك خالص ترفض لو مشغول.'",
+            "'أرجوك بص عليها، أنا محتاج مساعدتك جداً ومفيش غيرك.'",
+            "'أنا سبت لك البريزنتيشن على مكتبك، ابقى بص عليها لما تفضى.'",
+            "'بما إنك شاطر في الحاجات دي، يبقى عليك عزومة مراجعة سريعة!'"
+          ],
+          "explanation": "لما بتأكد للقدامك إنه حُر يرفض، بتلغي المقاومة النفسية جواة فبيزيد إقباله إنه يساعدك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-28_pricing_decoy-anchor",
+      "created_at": "2026-12-28T15:41:10.221822+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "sales",
+        "psychology",
+        "business"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Drive Premium Sales Using the Decoy Pricing Structure",
+        "hook": "Why do movie theaters sell Large popcorn for $8 when Medium is $7.50? Because nobody buys the Medium.",
+        "action": "Introduce a third pricing option (the Decoy) that is close in price to your high-tier option but offers much lower value.",
+        "key_phrase": "Option A: Basic ($50). Option B: Medium ($90). Option C: Premium ($95).",
+        "when": "Structuring package prices for services, digital products, or SaaS tiers.",
+        "why": "Human brains evaluate relative value, not absolute numbers. The decoy option makes the premium tier feel like a no-brainer bargain.",
+        "example": "Pricing tier: Digital Access ($50), Print Only ($90), Print + Digital ($95). Buyers select Print + Digital 80% of the time because it feels like a free upgrade.",
+        "mistake": "Offering only two prices (Cheap vs Expensive), forcing buyers to calculate cost instead of value."
+      },
+      "ar": {
+        "title": "وزّع أسعارك بحيلة الطعم عشان تبيع الباقة الغالية",
+        "hook": "ليه الفشار الحجم الكبير في السينما بـ 80 جنيه والمتوسط بـ 75؟ عشان محدش يشتري المتوسط!",
+        "action": "حط اختيار تالت (الطعم) سعره قريب جداً من الباقة الغالية لكن مميزاته أقل بكتير.",
+        "key_phrase": "باقة 1: الأساسية (500). باقة 2: المتوسطة (900). باقة 3: الشاملة (950).",
+        "when": "وأنت بتصمم أسعار خدماتك، منتجاتك، أو الاشتراكات.",
+        "why": "مخ الإنسان بيقارن بين الحاجات وقيمتها النسبية مش القيمة المطلقة، فباقة الطعم بتخلي الباقة الأغلى تبان كأنها لقطة وفرصة.",
+        "example": "صفحة الأسعار: نسخة ديجيتال (500)، نسخة ورقية (900)، النسختين سوا (950). العميل بيدخل يشتري النسختين فوراً عشان يحس إنه كسبان.",
+        "mistake": "إنك تحط اختيارين بس (رخيص وغالي)، فتبدأ تخلي العميل يفكر في الفلوس بدل ما يفكر في قيمة اللي بياخده."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A consultant wants to sell her $2,000 monthly package. She currently offers a $1,000 Basic plan and the $2,000 Premium plan. What pricing decoy structure should she use?",
+          "options": [
+            "Drop the price of the Premium plan to $1,500 to attract cheap buyers.",
+            "Add a $3,000 Super Premium plan with double the hours.",
+            "Remove the $1,000 plan entirely so customers have no choice.",
+            "Add a $1,850 Mid plan that offers almost the same limited features as the $1,000 plan."
+          ],
+          "explanation": "Adding a $1,850 option with limited features makes the $2,000 Premium package look like an obvious, high-value bargain."
+        },
+        "ar": {
+          "question": "استشارية عايزة تبيع باقتها الأساسية بـ 2000 دولار. هي حالياً عارضة باقة بـ 1000 وباقة بـ 2000. إيه خيار الطعم المناسب اللي تزوده؟",
+          "options": [
+            "تقلل سعر الباقة الغالية لـ 1500 عشان تجذب الزبون الرخيص.",
+            "تضيف باقة سوبر بـ 3000 دولار فيها ضعف عدد الساعات.",
+            "تلغي الباقة الـ 1000 تماماً وتجبر الناس على اختيار واحد.",
+            "تضيف باقة بـ 1850 دولار مميزاتها قريبة جداً من الباقة الـ 1000 الضعيفة."
+          ],
+          "explanation": "إضافة باقة بـ 1850 بمميزات قليلة بتخلي الباقة الـ 2000 تبان فرصة ما تتفوتش للعميل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-28_money_hourly-rate-test",
+      "created_at": "2026-12-28T15:41:10.221822+00:00",
+      "topic": "money",
+      "tags": [
+        "money",
+        "budgeting",
+        "habits",
+        "psychology"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Kill Impulse Spending with the Working Hour Test",
+        "hook": "That $200 jacket doesn't cost $200. It costs 10 hours of your life sitting at your desk.",
+        "action": "Divide the price of any non-essential item by your hourly net income before tapping your credit card.",
+        "key_phrase": "Is this purchase really worth 15 hours of hard work at my desk?",
+        "when": "Standing at a checkout counter or looking at an online shopping cart for impulse buys.",
+        "why": "Converting abstract money into tangible life-hours creates immediate mental friction and cancels emotional spending.",
+        "example": "You earn $20/hr net. You want a $100 fancy dinner. Ask yourself: 'Am I willing to work 5 full hours just for this 1-hour meal?'",
+        "mistake": "Evaluating purchases solely by total bank balance ('I have $1,000, so I can afford $100')."
+      },
+      "ar": {
+        "title": "احسب مشترياتك بساعات شغلك عشان تفرمل الشراء المندفع",
+        "hook": "الجاكيت اللي بـ 2000 جنيه ده سعره مش 2000 جنيه.. سعره 20 ساعة من عمرك قاعدهم على مكتبك.",
+        "action": "اقسم سعر الحاجة غير الضرورية على صافي دخلك في الساعة قبل ما تطلع الفيزا وتدفع.",
+        "key_phrase": "هل الجزيرة دي تستاهل فعلاً 15 ساعة شغل وتعب من عمري؟",
+        "when": "وأنت واقف قدام الكاشير أو بتشوف الكارت في الشوبينج أونلاين لحاجات مش أساسية.",
+        "why": "تحويل الفلوس المجردة لساعات حقيقية من حياتك بيعمل فرملة عقلية فورية وبيوقف المشتريات العاطفية.",
+        "example": "صافي ساعتك بـ 100 جنيه، وعايز تجيب ساعة بـ 1500 جنيه. اسأل نفسك: 'هل مستعد أشتغل 15 ساعة كاملة عشان الساعة دي؟'",
+        "mistake": "إنك تقيم الشروة برصيد بنكك بس ('أنا معايا 5 آلاف يبقى أقفل شروة بـ 1500 عادي')."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You earn $25/hour net and want to buy a $300 gadget you don't really need. How should you evaluate this purchase?",
+          "options": [
+            "Check if you have $300 cash left in your spending wallet.",
+            "Ask: 'Am I willing to trade 12 full hours of work for this gadget?'",
+            "Wait until the item goes on a 10% discount.",
+            "Put it on a credit card and pay it back over three months."
+          ],
+          "explanation": "Dividing $300 by $25/hr reveals it costs 12 working hours, framing money as real life effort to stop impulse buys."
+        },
+        "ar": {
+          "question": "إنت صافي دخلك 50 جنيه في الساعة ومزنوق عايز تشتري جهاز بـ 600 جنيه مش ضروري. تقيم الشروة دي إزاي؟",
+          "options": [
+            "تبص في محفظتك لو فيها 600 جنيه زيادة تشتري فوراً.",
+            "تسأل نفسك: 'هل الجهاز ده يستاهل أشتغل 12 ساعة كاملة عشان أجيبه؟'",
+            "تستنى لما ينزل عليه خصم 10% وبعدين تشتري.",
+            "تقسط المبلغ على 3 شهور بالفيزا."
+          ],
+          "explanation": "قسمة 600 جنيه على 50 جنيه/ساعة بتعرفك إن الجهاز بـ 12 ساعة شغل، وده بيفرمل الشراء العاطفي فوراً."
+        }
+      }
+    }
+  ]
+}
