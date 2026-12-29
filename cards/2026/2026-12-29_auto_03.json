@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-29_auto_03",
+  "created_at": "2026-12-29T14:43:43.079476+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-29_pricing_high-end-anchor",
+      "created_at": "2026-12-29T14:43:43.079476+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "anchoring",
+        "sales-tactics"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "State your highest price tier first to make your main offer feel safe",
+        "hook": "A consultant pitched $15k and lost the deal. Next time, he offered a $50k tier first—and sold the $15k deal instantly.",
+        "action": "Present three tiers in your pitch: an extreme high-end option first, your actual target offer second, and a basic offer third.",
+        "key_phrase": "Our full custom build is $50k, but most clients find our $15k package fits best.",
+        "when": "When sending price proposals to clients who might experience sticker shock.",
+        "why": "The initial high number anchors their brain, making your true target price look like a smart deal.",
+        "example": "Client: 'Is $15,000 your lowest?' You: 'Our top enterprise implementation runs $50,000. Most teams start with the $15,000 core package.' Client: 'Okay, $15k works.'",
+        "mistake": "Pitching your lowest price first, making any upgrade feel like an overpriced penalty."
+      },
+      "ar": {
+        "title": "احط السعر العالي الأول عشان عرضك الأساسي يبان صفقة",
+        "hook": "استشاري عرض 15 ألف دولار والعميل رفض. المرة اللي بعدها عرض 50 ألف الأول... فالـ 15 ألف اتباعت في ساعتها!",
+        "action": "اعرض 3 باقات في عرضك: باقة غالية جداً الأول، بعدين عرضك الأساسي، وبعدين باقة بسيطة.",
+        "key_phrase": "الباقة الشاملة بـ 50 ألف، بس أغلب عملائنا بيحسوا إن باقة الـ 15 ألف هي الأنسب ليهم.",
+        "when": "لما تكون بتقدم عرض أسعار وخايف العميل يتخض من السعر.",
+        "why": "السعر العالي الأول بيعمل مرساة في عقل العميل، فيحس إن السعر المطلوب معقول جداً ومغري.",
+        "example": "العميل: 'هو الـ 15 ألف ده آخره؟' انت: 'باقة التطوير الكامل بـ 50 ألف، بس معظم الشركات بتبدأ بباقة الـ 15 ألف الأساسية.' العميل: 'تمام، الـ 15 مناسبة.'",
+        "mistake": "تبدأ بأرخص سعر عندك، فما ييجي العميل يرقي العرض يحس إنك بتستغله."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A prospect seems hesitated by your $10,000 quote. What is the best price positioning strategy?",
+          "options": [
+            "Immediately offer a 20% discount to keep them engaged.",
+            "Explain that your top package is $30,000, framing the $10,000 option as the balanced target.",
+            "Ask them what their exact budget is and offer to match it.",
+            "Lower the scope drastically to hit a $2,000 price point."
+          ],
+          "explanation": "Anchoring with a higher package ($30,000) makes the $10,000 offer look reasonable without discounting your value."
+        },
+        "ar": {
+          "question": "عميل متردد من عرض سعر بـ 10,000 جنيه. إيه أفضل استراتيجية لتسعير الموقف؟",
+          "options": [
+            "تديله خصم 20% في ساعتها عشان ما يمشيش.",
+            "توضح إن الباقة الكاملة بـ 30,000 جنيه، فيبان عرض الـ 10,000 إنه الحل المتوازن.",
+            "تسأله ميزانيتك كام بالظبط وتعمله سعر على قدها.",
+            "تقلل الخدمات جداً عشان تنزل بالسعر لـ 2,000 جنيه."
+          ],
+          "explanation": "وضع سعر أعلى كمرساة (30,000) بيخلي مبلغ الـ 10,000 يبان منطقي ومناسب من غير ما تقصر في قيمة شغلك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29_sales_1-to-10-gauge",
+      "created_at": "2026-12-29T14:43:43.079476+00:00",
+      "topic": "sales",
+      "tags": [
+        "sales",
+        "objections",
+        "closing-techniques"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask clients how close they are to a decision to reveal hidden objections",
+        "hook": "You thought the demo went great, but the prospect vanished. You never asked the one question that exposes secret doubts.",
+        "action": "Ask the client where they stand on a scale of 1 to 10. When they answer, ask what would move them to a 10.",
+        "key_phrase": "On a scale of 1 to 10, how close are we to working together?",
+        "when": "At the end of a sales pitch or demo before trying to close.",
+        "why": "It prevents polite lies and forces the prospect to tell you the exact barrier remaining.",
+        "example": "You: 'On a 1-10 scale, where are we?' Prospect: 'A 7.' You: 'What would make it a 10?' Prospect: 'We need net-60 payment terms.' You: 'We can do that.'",
+        "mistake": "Asking 'Do you have any questions?' which usually gets a polite 'No, we're good' right before ghosting."
+      },
+      "ar": {
+        "title": "اسأل العميل مقياس من 1 لـ 10 عشان تكشف الاعتراضات المستخبية",
+        "hook": "فاكر إن البريزينتيشن كان هايل بس العميل اختفى فجأة؟ عشان ماسألتش السؤال اللي بيكشف القلق المستخبي.",
+        "action": "اسأل العميل شايف عرضك كام من 10، ولما يجاوب اسأله إيه اللي يخليه يوصل لـ 10.",
+        "key_phrase": "من 1 لـ 10، شايفنا قريبين قد إيه إننا نشتغل مع بعض؟",
+        "when": "في آخر مكالمة المبيعات أو العرض قبل ما تقفل الديل.",
+        "why": "بتقطع الطريق على المظاهر والدبلوماسية وتجبر العميل يقولك المانع الحقيقي بالظبط.",
+        "example": "انت: 'من 1 لـ 10 شايفنا فين؟' العميل: '7.' انت: 'إيه اللي يخليها 10؟' العميل: 'محتاجين الدفع يبقى بعد 60 يوم.' انت: 'موافقين.'",
+        "mistake": "تسأل 'عندك أي أسئلة؟' فغالباً يترد عليك 'تمام شكراً' وبعدها العميل يختفي."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You finished presenting a sales proposal and want to know if the prospect is ready to sign. What should you ask?",
+          "options": [
+            "Are you ready to sign the contract today?",
+            "Do you have any other questions for me?",
+            "On a scale of 1 to 10, how close are we to starting, and what makes it not a 10?",
+            "Did you like the demo we showed you?"
+          ],
+          "explanation": "Asking for a 1-10 rating encourages an honest score and uncovers specific remaining objections."
+        },
+        "ar": {
+          "question": "خلصت عرض المبيعات وعايز تعرف العميل جاهز يمضي ولا لأ. تسأله إزاي؟",
+          "options": [
+            "جاهز تمضي العقد النهارده؟",
+            "عندك أي أسئلة تانية ليا؟",
+            "من 1 لـ 10، شايفنا قريبين قد إيه إننا نكتم الاتفاق، وإيه اللي يخليها 10؟",
+            "عجبك العرض اللي قدمناه؟"
+          ],
+          "explanation": "السؤال بالمقياس بيخليه يدي تقييم صريح وبيكشف الاعتراض المتبقي بالظبط بدل الإجابات الدبلوماسية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29_communication_what-if-reframe",
+      "created_at": "2026-12-29T14:43:43.079476+00:00",
+      "topic": "communication",
+      "tags": [
+        "communication",
+        "persuasion",
+        "workplace"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use 'What if we...' to bypass defensive pushback in meetings",
+        "hook": "Telling your manager 'That won't work' triggers immediate defense mode. A two-word phrase makes them listen instead.",
+        "action": "Reframe your criticism or alternative solution as a hypothetical experiment starting with 'What if we...'.",
+        "key_phrase": "What if we tested this on a small cohort first before launch?",
+        "when": "When proposing a change or correcting a risky idea proposed by a boss or client.",
+        "why": "Hypotheticals lower threat perception because they suggest collaborative exploration rather than direct conflict.",
+        "example": "Boss: 'Let's overhaul the main page today.' You: 'What if we run a quick A/B test on a single section first to confirm conversion rates?' Boss: 'Good idea.'",
+        "mistake": "Directly contradicting someone with 'That's a bad idea' or 'That won't work'."
+      },
+      "ar": {
+        "title": "استخدم 'إيه رأيك لو...' عشان تتفادي الدفاعية في الاجتماعات",
+        "hook": "لما تقول لمديرك 'الفكرة دي مش هتشتغل' بيدخل في حالة دفاع فورا. كلمتين بس هيخلوه يسمعك باهتمام.",
+        "action": "اعرض اعتراضك أو فكرتك البديلة في صيغة اقتراح تجريبي بيفتح مناقشة باستخدام 'إيه رأيك لو...'.",
+        "key_phrase": "إيه رأيك لو نجرب الفكرة دي على عينة صغيرة الأول؟",
+        "when": "لما تعترض على فكرة أو تعوز تقترح تعديل على مديرك أو عميلك.",
+        "why": "الافتراضات بتشيل التهديد من كلامك لأنها بتقترح استكشاف مش صدام مباشر.",
+        "example": "المدير: 'هنغير الصفحة الرئيسية كلها النهارده!' انت: 'إيه رأيك لو نعمل اختبار سريع على جزء واحد الأول ونشوف النتيجة؟' المدير: 'فكره حلوة.'",
+        "mistake": "تخبط وتعارض مباشرة بـ 'الفكرة دي غلط' أو 'مش هتشتغل'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Your team leader proposes a risky product launch date. How should you object without causing friction?",
+          "options": [
+            "Say: 'What if we launch a beta to 5% of users first to test stability?'",
+            "Say: 'That deadline is completely unrealistic and will fail.'",
+            "Say nothing and let the launch fail so they learn the lesson.",
+            "Say: 'I don't think you evaluated the risks properly.'"
+          ],
+          "explanation": "Framing your concern as a low-risk hypothetical experiment ('What if we...') avoids triggering personal defensiveness."
+        },
+        "ar": {
+          "question": "قائد الفريق بيقترح معاد إطلاق للمنتج فيه مخاطرة كبيرة. تعترض إزاي من غير ما تعمل مشكلة؟",
+          "options": [
+            "تقول: 'إيه رأيك لو نطلق نسخة تجريبية لـ 5% من المستخدمين الأول نختبر الاستقرار؟'",
+            "تقول: 'المعاد ده مش واقعي خالص وهيفشل.'",
+            "تسكت خالص وتسيب المشروع يفشل عشان يتعلموا الدرس.",
+            "تقول: 'أعتقد إنك مقيّمتش المخاطر صح.'"
+          ],
+          "explanation": "صياغة القلق في شكل اقتراح تجريبي غير مهدد ('إيه رأيك لو...') بيخلي اللي قدامك يتقبل الكلام من غير دفاعية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29_decision_making_10-10-10-rule",
+      "created_at": "2026-12-29T14:43:43.079476+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "decision-making",
+        "stress-management",
+        "clarity"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Evaluate tough choices across three time horizons to eliminate panic",
+        "hook": "In the heat of stress, a minor mistake feels like a career-ending disaster. Change your time perspective to regain clarity.",
+        "action": "Before acting on a high-stakes emotional choice, ask yourself how you will feel about it in 10 minutes, 10 months, and 10 years.",
+        "key_phrase": "How will I view the consequences of this choice in 10 months?",
+        "when": "When facing high-anxiety decisions or short-term trade-offs.",
+        "why": "It detaches short-term emotional pressure from long-term strategic outcomes.",
+        "example": "You missed a minor deadline and want to cover it up. In 10 minutes: relieved. In 10 months: caught and fired. Decision: Admit it now and fix it.",
+        "mistake": "Making decisions based entirely on immediate emotional relief rather than future impact."
+      },
+      "ar": {
+        "title": "قيم قراراتك الصعبة على 3 أبعاد زمنية عشان تخلص من التوتر",
+        "hook": "تحت ضغط اللحظة، أي غلطة صغيرة بتحسس الكارير بتاعك إنه انتهى. غير نظرتك للوقت عشان تسترد هدوءك.",
+        "action": "قبل ما تأخد قرار، اكتب شعورك تجاه القرار ده بعد 10 دقايق، و10 شهور، و10 سنين.",
+        "key_phrase": "أنا هشوف القرار ده إزاي كمان 10 شهور؟",
+        "when": "لما تكون قدام قرار محير ومسببلك قلق شديد.",
+        "why": "بتفصل بين الضغط النفسي المؤقت وبين النتائج الحقيقية على المدى الطويل.",
+        "example": "تأخرت في تسليم شغل وبتقول تكدب. بعد 10 دقايق: ارتحت. بعد 10 شهور: اتكشفت واترفدت. القرار: أقول الحقيقة دلوقتي وأصلحها.",
+        "mistake": "تأخد قرار عشان ترتاح في اللحظة الحالية بغض النظر عن تبعاته المستقبلية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You are tempted to send a furious email to a difficult client to vent your frustration. How does the 10-10-10 rule help?",
+          "options": [
+            "It reminds you that in 10 minutes you will feel victorious.",
+            "It guarantees that in 10 years the client will apologize.",
+            "It forces you to write 10 drafts of the email before sending.",
+            "It reveals that while sending it feels good in 10 minutes, in 10 months it ruins your business reputation."
+          ],
+          "explanation": "The rule balances short-term relief (10 minutes) against long-term consequences (10 months/years)."
+        },
+        "ar": {
+          "question": "مخلوق جداً من عميل وعايز تبعتله إيميل شديد اللهجة تطلع فيه غلك. قاعدة 10-10-10 هتفيدك إزاي؟",
+          "options": [
+            "بتفكرك إنك بعد 10 دقايق هتحس إنك انتصرت.",
+            "بتضمنلك إن العميل بعد 10 سنين هييجي يعتذرلك.",
+            "بتجبرك تكتب 10 مسودات للإيميل قبل ما تتبعته.",
+            "بتكشفلك إنك لو ارتحت بعد 10 دقايق، بعد 10 شهور سمعتك في السوق هتتدمر."
+          ],
+          "explanation": "القاعدة بتبين الفارق بين الراحة اللحظية (10 دقايق) والضرر الدائم على المدى الطويل (10 شهور/سنين)."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29_leadership_solution-first-delegation",
+      "created_at": "2026-12-29T14:43:43.079476+00:00",
+      "topic": "leadership",
+      "tags": [
+        "leadership",
+        "delegation",
+        "management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Delegate ownership by asking your team for the solution first",
+        "hook": "If you tell your team exactly how to fix every bug, you become the bottleneck and they stop thinking.",
+        "action": "When an employee brings you a problem, do not solve it. Ask them for their recommended plan before giving feedback.",
+        "key_phrase": "What is your recommended solution, and what do you need from me to support it?",
+        "when": "When a team member asks you 'What should I do about X?'",
+        "why": "It shifts their mindset from task-executors to problem-solvers while building autonomy.",
+        "example": "Employee: 'The vendor delayed shipment!' You: 'What is your proposed solution?' Employee: 'Split the shipment into two batches.' You: 'Approved, go ahead.'",
+        "mistake": "Instantly jumping in to give step-by-step instructions, training your team to rely on you for everything."
+      },
+      "ar": {
+        "title": "علم فريقك يحل المشاكل باقتراح الحلول الأول بدل ما يرجعولك في كل حاجة",
+        "hook": "لو بتشرح لفريقك طريقة حل كل مشكلة بنفسك، هتتحول لعنق زجاجة وهما هيوقفوا تفكير.",
+        "action": "لما حد من فريقك يجيبلك مشكلة، ماتحلهاش انت. اسأله عن خطته المقترحة الأول قبل ما تدي رأيك.",
+        "key_phrase": "إيه الحل اللي بترشحه، ومحتاج مني إيه عشان تنفذه؟",
+        "when": "لما يجيلك موظف يسألك 'أعمل إيه في المشكلة دي؟'",
+        "why": "بتغير عقليتهم من مجرد منفذين لأناس بيفكروا وبيحلوا، وده بيبني الاستقلالية عنده.",
+        "example": "الموظف: 'المورد اتأخر في التسليم!' انت: 'إيه مقترحك للحل؟' الموظف: 'نقسم الشحنة على جزئين.' انت: 'موافق، نفذ.'",
+        "mistake": "ترد على طول بالخطوات التفصيلية، فتعود فريقك يعتمد عليك في كل صغيرة وكبيرة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A senior team member comes to your office saying 'The server crashed and clients are complaining. What do I do?' How do you respond?",
+          "options": [
+            "Give them exact step-by-step commands to run to fix the server.",
+            "Ask: 'What is your recommended action plan right now?'",
+            "Take over their keyboard and fix the issue yourself.",
+            "Tell them to figure it out alone and leave your office."
+          ],
+          "explanation": "Asking for their recommended plan forces active problem-solving while maintaining your supervisory role."
+        },
+        "ar": {
+          "question": "موظف عندك دخل مكتبك بيقولك 'السيرفر وقع والعملاء بيشتكوا، أعمل إيه؟' تراد عليه إزاي؟",
+          "options": [
+            "تديله الأوامر والخطوات التفصيلية بالظبط اللي ينفذها عشان يصلح السيرفر.",
+            "تسأله: 'إيه خطة الحل المقترحة عندك دلوقتي؟'",
+            "تقعد مكان على الجهاز وتصلح المشكلة بنفسك.",
+            "تقوله اتصرف مع نفسك واطلع بره المكتب."
+          ],
+          "explanation": "سؤاله عن خطته بيجبره يفكر في الحل ويتحمل المسئولية بدل ما يعتمد عليك في كل التفاصيل."
+        }
+      }
+    }
+  ]
+}

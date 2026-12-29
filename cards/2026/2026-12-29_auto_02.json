@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-29_auto_02",
+  "created_at": "2026-12-29T14:39:11.517652+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-29_learning_jargon-audit",
+      "created_at": "2026-12-29T14:39:11.517652+00:00",
+      "topic": "learning",
+      "tags": [
+        "learning",
+        "feynman",
+        "comprehension",
+        "study"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Audit your learning by eliminating buzzwords",
+        "hook": "You think you fully understand a concept until you try to explain it without using its name or technical jargon.",
+        "action": "Write down a concept you just learned. Rewrite it replacing every technical term or buzzword with plain everyday objects or actions.",
+        "key_phrase": "If I can't explain this using plain everyday words, I don't truly understand it yet.",
+        "when": "Right after reading a dense article, finishing a chapter, or completing a course module.",
+        "why": "Jargon hides mental gaps. Forcing simple language exposes exact spots where your understanding breaks down.",
+        "example": "Instead of saying 'we leverage scalable cloud API infrastructure', say 'we rent extra computer power online so our app doesn't crash when many people use it at once.'",
+        "mistake": "Rereading highlighted notes repeatedly without testing whether you can articulate the ideas simply."
+      },
+      "ar": {
+        "title": "اختبر فهمك للمعلومة بتجريدها من الكلام المعقد",
+        "hook": "فاكر نفسك فاهم الموضوع كويس؟ جرب تشرحه من غير ما تستخدم ولا مصطلح تقني معقد.",
+        "action": "اكتب الفكرة اللي اتعلمتها جديدة، وبعدين اعد كتابتها بس استبدل أي كلمة ثقيلة أو مصطلح بشرح بلدي بسيط جداً.",
+        "key_phrase": "لو مش عارف أشرحها بكلمات بسيطة يفهمها طفل، يبقى أنا لسه مجمعتهاش.",
+        "when": "بعد ما تقرا مقال دسم، تخلص تشابتر في كتاب، أو تخلص كورس أونلاين.",
+        "why": "المصطلحات المعقدة بتستخبى وراها الفجوات اللي في فهمك. الشرح البسيط بيعري الحتت المفقودة.",
+        "example": "بدال ما تقول 'بنستخدم بنية تحتية سحابية قابلة للتوسع'، قول 'بناجر أجهزة كمبيوتر زيادة على النت عشان التطبيق ما يقعش لما الناس تزيد.'",
+        "mistake": "التظليل بالهايلايتر وإعادة قراءة الملاحظات من غير ما تختبر نفسك وتكتب بشرحك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You just finished studying financial inflation. How do you prove you actually understand it?",
+          "options": [
+            "Memorize the dictionary definition word-for-word.",
+            "Explain it to a friend using an analogy of market apples and cash without using the word 'macroeconomics'.",
+            "Highlight the key terms in three different colors in your notebook.",
+            "Reread the chapter twice to ensure retention."
+          ],
+          "explanation": "Translating complex ideas into plain language without jargon forces you to process the underlying mechanics rather than relying on rote memorization."
+        },
+        "ar": {
+          "question": "إنت لسه مخلص مذاكرة درس عن التضخم المالي. إزاي تتأكد إنك فاهمه بجد مش حافطه؟",
+          "options": [
+            "تحفظ التعريف المنقول من الكتاب بالظبط.",
+            "تشرحه لواحد صاحبك بمثال بسيط عن تفاح وسوق من غير ما تذكر مصطلحات معقدة.",
+            "تظلل الكلام المهم بالتوليد وتعمل عليه دواير.",
+            "تقرا الدرس مرتين كمان عشان يثبت."
+          ],
+          "explanation": "شرح الفكرة بكلمات عامية وبسيطة بيجبر عقلك يتعامل مع المعنى الحقيقي مش مجرد تكرار مصطلحات حفظتها."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29_meetings_pre-align-drift",
+      "created_at": "2026-12-29T14:39:11.517652+00:00",
+      "topic": "meetings",
+      "tags": [
+        "meetings",
+        "alignment",
+        "office-politics",
+        "communication"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Kill meeting debates with pre-alignment chats",
+        "hook": "The worst time to pitch a big idea is in front of 8 people who are hearing it for the very first time.",
+        "action": "Have 2-minute 1-on-1 chats with key stakeholders before the meeting to share a rough draft and collect early objections.",
+        "key_phrase": "Before tomorrow's meeting, I wanted to run a quick rough draft by you to get your take.",
+        "when": "Before presenting any major proposal, budget change, or new initiative to a group.",
+        "why": "People defend their egos in public. Private previews allow stakeholders to give feedback without feeling blindsided.",
+        "example": "Before the budget review, show your draft to the finance head: 'Hey Sarah, any red flags here before tomorrow?' She tweaks one number privately, then backs you up publicly during the meeting.",
+        "mistake": "Unveiling complex proposals live in a crowded room, expecting immediate group consensus."
+      },
+      "ar": {
+        "title": "ما تعرضش فكرة كبيرة لأول مرة في اجتماع زحمة",
+        "hook": "أسوأ وقت تقنع فيه فريقك بقرار جديد هو لما تفاجئهم بيه قدام 8 أفراد في الاجتماع.",
+        "action": "كلم الأشخاص المؤثرين دقيقة على انفراد قبل الاجتماع، وريهم مسودة مبدئية واسمع ملاحظاتهم البدائية.",
+        "key_phrase": "قبل اجتماع بكرة، حبيت أوريك مسودة مبدئية وأسمع رأيك السريع.",
+        "when": "قبل ما تعرض أي اقتراح كبير، تغيير ميزانية، أو مشروع جديد على مجموعة.",
+        "why": "الناس بتدافع عن موقفها قدام المجموعة. الكلام على انفراد بيدي فرصة للملاحظات من غير إحراج.",
+        "example": "قبل اجتماع الميزانية، ورّي المسودة لمدير الحسابات على جنب: 'يا أحمد، شايف أي مشكلة هنا قبل بكرة؟' يظبط معاك رقم، ويقف في ضهرك جوه الاجتماع.",
+        "mistake": "انك تباغت الناس بفكرة جديدة جوه اجتماع كبير وتستنى منهم يوافقوا فوراً."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You need approval for a budget increase in tomorrow's department meeting. What is the best move?",
+          "options": [
+            "Keep the proposal secret until the meeting so no one has time to prepare objections.",
+            "Email a 30-page detailed report 10 minutes before the meeting starts.",
+            "Brief the key department leads individually today to get their preliminary feedback.",
+            "Present the slides aggressively and demand a vote right away."
+          ],
+          "explanation": "Briefing key players individually before the meeting resolves hidden objections privately and secures allies who will support you during the open discussion."
+        },
+        "ar": {
+          "question": "إنت محتاج موافقة على زيادة الميزانية في اجتماع القسم بكرة. إيه أفضل تصرف؟",
+          "options": [
+            "تخبي الفكرة لحد الاجتماع عشان محدش يلحق يجهز اعتراضات.",
+            "تبعت تقرير 30 صفحة قبل الاجتماع بـ 10 دقايق.",
+            "تتكلم مع رؤساء الأقسام المهمين كل واحد لوحده النهاردة وتسمع رأيهم المبدئي.",
+            "تعرض السلايدز بقوة وتطلب تصويت فوري جوه الاجتماع."
+          ],
+          "explanation": "أخذ رأي القيادات على انفراد بيحل أي اعتراض مستخبي من غير إحراج، وبيخليهم حلفاء ليك جوه الاجتماع نفسه."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29_money_48-hour-cart-rule",
+      "created_at": "2026-12-29T14:39:11.517652+00:00",
+      "topic": "money",
+      "tags": [
+        "money",
+        "budgeting",
+        "impulse-buying",
+        "psychology"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Stop impulse buying with the 48-hour tab rule",
+        "hook": "Checkout buttons are engineered to trigger dopamine long before your rational brain gets a vote.",
+        "action": "Add the non-essential item to your cart, take a screenshot of the total price, close the app, and wait exactly 48 hours.",
+        "key_phrase": "If I am still actively thinking about this item in 48 hours, I will consider buying it.",
+        "when": "Whenever you experience a sudden urge to make an unplanned online purchase.",
+        "why": "Delaying gratification lets the emotional dopamine spike dissipate, allowing analytical thinking to evaluate true utility.",
+        "example": "You spot a $150 designer noise-canceling gadget. Add to cart. Screenshot $150. Close app. Two days later, you check the photo and realize you don't actually need it.",
+        "mistake": "Relying on willpower while keeping the checkout tab active on your open browser."
+      },
+      "ar": {
+        "title": "استخدم قاعدة الـ 48 ساعة عشان توقف الشراء الاندفاعي",
+        "hook": "زرار الشراء أونلاين معمول بعناية عشان يديك ضربة دباومين قبل ما مخك العقلاني يلحق يفكر.",
+        "action": "حط المنتج غير الضروري في السلة، خد سكرين شوت بالمبلغ، واقفل الأبلكيشن واستنى 48 ساعة بالظبط.",
+        "key_phrase": "لو لسه فاكر المنتج وبفكر فيه بجد بعد 48 ساعة، هبقى افكر اشتريه.",
+        "when": "أول ما تجيلك رغبة مفاجئة تشتري حاجة مش ضرورية أونلاين.",
+        "why": "التأجيل بيموت حماس اللحظة وبيخلي عقلك يرجع يفكر بالحساب والمنطق والتكلفة الفعلية.",
+        "example": "شفت سماعة عجبتك بـ 2000 جنيه. حطها في السلة، خد سكرين، واقفل الموبايل. بعد يومين تفتح الصورة تلاقي نفسك مش محتاجها أساساً وتوفر الفلوس.",
+        "mistake": "الاعتماد على قوة الإرادة وأنت فاتح صفحة الدفع قدام عينك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You see a high-end smartphone accessory on sale at 40% off late at night. What should you do?",
+          "options": [
+            "Screenshot the checkout total, close the app, and re-evaluate in 2 days.",
+            "Buy it immediately before the deal ends to save 40%.",
+            "Leave the tab open on your browser and check it every few hours.",
+            "Ask a friend if they think the brand is reputable."
+          ],
+          "explanation": "Creating a mandatory 48-hour cool-off period breaks impulse buying driven by artificial urgency and temporary dopamine hits."
+        },
+        "ar": {
+          "question": "شفت إكسسوار للموبايل غالي عليه خصم 40% بالليل ومتحمس تشتري. تعمل إيه؟",
+          "options": [
+            "تاخد سكرين شوت للمبلغ، تقفل الأبلكيشن، وتفكر تاني بعد يومين.",
+            "تشتريه فوراً قبل ما العرض يخلص عشان توفر الخصم.",
+            "تسيب الصفحة مفتوحة وكل شوية تبص عليها.",
+            "تسأل صاحبك هل الماركة دي كويسة ولا لأ."
+          ],
+          "explanation": "فرض مهلة 48 ساعة بيكسر الاستجابة الاندفاعية الناتجة عن إحساس الاستعجال الخادع وبيخليك تقيم الاحتياج الحقيقي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29_negotiation_bracket-anchoring",
+      "created_at": "2026-12-29T14:39:11.517652+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "pricing",
+        "anchoring",
+        "persuasion"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Anchor negotiations using realistic price ranges",
+        "hook": "Stating a single fixed figure makes you look rigid and invites an aggressive counter-offer.",
+        "action": "Provide a realistic range where your target goal sits at the favorable end of the bracket.",
+        "key_phrase": "Similar projects typically range between $5,000 and $7,000 depending on the scope.",
+        "when": "When asked for your rates, price, or budget expectations early in negotiation.",
+        "why": "Ranges signal flexibility to the counterparty while mentally anchoring their target expectations to your upper bound.",
+        "example": "Client: 'What is your fee for this software draft?' You target $6,000. You say: 'Projects like this range between $6,000 and $8,000.' Client latches onto $6,000 as the reasonable baseline.",
+        "mistake": "Quoting a single rigid bottom-dollar rate out of anxiety that a range will scare the client away."
+      },
+      "ar": {
+        "title": "حدد مدى للأسعار بدل ما تقول رقم واحد ثابت",
+        "hook": "لما تقول رقم ثابت واحد، بتبان متيبس والطرف التاني بيهجم عليك بفاصل جامد.",
+        "action": "ادّي نطاق أسعار وخلّي السعر اللي إنت عايزه هو الرقم الأقل لو بتبيع أو الأعلى لو بتشتري.",
+        "key_phrase": "شغلانة زيك كده في السوق بتعمل ما بين 50 ألف لـ 70 ألف حسب التفاصيل.",
+        "when": "أول ما يتطلب منك ميزانية أو سعر خدمتك في بداية الكلام.",
+        "why": "رينج الأسعار بيدي إحساس بالمرونة، وفي نفس الوقت بيربط في ذهن الزبون الرقم اللي إنت مستهدفه.",
+        "example": "العميل: 'الشغلانة دي تتكلف كام؟' إنت عايز 60 ألف. تقول: 'المشاريع دي بتتكلف من 60 لـ 80 ألف.' العميل يمسك في الـ 60 ألف اللي هي أصل طموحك.",
+        "mistake": "انك تطلع برقم واحد قليل قوي خوفاً من إن العميل يهرب لو سمع رقم عالي."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A potential freelance client asks: 'What is your rate for redesigning this portal?' You want $4,000. What do you say?",
+          "options": [
+            "My price is $4,000 firm, no room for negotiation.",
+            "Whatever your budget allows, I can match it.",
+            "I usually charge $3,000, but I can go higher.",
+            "Typically, redos of this scope run between $4,000 and $5,500 based on final deliverables."
+          ],
+          "explanation": "Framing your target ($4,000) as the lower boundary of a reasonable range anchors expectations effectively while presenting you as flexible."
+        },
+        "ar": {
+          "question": "عميل بيسألك: 'تكلفة إعادة تصميم الموقع كام؟' إنت طموحك تاخد 40 ألف جنيه. تقول إيه؟",
+          "options": [
+            "سعري 40 ألف نهائي، مفيش فيه فصال.",
+            "اللي تشوفه في حدود ميزانيتك أنا موافق عليه.",
+            "أنا باخد 30 ألف عادة، بس ممكن أزود.",
+            "غالباً مشاريع بالتطوير ده بتعمل ما بين 40 ألف و55 ألف حسب المخرجات النهائية."
+          ],
+          "explanation": "تقديم طموحك (40 ألف) كبداية لرينج منطقي بيربط العميل بالرقم ده كحد أدنى عادل وبيظهر مرونتك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29_persuasion_accusation-audit",
+      "created_at": "2026-12-29T14:39:11.517652+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "objections",
+        "communication",
+        "psychology"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Disarm critics by stating their objections first",
+        "hook": "Trying to hide your proposal's weak spot only makes the listener search twice as hard to catch it.",
+        "action": "List all the negative assumptions or criticisms the other person might harbor before you launch into your pitch.",
+        "key_phrase": "You are probably going to think this sounds ambitious and unnecessarily expensive...",
+        "when": "Pitching an idea, timeline shift, or proposal that carries an obvious vulnerability or downside.",
+        "why": "Calling out negative thoughts yourself drains their emotional charge and shifts the listener from attack mode to empathy.",
+        "example": "Before reporting a delay: 'You're probably thinking we were disorganized and missed the deadline.' Manager: 'Well, no, I know you were short-staffed. What's the new plan?'",
+        "mistake": "Ignoring the obvious elephant in the room and hoping no one notices the core flaw."
+      },
+      "ar": {
+        "title": "اعترف بنقطة ضعفك الأول عشان تسحب سلاح اللي قدامك",
+        "hook": "محاولتك لتخبية العيب اللي في فكرتك بتخلي اللي قدامك يدور عليه بملقاط ويدمر بيه عرضك.",
+        "action": "ابدأ كلامك بسرد كل المخاوف أو الأفكار السلبية اللي ممكن الطرف التاني يكون بيعدها ضدك.",
+        "key_phrase": "إنت غالباً شايف إن الطريقة دي هتكلف وقت ومصاريف زيادة ملهاش لازمة...",
+        "when": "لما تكون بتعرض فكرة أو سعر وفيهم عيب واضح أو مخاطرة كبرة.",
+        "why": "لما تقول المشكلة بنفسك بتفرغ الشحنة السلبية، والطرف التاني بيتحول من وضع الهجوم لوضع التفهم.",
+        "example": "قبل ما تقول لمديرك إن التسليم هيتأخر أسبوعين: 'حضرتك غالباً شايف إننا مقصرين.' المدير يهدى ويقول: 'لا مش للدرجادي، بس إيه التصور؟'",
+        "mistake": "انك تكبر وتعمل نفسك مش شايف المشكلة الواضحة وتدعي إن كل حاجة تمام."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You have to tell a client that their feature request will delay the product launch by 3 weeks. How should you open?",
+          "options": [
+            "Pretend everything is fine and notify them on the day of scheduled delivery.",
+            "Blame the development team for code errors and unexpected bugs.",
+            "Say: 'You'll probably feel like we're dragging our feet, but adding this feature right requires 3 extra weeks.'",
+            "Offer a discount before they even ask about the launch date."
+          ],
+          "explanation": "Addressing their unspoken frustration upfront ('You'll probably feel like...') defuses tension and shifts the conversation toward solving the timeline issue."
+        },
+        "ar": {
+          "question": "لازم تقول للعميل إن التعديل اللي طلبه هيأخر تسليم المشروع 3 أسابيع. تبدأ الكلام إزاي؟",
+          "options": [
+            "تعمل نفسك مش واخد بالك وتبلغه يوم التسليم القديم.",
+            "ترمى اللوم على التيم والبرمجة وإنهم السبب في التأخير.",
+            "تقول: 'حضرتك غالباً هتحس إننا بنماطل، بس عشان نطلع الميزة دي بالدقة المطلوبة محتاجين 3 أسابيع.'",
+            "تعمل خصم على طول قبل ما يسألك على ميعاد التسليم."
+          ],
+          "explanation": "ذكر الاعتراض السلبي المتوقع بصوت عالي بيسحب التوتر وبيخلي العميل يركز في الحل مش في الهجوم."
+        }
+      }
+    }
+  ]
+}

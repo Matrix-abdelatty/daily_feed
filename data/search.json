@@ -1,5 +1,370 @@
 [
   {
+    "id": "2026-12-29_sales_1-to-10-gauge",
+    "number": 606,
+    "patch_number": 128,
+    "topic": "sales",
+    "level": "beginner",
+    "tags": [
+      "sales",
+      "objections",
+      "closing-techniques"
+    ],
+    "created_at": "2026-12-29T14:43:43.079476+00:00",
+    "file": "cards/2026/2026-12-29_auto_03.json",
+    "en": {
+      "title": "Ask clients how close they are to a decision to reveal hidden objections",
+      "hook": "You thought the demo went great, but the prospect vanished. You never asked the one question that exposes secret doubts.",
+      "key_phrase": "On a scale of 1 to 10, how close are we to working together?"
+    },
+    "ar": {
+      "title": "اسأل العميل مقياس من 1 لـ 10 عشان تكشف الاعتراضات المستخبية",
+      "hook": "فاكر إن البريزينتيشن كان هايل بس العميل اختفى فجأة؟ عشان ماسألتش السؤال اللي بيكشف القلق المستخبي.",
+      "key_phrase": "من 1 لـ 10، شايفنا قريبين قد إيه إننا نشتغل مع بعض؟"
+    }
+  },
+  {
+    "id": "2026-12-29_pricing_high-end-anchor",
+    "number": 605,
+    "patch_number": 128,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "anchoring",
+      "sales-tactics"
+    ],
+    "created_at": "2026-12-29T14:43:43.079476+00:00",
+    "file": "cards/2026/2026-12-29_auto_03.json",
+    "en": {
+      "title": "State your highest price tier first to make your main offer feel safe",
+      "hook": "A consultant pitched $15k and lost the deal. Next time, he offered a $50k tier first—and sold the $15k deal instantly.",
+      "key_phrase": "Our full custom build is $50k, but most clients find our $15k package fits best."
+    },
+    "ar": {
+      "title": "احط السعر العالي الأول عشان عرضك الأساسي يبان صفقة",
+      "hook": "استشاري عرض 15 ألف دولار والعميل رفض. المرة اللي بعدها عرض 50 ألف الأول... فالـ 15 ألف اتباعت في ساعتها!",
+      "key_phrase": "الباقة الشاملة بـ 50 ألف، بس أغلب عملائنا بيحسوا إن باقة الـ 15 ألف هي الأنسب ليهم."
+    }
+  },
+  {
+    "id": "2026-12-29_leadership_solution-first-delegation",
+    "number": 604,
+    "patch_number": 128,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "leadership",
+      "delegation",
+      "management"
+    ],
+    "created_at": "2026-12-29T14:43:43.079476+00:00",
+    "file": "cards/2026/2026-12-29_auto_03.json",
+    "en": {
+      "title": "Delegate ownership by asking your team for the solution first",
+      "hook": "If you tell your team exactly how to fix every bug, you become the bottleneck and they stop thinking.",
+      "key_phrase": "What is your recommended solution, and what do you need from me to support it?"
+    },
+    "ar": {
+      "title": "علم فريقك يحل المشاكل باقتراح الحلول الأول بدل ما يرجعولك في كل حاجة",
+      "hook": "لو بتشرح لفريقك طريقة حل كل مشكلة بنفسك، هتتحول لعنق زجاجة وهما هيوقفوا تفكير.",
+      "key_phrase": "إيه الحل اللي بترشحه، ومحتاج مني إيه عشان تنفذه؟"
+    }
+  },
+  {
+    "id": "2026-12-29_decision_making_10-10-10-rule",
+    "number": 603,
+    "patch_number": 128,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "decision-making",
+      "stress-management",
+      "clarity"
+    ],
+    "created_at": "2026-12-29T14:43:43.079476+00:00",
+    "file": "cards/2026/2026-12-29_auto_03.json",
+    "en": {
+      "title": "Evaluate tough choices across three time horizons to eliminate panic",
+      "hook": "In the heat of stress, a minor mistake feels like a career-ending disaster. Change your time perspective to regain clarity.",
+      "key_phrase": "How will I view the consequences of this choice in 10 months?"
+    },
+    "ar": {
+      "title": "قيم قراراتك الصعبة على 3 أبعاد زمنية عشان تخلص من التوتر",
+      "hook": "تحت ضغط اللحظة، أي غلطة صغيرة بتحسس الكارير بتاعك إنه انتهى. غير نظرتك للوقت عشان تسترد هدوءك.",
+      "key_phrase": "أنا هشوف القرار ده إزاي كمان 10 شهور؟"
+    }
+  },
+  {
+    "id": "2026-12-29_communication_what-if-reframe",
+    "number": 602,
+    "patch_number": 128,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "communication",
+      "persuasion",
+      "workplace"
+    ],
+    "created_at": "2026-12-29T14:43:43.079476+00:00",
+    "file": "cards/2026/2026-12-29_auto_03.json",
+    "en": {
+      "title": "Use 'What if we...' to bypass defensive pushback in meetings",
+      "hook": "Telling your manager 'That won't work' triggers immediate defense mode. A two-word phrase makes them listen instead.",
+      "key_phrase": "What if we tested this on a small cohort first before launch?"
+    },
+    "ar": {
+      "title": "استخدم 'إيه رأيك لو...' عشان تتفادي الدفاعية في الاجتماعات",
+      "hook": "لما تقول لمديرك 'الفكرة دي مش هتشتغل' بيدخل في حالة دفاع فورا. كلمتين بس هيخلوه يسمعك باهتمام.",
+      "key_phrase": "إيه رأيك لو نجرب الفكرة دي على عينة صغيرة الأول؟"
+    }
+  },
+  {
+    "id": "2026-12-29_persuasion_accusation-audit",
+    "number": 601,
+    "patch_number": 127,
+    "topic": "persuasion",
+    "level": "advanced",
+    "tags": [
+      "persuasion",
+      "objections",
+      "communication",
+      "psychology"
+    ],
+    "created_at": "2026-12-29T14:39:11.517652+00:00",
+    "file": "cards/2026/2026-12-29_auto_02.json",
+    "en": {
+      "title": "Disarm critics by stating their objections first",
+      "hook": "Trying to hide your proposal's weak spot only makes the listener search twice as hard to catch it.",
+      "key_phrase": "You are probably going to think this sounds ambitious and unnecessarily expensive..."
+    },
+    "ar": {
+      "title": "اعترف بنقطة ضعفك الأول عشان تسحب سلاح اللي قدامك",
+      "hook": "محاولتك لتخبية العيب اللي في فكرتك بتخلي اللي قدامك يدور عليه بملقاط ويدمر بيه عرضك.",
+      "key_phrase": "إنت غالباً شايف إن الطريقة دي هتكلف وقت ومصاريف زيادة ملهاش لازمة..."
+    }
+  },
+  {
+    "id": "2026-12-29_negotiation_bracket-anchoring",
+    "number": 600,
+    "patch_number": 127,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "pricing",
+      "anchoring",
+      "persuasion"
+    ],
+    "created_at": "2026-12-29T14:39:11.517652+00:00",
+    "file": "cards/2026/2026-12-29_auto_02.json",
+    "en": {
+      "title": "Anchor negotiations using realistic price ranges",
+      "hook": "Stating a single fixed figure makes you look rigid and invites an aggressive counter-offer.",
+      "key_phrase": "Similar projects typically range between $5,000 and $7,000 depending on the scope."
+    },
+    "ar": {
+      "title": "حدد مدى للأسعار بدل ما تقول رقم واحد ثابت",
+      "hook": "لما تقول رقم ثابت واحد، بتبان متيبس والطرف التاني بيهجم عليك بفاصل جامد.",
+      "key_phrase": "شغلانة زيك كده في السوق بتعمل ما بين 50 ألف لـ 70 ألف حسب التفاصيل."
+    }
+  },
+  {
+    "id": "2026-12-29_money_48-hour-cart-rule",
+    "number": 599,
+    "patch_number": 127,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "money",
+      "budgeting",
+      "impulse-buying",
+      "psychology"
+    ],
+    "created_at": "2026-12-29T14:39:11.517652+00:00",
+    "file": "cards/2026/2026-12-29_auto_02.json",
+    "en": {
+      "title": "Stop impulse buying with the 48-hour tab rule",
+      "hook": "Checkout buttons are engineered to trigger dopamine long before your rational brain gets a vote.",
+      "key_phrase": "If I am still actively thinking about this item in 48 hours, I will consider buying it."
+    },
+    "ar": {
+      "title": "استخدم قاعدة الـ 48 ساعة عشان توقف الشراء الاندفاعي",
+      "hook": "زرار الشراء أونلاين معمول بعناية عشان يديك ضربة دباومين قبل ما مخك العقلاني يلحق يفكر.",
+      "key_phrase": "لو لسه فاكر المنتج وبفكر فيه بجد بعد 48 ساعة، هبقى افكر اشتريه."
+    }
+  },
+  {
+    "id": "2026-12-29_meetings_pre-align-drift",
+    "number": 598,
+    "patch_number": 127,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "meetings",
+      "alignment",
+      "office-politics",
+      "communication"
+    ],
+    "created_at": "2026-12-29T14:39:11.517652+00:00",
+    "file": "cards/2026/2026-12-29_auto_02.json",
+    "en": {
+      "title": "Kill meeting debates with pre-alignment chats",
+      "hook": "The worst time to pitch a big idea is in front of 8 people who are hearing it for the very first time.",
+      "key_phrase": "Before tomorrow's meeting, I wanted to run a quick rough draft by you to get your take."
+    },
+    "ar": {
+      "title": "ما تعرضش فكرة كبيرة لأول مرة في اجتماع زحمة",
+      "hook": "أسوأ وقت تقنع فيه فريقك بقرار جديد هو لما تفاجئهم بيه قدام 8 أفراد في الاجتماع.",
+      "key_phrase": "قبل اجتماع بكرة، حبيت أوريك مسودة مبدئية وأسمع رأيك السريع."
+    }
+  },
+  {
+    "id": "2026-12-29_learning_jargon-audit",
+    "number": 597,
+    "patch_number": 127,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "learning",
+      "feynman",
+      "comprehension",
+      "study"
+    ],
+    "created_at": "2026-12-29T14:39:11.517652+00:00",
+    "file": "cards/2026/2026-12-29_auto_02.json",
+    "en": {
+      "title": "Audit your learning by eliminating buzzwords",
+      "hook": "You think you fully understand a concept until you try to explain it without using its name or technical jargon.",
+      "key_phrase": "If I can't explain this using plain everyday words, I don't truly understand it yet."
+    },
+    "ar": {
+      "title": "اختبر فهمك للمعلومة بتجريدها من الكلام المعقد",
+      "hook": "فاكر نفسك فاهم الموضوع كويس؟ جرب تشرحه من غير ما تستخدم ولا مصطلح تقني معقد.",
+      "key_phrase": "لو مش عارف أشرحها بكلمات بسيطة يفهمها طفل، يبقى أنا لسه مجمعتهاش."
+    }
+  },
+  {
+    "id": "2026-12-29_persuasion_label-the-objection",
+    "number": 596,
+    "patch_number": 126,
+    "topic": "persuasion",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "objections",
+      "influence"
+    ],
+    "created_at": "2026-12-29T14:37:47.132118+00:00",
+    "file": "cards/2026/2026-12-29_auto_01.json",
+    "en": {
+      "title": "Air Their Biggest Objection First",
+      "hook": "Trying to hide the obvious flaw in your pitch is like ignoring an elephant sitting on your proposal.",
+      "key_phrase": "You are probably thinking we are too expensive for this phase, and that is a fair concern."
+    },
+    "ar": {
+      "title": "قول عيب عرضك قبل ما هما يقولوه",
+      "hook": "إنك تحاول تداري العيب الواضح في عرضك زي اللي بيحاول يداري فيل واقف قدام العميل في الأوضة.",
+      "key_phrase": "أكيد أول ما شوفت السعر حسيت إنه عالي على مرحلة زي دي، وده حقك تماماً."
+    }
+  },
+  {
+    "id": "2026-12-29_money_price-per-wear",
+    "number": 595,
+    "patch_number": 126,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "spending",
+      "budgeting",
+      "cost calculation"
+    ],
+    "created_at": "2026-12-29T14:37:47.132118+00:00",
+    "file": "cards/2026/2026-12-29_auto_01.json",
+    "en": {
+      "title": "Calculate Cost-Per-Use, Not Total Price",
+      "hook": "A cheap $20 gadget that breaks in a month is way more expensive than a $100 tool that lasts five years.",
+      "key_phrase": "Price divided by real uses equals true cost."
+    },
+    "ar": {
+      "title": "احسب تكلفة الاستخدام مش سعر الشراء",
+      "hook": "القميص الرخيص اللي بعشرين جنيه ويبوظ بعد غسلتين أغلى بكتير من بدلة بمية جنيه هتعيش معاك خمس سنين.",
+      "key_phrase": "السعر مقسوم على مرات الاستخدام هو التكلفة الحقيقية."
+    }
+  },
+  {
+    "id": "2026-12-29_learning_feynman-kid-test",
+    "number": 594,
+    "patch_number": 126,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "feynman",
+      "mental models",
+      "study habits"
+    ],
+    "created_at": "2026-12-29T14:37:47.132118+00:00",
+    "file": "cards/2026/2026-12-29_auto_01.json",
+    "en": {
+      "title": "Explain It to a Ten-Year-Old",
+      "hook": "You highlight three chapters and nod along. But close the book, and your brain goes totally blank.",
+      "key_phrase": "How would I explain this without using industry jargon?"
+    },
+    "ar": {
+      "title": "اشرحها لطفل عنده عشر سنين",
+      "hook": "بتقعد تقرأ وتعمل هايلايت وتهز في دماغك، بس أول ما تقفل الكتاب تحس مخك بقى صفحة بيضاء تماماً.",
+      "key_phrase": "إزاي أشرح دي من غير ما أستخدم أي مصطلحات مكلكعة؟"
+    }
+  },
+  {
+    "id": "2026-12-29_leadership_hand-over-the-pen",
+    "number": 593,
+    "patch_number": 126,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "delegation",
+      "coaching",
+      "management"
+    ],
+    "created_at": "2026-12-29T14:37:47.132118+00:00",
+    "file": "cards/2026/2026-12-29_auto_01.json",
+    "en": {
+      "title": "Ask 'What Would You Do?' First",
+      "hook": "Every time you solve an employee's problem immediately, you train them to bring you their thinking work next time.",
+      "key_phrase": "Before I share my thought, what is your gut telling you to do here?"
+    },
+    "ar": {
+      "title": "اسأل 'لو مكانك هتعمل إيه؟' قبل ما تجاوب",
+      "hook": "كل مرة بتحل فيها مشكلة موظف في ثانية، إنت كده بتدربه يرمي عليك شغله وميفكرش المرة الجاية.",
+      "key_phrase": "قبل ما أقول رأيي، لو إنت مكاني وشايف الصورة كاملة هتعمل إيه؟"
+    }
+  },
+  {
+    "id": "2026-12-29_communication_bluf-method",
+    "number": 592,
+    "patch_number": 126,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "writing",
+      "clarity",
+      "executive presence"
+    ],
+    "created_at": "2026-12-29T14:37:47.132118+00:00",
+    "file": "cards/2026/2026-12-29_auto_01.json",
+    "en": {
+      "title": "Use BLUF: Bottom Line Up Front",
+      "hook": "Executives do not read mysteries. If your main point is at the bottom of the email, it won't be read.",
+      "key_phrase": "Bottom line: We need approval to delay launch by 4 days to finish security audits."
+    },
+    "ar": {
+      "title": "ابدأ بالخلاصة في أول سطر (BLUF)",
+      "hook": "المديرين مش بيقروا روايات بوليسية. لو الطلب الأساسي بتاعك مستخبي في آخر الإيميل، محدش هيشوفه.",
+      "key_phrase": "الخلاصة: محتاجين موافقة نأجل الإطلاق 4 أيام عشان نخلص مراجعة الأمان."
+    }
+  },
+  {
     "id": "2026-12-28_sales_cost-of-inaction",
     "number": 591,
     "patch_number": 125,

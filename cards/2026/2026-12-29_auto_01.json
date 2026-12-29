@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-29_auto_01",
+  "created_at": "2026-12-29T14:37:47.132118+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-29_learning_feynman-kid-test",
+      "created_at": "2026-12-29T14:37:47.132118+00:00",
+      "topic": "learning",
+      "tags": [
+        "feynman",
+        "mental models",
+        "study habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Explain It to a Ten-Year-Old",
+        "hook": "You highlight three chapters and nod along. But close the book, and your brain goes totally blank.",
+        "action": "Take a blank sheet and explain the core concept using only plain language that a 10-year-old understands. The moment you need a buzzword, stop—that is where your gap is.",
+        "key_phrase": "How would I explain this without using industry jargon?",
+        "when": "Right after reading a complex article or technical concept.",
+        "why": "Jargon hides shallow understanding; forcing plain words reveals precisely what you don't grasp.",
+        "example": "Studying APIs? Don't say 'It abstracts endpoints.' Say: 'It's like a waiter taking your order to the kitchen and bringing back your food.'",
+        "mistake": "Re-reading text and mistaking familiarity for actual mastery."
+      },
+      "ar": {
+        "title": "اشرحها لطفل عنده عشر سنين",
+        "hook": "بتقعد تقرأ وتعمل هايلايت وتهز في دماغك، بس أول ما تقفل الكتاب تحس مخك بقى صفحة بيضاء تماماً.",
+        "action": "هات ورقة بيضا واشرح الفكرة بكلمات بسيطة جداً يفهمها طفل في رابعة ابتدائي. أول ما تلاقي نفسك محتاج كلمة معقدة أو مصطلح، اقف هنا.. ده بالظبط المكان اللي مش فاهمه.",
+        "key_phrase": "إزاي أشرح دي من غير ما أستخدم أي مصطلحات مكلكعة؟",
+        "when": "أول ما تخلص قراءة موضوع معقد أو فكرة فنية جديدة.",
+        "why": "المصطلحات الكبيرة بتداري على الجهل؛ لما تضطر تبسط، بتعرف فوراً النقطة اللي إنت مش هاضمها.",
+        "example": "بتفهم يعني إيه API؟ بلاش تقول 'طبقة تواصل برمجية'. قول: 'زي الويتر في المطعم، بياخد طلبك للمطبخ ويرجعلك بالأكل جاهز.'",
+        "mistake": "إنك تعيد قراءة الكلام وتفتكر إنك عشان متعود على الجمل تبقى فهمتها خلاص."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You just read a complex chapter on cloud databases. What proves you actually understand it?",
+          "options": [
+            "You can recite the exact definition given in the book.",
+            "You have highlighted 80% of the key sentences.",
+            "You can explain its purpose using a simple everyday analogy without technical terms.",
+            "You can re-read it in half the time it took on your first pass."
+          ],
+          "explanation": "Recitation and speed show familiarity, not comprehension. Explaining the idea simply proves you digested the underlying mechanics."
+        },
+        "ar": {
+          "question": "لسه مخلص قراية فصل معقد عن قواعد البيانات السحابية. إيه اللي يثبت إنك فهمته بجد؟",
+          "options": [
+            "إنك تقدر تسمّع التعريف المكتوب في الكتاب بالحرف.",
+            "إنك علمت بالهايلايتر على 80% من الجمل المهمة.",
+            "إنك تشرح فايدته بمثال واقعي بسيط من غير أي مصطلحات تقنية.",
+            "إنك تقدر تقراه تاني في نص الوقت اللي خدته أول مرة."
+          ],
+          "explanation": "التسميع والسرعة بيوروا حفظ مش فهم. لكن لما تقدر تبسط الفكرة بمثال يومي، ده الدليل إنك هضمت المبدأ نفسه."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29_money_price-per-wear",
+      "created_at": "2026-12-29T14:37:47.132118+00:00",
+      "topic": "money",
+      "tags": [
+        "spending",
+        "budgeting",
+        "cost calculation"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Calculate Cost-Per-Use, Not Total Price",
+        "hook": "A cheap $20 gadget that breaks in a month is way more expensive than a $100 tool that lasts five years.",
+        "action": "Before buying any durable item, divide its total price by the estimated number of times you will realistically use it over its lifetime. Buy low cost-per-use, not low sticker price.",
+        "key_phrase": "Price divided by real uses equals true cost.",
+        "when": "Deciding between a cheap alternative and a high-quality essential.",
+        "why": "Sticker shock blinds you to the recurring replacement cost and frustration of cheap tools.",
+        "example": "A $30 pair of work boots worn for 3 months = $0.33/day. A $150 pair worn daily for 4 years = $0.10/day. The expensive pair is actually 70% cheaper.",
+        "mistake": "Buying the cheapest option available and having to buy it three times a year."
+      },
+      "ar": {
+        "title": "احسب تكلفة الاستخدام مش سعر الشراء",
+        "hook": "القميص الرخيص اللي بعشرين جنيه ويبوظ بعد غسلتين أغلى بكتير من بدلة بمية جنيه هتعيش معاك خمس سنين.",
+        "action": "قبل ما تشتري حاجة معمولة عشان تعيش، اقسم سعرها الإجمالي على عدد المرات اللي هتستخدمها فيها بجد. اشتري اللي تكلفة استخدامه أقل، مش اللي سعره على الرف أرخص.",
+        "key_phrase": "السعر مقسوم على مرات الاستخدام هو التكلفة الحقيقية.",
+        "when": "لما تيجي تختار بين حاجة رخيصة وخامة نضيفة هتحتاجها كل يوم.",
+        "why": "خضة السعر العالي بتعميك عن تكلفة التغيير المتكرر وتصليح الحاجات الرديئة كل شوية.",
+        "example": "جزمة بـ 500 جنيه تتقطع بعد 3 شهور بتكلفك أكتر بكتير من جزمة مريحة بـ 1500 جنيه تعيش معاك سنتين وتستخدمها يومياً.",
+        "mistake": "إنك تجري تشتري أرخص حاجة متاحة وتضطر تشتري غيرها تلات مرات في نفس السنة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You work on your laptop 8 hours every day. Option A costs $400 and lasts 1 year. Option B costs $900 and lasts 3 years. Which is financially smarter?",
+          "options": [
+            "Option A, because spending less cash upfront protects your liquidity immediately.",
+            "Option B, because the cost per day is roughly $0.82 compared to $1.10 for Option A.",
+            "Option A, because tech changes too fast to keep hardware for three years.",
+            "Option B, only if you can get the seller to add free insurance to the deal."
+          ],
+          "explanation": "Option B costs $300/year versus $400/year for Option A. Long-term cost per use beats short-term price savings."
+        },
+        "ar": {
+          "question": "بتشتغل على لابتوب 8 ساعات يومياً. اختيار (أ) بـ 15,000 وهيعيش سنة بالعافية. واختيار (ب) بـ 30,000 وهيعيش 3 سنين مرتاح. أنهي أذكى مالياً؟",
+          "options": [
+            "اختيار (أ) عشان بتدفع كاش أقل في اللحظة دي وتحافظ على فلوسك في جيبك.",
+            "اختيار (ب) لأن تكلفة السنة الواحدة 10,000 مقابل 15,000 في الاختيار الأول.",
+            "اختيار (أ) عشان التكنولوجيا بتتغير بسرعة ومينفعش تقعد باللابتوب تلات سنين.",
+            "اختيار (ب) بس لو التاجر وافق يديلك ضمان مجاني إضافي."
+          ],
+          "explanation": "اختيار (ب) بيكلفك 10 آلاف في السنة، بينما (أ) بيكلفك 15 ألف. تكلفة الاستخدام على المدى البعيد بتكسب التوفير اللحظي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29_persuasion_label-the-objection",
+      "created_at": "2026-12-29T14:37:47.132118+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "negotiation",
+        "objections",
+        "influence"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Air Their Biggest Objection First",
+        "hook": "Trying to hide the obvious flaw in your pitch is like ignoring an elephant sitting on your proposal.",
+        "action": "State the customer's worst fear or primary criticism before they do, then follow up with your contextual mitigation.",
+        "key_phrase": "You are probably thinking we are too expensive for this phase, and that is a fair concern.",
+        "when": "Opening a pitch where your product has an obvious, predictable downside.",
+        "why": "Voicing their doubt disarms their defense mechanism and instantly builds credibility by proving you aren't hiding anything.",
+        "example": "'Before we start, you probably feel this timeline is aggressive given your lean team. Here is why we planned it that way.'",
+        "mistake": "Hoping the client won't notice the flaw and getting defensive when they bring it up."
+      },
+      "ar": {
+        "title": "قول عيب عرضك قبل ما هما يقولوه",
+        "hook": "إنك تحاول تداري العيب الواضح في عرضك زي اللي بيحاول يداري فيل واقف قدام العميل في الأوضة.",
+        "action": "انطق أكبر تخوف عند العميل قبل ما ينطقه هو بلسانه، واشرح بعديها على طول إنت ليه حاطط الحسبة دي.",
+        "key_phrase": "أكيد أول ما شوفت السعر حسيت إنه عالي على مرحلة زي دي، وده حقك تماماً.",
+        "when": "أول ما تبدأ تعرض فكرة أو مشروع فيه نقطة ضعف واضحة ومعروفة مسبقاً.",
+        "why": "لما تنطق اعتراضهم بنفسك، بتفرغ شحنة الشك اللي عندهم وتكسب ثقتهم لأنك مش بتخبي حاجة.",
+        "example": "'قبل ما نبدأ، إنت غالباً حاسس إن الوقت ده ضيق جداً على فريقك. خليني أقولك ليه رتبنا الخطوات بالشكل ده.'",
+        "mistake": "إنك تدعي في سرك إن العميل مياخدش باله من العيب، ولما يسأل عنه تتلخبط وتدافع بتوتر."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You are pitching software to a client known for tight deadlines, but your onboarding takes 3 weeks. How do you start?",
+          "options": [
+            "'You're likely worried that three weeks for setup is too slow right now, so let me show you how we offset that delay.'",
+            "'Our onboarding is three weeks, but trust us, our features make up for every lost minute.'",
+            "Skip mentioning onboarding until the end after they love the demo.",
+            "'Most competitors take six weeks, so three weeks is actually something you should celebrate.'"
+          ],
+          "explanation": "Calling out the objection directly neutralizes their anxiety and establishes honesty upfront, while dodging or downplaying looks evasive."
+        },
+        "ar": {
+          "question": "بتعرض سيستم على عميل مستعجل جداً، بس السيستم بتاعك محتاج 3 أسابيع عشان يشتغل. تبدأ إزاي؟",
+          "options": [
+            "'أكيد أول ما سمعت 3 أسابيع قلقت إنها وقت طويل، عشان كده خليني أوريك إزاي بنعوض الوقت ده من أول يوم.'",
+            "'هما تلات أسابيع آه، بس ثق فينا المزايا اللي هتاخدها تعوض أي دقيقة ضاعت.'",
+            "متجيبش سيرة وقت التركيب خالص غير في الآخر خالص بعد ما ينبهر بالمشروع.",
+            "'غيرنا بياخد 6 أسابيع، فالمفروض تفرح أصلاً إننا هناخد 3 أسابيع بس.'"
+          ],
+          "explanation": "لما تبدأ بالاعتراض وتسميه بنفسك بتمتص قلق العميل وتظهر كشخص واقعي وأمين، عكس الهروب أو التقليل من مشكلته."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29_communication_bluf-method",
+      "created_at": "2026-12-29T14:37:47.132118+00:00",
+      "topic": "communication",
+      "tags": [
+        "writing",
+        "clarity",
+        "executive presence"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use BLUF: Bottom Line Up Front",
+        "hook": "Executives do not read mysteries. If your main point is at the bottom of the email, it won't be read.",
+        "action": "Write your decision, recommendation, or request in the very first sentence. Add the background data and story underneath.",
+        "key_phrase": "Bottom line: We need approval to delay launch by 4 days to finish security audits.",
+        "when": "Sending an email or Slack update to senior leaders or busy stakeholders.",
+        "why": "Busy readers scan for decisions; giving the conclusion first provides the context they need to understand your supporting points.",
+        "example": "Bad: 'We talked to vendor A, then server crashed...' Good: 'Decision needed: Approve $2k server patch today. Background context below:'",
+        "mistake": "Structuring your message chronologically like a novel and burying the ask at the end."
+      },
+      "ar": {
+        "title": "ابدأ بالخلاصة في أول سطر (BLUF)",
+        "hook": "المديرين مش بيقروا روايات بوليسية. لو الطلب الأساسي بتاعك مستخبي في آخر الإيميل، محدش هيشوفه.",
+        "action": "حط القرار أو الطلب أو التوصية في أول سطر بالظبط، وبعدها حط التفاصيل والقصة تحت للي يحب يقرا.",
+        "key_phrase": "الخلاصة: محتاجين موافقة نأجل الإطلاق 4 أيام عشان نخلص مراجعة الأمان.",
+        "when": "لما تبعت إيميل أو رسالة على سلاك لمديرك أو لحد وقته ضيق جداً.",
+        "why": "الناس المشغولة بتدور على القرار، فلما تديهم النتيجة الأول، هيفهموا أسبابك وباقي كلامك بسهولة.",
+        "example": "غلط: 'كلمت فلان وقالي السيرفر وقع وجربنا حلول...' صح: 'مطلوب قرار: موافقة على 2000 جنيه صيانة سيرفر النهاردة. التفاصيل بالأسفل:'",
+        "mistake": "إنك تحكي الموضوع بالترتيب الزمني من الأول للآخر وتسيب الطلب في آخر جملة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You need your director's budget approval for extra software licenses. Which email opening is best?",
+          "options": [
+            "'Hope you had a great weekend. Over the last three months, our team has expanded by four designers...'",
+            "'As you know, our design output has suffered lately due to limited seats on Figma...'",
+            "'I compiled a comparison table of 5 different design suites we evaluated last Thursday.'",
+            "'Request: Approval for $1,200 for 4 Figma seats to unblock current design sprint. Context below:'"
+          ],
+          "explanation": "Option 4 uses Bottom Line Up Front (BLUF). It immediately clarifies the ask, the cost, and the purpose without forcing the reader to guess."
+        },
+        "ar": {
+          "question": "محتاج موافقة مديرك على ميزانية لشراء اشتراكات برامج زيادة للفريق. تبدأ الإيميل بإيه؟",
+          "options": [
+            "'أتمنى تكون قضيت إجازة سعيدة. على مدار التلات شهور اللي فاتوا انضم لينا 4 مصممين جداد...'",
+            "'زي ما حضرتك عارف، إنتاجية التصميم متأثرة جداً بسبب نقص الحسابات على البرنامج...'",
+            "'أنا عملت جدول مقارنة بين 5 برامج مختلفة فحصناهم يوم الخميس اللي فات.'",
+            "'مطلوب موافقة: اعتماد 1200 دولار لشراء 4 حسابات فيجما لفك تعطيل الشغل. التفاصيل بالأسفل:'"
+          ],
+          "explanation": "الاختيار الرابع بيطبق أسلوب الخلاصة أولاً (BLUF). بيوضح فوراً الطلب والتكلفة والسبب من غير ما يضيع وقت القارئ في التخمين."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29_leadership_hand-over-the-pen",
+      "created_at": "2026-12-29T14:37:47.132118+00:00",
+      "topic": "leadership",
+      "tags": [
+        "delegation",
+        "coaching",
+        "management"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask 'What Would You Do?' First",
+        "hook": "Every time you solve an employee's problem immediately, you train them to bring you their thinking work next time.",
+        "action": "When a team member brings you an issue, pause, resist giving the fix, and ask what they think the best path forward is before replying.",
+        "key_phrase": "Before I share my thought, what is your gut telling you to do here?",
+        "when": "A capable team member asks you to solve an operational hiccup they could handle.",
+        "why": "It shifts their stance from helpless reporter to problem-solver and proves you trust their competence.",
+        "example": "Employee: 'The client wants a refund.' Leader: 'What would your ideal compromise be?' Employee: 'Offer a credit on month two.' Leader: 'Go do that.'",
+        "mistake": "Giving the answer instantly to feel competent and inadvertently creating a bottleneck."
+      },
+      "ar": {
+        "title": "اسأل 'لو مكانك هتعمل إيه؟' قبل ما تجاوب",
+        "hook": "كل مرة بتحل فيها مشكلة موظف في ثانية، إنت كده بتدربه يرمي عليك شغله وميفكرش المرة الجاية.",
+        "action": "أول ما حد من فريقك يدخل بمشكلة، افرمل نفسك ومتديش الحل، واسأله الأول هو شايف أنسب تصرف إيه قبل ما تتكلم.",
+        "key_phrase": "قبل ما أقول رأيي، لو إنت مكاني وشايف الصورة كاملة هتعمل إيه؟",
+        "when": "لما موظف شاطر يجيلك يسألك في مشكلة يومية هو يقدر يفكر ويحلها بنفسه.",
+        "why": "بتنقله من دور الشخص اللي بينقل المشاكل للشخص اللي بيحلها، وبتثبتله إنك واثق في قراره.",
+        "example": "الموظف: 'العميل معترض وعايز فلوسه ترجع.' المدير: 'شايف إيه أحسن حل وسط نطلعه بيه؟' الموظف: 'نديله خصم الشهر الجاي.' المدير: 'توكل على الله واعمل كده.'",
+        "mistake": "إنك تجاوب بسرعة عشان تثبت إنك مدير شاطر، وتتحول إنت لعقدة المنشار اللي معطلة كل حاجة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A team lead comes to you: 'Client Y is demanding custom features we didn't quote.' What is your best response?",
+          "options": [
+            "'Send them to me and I will tell them that this violates our scope.'",
+            "'Interesting situation. What are two ways you're considering handling this right now?'",
+            "'Check section 4 of the contract and quote the policy back to them.'",
+            "'Let me write an email draft for you to send to them by end of day.'"
+          ],
+          "explanation": "Option 2 forces the lead to exercise problem-solving judgment, preventing you from becoming an operational micromanager."
+        },
+        "ar": {
+          "question": "قائد فريق جالك بيقول: 'العميل طالب تعديلات زيادة مش مكتوبة في العقد ومش عايز يدفع.' ترد بإيه؟",
+          "options": [
+            "'حوله ليا على طول وأنا هعرفه إزاي يلتزم بالعقد وبنوده.'",
+            "'موقف رخم.. قولي إيه الحلين اللي جه في بالك تتصرف بيهم دلوقتي؟'",
+            "'ارجع للبند رقم 4 في العقد وابعتهوله نصاً في إيميل.'",
+            "'سيبني أكتبلك مسودة الإيميل اللي هتبعتهوله قبل ما اليوم يخلص.'"
+          ],
+          "explanation": "الاختيار التاني بيخليه يشغل دماغه ويقترح حلول بنفسه، بدل ما يفضل معتمد عليك كمدير في كل صغيرة وكبيرة."
+        }
+      }
+    }
+  ]
+}
