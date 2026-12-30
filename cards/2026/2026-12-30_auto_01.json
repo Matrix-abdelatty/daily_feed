@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-30_auto_01",
+  "created_at": "2026-12-30T13:43:55.612989+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-30_productivity_if-then-triggers",
+      "created_at": "2026-12-30T13:43:55.612989+00:00",
+      "topic": "productivity",
+      "tags": [
+        "focus",
+        "habits",
+        "time-management"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use 'If-Then' Triggers to Kill Task Friction",
+        "hook": "You sit down to start writing a report, but spend 20 minutes opening random tabs and rearranging your desk instead.",
+        "action": "Pair a specific situational cue with a tiny starter action. Write it down before stepping away: 'When I sit down after coffee, I will open document X and write one sentence.'",
+        "key_phrase": "When [Situation X occurs], I will immediately [Micro-action Y].",
+        "when": "When struggling to switch focus or restart work after breaks.",
+        "why": "It pre-loads the mental script, removing decision fatigue at the moment of action.",
+        "example": "Instead of saying 'I need to finish the budget report later,' write down: 'When I shut down this Zoom call, I will open the Excel template and fill in cell A1.'",
+        "mistake": "Relying on vague intentions like 'I'll get to it this afternoon.'"
+      },
+      "ar": {
+        "title": "استخدم محفزات 'لما يحصل كذا هعمل كذا' لتدمير التسويف",
+        "hook": "تقعد عشان تكتب تقرير مهم، تلاقي نفسك قضيت 20 دقيقة بتفتح تابات وترتب المكتب من غير ما تبدأ.",
+        "action": "اربط موقف معين بخطوة صغيرة جداً. اكتبها قبل ما تقوم: 'أول ما أقعد بعد القهوة، هفتح الملف ده وأكتب جملة واحدة بس.'",
+        "key_phrase": "لما يحصل [الموقف X]، هعمل فوراً [الحركة الصغيرة Y].",
+        "when": "في الانتقالات بين المهام أو لما تحس بصعوبة البداية بعد البريك.",
+        "why": "بتلغي إرهاق اتخاذ القرار في لحظتها لأنك مجهز السيناريو في عقلك من قبلها.",
+        "example": "بدل ما تقول 'هبقى أشتغل على التقرير بالليل'، اكتب: 'أول ما أقفل زوم، هفتح ملف إكسيل وأكتب أول رقم.'",
+        "mistake": "الاعتماد على نيات عائمة زي 'هبقى أعمل الموضوع ده النهاردة'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You keep procrastinating on writing a proposal. What is the most effective friction-killer?",
+          "options": [
+            "Tell yourself you must finish the whole draft before taking a break.",
+            "Write: 'When I sit down at 2 PM, I will open the file and write the project title.'",
+            "Set a generic calendar entry named 'Work on proposal' for 2 hours.",
+            "Wait until you feel motivated and relaxed later in the evening."
+          ],
+          "explanation": "Option B uses an implementation intention (cue + micro-action), which removes decision fatigue and lowers the entry barrier."
+        },
+        "ar": {
+          "question": "كل ما تجي تزيد تسويف في كتابة عرض السعر، إيه أكتر أسلوب هيبدأك فورا؟",
+          "options": [
+            "تقول لنفسك لازم أخلص المسودة كلها قبل ما أقوم.",
+            "تكتب: 'أول ما أقعد الساعة 2، هفتح الملف وأكتب عنوان المشروع بس.'",
+            "تحط ميعد عائم في الكاليندر اسمه 'شغل على العرض' لمدة ساعتين.",
+            "تستنى لما يجيبك مزاج وتكون رايق بالليل."
+          ],
+          "explanation": "الخيار الثاني بيعتمد على تحديد المحفز + الحركة الميكروسكوبية، وده بيقلل مقاومة المخ للبداية تماماً."
+        }
+      }
+    },
+    {
+      "id": "2026-12-30_psychology_tactical-labeling",
+      "created_at": "2026-12-30T13:43:55.612989+00:00",
+      "topic": "psychology",
+      "tags": [
+        "communication",
+        "de-escalation",
+        "empathy"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Neutralize Anger with Tactical Labeling",
+        "hook": "Someone explodes at you in a meeting, and your immediate instinct is to defend yourself or tell them to calm down.",
+        "action": "Name their emotional state neutrally without using 'I' or defending yourself. Use a statement like 'It seems like you feel completely unsupported here.'",
+        "key_phrase": "It seems like you're feeling... / It sounds like...",
+        "when": "Dealing with angry clients, frustrated colleagues, or high-tension arguments.",
+        "why": "Labeling an emotional state disarms the brain's amygdala, shifting the speaker into rational processing.",
+        "example": "Boss: 'This draft is late and totally off-target!' You: 'It sounds like you're worried this delay will ruin our launch schedule.' Boss: 'Exactly! We need it fixed by 3 PM.'",
+        "mistake": "Telling the person to 'calm down' or starting with 'My side of the story is...'"
+      },
+      "ar": {
+        "title": "امتص غضب اللي قدامك بأسلوب 'تسمية المشاعر'",
+        "hook": "حد ينفجر فيك في اجتماع، وتلاقي نفسك تلقائياً بتدافع عن نفسك أو بتقوله 'اهدى بس'.",
+        "action": "سمّ الشعور السلبي اللي عنده بهدوء ومن غير ما تستخدم كلمة 'أنا' أو تدافع. استخدم جملة محايدة زي 'واضح إنك حاسس إن مفيش حد بيساعدك هنا'.",
+        "key_phrase": "شكلك حاسس إن... / واضح إن الموضوع ده...",
+        "when": "لما تتعامل مع عميل زعلان، زميل متضايق، أو نقاش مشحون.",
+        "why": "تسمية الشعور بتقلل نشاط مركز الإنفعال في المخ (الـ Amygdala) وبتجبر الشخص يفكر بعقله.",
+        "example": "مديرك: 'التقرير ده متأخر ومفهوش فكرة عدلة!' أنت: 'واضح إنك قلقان إن التأخير ده يعطل ميعاد التسليم.' مديرك: 'بالظبط! محتاجينه مظبوط الساعة 3.'",
+        "mistake": "قولك 'اهدى بس' أو الرد بتبريرات ودفاع عن نفسك فوراً."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A client calls shouting: 'Your team completely broke our dashboard after the update!' What is the best response?",
+          "options": [
+            "Calm down, sir. We tested everything and it works fine on our end.",
+            "I apologize, but you should have sent a ticket to support first.",
+            "It sounds like this breakdown is causing major disruptions to your operations right now.",
+            "We will fix it immediately, please don't yell at me."
+          ],
+          "explanation": "Option C neutrally labels their anxiety and situation, making them feel heard so they can switch to problem-solving mode."
+        },
+        "ar": {
+          "question": "عميل كلمك بيزعق: 'الفريق بتاعكم بوظ الدشبورد بعد التحديث الجديد!'، إيه أفضل رد؟",
+          "options": [
+            "اهدى حضرتك، احنا جربنا كل حاجة وشغالة تمام عندنا.",
+            "أنا بعتذر، بس كان المفروض تبعت تكت للدعم الفني الأول.",
+            "واضح إن العطل ده مسببلك تعطيل كبير في شغل الشركة النهاردة.",
+            "هنصلحها فوراً، بس يا ريت ما تطلعش عصبيتك عليا."
+          ],
+          "explanation": "الخيار الثالث بيسمي مشاعره وضغطه بشكل محايد، فيخليه يحس إنك فهمته ويبدأ يتكلم بعقلانية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-30_business_pre-mortem-analysis",
+      "created_at": "2026-12-30T13:43:55.612989+00:00",
+      "topic": "business",
+      "tags": [
+        "risk-management",
+        "strategy",
+        "teamwork"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Run a Pre-Mortem Before Launching Any Project",
+        "hook": "Everyone is high-fiving over a shiny new project plan, but 3 months later, it fails for reasons someone secretly foresaw.",
+        "action": "Before launch, ask the team: 'Imagine it is 6 months from now and this project failed catastrophically. Write down 3 reasons why it died.' Fix those gaps immediately.",
+        "key_phrase": "Assume this project failed completely 6 months from now—what killed it?",
+        "when": "Before finalizing any major launch, campaign, or strategic shift.",
+        "why": "It legitimizes pessimism and safe dissent, breaking groupthink and optimistic bias.",
+        "example": "Team does a pre-mortem. Engineer writes: 'We assumed Sales could integrate the API, but they don't have developers.' The gap is caught and solved on Day 1.",
+        "mistake": "Asking 'Does anyone see any potential issues?' which yields silence due to social pressure."
+      },
+      "ar": {
+        "title": "اعمل 'تحليل ما قبل الموت' لأي مشروع قبل ما تبدأ",
+        "hook": "الفريق كله بيسقف للمشروع الجديد وفرحان، وبعد 3 شهور المشروع يفشل لأسباب كان في حد عارفها وساكت.",
+        "action": "جمع الفريق قبل البداية وقولهم: 'تخيلوا إننا بعد 6 شهور والمشروع فشل فشل ذريع. اكتبوا 3 أسباب خلته يفشل.' اجمع الإجابات وعالج النقط دي.",
+        "key_phrase": "تخيلوا إن المشروع ده فشل تماماً كمان 6 شهور... تفتكروا إيه اللي بوظه؟",
+        "when": "قبل ما تعتمد ميزانية أو خطة أي مشروع جديد.",
+        "why": "بتلغي التفاؤل الأعمى وتسمح للناس تتكلم عن العيوب من غير خوف من الانتقاد.",
+        "example": "في الجلسة، مهندس يكتب: 'احنا افترضنا إن المبيعات هيعرفوا يربطوا السيستم، بس معندهمش مبرمجين.' بكدة كشفتوا المشكلة من يوم 1.",
+        "mistake": "سؤال الناس: 'حد شايف أي مشاكل في الخطة؟' - محدش هيرد عشان ما يبانش محبط."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You want to uncover hidden risks in a new product feature launch. How should you frame the meeting prompt?",
+          "options": [
+            "Assume we launched today and lost 50% of users in 3 months. What caused this ruin?",
+            "What are the top 3 strengths of our launch plan?",
+            "Does anyone have reservations about meeting the deadline next week?",
+            "Let's review the timeline again to make sure we didn't miss anything."
+          ],
+          "explanation": "Option A assumes failure in the future (Pre-Mortem), freeing people from social anxiety to state real flaws."
+        },
+        "ar": {
+          "question": "عايز تكشف المخاطر المستخبية في خريطة منتج جديد قبل ما تنزلوه. تسأل الفريق إزاي؟",
+          "options": [
+            "تخيلوا إننا نزلنا المنتج وخسرنا نص العملاء بعد 3 شهور. إيه السبب اللي دمرنا؟",
+            "إيه أكتر 3 نقط قوة شايفينها في خطة الإطلاق دي؟",
+            "حد عنده أي تحفظات على تسليم المشروع الأسبوع الجاي؟",
+            "تعالوا نراجع الجدول الزمني تاني عشان نتأكد إننا منسيناش حاجة."
+          ],
+          "explanation": "الخيار الأول بافتراض الفشل مسبقاً بيحرر الأفراد من الحرج الاجتماعي بيخليهم يعترفوا بالعيوب الحقيقية."
+        }
+      }
+    },
+    {
+      "id": "2026-12-30_decision_making_10-10-10-rule",
+      "created_at": "2026-12-30T13:43:55.612989+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "perspective",
+        "emotional-control",
+        "choices"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 10/10/10 Frame for Tough Choices",
+        "hook": "You're agonizing over whether to have an uncomfortable compensation talk, trapped by short-term awkwardness.",
+        "action": "Evaluate the consequences of your choice across 3 timeframes: How will you feel about this decision in 10 minutes, 10 months, and 10 years?",
+        "key_phrase": "How will I feel about this choice in 10 minutes? 10 months? 10 years?",
+        "when": "When fear of temporary discomfort stops you from taking necessary long-term actions.",
+        "why": "Short-term fear hijacks decision making; temporal distance forces brain activation toward core values.",
+        "example": "Deciding to quit a toxic job: 10 mins = terrifying; 10 months = massive relief & new offer; 10 years = best career move you ever made.",
+        "mistake": "Making decisions based entirely on eliminating instant anxiety."
+      },
+      "ar": {
+        "title": "استخدم قاعدة 10/10/10 في القرارات الصعبة",
+        "hook": "محتار ومتوتر تطلب زيادة في المرتب ولا لأ، ومحبوس في قلق اللحظة اللي خايف منها.",
+        "action": "قيم قرارك على 3 أبعاد زمنية: هتكون حاسس بإيه تجاه القرار ده بعد 10 دقايق، 10 شهور، و10 سنين؟",
+        "key_phrase": "هكون حاسس بإيه بعد 10 دقايق؟ 10 شهور؟ 10 سنين؟",
+        "when": "لما تكون خايف من أحراج أو توتر لحظي يمنعك تاخد قرار لمصلحتك البعيدة.",
+        "why": "الخوف اللحظي بيسيطر على التفكير، لكن البعد الزمني بيجبر عقلك يشوف الصورة الكبيرة.",
+        "example": "قرار تسيب شغل توكسيك: بعد 10 دقايق هتكون مرعوب، بعد 10 شهور هترتاح وتلاقي غيره، بعد 10 سنين هتفتكره كأحسن قرار خدته.",
+        "mistake": "اتخاذ قرار بناءً على الشعور بعدم الراحة اللي حاسس بيه 'دلوقتي بس'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You need to give tough feedback to a team member, but you dread the awkward conversation. How does 10/10/10 help?",
+          "options": [
+            "It reminds you that in 10 years you won't be working together anyway.",
+            "It proves that short-term pain is always bad for business.",
+            "It gives you 10 minutes to write down 10 reasons to postpone it.",
+            "It highlights that while 10 minutes feels uncomfortable, 10 months from now the team performance will be much higher."
+          ],
+          "explanation": "Option D balances short-term discomfort against long-term positive outcomes, stripping away fear-based hesitation."
+        },
+        "ar": {
+          "question": "خايف تدي ملحوظات قاسية لزميلك عشان التوتر اللحظي. قاعدة 10/10/10 بتساعدك إزاي؟",
+          "options": [
+            "بتفكرك إن كمان 10 سنين مش هتبقوا شغالين مع بعض أصلاً.",
+            "بتثبت إن الإحراج اللحظي دايماً مضر للشغل.",
+            "بتديك 10 دقايق تفكر في 10 أسباب تأجل بيها الكلام.",
+            "بتوضحلك إن رغم صعوبة أول 10 دقايق، كمان 10 شهور أداء الفريق هيتحسن جداً بفضل الملاحظة دي."
+          ],
+          "explanation": "الخيار الرابع بيعمل توازن بين التوتر المؤقت والنتيجة الإيجابية البعيدة، فيشيل الخوف اللي معطلك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-30_money_72-hour-cooling-rule",
+      "created_at": "2026-12-30T13:43:55.612989+00:00",
+      "topic": "money",
+      "tags": [
+        "personal-finance",
+        "spending",
+        "impulse-control"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Pause 72 Hours on Non-Essential Purchases",
+        "hook": "You're scrolling online late at night, see a sleek smartwatch on sale, and click 'Buy Now' before even thinking.",
+        "action": "For any unplanned item over your threshold (e.g. $50), move it to a cart or list and set a calendar reminder for exactly 72 hours later. Only buy if the urge remains.",
+        "key_phrase": "If I still want this on [Date in 3 days], I will buy it.",
+        "when": "Faced with targeted ads, flash sales, or late-night online impulse shopping.",
+        "why": "Dopamine spikes during the initial wanting phase; waiting 72 hours allows neurochemistry to reset to rational baseline.",
+        "example": "You put a $200 jacket in your cart and set a 72-hour reminder. Three days later, the notification pops up—you realize you don't even like the color anymore.",
+        "mistake": "Justifying immediate checkout with 'It's a limited-time deal, I'm saving money!'"
+      },
+      "ar": {
+        "title": "اطبق قاعدة الـ 72 ساعة قبل ما تشتري أي حاجة مش محتاجها",
+        "hook": "بتتصفح أونلاين بالليل وتشوف ساعة شكلها جامد ونازل عليها خصم، تلاقي نفسك دايس 'شراء' من غير ما تفكر.",
+        "action": "أي حاجة مش ضرورية وسعرها عالي، حطها في السلة واعمل تذكير بعد 72 ساعة بالضبط. لو لسه عايزها ساعتها اشترها.",
+        "key_phrase": "لو لسه عايزها يوم [التاريخ بعد 3 أيام] هشتريها.",
+        "when": "لما تلاقيك هتشري حاجة أونلاين لمجرد إنها عجبتك في اللحظة أو نازل عليها خصم.",
+        "why": "الدوبامين بيعلى في لحظة الشغف الأولانية، الـ 72 ساعة بترجع مخك لوضعه المنطقي الطبيعي.",
+        "example": "حطيت جاكيت بـ 2000 جنيه في السلة وظبطت منبه بعد 3 أيام. جه الميعاد ولقيت نفسك مش مهتم باللون ولا محتاجه وفرت فلوسك.",
+        "mistake": "تبرير الشراء السريع بـ 'دي فرصة وخصم مش هيتعوض'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You see a $150 noise-canceling headphone deal that ends in 4 hours. How should you apply impulse discipline?",
+          "options": [
+            "Buy it immediately so you don't miss the discount, then return it later if needed.",
+            "Add it to a wishlist, walk away, and re-evaluate in 3 days regardless of the timer.",
+            "Ask a friend if they think you should buy it right now.",
+            "Buy it only if you can split the cost over 3 monthly payments."
+          ],
+          "explanation": "Option B breaks the artificial urgency trap. Most 'urgent deals' recur, and emotional desire fades after the cooling period."
+        },
+        "ar": {
+          "question": "شفت عرض على سماعة بـ 1500 جنيه وفاضل 4 ساعات والعرض ينتهي. تتصرف إزاي بمنطقية؟",
+          "options": [
+            "تشتريها فوراً عشان ما تضيعش الخصم، ولو طلعت مش محتاجها ابقى رجعها.",
+            "تحطها في المفضلة وتقفل، وترجع تفكر بعد 3 أيام بغض النظر عن العداد.",
+            "تسأل صاحبك تفتكر أشتريها دلوقتي ولا لأ؟",
+            "تشتريها بشرط تقسط مبلغها على 3 شهور."
+          ],
+          "explanation": "الخيار الثاني بيكسر فخ الاستعجال المصنوع. أغلب العروض بتتكرر، والرغبة العاطفية بتهدى بعد فترة التبريد."
+        }
+      }
+    }
+  ]
+}

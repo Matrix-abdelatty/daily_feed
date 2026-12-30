@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-30_auto_03",
+  "created_at": "2026-12-30T13:52:28.899843+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-30_sales_label-the-fear",
+      "created_at": "2026-12-30T13:52:28.899843+00:00",
+      "topic": "sales",
+      "tags": [
+        "sales",
+        "objections",
+        "closing"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Label their unstated fear before pitching",
+        "hook": "You gave a great pitch, but the prospect suddenly went cold and said, 'We need to think about it.'",
+        "action": "Name the unspoken hesitation directly before they can turn it into a deal-breaking excuse.",
+        "key_phrase": "It sounds like you're worried about implementation taking too much team bandwidth.",
+        "when": "When a prospect hesitates right before closing or discussing pricing.",
+        "why": "People defend against accusations, but agree with labeled feelings, rapidly lowering their emotional guard.",
+        "example": "Prospect: 'The budget seems a bit high...' You: 'It sounds like you're worried we won't deliver ROI fast enough to justify this.' Prospect: 'Exactly! If we see fast results, it's fine.'",
+        "mistake": "Offering an immediate discount or pushing feature checklists harder."
+      },
+      "ar": {
+        "title": "سمّي مخاوف العميل قبل ما يتكلم",
+        "hook": "قدمت العرض بتاعك وكل حاجة كانت تمام، وفجأة العميل قالك 'هنفكر ونرد عليك' واختفى.",
+        "action": "أوصف الخوف اللي مش معلن عنده بصوت عالي قبل ما هو يستخدمه كحجة للهروب.",
+        "key_phrase": "شكلك قلقان من إن التطبيق ياخد وقت ومجهود كبير من الفريق عندك.",
+        "when": "لما تحس العميل متردد ومقلق قبل ما تقفل البيعة أو تتكلم في السعر.",
+        "why": "لما بتقول الخوف اللي جواه، هو بيحس إنك فاهمه ومفيش داعي يقاومك أو يخبي عليك.",
+        "example": "العميل: 'السعر حاسه عالي شوية...' أنت: 'شكلك قلقان إننا مناخدش العائد المالي بسرعة فما تعرفش تبرر المبلغ ده للإدارة؟' العميل: 'بالظبط! لو ظهرت نتائج في أول كوارتر مش هتبقى مشكلة.'",
+        "mistake": "تنزل في السعر فوراً أو تفضل تزن في المميزات."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A buyer stalls right before signing. What is the best response?",
+          "options": [
+            "Offer a 10% discount immediately to seal the deal.",
+            "Label their core concern: 'It sounds like you're hesitant about the adoption risk.'",
+            "Repeat all the top features of your service one more time.",
+            "Ask them to sign today or lose the current special rate."
+          ],
+          "explanation": "Labeling their emotion makes them feel understood and unlocks the true objection, whereas discounting or pitching harder triggers pushback."
+        },
+        "ar": {
+          "question": "عميل متردد يوقع العقد في آخر لحظة. إيه أفضل رد فعل؟",
+          "options": [
+            "تعرض عليه خصم 10% فوري عشان تقفل البيعة.",
+            "تسمي خوفه الأساسي: 'شكلك قلقان من صعوبة تطبيق النظام الجديد على فريقك.'",
+            "تعيد شرح مميزات الخدمة من الأول تاني.",
+            "تقوله اإما نوقع النهاردة يا إما العرض هيلغى."
+          ],
+          "explanation": "لما بتوصف شعوره المقلق، العميل بيحس بالأمان ويقولك السبب الحقيقي لتردده، عكس لما تضغط عليه أو تفرط في السعر."
+        }
+      }
+    },
+    {
+      "id": "2026-12-30_business_pre-mortem-analysis-32",
+      "created_at": "2026-12-30T13:52:28.899843+00:00",
+      "topic": "business",
+      "tags": [
+        "strategy",
+        "risk",
+        "business"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Run a Pre-Mortem before launching any initiative",
+        "hook": "Everyone in the room is nodding yes to the new plan. Six months later, it fails spectacularly.",
+        "action": "Ask your team to assume the project failed 1 year from today, then write down every reason why.",
+        "key_phrase": "Imagine it's one year today and this project completely failed. What went wrong?",
+        "when": "During kick-off meetings for high-stakes business projects or product launches.",
+        "why": "It removes optimism bias and gives people safe psychological permission to speak up about flaws.",
+        "example": "Founder: 'Assume it's 2027 and our launch failed. Write 3 reasons why.' Lead Dev: 'We didn't test server scalability for peak launch hours.' Founder: 'Let's fix that infrastructure now.'",
+        "mistake": "Asking 'Does anyone see any risks?' which leads to polite groupthink silence."
+      },
+      "ar": {
+        "title": "اعمل 'تشريح قبل الوفاة' للمشروع الجديد",
+        "hook": "كل الناس في الاجتماع بتهز رأسها وموافقين على الخطة، وبعد 6 شهور المشروع بيفشل فشل ذريع.",
+        "action": "اطلب من الفريق يتخيل إن المشروع فشل تماماً كمان سنة، وكل واحد يكتب الأسباب اللي أدت لده.",
+        "key_phrase": "تخيلوا إننا بعد سنة من النهاردة والمشروع ده فشل تماماً. إيه اللي باظ؟",
+        "when": "في اجتماعات البداية لأي مشروع كبير أو استثمار جديد.",
+        "why": "الطريقة دي بتكسر التفاؤل الزائد وتدي مساحة أمان للناس إنها تقول العيوب والمخاطر المخبية من غير حرج.",
+        "example": "مدير المشروع: 'تخيلوا إن المشروع فشل سنة 2027. اكتبوا 3 أسباب.' المطور: 'السيرفرات ما استحملتش الضغط في أوقات الذروة.' المدير: 'تمام، يلا نصلح دي من دلوقتي.'",
+        "mistake": "تسأل 'حد شايف أي مخاطر؟' فكل الناس تسكت عشان ما تبانش محبطة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Why is a Pre-Mortem effective before launching a new product?",
+          "options": [
+            "It legitimizes criticism by framing failure as a hypothetical certainty.",
+            "It forces team members to pledge loyalty to the original timeline.",
+            "It eliminates the need for project managers during execution.",
+            "It shifts accountability entirely onto the technical lead."
+          ],
+          "explanation": "Assuming failure in advance bypasses politeness and social pressure, encouraging honest risk identification."
+        },
+        "ar": {
+          "question": "ليه تقنية 'التشريح قبل الوفاة' فعالة قبل إطلاق أي مشروع؟",
+          "options": [
+            "بتدي شرعية للنقد لأنها بتفترض الفشل كحقيقة خيالية مسموح الكلام عنها.",
+            "بتجبر الفريق إنه يلتزم بالمواعيد المحددة من غير مناقشة.",
+            "بتلغي الحاجة لوجود مدير مشروع أثناء التنفيذ.",
+            "بتشيل المسؤولية كلياً من على عاتق الإدارة."
+          ],
+          "explanation": "افتراض الفشل مسبقاً بيكسر المجاملات والضغط الاجتماعي، وبيشجع الناس تقول المخاطر بجرأة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-30_career_brag-document",
+      "created_at": "2026-12-30T13:52:28.899843+00:00",
+      "topic": "career",
+      "tags": [
+        "career",
+        "promotion",
+        "visibility"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Keep a weekly Brag Document for promotion reviews",
+        "hook": "Performance review season arrives, and you suddenly forget every single achievement you pulled off this year.",
+        "action": "Spend 5 minutes every Friday recording wins, metrics, solved crises, and positive feedback in one private document.",
+        "key_phrase": "Here is a breakdown of key metrics, cost savings, and client wins I delivered this quarter.",
+        "when": "Weekly for recording updates, and during annual performance or salary reviews.",
+        "why": "Managers experience recency bias; hard data and documented impact beat vague memory every time.",
+        "example": "Manager: 'How was your impact this past year?' You: 'I reduced deployment bugs by 30%, mentored 2 juniors, and saved $15k in server costs—here is the full summary.' Manager: 'Solid proof.'",
+        "mistake": "Relying on your boss to notice and remember your work automatically."
+      },
+      "ar": {
+        "title": "اعمل وثيقة إنجازات أسبوعية عشان الترقية",
+        "hook": "وقت التقييم السنوي ييجي، وتكتشف إنك نسيّت كل الحاجات الجامدة اللي عملتها طول السنة.",
+        "action": "خصص 5 دقايق كل جمعة واكتب كل إنجاز، رقم، مشكلة حلّتها، أو كلمة حلوة من عميل في ملف واحد.",
+        "key_phrase": "دي قائمة بالأرقام والتوفير والمشاريع اللي خلصتها الكوارتر ده ومعاها آراء العملاء.",
+        "when": "أسبوعياً للتسجيل، وفي اجتماعات تقييم الأداء أو طلب الزيادة.",
+        "why": "المديرين بيفكروا في آخر شهرين بس، والأرقام الموثقة أقوى من أي كلام إنشائي.",
+        "example": "المدير: 'تقدر تلخصلي إنجازاتك السنة دي؟' أنت: 'وفرت 15 ألف دولار، وحليت 3 مشاكل رئيسية، ودربت 2 جونيورز.. اتفضل الملف ده.' المدير: 'عظيم جداً.'",
+        "mistake": "تتوقع إن المدير فاكر ومتابع كل تفصيلة عملتها طول السنة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "What is the primary benefit of maintaining a weekly Brag Document?",
+          "options": [
+            "It gives you material to post daily on personal social media accounts.",
+            "It proves to human resources that your workload is higher than peers.",
+            "It overcomes recency bias during reviews by providing documented, hard metrics.",
+            "It prevents your direct supervisor from delegating new tasks to you."
+          ],
+          "explanation": "Managers tend to judge performance based on recent months; a brag doc provides full-year objective evidence."
+        },
+        "ar": {
+          "question": "إيه الفائدة الرئيسية من كتابة 'ملف إنجازات أسبوعي'؟",
+          "options": [
+            "بيديك محتوى تنشره كل يوم على السوشيال ميديا.",
+            "بيثبت للموارد البشرية إن شغلانيتك أصعب من زمايلك.",
+            "بيتغلب على نسيان المدير للشهور القديمة بتقديم أرقام وأدلة واضحة.",
+            "بيمنع مديرك المباشر إنه يديك مهام جديدة."
+          ],
+          "explanation": "المديرين بالغالبي بيقيّموا على آخر فترة بس، والملف ده بيديك دليل رقمي قوي وموثق عن السنة كلها."
+        }
+      }
+    },
+    {
+      "id": "2026-12-30_communication_the-what-else-question",
+      "created_at": "2026-12-30T13:52:28.899843+00:00",
+      "topic": "communication",
+      "tags": [
+        "listening",
+        "communication",
+        "coaching"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use 'And what else?' to uncover the real problem",
+        "hook": "A colleague brings you a crisis, you offer a fast solution, only to discover later you solved the wrong issue.",
+        "action": "Before jumping in with advice, ask 'And what else?' up to three times to let the true problem surface.",
+        "key_phrase": "And what else is on your mind regarding this situation?",
+        "when": "When someone approaches you seeking advice or complaining about a work issue.",
+        "why": "The first issue mentioned is almost never the real underlying block; further questioning unveils depth.",
+        "example": "Dev: 'The product team keeps changing scope!' You: 'And what else?' Dev: 'Honestly, I feel like they don't trust our delivery timeline.' You: 'Now that is the real issue to solve.'",
+        "mistake": "Offering immediate advice after hearing only the first complaint."
+      },
+      "ar": {
+        "title": "استخدم سؤال 'وإيه تاني؟' عشان تعرف المشكلة الحقيقية",
+        "hook": "حد يجيلك بمشكلة، تدي له حل سريع، وبعدين تكتشف إنك حلّيت المشكلة الغلط!",
+        "action": "قبل ما تدي أي حلول، اسأل 'وإيه تاني؟' لحد 3 مرات عشان تطلع أصل المشكلة.",
+        "key_phrase": "وإيه تاني مقلقك في الموضوع ده؟",
+        "when": "لما زميلك أو عميلك يجيلك بمشكلة معقدة وعايز رأيك.",
+        "why": "أول مشكلة الناس بتقولها نادراً ما بتكون هي الجذور؛ السؤال ده بيفتح الكلام الحقيقي.",
+        "example": "الموظف: 'فريق المنتجات كل شوية يغير الطلبات!' أنت: 'وإيه تاني؟' الموظف: 'في الحقيقة حاسس إنهم مش واثقين في المواعيد بتاعتنا.' أنت: 'تمام، دي المشكلة الفعلية اللي محتاجة حل.'",
+        "mistake": "تدي نصيحة فورية من أول جملة تسمعها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "When a team member presents a issue, why ask 'And what else?' before giving advice?",
+          "options": [
+            "To delay having to spend time solving their task.",
+            "To test if they are lying about their progress.",
+            "To make the meeting sound more structured and formal.",
+            "To uncover the root cause, which is rarely stated in their first sentence."
+          ],
+          "explanation": "First responses are usually symptoms; asking 'And what else?' encourages them to reveal the primary underlying bottleneck."
+        },
+        "ar": {
+          "question": "لما حد يجيلك بمشكلة، ليه تسأله 'وإيه تاني؟' قبل ما تدي نصيحة؟",
+          "options": [
+            "عشان تعطل الوقت وتهرب من إنك تحلله مشكلته.",
+            "عشان تظرفه وتشوفه بيكذب عليك ولا لأ.",
+            "عشان تحسسه إن الاجتماع رسمي ومنظم وخلاص.",
+            "عشان تكتشف السبب الحقيقي، لأن أول كلام بيبقى مجرد أعراض سطحيّة."
+          ],
+          "explanation": "أول جملة بتتقال غالباً بتكون مجرد شوية مظاهر، والسؤال ده بيوصلك لأصل المشكلة الحقيقي."
+        }
+      }
+    },
+    {
+      "id": "2026-12-30_decision_making_10-10-10-rule-35",
+      "created_at": "2026-12-30T13:52:28.899843+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "decisions",
+        "perspective",
+        "clarity"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Apply the 10/10/10 rule to cut through anxiety",
+        "hook": "You are agonizing over a difficult choice, trapped in endles imaginary 'what-if' scenarios.",
+        "action": "Evaluate how you will feel about your choice in 10 minutes, 10 months, and 10 years.",
+        "key_phrase": "How will I view the consequences of this choice 10 months from now?",
+        "when": "Facing stressful short-term choices like awkward negotiations or risky decisions.",
+        "why": "Immediate fear distorts current risk; expanding time horizons restores objective clarity.",
+        "example": "You: 'Should I tell my director we missed the milestone?' 10 minutes: Very uncomfortable. 10 months: Forgotten because we adjusted. Decision: Tell them now.",
+        "mistake": "Letting 10-minute emotional discomfort stop actions with 10-year positive payoffs."
+      },
+      "ar": {
+        "title": "طبق قاعدة 10/10/10 عشان تخلص من التردد",
+        "hook": "محتار وخايف تاخد قرار صعب، وعقلك شغال تفكير وسيناريوهات مش بتخلص.",
+        "action": "فكر في شعورك تجاه القرار ده بعد 10 دقايق، و10 شهور، و10 سنين.",
+        "key_phrase": "هكون حاسس بإيه تجاه القرار ده بعد 10 شهور من النهاردة؟",
+        "when": "لما تكون قدام قرار محرج أو فيه مخاطرة قصيرة المدى وترددت.",
+        "why": "القلق اللحظي بيخوفك من النتيجة الفورية؛ توسيع الأفق الزمني بيرجعلك تفكيرك العقلاني.",
+        "example": "أنت: 'أقول للمدير إننا متأخرين؟' بعد 10 دقايق: أحراج شديد. بعد 10 شهور: الموضوع اتنسى واتصلح. القرار: أبلغه فوراً.",
+        "mistake": "تسيب إحساس إحراج لمدة 10 دقايق يمنعك من قرار مفيد على المدى الطويل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "How does the 10/10/10 rule assist in sound decision-making?",
+          "options": [
+            "It guarantees that every decision will yield monetary returns within 10 months.",
+            "It neutralizes short-term emotional bias by projecting long-term outcomes.",
+            "It simplifies complex choices down to exactly 10 step-by-step options.",
+            "It forces you to wait 10 days before executing any risky choice."
+          ],
+          "explanation": "Examining choices across three timelines dilutes temporary fear, allowing rational long-term thinking to take over."
+        },
+        "ar": {
+          "question": "إزاي قاعدة 10/10/10 بتساعدك تاخد قرار صح؟",
+          "options": [
+            "بتضمنلك إن القرار يرجعلك أرباح مادية في خلال 10 شهور.",
+            "بتقلل التوتر والخوف اللحظي عن طريق النظر للنتائج على المدى الطويل.",
+            "بتبسط الخيارات الصعبة لـ 10 خطوات منفصلة.",
+            "بتجبرك تستنى 10 أيام قبل ما تنفذ أي قرار فيه مخاطرة."
+          ],
+          "explanation": "رؤية القرار في أزمنة مختلفة بتقلل الخوف الفوري، وبتخلك تفكر بشكل عقلاني يخدم مستقبلك."
+        }
+      }
+    }
+  ]
+}

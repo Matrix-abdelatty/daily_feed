@@ -1,11 +1,86 @@
 {
-  "generated_at": "2026-12-29T14:47:43.390062+00:00",
-  "total_files": 128,
-  "total_patches": 128,
-  "total_cards": 606,
+  "generated_at": "2026-12-30T14:05:20.488896+00:00",
+  "total_files": 131,
+  "total_patches": 131,
+  "total_cards": 621,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-30_auto_03",
+      "path": "cards/2026/2026-12-30_auto_03.json",
+      "date": "2026-12-30",
+      "created_at": "2026-12-30T13:52:28.899843+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-30_sales_label-the-fear",
+        "2026-12-30_business_pre-mortem-analysis-32",
+        "2026-12-30_career_brag-document",
+        "2026-12-30_communication_the-what-else-question",
+        "2026-12-30_decision_making_10-10-10-rule-35"
+      ],
+      "patch_number": 131,
+      "card_numbers": [
+        617,
+        618,
+        619,
+        620,
+        621
+      ],
+      "min_number": 617,
+      "max_number": 621
+    },
+    {
+      "batch_id": "2026-12-30_auto_02",
+      "path": "cards/2026/2026-12-30_auto_02.json",
+      "date": "2026-12-30",
+      "created_at": "2026-12-30T13:47:02.563882+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-30_negotiation_accusation-audit",
+        "2026-12-30_persuasion_because-heuristic",
+        "2026-12-30_pricing_decoy-effect",
+        "2026-12-30_productivity_five-minute-rule",
+        "2026-12-30_psychology_ben-franklin-effect"
+      ],
+      "patch_number": 130,
+      "card_numbers": [
+        612,
+        613,
+        614,
+        615,
+        616
+      ],
+      "min_number": 612,
+      "max_number": 616
+    },
+    {
+      "batch_id": "2026-12-30_auto_01",
+      "path": "cards/2026/2026-12-30_auto_01.json",
+      "date": "2026-12-30",
+      "created_at": "2026-12-30T13:43:55.612989+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-30_productivity_if-then-triggers",
+        "2026-12-30_psychology_tactical-labeling",
+        "2026-12-30_business_pre-mortem-analysis",
+        "2026-12-30_decision_making_10-10-10-rule",
+        "2026-12-30_money_72-hour-cooling-rule"
+      ],
+      "patch_number": 129,
+      "card_numbers": [
+        607,
+        608,
+        609,
+        610,
+        611
+      ],
+      "min_number": 607,
+      "max_number": 611
+    },
     {
       "batch_id": "2026-12-29_auto_03",
       "path": "cards/2026/2026-12-29_auto_03.json",

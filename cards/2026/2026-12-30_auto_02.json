@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-30_auto_02",
+  "created_at": "2026-12-30T13:47:02.563882+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-30_negotiation_accusation-audit",
+      "created_at": "2026-12-30T13:47:02.563882+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "tactics",
+        "communication"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use an Accusation Audit to Defuse Hostility First",
+        "hook": "A hostage negotiator used to start with: 'You probably think we're lying cops who don't care.' The room went silent.",
+        "action": "Before making your pitch, list every negative thought the other party might have about you, and say them out loud first.",
+        "key_phrase": "You probably think I'm coming in with an unrealistic timeline...",
+        "when": "At the start of a tough negotiation or when delivering bad news to a client.",
+        "why": "Naming negative emotions neutralizes them in the brain, turning hostility into relief and empathy.",
+        "example": "You probably think we failed to plan ahead and now we are demanding extra time. Client: 'Well... at least you recognize it.'",
+        "mistake": "Hoping the other side won't notice your weak spots and trying to hide them."
+      },
+      "ar": {
+        "title": "اعترف باتهاماتهم ليك قبل ما هما يقولوها",
+        "hook": "مفاوض رهائن كان بيبدأ كلامه بـ: 'أكيد فاكريننا ضباط كذابين ومبنهتمش بيكوا'. المكان كله كان بيسكت.",
+        "action": "قبل ما تبدأ عرضك، أعمل لستة بكل الحاجات السلبية اللي الطرف التاني ممكن يفكر فيها، وقولها إنت بنفسك الأول.",
+        "key_phrase": "أكيد حضرتك شايف إن الطلب ده مبالغ فيه شوية...",
+        "when": "في بداية تفاوض صلب أو لما تكون داخل تبلغ العميل بخبر مش عاجبه.",
+        "why": "لما بتسمي المشاعر السلبية وتطلعها للنور، مفعولها بيتكسر في دماغ اللي قدامك ويتحول التوتر لتعاطف.",
+        "example": "أكيد حضرتك حاسس إننا بنطلب وقت أطول من اللازم ومش منظمين. العميل: 'يعني... كويس إنكم مقدرين الوضع.'",
+        "mistake": "إنك تستنى لحد ما هما يكشفوا نقط ضعفك ويدبسوك بيها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You know your project deadline request is longer than expected. What is the best way to open the meeting?",
+          "options": [
+            "Hide the delay until the very end of the presentation.",
+            "State upfront: 'You probably think we mismanaged the timeline and are asking too much.'",
+            "Argue immediately that the original timeline was completely unrealistic anyway.",
+            "Offer a massive price discount before they even complain."
+          ],
+          "explanation": "Addressing the elephant in the room with an Accusation Audit disarms their defensiveness and opens constructive discussion."
+        },
+        "ar": {
+          "question": "إنت عارف إن طلب تمديد ميعاد المشروع ممكن يضايق العميل. إيه أحسن طريقة تبدأ بيها الكلام؟",
+          "options": [
+            "تخبي الموضوع وتخليه في آخر العرض خالص.",
+            "تقول في الأول: 'أكيد حضرتك شايف إننا ما أدرناش الوقت صح وبنطلب كتير.'",
+            "تهاجم الميعاد القديم وتقول إنه اصلاً كان غير منطقي.",
+            "تقدم خصم كبير فوراً من غير ما هما يشتكوا أساساً."
+          ],
+          "explanation": "لما بتبدأ بـ 'تدقيق الاتهامات' وتعلن مخاوفهم بنفسك، بتبطل مفعول غضبهم وبيسمعوك بهدوء."
+        }
+      }
+    },
+    {
+      "id": "2026-12-30_persuasion_because-heuristic",
+      "created_at": "2026-12-30T13:47:02.563882+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "influence",
+        "psychology"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the Word 'Because' to Trigger Automatic Compliance",
+        "hook": "People lined up for a printer let someone cut in 94% of the time just by adding: 'because I have to make copies.'",
+        "action": "When making any request, always attach a reason right after the word 'because'—even if the reason seems self-evident.",
+        "key_phrase": "...because I need to wrap this up before the 3 PM meeting.",
+        "when": "Asking for small favors, fast-tracked approvals, or quick line jumps.",
+        "why": "The brain treats 'because' as a cognitive shortcut; hearing a reason makes the request sound immediately justified.",
+        "example": "Can I jump ahead of you real quick, because I have only 2 pages to scan? Person: 'Sure, go ahead.'",
+        "mistake": "Making a flat request without giving any reason, assuming the recipient will figure it out."
+      },
+      "ar": {
+        "title": "استخدم كلمة 'عشان' عشان تاخد موافقة سريعة",
+        "hook": "ناس واقفين في طابور طابعة سابوا واحد يعدي بنسبة 94% لمجرد إنه قال: 'عشان محتاج أصور ورق.'",
+        "action": "لما تطلب طلب من حد، حط دايماً سبب بعد كلمة 'عشان'، حتى لو السبب ده بديهي جداً أو بسيط.",
+        "key_phrase": "...عشان محتاج أخلص دي قبل اجتماع الساعة 3.",
+        "when": "لما تطلب خدمات صغيرة، أو موافقة سريعة، أو تسارع في تقديم شغل.",
+        "why": "العقل بيعتبر كلمة 'عشان' إشارة سريعة إن الطلب مبرر، فبيوافق أسرع من غير ما يفكر كتير.",
+        "example": "ممكن تعديني قدامك ثانية، عشان معايا ورقتين بس هصورهم؟ الشخص: 'أكيد، اتفضل.'",
+        "mistake": "إنك تطلب الطلب حاف من غير أي مبرر، وتفترض إن اللي قدامك فاهم لوحده."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You need a coworker to review a document quickly. Which request is most likely to get a fast 'yes'?",
+          "options": [
+            "Please review this document right now.",
+            "If you're not too busy, could you check this?",
+            "Can you review this now, because I need to send the final version by 4 PM?",
+            "I know you hate reviewing docs, but please do this one."
+          ],
+          "explanation": "Including 'because' plus a rationale triggers the brain's automatic agreement shortcut."
+        },
+        "ar": {
+          "question": "محتاج زميلك يراجع ملف بسرعة. إيه الأسلوب الأنسب اللي يخليه يوافق على طول؟",
+          "options": [
+            "من فضلك راجع الملف ده حالاً.",
+            "لو مش مشغول، ممكن تبص على ده؟",
+            "ممكن تراجع الملف ده دلوقتي، عشان محتاج أبعت النسخة النهائية الساعة 4؟",
+            "عارف إنك بتكره تراجع ملفات، بس معلش أعمل ده."
+          ],
+          "explanation": "استخدام كلمة 'عشان' مع ذكر سبب بيحفز استجابة القبول التلقائية في عقل اللي قدامك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-30_pricing_decoy-effect",
+      "created_at": "2026-12-30T13:47:02.563882+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "sales",
+        "strategy"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Add a Decoy Option to Make Your Target Price Look Cheap",
+        "hook": "A magazine offered Digital ($59) and Print ($125). Nobody bought Print. They added Print+Digital ($125), and sales soared.",
+        "action": "Introduce a third, slightly asymmetrical option (the decoy) priced close to your premium offer to make the premium offer look irresistible.",
+        "key_phrase": "Basic is $100, Print-only is $125, but Bundle is also $125.",
+        "when": "Designing price cards, tiers, or service proposals.",
+        "why": "People struggle to evaluate price in isolation; a decoy provides a direct comparison point that highlights massive value.",
+        "example": "Small popcorn: $3. Medium: $6.50. Large: $7. Everyone picks Large because it is only 50 cents more than Medium.",
+        "mistake": "Presenting only two choices (cheap vs. expensive), driving most customers to pick the cheap option."
+      },
+      "ar": {
+        "title": "حط اختيار 'طُعم' عشان تخلي سعر الهدف يبان لقطة",
+        "hook": "مجلة كانت بتبيع الاشتراك الرقمي بـ 59$ والمطبوع بـ 125$. مفيش حد اشترى المطبوع. حطوا اختيار تالت وولعت المبيعات!",
+        "action": "ضيف اختيار تالت غير منطقي (طُعم) قُريب في السعر من الباقة الكبيرة، عشان تخلي الباقة الكبيرة تبان صفقة مجنونة.",
+        "key_phrase": "الباقة الأساسية بـ 100، المطبوع بس بـ 125، لكن الشامل كله بـ 125 برضو.",
+        "when": "لما تكون بتعمل كروت الأسعار أو بتقدم عرض مبيعات فيه أكتر من خيار.",
+        "why": "العقل مبيعرفش يحدد قيمة الحاجة في الفراغ، فلما بتديله اختيار قريب ضعيف، الاختيار التاني بيبان أوتوماتيك مكسب كبير.",
+        "example": "فشار صغير بـ 30، وسط بـ 65، كبير بـ 70. كله بيشتري الكبير لأنه بأغلى 5 جنيه بس عن الوسط.",
+        "mistake": "إنك تحط خيارين بس (رخيص وغالي)، فترغم معظم العملاء يختاروا الرخيص."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You sell a Software Plan (Standard $50/mo, Enterprise $100/mo). Most buy Standard. How do you shift sales to Enterprise?",
+          "options": [
+            "Add a 'Pro Plan' at $95/mo that lacks key Enterprise features.",
+            "Lower the Enterprise price to $60/mo immediately.",
+            "Remove the Standard plan completely.",
+            "Raise the price of Standard to $90/mo."
+          ],
+          "explanation": "Adding a decoy ($95 Pro Plan with fewer features) makes the $100 Enterprise plan look like an obvious bargain."
+        },
+        "ar": {
+          "question": "بتبيع اشتراك برنامج (عادي بـ 50$، وشامل بـ 100$). المعظم بيشتري العادي. إزاي تخلي الناس تشتري الشامل؟",
+          "options": [
+            "تضيف باقة متوسطة بـ 95$ وفيها مميزات أقل بكتير من الشامل.",
+            "تقلل سعر الشامل لـ 60$ فوراً.",
+            "تشيل الباقة العادية خالص من الموقع.",
+            "ترفع سعر الباقة العادية لـ 90$."
+          ],
+          "explanation": "إضافة خيار طُعم (بـ 95$ ومميزات أقل) بيخلي الباقة الشاملة اللي بـ 100$ تبان صفقة لقطة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-30_productivity_five-minute-rule",
+      "created_at": "2026-12-30T13:47:02.563882+00:00",
+      "topic": "productivity",
+      "tags": [
+        "productivity",
+        "habits",
+        "focus"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Beat Procrastination Using the 5-Minute Rule",
+        "hook": "Your brain dreads starting big tasks because of startup friction. But once momentum starts, stopping feels unnatural.",
+        "action": "Commit to working on a dreaded task for strictly 5 minutes. Give yourself permission to quit when the timer rings.",
+        "key_phrase": "I'm only going to touch this spreadsheet for 5 minutes, then I can stop.",
+        "when": "Feeling overwhelmed or resistant to initiating a massive or boring task.",
+        "why": "Lowering the psychological barrier eliminates startup anxiety; inertia takes over once you begin.",
+        "example": "I don't want to write this 15-page draft. I'll just open the doc and write for 5 mins. (45 minutes later, you're still writing).",
+        "mistake": "Waiting for inspiration or energy to strike before starting difficult work."
+      },
+      "ar": {
+        "title": "اكسر التسويف بقاعدة الـ 5 دقائق",
+        "hook": "دماغك بيكره يبدأ المهمات الثقيلة بسبب طاقة البداية. بس الغريب إنك لو بدأت، الحركة بتجيب حركة وهتكمل.",
+        "action": "قول لنفسك إنك هتشغل على المهمة لمدة 5 دقايق بس. ولو حابب تقف بعد الـ 5 دقايق، خد راحتك واقفل.",
+        "key_phrase": "أنا هشتغل 5 دقايق بس على الفايل ده، وبعدها هقوم.",
+        "when": "لما تحس إنك كسلان أو خايف تبدأ في مشروع كبير أو شغل مُمِل.",
+        "why": "أصعب جزء في أي شغلانة هو البداية. لما بتقلل الالتزام لـ 5 دقايق، بتخدع عقلك وبتعدي عقبة البداية من غير مقاومة.",
+        "example": "مش قادر أكتب التقرير ده.. خلاص أنا هفتح الملف وأكتب 5 دقايق بس. (تعدي 45 دقيقة وتلاقيك لسه شغال).",
+        "mistake": "إنك تستنى لما الشغف أو المزاج يجيلك عشان تبدأ تشتغل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You have been avoiding an accounting report for three days. What is the most effective action to overcome this?",
+          "options": [
+            "Schedule a 4-hour uninterrupted block tomorrow.",
+            "Wait until you feel motivated later in the evening.",
+            "Delegate the task to someone else immediately.",
+            "Set a timer for 5 minutes and commit to doing just 5 minutes of work right now."
+          ],
+          "explanation": "The 5-minute rule removes initial friction. Once you cross the starting line, momentum usually keeps you going."
+        },
+        "ar": {
+          "question": "بقالك 3 أيام بتهرب من التقرير المالي. إيه أحسن تصرف تعمله دلوقتي عشان تتغلب على التسويف؟",
+          "options": [
+            "تحجز 4 ساعات كاملين بكرة في الكاليندر.",
+            "تستنى لحد ما يجيلك مزاج وتشتغل بالليل.",
+            "ترمي الشغلانة على زميل تاني وخلاص.",
+            "تظبط تايمر 5 دقايق وتلتزم تشتغل 5 دقايق بس دلوقتي."
+          ],
+          "explanation": "قاعدة الـ 5 دقائق بتلغي الخوف من البداية، وبمجرد ما تبدأ، القصور الذاتي بيخليك تواصل."
+        }
+      }
+    },
+    {
+      "id": "2026-12-30_psychology_ben-franklin-effect",
+      "created_at": "2026-12-30T13:47:02.563882+00:00",
+      "topic": "psychology",
+      "tags": [
+        "psychology",
+        "relationships",
+        "rapport"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Make Someone Like You by Asking for a Small Favor",
+        "hook": "Benjamin Franklin asked a rival politician to lend him a rare book. The rival agreed, and they became lifelong friends.",
+        "action": "Ask someone whose goodwill or friendship you want to win for a small, effortless favor.",
+        "key_phrase": "Could you recommend a good book or podcast on this topic?",
+        "when": "Trying to build rapport with a distant colleague or a tough client.",
+        "why": "Cognitive dissonance forces their brain to justify helping you: 'I helped them, so I must like them.'",
+        "example": "You ask a cold coworker: 'Do you mind lending me your whiteboard marker for 5 mins?' Next day, they greet you with a smile.",
+        "mistake": "Trying to buy approval by constantly doing favors for others first."
+      },
+      "ar": {
+        "title": "اطلب خدمة صغيرة عشان تليّن قلب اللي قدامك",
+        "hook": "بنجامين فرانكلين طلب من منافسه السياسي يسلفه كتاب نادر. المنافس وافق، ومن يومها بقوا أصحاب جداً!",
+        "action": "اطلب خدمة بسيطة ومتاخدش مجهود من حد عاوز تبني معاه علاقة كويسة أو تكسب وده.",
+        "key_phrase": "ممكن ترشحلي ترشيح سريع لكتاب كويس في المجال ده؟",
+        "when": "لما تكون عاوز تقرب من زميل جديد، أو تكسر الجليد مع عميل صعب.",
+        "why": "التنافر المعرفي بيجبر عقله يبرر المساعدة: 'أنا ساعدته، يبقى أكيد أنا برتاحله وبحبه.'",
+        "example": "تطلب من زميل متجهم: 'صباح الخير، ممكن استعير منك القلم ده دقيقة؟' تاني يوم هو بنفسه هيعدي يسلم عليك.",
+        "mistake": "إنك تحاول تكسب الناس بإنك تعملهم هما خدمات الأول طول الوقت بدواعي التودد."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You want to improve rapport with a distant executive in your office. Which move leverages the Ben Franklin Effect?",
+          "options": [
+            "Buy them a coffee every morning without asking.",
+            "Ask them for a quick recommendation for a good local lunch spot.",
+            "Constantly compliment their presentation style.",
+            "Avoid talking to them until you achieve a major work milestone."
+          ],
+          "explanation": "Asking for a small, easy favor triggers cognitive dissonance, forcing them to view you more favorably."
+        },
+        "ar": {
+          "question": "عاوز تقرب من مدير في الشغل وتقوي علاقتك بيه. إيه التصرف اللي بيستغل تأثير بنجامين فرانكلين؟",
+          "options": [
+            "تشتريله قهوة كل يوم الصبح من غير ما يطلب.",
+            "تطلب منه ترشيح سريع لمطعم كويس قريب للغدا.",
+            "تقعد تمدح في طريقة بريزنتيشن بتاعته طول الوقت.",
+            "تتجنب الكلام معاه لحد ما تحقق إنجاز ضخم في العمل."
+          ],
+          "explanation": "طلب خدمة بسيطة وسهلة بيخلي عقل الطرف التاني يبرر المساعدة بإنك شخص لطيف ويستحق القبول."
+        }
+      }
+    }
+  ]
+}
