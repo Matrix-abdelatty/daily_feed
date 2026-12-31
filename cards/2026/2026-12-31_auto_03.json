@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-31_auto_03",
+  "created_at": "2026-12-31T14:08:28.366277+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-31_business_cost-of-inaction",
+      "created_at": "2026-12-31T14:08:28.366277+00:00",
+      "topic": "business",
+      "tags": [
+        "b2b",
+        "sales",
+        "pricing",
+        "value"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Sell the Cost of Inaction Instead of ROI",
+        "hook": "Most pitches promise huge future gains, but executives stay up at night worrying about silent financial bleeds.",
+        "action": "Quantify what happens if the prospect keeps their broken workflow for six more months. Frame your solution as the tourniquet that stops the bleeding.",
+        "key_phrase": "If you leave this unsolved until next quarter, what does that cost you in wasted payroll and lost clients?",
+        "when": "When a prospect hesitates on pricing or says they prefer waiting until next quarter.",
+        "why": "Loss aversion is twice as powerful as the desire for gain; leaders move faster to stop a leak than to catch a bonus.",
+        "example": "Client: 'Your software looks nice, but $5k a month is steep.' You: 'Understood. But your engineers waste 40 hours weekly on manual data sync. That is roughly $12k a month in dead payroll. Waiting three months costs you $36k just to save $15k.'",
+        "mistake": "Listing fancy feature benefits while ignoring the mounting daily cost of doing nothing."
+      },
+      "ar": {
+        "title": "احسب تكلفة إنهم ما يعملوش حاجة",
+        "hook": "معظم الناس بتبيع المكسب والمستقبل الوردي، بس المديرين الكبار بيترعبوا أكتر من التسريب البطيء اللي بيخسرهم فلوس كل يوم.",
+        "action": "بدل ما تركز بس على العائد من الخدمة، احسب بالورقة والقلم الخسارة لو سابوا المشكلة دي ست شهور كمان، وريهم إن السكوت بيكلفهم أكتر من تمن خدمتك.",
+        "key_phrase": "لو ما حليناش الموضوع ده قبل الربع الجاي، تفتكر هيكلفكم كام في الوقت الضايع والمبيعات الرايحة؟",
+        "when": "لما العميل يتردد في السعر أو يقولك 'خلّينا نأجل القرار للربع الجاي'.",
+        "why": "الخوف من الخسارة دافع نفسي أقوى بكتير من الرغبة في المكسب؛ الناس بتتحرك أسرع بكتير لما تكتشف إن محفظتها مخرومة.",
+        "example": "العميل: 'حلكم كويس بس سعره عالي.' أنت: 'فاهمك، بس حالياً تيمك بيضيع ٤٠ ساعة في الأسبوع في إدخال بيانات يدوي، يعني حوالي ٥٠ ألف جنيه شهرياً مرتبات رايحة في الهوا. التأجيل لآخر السنة هيكلفكم أضعاف تمن السيستم.'",
+        "mistake": "إنك تفضل تكرر مميزات منتجك وتنسى توضح الفلوس اللي بتضيع عليهم فعلياً طول ما هما ساكتين."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A prospect says: 'Your tool is great, but we don't have budget until next year.' How do you respond using the Cost of Inaction technique?",
+          "options": [
+            "Offer an immediate 25% discount if they sign today.",
+            "Explain all the advanced features they will miss out on during those months.",
+            "Ask what their current manual workaround costs them per month in wasted hours.",
+            "Accept their timeline and schedule a follow-up call for next year."
+          ],
+          "explanation": "Quantifying the ongoing waste reveals that delaying the purchase costs more than the tool itself, creating urgency without discounting."
+        },
+        "ar": {
+          "question": "العميل قالك: 'البرنامج بتاعكم هايل، بس مش حاطين ميزانية ليه غير السنة الجاية.' ترد بإيه بأسلوب تكلفة عدم التحرك؟",
+          "options": [
+            "تعرض عليه خصم ٢٥٪ فوري لو مضى النهاردة.",
+            "تشرح له كل المميزات الجامدة اللي هيفوتها خلال الشهور الجاية.",
+            "تسأله المشكلة الحالية بتكلفهم كام شهرياً في الوقت الضايع والمرتبات لو استنوا.",
+            "توافق على كلامه وتقوله هكلمك السنة الجاية لما الميزانية تفتح."
+          ],
+          "explanation": "حساب الخسارة الحالية بيبين للعميل إن التأجيل نفسه هيكلفه أكتر من تمن البرنامج، فبيولد استعجال حقيقي من غير ما تضطر تحرق سعرك."
+        }
+      }
+    },
+    {
+      "id": "2026-12-31_career_three-options-rule",
+      "created_at": "2026-12-31T14:08:28.366277+00:00",
+      "topic": "career",
+      "tags": [
+        "managing-up",
+        "problem-solving",
+        "promotions"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Bring Three Options, Not One Problem",
+        "hook": "Walk into your boss's office with a fire, and you are just another burden. Walk in with three buckets of water, and you are executive material.",
+        "action": "Never report a blocker without proposing three paths: the low-risk fix, the high-speed fix, and your recommended choice with a one-sentence rationale.",
+        "key_phrase": "Here are three ways to tackle this, and I recommend Option B because it keeps our deadline intact.",
+        "when": "When an unexpected operational roadblock threatens your project timeline or budget.",
+        "why": "Managers suffer from decision fatigue; transforming an open-ended crisis into a multiple-choice decision saves their cognitive energy and demonstrates leadership.",
+        "example": "Instead of saying 'The vendor delayed the shipment, what should I do?', say 'The vendor is late. Option 1 is waiting 5 days. Option 2 is paying extra for air freight. Option 3, which I recommend, is splitting the order so we get half tomorrow.'",
+        "mistake": "Dumping raw problems on your manager and expecting them to brainstorm the operational fix for you."
+      },
+      "ar": {
+        "title": "قاعدة الـ ٣ حلول مع مديرك",
+        "hook": "لو دخلت على مديرك بمشكلة بس، هتبان كأنك عبء زيادة عليه. لكن لو دخلت بـ ٣ حلول واقتراح محدد، هيشوفك الليدر الجاي.",
+        "action": "أوعى تشتكي من عقبة إلا ومعاك ٣ مسارات للحل: الحل الآمن، الحل السريع، والحل اللي بترشحه مع سبب منطقي من سطر واحد.",
+        "key_phrase": "دي المشكلة، وفيه ٣ طرق نتحرك بيهم، وأنا ميال للاختيار التاني عشان هيحافظ على ميعاد التسليم.",
+        "when": "أول ما يحصل عطل مفاجئ في الشغل يهدد ميعاد التسليم أو الميزانية.",
+        "why": "المديرين عندهم إرهاق مستمر من كتر اتخاذ القرارات؛ لما تحول الأزمة لسؤال اختيار من متعدد، بتشيل من عليهم حمل ذهني كبير وبتثبت إنك يعتمد عليك.",
+        "example": "بدل ما تقول: 'المورد اتأخر ومفيش بضاعة، أعمل إيه؟'، قول: 'المورد اتأخر. الحل الأول نستنى ٥ أيام، التاني نشحن طيران بتكلفة زيادة، والتالت اللي برشحه هو إننا نطلب نص الشحنة بس طيران والباقي بحر عشان مانعطلش خط الإنتاج.'",
+        "mistake": "إنك ترمي المشكلة في حجر مديرك وتستناه هو اللي يفكر ويطلعلك بالحل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A key software integration breaks 48 hours before launch. What is the best way to alert your manager?",
+          "options": [
+            "Detail the issue, outline three recovery options, and state which one you recommend and why.",
+            "Send an urgent Slack message asking 'The API failed, what do you want me to do next?'",
+            "Fix it silently using your own method without telling them to avoid causing unnecessary panic.",
+            "Call an emergency team meeting and ask everyone to brainstorm ideas from scratch."
+          ],
+          "explanation": "Presenting options with a distinct recommendation shows proactive leadership while respecting your manager's final authority."
+        },
+        "ar": {
+          "question": "حصل عطل مفاجئ في السيستم قبل إطلاق المشروع بيومين. إيه أحسن طريقة تبلغ بيها مديرك؟",
+          "options": [
+            "تشرح المشكلة باختصار، وتعرض ٣ حلول محتملة وتوضح أنت بترشح أنهي حل فيهم وليه.",
+            "تبعت له رسالة مستعجلة: 'السيستم واقع وفيه مشكلة، تحب أتصرف إزاي؟'.",
+            "تحاول تحلها مع نفسك في السر وماتقولوش عشان ما تقلقوش على الفاضي.",
+            "تعمل اجتماع طارئ للتيم كله وتقعدوا تسألوا بعض نعمل إيه من الأول خالص."
+          ],
+          "explanation": "عرض الحلول مع ترشيح محدد بيوضح إنك متحمل المسؤولية وبتوفر وقت مديرك بدل ما تزود توتره بمشكلة عايمة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-31_communication_give-an-exit-door",
+      "created_at": "2026-12-31T14:08:28.366277+00:00",
+      "topic": "communication",
+      "tags": [
+        "persuasion",
+        "email",
+        "influence",
+        "boundaries"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Add a Conversational Exit Door to Big Requests",
+        "hook": "Want someone to say yes to a heavy favor? Counterintuitively, giving them an explicit, guilt-free way to say no doubles your success rate.",
+        "action": "End your high-friction request by explicitly acknowledging their busy schedule and validating their right to decline.",
+        "key_phrase": "Totally understand if you are swamped right now and can't take this on, but if you have ten minutes, I'd love your input.",
+        "when": "When requesting mentorship, a personal favor, or an intro from someone with higher status.",
+        "why": "People instinctively resist coercion (psychological reactance); removing social pressure restores their sense of autonomy, making generosity comfortable.",
+        "example": "Hey Sarah, I'm working on a pitch deck for fintech. Would you be open to a 10-minute critique next Tuesday? Absolutely no worries if your plate is overflowing this month, just thought I'd check!",
+        "mistake": "Cornering people with presumptuous lines like 'I know you're busy so I booked 15 minutes on your calendar'."
+      },
+      "ar": {
+        "title": "سيب باب خروج شيك في طلبك",
+        "hook": "عايز حد يوافق على طلب تقيل أو خدمة صعبة؟ المفارقة إنك لو عطيته مخرج سهل ومريح يرفض من غير إحراج، احتمالية موافقته بتزيد الضعف!",
+        "action": "اختم طلبك الصعب بجملة صريحة تبين إنك مقدر وقته وبتديه كامل الحق في الاعتذار من غير ما يشيل هم زعلك.",
+        "key_phrase": "ولا يهمك خالص لو وقتك مزحوم ومش مناسب، بس لو عندك ١٠ دقايق هكون شاكر جداً لرأيك.",
+        "when": "لما تطلب نصيحة، ميتنج، أو مساعدة من حد وقته ضيق أو منصبه أكبر منك.",
+        "why": "البشر بطبعهم بيهربوا من أي إحساس بالإجبار؛ لما تديه حرية الرفض، بتشيل الضغط النفسي وتخليه يوافق وهو حاسس إنه بيساعد بمزاجه.",
+        "example": "'يا هندسة، بظبط بروبوزال للعميل، ينفع تبص عليه ٥ دقايق بكرة؟ وطبعاً ولا تشغل بالك لو مضغوط في تسليماتك، مقدر جداً زحمة شغلك!'",
+        "mistake": "إنك تحرج الطرف التاني بأسلوب هجومي زي: 'أنا حجزت ربع ساعة في الكالندر عندك عشان نراجع الموضوع'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You want an intro from a busy executive you barely know. Which closing line maximizes your chances of a positive reply?",
+          "options": [
+            "'I'll follow up every day until we can lock down a time on your calendar.'",
+            "'Totally understand if you don't have the bandwidth right now, but thought I'd check.'",
+            "'This will only take two seconds so I'm sure you can squeeze it in.'",
+            "'Please do not say no, this opportunity means the world to my career.'"
+          ],
+          "explanation": "Giving them an easy, dignified out lowers defensiveness and paradoxically makes them far more inclined to assist."
+        },
+        "ar": {
+          "question": "محتاج ترشيح لشغل من مدير كبير ومشغول ومش بتتعامل معاه كتير. أنهي قفلة لرسالتك تزود فرص رده وقبوله؟",
+          "options": [
+            "'هفضل أبعت لحضرتك كل يوم لحد ما نلاقي ميعاد مناسب في جدولك.'",
+            "'مقدر جداً لو وقت حضرتك ما يسمحش الأيام دي، وحبيت بس أستأذنك لو فيه فرصة بسيطة.'",
+            "'الموضوع مش هياخد دقيقتين فمتأكد إنك هتعرف تلاقيلهم وقت.'",
+            "'أرجوك ما ترفضش، الفرصة دي هتغير مستقبلي المهني بالكامل.'"
+          ],
+          "explanation": "توفير مخرج شيك وغير محرج بيشيل التوتر ويخلي الشخص التاني يتعامل برياحية وكرم بدل ما يتجاهل الرسالة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-31_decision_making_two-way-door-test",
+      "created_at": "2026-12-31T14:08:28.366277+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "speed",
+        "strategy",
+        "risk",
+        "frameworks"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the Two-Way Door Test to Stop Overthinking",
+        "hook": "Teams freeze in endless debates because they treat every single choice like a parachute jump. Most decisions are just revolving doors.",
+        "action": "Ask: 'If this choice turns out wrong, can we walk it back in under 7 days with negligible cost?' If yes, decide within 10 minutes using roughly 70% of available information.",
+        "key_phrase": "Is this a one-way door or a two-way door?",
+        "when": "When your team is stuck in a second meeting debating minor design, copy, or workflow changes.",
+        "why": "Slowness kills momentum more often than minor operational missteps do; reversible decisions should be optimized for velocity, not consensus.",
+        "example": "Team: 'Should we test the blue or green button on the homepage? Let's run a focus group.' Lead: 'This is a two-way door. Push the green button this afternoon; if signups drop by Friday, we switch it back in 30 seconds.'",
+        "mistake": "Treating reversible, low-stakes experiments with the same exhaustive bureaucracy required for irreversible mergers or contracts."
+      },
+      "ar": {
+        "title": "اختبار الباب اللي بيرجعك تاني",
+        "hook": "الشركات بتضيع أسابيع في نقاشات عقيمة عشان بيتعاملوا مع أي اختيار كأنه نطة في البحر، مع إن ٨٠٪ من القرارات أبواب دوارة ينفع ترجع منها عادي.",
+        "action": "اسأل نفسك: 'لو القرار ده طلع غلط، نقدر نصلحه في أسبوع من غير خساير كارثية؟' لو الإجابة أه، خده في ١٠ دقايق بـ ٧٠٪ بس من المعلومات اللي معاك.",
+        "key_phrase": "هو القرار ده باب باتجاه واحد ولا باب رايح جاي نقدر نرجع منه لو ما عجبناش؟",
+        "when": "لما تلاقي التيم عطلان وبيعمل تالت ميتنج عشان يقرر تعديل بسيط في تصميم أو خطة تسويق.",
+        "why": "البطء والتأجيل بيقتل الشغل أكتر من الأخطاء الصغيرة القابلة للتصليح؛ القرارات اللي ينفع ترجع فيها لازم تتحرك فيها بأقصى سرعة.",
+        "example": "التيم: 'محتارين نغير صيغة الإيميل ولا لأ، خايفين العملاء تضايق، تعالوا نعمل استطلاع رأي.' أنت: 'ده باب رايح جاي، ابعتوا الصيغة الجديدة لـ ١٠٠ عميل النهاردة، لو ما عجبتهمش هنرجع للقديمة بكرة الصبح بضغطة زرار.'",
+        "mistake": "إنك تعامل القرارات السهلة اللي ينفع تتراجع عنها بنفس التعقيد والبيروقراطية بتاعة القرارات المصيرية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "Your startup team has spent three hours arguing whether to charge $19 or $29 for a new pilot feature. What should you do?",
+          "options": [
+            "Commission an external customer research survey to gather definitive market data.",
+            "Postpone the launch until everyone in the company agrees on the price.",
+            "Split the difference and set the price at $24 forever without testing.",
+            "Identify it as a two-way door: pick $29 for this cohort and adjust next week if conversion stalls."
+          ],
+          "explanation": "Pricing a pilot feature is reversible (a two-way door); taking immediate action yields real market feedback faster than theoretical debates."
+        },
+        "ar": {
+          "question": "التيم قعد ٣ ساعات بيتخانق هل تسعروا ميزة جديدة بـ ١٩ دولار ولا ٢٩ دولار. التصرف الصح إيه؟",
+          "options": [
+            "تأجروا شركة أبحاث سوق خارجية تعمل استبيان وتستنوا النتيجة الشهر الجاي.",
+            "تأجلوا إطلاق الميزة تماماً لحد ما كل التيم يوصل لإجماع تام.",
+            "تقسموا البلد نصين وتخلوها ٢٤ دولار وخلاص من غير تجربة.",
+            "تعتبروه باب رايح جاي: جربوا ٢٩ دولار للمجموعة دي، ولو التحويل قل عدلوها الأسبوع الجاي."
+          ],
+          "explanation": "تسعير ميزة تجريبية هو قرار ينفع ترجع فيه وتعدله؛ التحرك السريع بيجيب داتا واقعية من السوق أحسن من تضييع الوقت في الجدال."
+        }
+      }
+    },
+    {
+      "id": "2026-12-31_leadership_if-i-werent-here-question",
+      "created_at": "2026-12-31T14:08:28.366277+00:00",
+      "topic": "leadership",
+      "tags": [
+        "delegation",
+        "autonomy",
+        "coaching",
+        "management"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask 'What Would You Do If I Weren't Here?'",
+        "hook": "If your team pings you every twenty minutes for approval on routine bumps, you haven't built a team; you've built an echo chamber.",
+        "action": "When an employee approaches you with an everyday operational bottleneck, resist giving the answer. Ask them what call they would make if you were completely unreachable.",
+        "key_phrase": "If I were stuck on a flight with zero Wi-Fi right now, what decision would you pull the trigger on?",
+        "when": "When capable direct reports delegate upward by asking you how to handle minor issues they have the context to resolve.",
+        "why": "Answering every query rewards learned helplessness; forcing them to state their own solution builds their judgment and earns their autonomy.",
+        "example": "Employee: 'The client wants a 10% discount because of the delivery glitch. Can I do that?' Manager: 'If I were on vacation in Bali with no phone, what would you offer them?' Employee: 'I'd give them free shipping on the next batch instead.' Manager: 'Great instinct. Do that.'",
+        "mistake": "Instantly handing out solutions just because it feels fast and flatters your ego as the smart boss."
+      },
+      "ar": {
+        "title": "سؤال 'لو أنا مش موجود هتعمل إيه؟'",
+        "hook": "لو تيمك بيبعتلك رسايل كل شوية يسألك يتصرف إزاي في أصغر تفصيلة، مبروك: أنت عودتهم يعتمدوا عليك كلياً ووقفت دماغهم عن التفكير.",
+        "action": "أول ما موظف شاطر يجيلك بمشكلة عادية، امسك نفسك وماتديهوش الحل الجاهز. ارمي الكورة في ملعبه واسأله كان هيتصرف إزاي لو أنت في إجازة ومفيش شبكة.",
+        "key_phrase": "لو أنا مسافر وفي طيارة ومفيش أي وسيلة اتصال بيا، كنت هتاخد قرار شكله إيه حالاً؟",
+        "when": "لما موظف فاهم شغله يرجعلك في قرارات تشغيلية يومية هو قادر يحسمها بنفسه.",
+        "why": "إعطاء الحلول السريعة بيعلم التيم التواكل وفقدان الثقة؛ لما تخليه يفكر بصوت عالي، بتبني حسه القيادي وتخليه يعتمد على نفسه.",
+        "example": "الموظف: 'العميل معترض وعايز تعويض عشان اتأخرنا عليه، أعمل إيه؟' المدير: 'لو أنا مش موجود النهاردة خالص، كنت هترضيه إزاي من غير ما تخسرنا؟' الموظف: 'كنت هديله شهر صيانة مجاناً.' المدير: 'عين العقل، نفذ ده حالاً.'",
+        "mistake": "إنك تجاوب علطول لمجرد إنك حابب تحس إنك المدير المنقذ اللي عنده حل لكل معضلة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A senior team member interrupts your focus time asking how to reply to an upset client's minor complaint. What is your best leadership response?",
+          "options": [
+            "Dictate the exact email response word-for-word so there is zero room for error.",
+            "Ask: 'If you couldn't reach me today, how would you resolve this?' and validate their plan.",
+            "Tell them to figure it out entirely on their own and shut your office door.",
+            "Take over the client thread yourself so the employee doesn't mess it up."
+          ],
+          "explanation": "Asking what they would do prompts critical thinking and builds confidence, coaching them to solve problems independently in the future."
+        },
+        "ar": {
+          "question": "موظف قديم عندك عطل شغلك ودخل يسألك يرد إزاي على إيميل عميل بيشتكي من مشكلة بسيطة. التصرف القيادي الصح إيه؟",
+          "options": [
+            "تمليه نص الإيميل كلمة كلمة عشان تضمن إن مفيش غلطة تحصل.",
+            "تسأله: 'لو أنا مش موجود خالص، كنت هترد عليه بإيه؟' وتناقش معاه خطته وتعتمدها.",
+            "تقوله ده شغلك اتصرف مع نفسك وتقفل الباب في وشه عشان يتربى.",
+            "تاخد الإيميل وترد عليه أنت بنفسك عشان تخلص وما يعكش الدنيا."
+          ],
+          "explanation": "سؤاله عن تصرفه الافتراضي بيخليه يشغل دماغه ويبني ثقته في قراراته، وده بيقلل اعتماده عليك في المستقبل."
+        }
+      }
+    }
+  ]
+}

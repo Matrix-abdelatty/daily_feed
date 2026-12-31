@@ -1,5 +1,374 @@
 [
   {
+    "id": "2026-12-31_leadership_if-i-werent-here-question",
+    "number": 636,
+    "patch_number": 134,
+    "topic": "leadership",
+    "level": "beginner",
+    "tags": [
+      "delegation",
+      "autonomy",
+      "coaching",
+      "management"
+    ],
+    "created_at": "2026-12-31T14:08:28.366277+00:00",
+    "file": "cards/2026/2026-12-31_auto_03.json",
+    "en": {
+      "title": "Ask 'What Would You Do If I Weren't Here?'",
+      "hook": "If your team pings you every twenty minutes for approval on routine bumps, you haven't built a team; you've built an echo chamber.",
+      "key_phrase": "If I were stuck on a flight with zero Wi-Fi right now, what decision would you pull the trigger on?"
+    },
+    "ar": {
+      "title": "سؤال 'لو أنا مش موجود هتعمل إيه؟'",
+      "hook": "لو تيمك بيبعتلك رسايل كل شوية يسألك يتصرف إزاي في أصغر تفصيلة، مبروك: أنت عودتهم يعتمدوا عليك كلياً ووقفت دماغهم عن التفكير.",
+      "key_phrase": "لو أنا مسافر وفي طيارة ومفيش أي وسيلة اتصال بيا، كنت هتاخد قرار شكله إيه حالاً؟"
+    }
+  },
+  {
+    "id": "2026-12-31_decision_making_two-way-door-test",
+    "number": 635,
+    "patch_number": 134,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "speed",
+      "strategy",
+      "risk",
+      "frameworks"
+    ],
+    "created_at": "2026-12-31T14:08:28.366277+00:00",
+    "file": "cards/2026/2026-12-31_auto_03.json",
+    "en": {
+      "title": "Use the Two-Way Door Test to Stop Overthinking",
+      "hook": "Teams freeze in endless debates because they treat every single choice like a parachute jump. Most decisions are just revolving doors.",
+      "key_phrase": "Is this a one-way door or a two-way door?"
+    },
+    "ar": {
+      "title": "اختبار الباب اللي بيرجعك تاني",
+      "hook": "الشركات بتضيع أسابيع في نقاشات عقيمة عشان بيتعاملوا مع أي اختيار كأنه نطة في البحر، مع إن ٨٠٪ من القرارات أبواب دوارة ينفع ترجع منها عادي.",
+      "key_phrase": "هو القرار ده باب باتجاه واحد ولا باب رايح جاي نقدر نرجع منه لو ما عجبناش؟"
+    }
+  },
+  {
+    "id": "2026-12-31_communication_give-an-exit-door",
+    "number": 634,
+    "patch_number": 134,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "persuasion",
+      "email",
+      "influence",
+      "boundaries"
+    ],
+    "created_at": "2026-12-31T14:08:28.366277+00:00",
+    "file": "cards/2026/2026-12-31_auto_03.json",
+    "en": {
+      "title": "Add a Conversational Exit Door to Big Requests",
+      "hook": "Want someone to say yes to a heavy favor? Counterintuitively, giving them an explicit, guilt-free way to say no doubles your success rate.",
+      "key_phrase": "Totally understand if you are swamped right now and can't take this on, but if you have ten minutes, I'd love your input."
+    },
+    "ar": {
+      "title": "سيب باب خروج شيك في طلبك",
+      "hook": "عايز حد يوافق على طلب تقيل أو خدمة صعبة؟ المفارقة إنك لو عطيته مخرج سهل ومريح يرفض من غير إحراج، احتمالية موافقته بتزيد الضعف!",
+      "key_phrase": "ولا يهمك خالص لو وقتك مزحوم ومش مناسب، بس لو عندك ١٠ دقايق هكون شاكر جداً لرأيك."
+    }
+  },
+  {
+    "id": "2026-12-31_career_three-options-rule",
+    "number": 633,
+    "patch_number": 134,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "managing-up",
+      "problem-solving",
+      "promotions"
+    ],
+    "created_at": "2026-12-31T14:08:28.366277+00:00",
+    "file": "cards/2026/2026-12-31_auto_03.json",
+    "en": {
+      "title": "Bring Three Options, Not One Problem",
+      "hook": "Walk into your boss's office with a fire, and you are just another burden. Walk in with three buckets of water, and you are executive material.",
+      "key_phrase": "Here are three ways to tackle this, and I recommend Option B because it keeps our deadline intact."
+    },
+    "ar": {
+      "title": "قاعدة الـ ٣ حلول مع مديرك",
+      "hook": "لو دخلت على مديرك بمشكلة بس، هتبان كأنك عبء زيادة عليه. لكن لو دخلت بـ ٣ حلول واقتراح محدد، هيشوفك الليدر الجاي.",
+      "key_phrase": "دي المشكلة، وفيه ٣ طرق نتحرك بيهم، وأنا ميال للاختيار التاني عشان هيحافظ على ميعاد التسليم."
+    }
+  },
+  {
+    "id": "2026-12-31_business_cost-of-inaction",
+    "number": 632,
+    "patch_number": 134,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "b2b",
+      "sales",
+      "pricing",
+      "value"
+    ],
+    "created_at": "2026-12-31T14:08:28.366277+00:00",
+    "file": "cards/2026/2026-12-31_auto_03.json",
+    "en": {
+      "title": "Sell the Cost of Inaction Instead of ROI",
+      "hook": "Most pitches promise huge future gains, but executives stay up at night worrying about silent financial bleeds.",
+      "key_phrase": "If you leave this unsolved until next quarter, what does that cost you in wasted payroll and lost clients?"
+    },
+    "ar": {
+      "title": "احسب تكلفة إنهم ما يعملوش حاجة",
+      "hook": "معظم الناس بتبيع المكسب والمستقبل الوردي، بس المديرين الكبار بيترعبوا أكتر من التسريب البطيء اللي بيخسرهم فلوس كل يوم.",
+      "key_phrase": "لو ما حليناش الموضوع ده قبل الربع الجاي، تفتكر هيكلفكم كام في الوقت الضايع والمبيعات الرايحة؟"
+    }
+  },
+  {
+    "id": "2026-12-31_sales_calendar-lock-exit",
+    "number": 631,
+    "patch_number": 133,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "closing",
+      "follow-up",
+      "negotiation"
+    ],
+    "created_at": "2026-12-31T14:04:39.384712+00:00",
+    "file": "cards/2026/2026-12-31_auto_02.json",
+    "en": {
+      "title": "Lock the next step before hanging up",
+      "hook": "'Send me some info and I will think about it.' You say sure, hang up, and spend three weeks chasing their ghost.",
+      "key_phrase": "Let's put 10 minutes on Tuesday. If you review it and decide it’s not for you, just tell me and I won't bug you."
+    },
+    "ar": {
+      "title": "اقفل ميعاد المتابعة قبل ما تقفل المكالمة",
+      "hook": "العميل يقولك 'ابعتلي بروفايل الشركة وهفكر'.. تقوله تمام، وتقضي الشهر اللي بعده بتطارد شبح ومحدش بيرد عليك.",
+      "key_phrase": "خلّينا نحجز 10 دقايق يوم التلات، ولو لقيت العرض مش مناسبك قولي 'لأ' وش ومفيش أي إحراج."
+    }
+  },
+  {
+    "id": "2026-12-31_psychology_affect-labeling",
+    "number": 630,
+    "patch_number": 133,
+    "topic": "psychology",
+    "level": "advanced",
+    "tags": [
+      "emotional-intelligence",
+      "conflict",
+      "communication"
+    ],
+    "created_at": "2026-12-31T14:04:39.384712+00:00",
+    "file": "cards/2026/2026-12-31_auto_02.json",
+    "en": {
+      "title": "Defuse anger by labeling the emotion",
+      "hook": "Telling an angry person to 'calm down' is the fastest way to make them completely explode.",
+      "key_phrase": "It sounds like you feel completely blindsided by this decision."
+    },
+    "ar": {
+      "title": "سمّي المشاعر تهدي العاصفة فوراً",
+      "hook": "إنك تقول لواحد متعصب 'اهدى بس وصلي على النبي' هي أسرع طريقة تخليه يولّع أكتر.",
+      "key_phrase": "شكلك حاسس إنك اتغدر بيك ومحدش عمل حسابك."
+    }
+  },
+  {
+    "id": "2026-12-31_money_cart-cooldown",
+    "number": 629,
+    "patch_number": 133,
+    "topic": "money",
+    "level": "beginner",
+    "tags": [
+      "budgeting",
+      "habits",
+      "spending"
+    ],
+    "created_at": "2026-12-31T14:04:39.384712+00:00",
+    "file": "cards/2026/2026-12-31_auto_02.json",
+    "en": {
+      "title": "Use the 48-hour cart cooldown",
+      "hook": "It's 11:30 PM, you're exhausted, and suddenly you're convinced you need an ergonomic bamboo laptop stand right now.",
+      "key_phrase": "I love it. If I still want it in 48 hours, I will buy it."
+    },
+    "ar": {
+      "title": "قاعدة التبريد: سيب عربية التسوق 48 ساعة",
+      "hook": "الساعة 12 بالليل، مهدود من الشغل، وفجأة لقيت نفسك مقتنع إن حياتك مش هتكمل غير لو اشتريت منظم مكاتب خشب خيزران تركي!",
+      "key_phrase": "حلو جداً، لو لسه عاوزه بعد 48 ساعة في نفس المعاد هشتريه."
+    }
+  },
+  {
+    "id": "2026-12-31_meetings_parking-lot-redirect",
+    "number": 628,
+    "patch_number": 133,
+    "topic": "meetings",
+    "level": "intermediate",
+    "tags": [
+      "facilitation",
+      "time-management",
+      "agenda"
+    ],
+    "created_at": "2026-12-31T14:04:39.384712+00:00",
+    "file": "cards/2026/2026-12-31_auto_02.json",
+    "en": {
+      "title": "Park tangents without bruising egos",
+      "hook": "You are 15 minutes into a roadmap meeting and someone derails the entire room with an edge-case debate.",
+      "key_phrase": "That's critical—let’s park it right here so we don’t lose it, and finish item one first."
+    },
+    "ar": {
+      "title": "اركن الحوارات الجانبية بذكاء وشياكة",
+      "hook": "الاجتماع مدته نص ساعة، وفجأة زميلك يدخل في تفصيلة جانبية تاكل ربع ساعة والكل يسرح ومحدش ينجز حاجة.",
+      "key_phrase": "نقطة مهمة جداً يا فلان.. هسجلها حالا في الباركينج عشان منسهاش، ونرجع نخلص النقطة الأولى."
+    }
+  },
+  {
+    "id": "2026-12-31_learning_retrieval-bookmark",
+    "number": 627,
+    "patch_number": 133,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "memory",
+      "study-skills",
+      "retention"
+    ],
+    "created_at": "2026-12-31T14:04:39.384712+00:00",
+    "file": "cards/2026/2026-12-31_auto_02.json",
+    "en": {
+      "title": "Close the book for 30 seconds",
+      "hook": "You highlight half the textbook and feel like a genius, but 24 hours later, your brain is a blank slate.",
+      "key_phrase": "Without looking, what were the two core takeaways?"
+    },
+    "ar": {
+      "title": "اقفل الكتاب 30 ثانية بعد كل صفحة",
+      "hook": "بتفضل تلوّن بالماركر الفوسفوري وتحس إنك بلعت المعلومة، وتاني يوم تلاقي دماغك ممسوحة تماماً.",
+      "key_phrase": "من غير ما أبص.. إيه أهم نقطتين اتقالوا هنا؟"
+    }
+  },
+  {
+    "id": "2026-12-31_sales_negative-reverse-selling",
+    "number": 626,
+    "patch_number": 132,
+    "topic": "sales",
+    "level": "intermediate",
+    "tags": [
+      "sales",
+      "persuasion",
+      "negotiation",
+      "psychology"
+    ],
+    "created_at": "2026-12-31T13:56:56.302671+00:00",
+    "file": "cards/2026/2026-12-31_auto_01.json",
+    "en": {
+      "title": "Use negative reverse selling when prospects hesitate",
+      "hook": "Tell a prospect they might not be a fit, and watch them start selling themselves to you.",
+      "key_phrase": "Honestly, given your timeline, this might be overkill for you right now."
+    },
+    "ar": {
+      "title": "أسلوب البيع العكسي: خليه هو اللي يقنعك",
+      "hook": "قول للعميل إنه ممكن ما يكونش مناسب للخدمة بتاعتك، وشوفه وهو بيحاول يقنعك تبيعلوا!",
+      "key_phrase": "بصراحة، بالجدول الزمني بتاعكم ده، الحل ده ممكن يكون زيادة عن احتياجكم حالياً."
+    }
+  },
+  {
+    "id": "2026-12-31_learning_feynman-technique-simplifier",
+    "number": 625,
+    "patch_number": 132,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "learning",
+      "comprehension",
+      "mental-models",
+      "feynman"
+    ],
+    "created_at": "2026-12-31T13:56:56.302671+00:00",
+    "file": "cards/2026/2026-12-31_auto_01.json",
+    "en": {
+      "title": "Spot knowledge gaps by banning industry jargon",
+      "hook": "You think you understand a complex idea until you try explaining it without using its own technical buzzwords.",
+      "key_phrase": "If I couldn't use the word [Jargon], I would describe it as..."
+    },
+    "ar": {
+      "title": "فخ المصطلحات: اشرح الفكرة من غير كلام معقد",
+      "hook": "فاكر نفسك فاهم الموضوع كويس؟ جرب تشرحه من غير ما تستخدم ولا كلمة معقدة من بتوع المجال وستفاجأ.",
+      "key_phrase": "لو مش هينفع استخدم كلمة [المصطلح المعقد]، هقول إنها شبه..."
+    }
+  },
+  {
+    "id": "2026-12-31_leadership_blameless-post-mortem",
+    "number": 624,
+    "patch_number": 132,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "leadership",
+      "management",
+      "culture",
+      "problem-solving"
+    ],
+    "created_at": "2026-12-31T13:56:56.302671+00:00",
+    "file": "cards/2026/2026-12-31_auto_01.json",
+    "en": {
+      "title": "Fix broken processes instead of blaming people",
+      "hook": "When a mistake happens, asking 'Who broke this?' guarantees your team will hide the next big error.",
+      "key_phrase": "We aren't looking at who made the mistake, but why our systems permitted it."
+    },
+    "ar": {
+      "title": "تحليل الأخطاء بدون لوم: ابنِ ثقافة الأمان",
+      "hook": "لما تحصل مصيبة في الشغل وتسأل 'مين اللي عمل كده؟'، أنت بتضمن إن غلطتك الجاية هتيجي ومحدش هيقولك عليها.",
+      "key_phrase": "احنا مش بنسأل مين اللي غلط، احنا بنشوف السستم قصر فين عشان نصلحه."
+    }
+  },
+  {
+    "id": "2026-12-31_communication_no-hello-rule",
+    "number": 623,
+    "patch_number": 132,
+    "topic": "communication",
+    "level": "beginner",
+    "tags": [
+      "communication",
+      "productivity",
+      "workplace",
+      "chat-etiquette"
+    ],
+    "created_at": "2026-12-31T13:56:56.302671+00:00",
+    "file": "cards/2026/2026-12-31_auto_01.json",
+    "en": {
+      "title": "Drop standalone greetings in work chat apps",
+      "hook": "Sending just 'Hi' in Slack or WhatsApp creates instant micro-anxiety and wastes time.",
+      "key_phrase": "Hi Sarah, quick question about the budget deck: who has final sign-off?"
+    },
+    "ar": {
+      "title": "بلاش 'صباح الخير' وتسكت: أسلوب الرسالة الواحدة",
+      "hook": "لما تبعت لزميلك كلمة 'ازيك' وتسكت في الشات، أنت بتبعتله جرعة توتر وتضييع وقت مالهاش لازمة.",
+      "key_phrase": "صباح الخير يا سارة، سؤال سريع عن التقرير: مين اللي معاه الصلاحية النهائية للتدقيق؟"
+    }
+  },
+  {
+    "id": "2026-12-31_career_brag-document-habit",
+    "number": 622,
+    "patch_number": 132,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "career",
+      "promotion",
+      "productivity",
+      "self-advocacy"
+    ],
+    "created_at": "2026-12-31T13:56:56.302671+00:00",
+    "file": "cards/2026/2026-12-31_auto_01.json",
+    "en": {
+      "title": "Keep a weekly brag document to land raises",
+      "hook": "Hoping your boss remembers your hard work at review time is a strategy for staying underpaid.",
+      "key_phrase": "Here is a quick summary of key wins and quantifiable impacts I generated this quarter."
+    },
+    "ar": {
+      "title": "وثيقة الإنجازات: ما تسبش تقييمك للظروف",
+      "hook": "إنك تستنى مديرك يفتكر شغلك وجدعنتك وقت التقييم السنوي دي أسرع طريقة تفضل بيها بنفس المرتب.",
+      "key_phrase": "ده ملخص سريع لأهم الإنجازات والأرقام اللي حققتها الربع ده."
+    }
+  },
+  {
     "id": "2026-12-30_sales_label-the-fear",
     "number": 621,
     "patch_number": 131,

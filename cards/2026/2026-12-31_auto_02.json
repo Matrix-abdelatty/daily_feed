@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-31_auto_02",
+  "created_at": "2026-12-31T14:04:39.384712+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2026-12-31_learning_retrieval-bookmark",
+      "created_at": "2026-12-31T14:04:39.384712+00:00",
+      "topic": "learning",
+      "tags": [
+        "memory",
+        "study-skills",
+        "retention"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Close the book for 30 seconds",
+        "hook": "You highlight half the textbook and feel like a genius, but 24 hours later, your brain is a blank slate.",
+        "action": "Every time you finish a section or article, look away immediately and force yourself to summarize it in two sentences without peeking.",
+        "key_phrase": "Without looking, what were the two core takeaways?",
+        "when": "Immediately after finishing a page, podcast episode, or technical chapter.",
+        "why": "Re-reading triggers fluency illusion (familiarity mistaken for mastery). Retrieval forces neural pathways to rebuild the memory from scratch.",
+        "example": "You read a 5-page case study on pricing. Instead of starting chapter two, you flip the book over and mutter: 'Cost-plus loses money on value; value-based anchors to customer upside.'",
+        "mistake": "Re-reading the text multiple times with yellow highlighters."
+      },
+      "ar": {
+        "title": "اقفل الكتاب 30 ثانية بعد كل صفحة",
+        "hook": "بتفضل تلوّن بالماركر الفوسفوري وتحس إنك بلعت المعلومة، وتاني يوم تلاقي دماغك ممسوحة تماماً.",
+        "action": "أول ما تخلص صفحة أو بوست مهم، ابعد عينك واجبر نفسك تلخص الفكرة في جملتين من غير ما تبص خالص.",
+        "key_phrase": "من غير ما أبص.. إيه أهم نقطتين اتقالوا هنا؟",
+        "when": "أول ما تخلص قراية مقال تقني، فصل من كتاب، أو حتى بودكاست.",
+        "why": "القراية السريعة بتعمل وهم المعرفة؛ مخك بيفتكر إنه فاهم لمجرد إن الكلام مألوف. الاسترجاع الإجباري هو اللي بيبني الوصلات العصبية بجد.",
+        "example": "خلصت قراية صفحتين عن استراتيجيات التسعير. بدل ما تقلب على اللي بعده، قفلت الموبايل وقولت لنفسك بصوت عالي: 'التسعير بالتكلفة بيخسرك لو قيمتك عالية، وتسعير القيمة بيبدأ من مكسب العميل مش تكاليفك'.",
+        "mistake": "إنك تعيد قراية نفس الصفحة تلات مرات ومقتنع إنك كده حفظتها."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You just finished a complex 10-page guide on database indexing. What is the most effective next step to retain it?",
+          "options": [
+            "Highlight the most important definitions in bright green.",
+            "Close the guide and write a 3-bullet summary completely from memory before checking.",
+            "Re-read the entire document immediately at double speed.",
+            "Copy and paste key paragraphs into a neat Notion document."
+          ],
+          "explanation": "Active retrieval forces your brain to reconstruct memories, whereas re-reading or copying creates an illusion of competence without embedding knowledge."
+        },
+        "ar": {
+          "question": "خلصت قراية دليل من 10 صفحات عن تنظيم قواعد البيانات. إيه أحسن خطوة تعملها حالاً عشان تثبت المعلومة؟",
+          "options": [
+            "تعلّم على أهم التعريفات بلون فسفوري مميز.",
+            "تقفل الدليل وتكتب ملخص في 3 نقط من ذاكرتك بس قبل ما ترجع تبص.",
+            "تعيد قراية الملف كله فوراً بسرعة مضاعفة.",
+            "تاخد أهم الفقرات كوبي وبيست في ملف نوتس منسق."
+          ],
+          "explanation": "الاسترجاع المعتمد على الذاكرة بس بيجبر خلايا المخ تبني مسارات عصبية قوية، بينما إعادة القراية أو النقل مجرد وهم بأنك فهمت."
+        }
+      }
+    },
+    {
+      "id": "2026-12-31_meetings_parking-lot-redirect",
+      "created_at": "2026-12-31T14:04:39.384712+00:00",
+      "topic": "meetings",
+      "tags": [
+        "facilitation",
+        "time-management",
+        "agenda"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Park tangents without bruising egos",
+        "hook": "You are 15 minutes into a roadmap meeting and someone derails the entire room with an edge-case debate.",
+        "action": "Acknowledge the point's value instantly, record it visibly in a dedicated 'parking lot' section, and steer back to the agenda.",
+        "key_phrase": "That's critical—let’s park it right here so we don’t lose it, and finish item one first.",
+        "when": "When a participant hijacks a timed meeting with an unrelated or deep-dive tangent.",
+        "why": "Telling people 'we don't have time' triggers defensiveness. A visual parking lot proves their idea was preserved without costing 20 collective minutes.",
+        "example": "Lead: 'Wait, what about vendor SSO?' Host: 'Crucial issue, Sarah. I’m typing Vendor SSO in our Parking Lot section right now. We will spend the last 10 minutes on it. Back to rollout dates.'",
+        "mistake": "Silently letting the conversation drift, or bluntly snapping that it's off-topic."
+      },
+      "ar": {
+        "title": "اركن الحوارات الجانبية بذكاء وشياكة",
+        "hook": "الاجتماع مدته نص ساعة، وفجأة زميلك يدخل في تفصيلة جانبية تاكل ربع ساعة والكل يسرح ومحدش ينجز حاجة.",
+        "action": "اعترف بأهمية النقطة في ثانية، واكتبها قدام الكل في خانة جانبية اسمها 'الباركينج'، وارجع فورا للأجندة الأساسية.",
+        "key_phrase": "نقطة مهمة جداً يا فلان.. هسجلها حالا في الباركينج عشان منسهاش، ونرجع نخلص النقطة الأولى.",
+        "when": "أول ما حد يفتح موضوع فرعي في نص اجتماع محكوم بوقت محدد.",
+        "why": "لما تقول لحد 'مش وقته' بيقفش ويحس إنك بتقلل من كلامه، لكن لما تكتبها قدامه بتطمنه إن رأيه متسجل بدون ما تحرق وقت الناس.",
+        "example": "زميلك: 'بس إحنا معملناش حساب صلاحيات السيستم القديم!'.. المدير: 'عاش إنك فكرتنا يا أحمد. أنا كتبتها أهو في نوتس الباركينج وهنفتش فيها آخر خمس دقايق. يلا نكمل خطة الإطلاق.'",
+        "mistake": "إنك تسكت وتسيب الاجتماع يسرح في المجهول، أو تحرجه وتقوله 'دا ملوش أي علاقة باللي بنقوله'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "Midway through a product launch review, an engineer starts debating database migration architecture. How do you handle this?",
+          "options": [
+            "Cut them off bluntly and tell them it's completely irrelevant to the call.",
+            "Pause the product review and let the entire team resolve the architecture debate.",
+            "Write 'Migration Architecture' in a visible parking lot doc and return to the launch date.",
+            "Stay quiet and wait for someone else in the meeting to speak up."
+          ],
+          "explanation": "Writing the topic in a shared parking lot validates the contributor while protecting the meeting's scheduled objective."
+        },
+        "ar": {
+          "question": "في نص اجتماع خطة إطلاق منتج، مهندس فتح نقاش طويل عن نقل قواعد البيانات. إيه التصرف الصح؟",
+          "options": [
+            "تقاطعه بحدة وتقوله إن الموضوع ده ملوش أي علاقة بالاجتماع.",
+            "توقف مراجعة المنتج وتسيب الفريق كله يغرق في حل مشكلة قواعد البيانات.",
+            "تكتب 'نقل قواعد البيانات' في نوتس جانبية واضحة للكل وترجع لميعاد الإطلاق.",
+            "تسكت تماماً وتستنى أي حد تاني في الميتنج يرد عليه."
+          ],
+          "explanation": "تسجيل النقطة في الباركينج قدام الكل بيحافظ على كرامة صاحب الفكرة وفي نفس الوقت بينقذ وقت الاجتماع من التشتت."
+        }
+      }
+    },
+    {
+      "id": "2026-12-31_money_cart-cooldown",
+      "created_at": "2026-12-31T14:04:39.384712+00:00",
+      "topic": "money",
+      "tags": [
+        "budgeting",
+        "habits",
+        "spending"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 48-hour cart cooldown",
+        "hook": "It's 11:30 PM, you're exhausted, and suddenly you're convinced you need an ergonomic bamboo laptop stand right now.",
+        "action": "Add the item to your shopping cart, take a screenshot, and close the app completely for two full days.",
+        "key_phrase": "I love it. If I still want it in 48 hours, I will buy it.",
+        "when": "Whenever you find an unbudgeted item online that you did not plan to buy this morning.",
+        "why": "The dopamine spike happens during the hunt and click, not the ownership. Time lets your prefrontal cortex override impulse arousal.",
+        "example": "You see a sleek $80 mechanical keyboard on Instagram. You put it in the cart, shut the laptop, and sleep. 48 hours later, you don't even remember why you wanted it.",
+        "mistake": "Hitting 'Buy Now' to capture an artificial 'limited-time countdown' flash deal."
+      },
+      "ar": {
+        "title": "قاعدة التبريد: سيب عربية التسوق 48 ساعة",
+        "hook": "الساعة 12 بالليل، مهدود من الشغل، وفجأة لقيت نفسك مقتنع إن حياتك مش هتكمل غير لو اشتريت منظم مكاتب خشب خيزران تركي!",
+        "action": "حط المنتج في عربية الشراء، خد سكرين شوت، واقفل الأبلكيشن تماماً ومتفتحوش غير بعد 48 ساعة.",
+        "key_phrase": "حلو جداً، لو لسه عاوزه بعد 48 ساعة في نفس المعاد هشتريه.",
+        "when": "لما تشوف حاجة عاجباك أونلاين مكانتش في خطة مصاريفك من الصبح.",
+        "why": "إفراز الدوبامين بيحصل في لحظة التدوير والفرجة مش في الشراء الحقيقي. لما بتسيب وقت، الحماس العاطفي بيهدى وعقلك المنطقي بيسترد السيطرة.",
+        "example": "شفت إعلان لساعة سمارت شياكة بـ 1500 جنيه. حطيتها في الكارت وقفلت. يومين عدوا، افتكرت إنك أصلاً مبتحبش تلبس ساعات في إيدك وفرت فلوسك!",
+        "mistake": "تضغط 'شراء الآن' فوراً عشان خايف من عداد الخصم الوهمي اللي بيقولك 'باقي ساعتين'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You spot a high-end coffee grinder with a '20% off for the next 3 hours' banner. What best prevents buyer's remorse?",
+          "options": [
+            "Add it to your cart, close the tab, and re-evaluate in 48 hours regardless of the discount.",
+            "Buy it immediately to secure the savings, then decide later if you want to return it.",
+            "Ask two friends on WhatsApp if they think it looks cool before ordering.",
+            "Transfer money from your savings account right away so your checking account stays level."
+          ],
+          "explanation": "Artificial urgency triggers emotional spending. A 48-hour delay breaks the dopamine loop, saving 100% of the money if the desire fades."
+        },
+        "ar": {
+          "question": "شوفت مطحنة بن فخمة عليها لافتة 'خصم 20% لمدة 3 ساعات بس'. إيه أحسن تصرف يحميك من الندم بعد الشراء؟",
+          "options": [
+            "تحطها في السلة وتقفل الصفحة وتراجع نفسك بعد 48 ساعة بقطع النظر عن الخصم.",
+            "تشتريها فوراً عشان تلحق التوفير، وبعدين تقرر لو هترجعها ولا لأ.",
+            "تبعت صورتها لاتنين صحابك على واتساب تسألهم شكلها شيك ولا لأ.",
+            "تحول فلوسها من حساب التوفير لحسابك الجاري عشان ميبانش إنك صرفت كتير."
+          ],
+          "explanation": "العد التنازلي هدفه إثارة الشراء الاندفاعي. مهلة الـ 48 ساعة بتكسر تأثير الدوبامين وبتوفرلك 100% من تمن المنتج لو طلع مش ضروري."
+        }
+      }
+    },
+    {
+      "id": "2026-12-31_psychology_affect-labeling",
+      "created_at": "2026-12-31T14:04:39.384712+00:00",
+      "topic": "psychology",
+      "tags": [
+        "emotional-intelligence",
+        "conflict",
+        "communication"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Defuse anger by labeling the emotion",
+        "hook": "Telling an angry person to 'calm down' is the fastest way to make them completely explode.",
+        "action": "Never tell them how to feel; instead, label their emotional state neutrally using 'It seems like...' or 'It sounds like...'.",
+        "key_phrase": "It sounds like you feel completely blindsided by this decision.",
+        "when": "When dealing with an agitated coworker, angry client, or frustrated family member.",
+        "why": "Verbalizing an emotion activates the prefrontal cortex and quiets the amygdala, biologically reducing emotional arousal.",
+        "example": "Client: 'This delivery is two days late! Nobody respects my timeline!' You reply: 'It seems like you feel let down and stressed about your stakeholders.' Client: 'Exactly. Look, here is what we need to fix it...'",
+        "mistake": "Saying 'Please calm down, there's no reason to shout' or offering immediate defensive excuses."
+      },
+      "ar": {
+        "title": "سمّي المشاعر تهدي العاصفة فوراً",
+        "hook": "إنك تقول لواحد متعصب 'اهدى بس وصلي على النبي' هي أسرع طريقة تخليه يولّع أكتر.",
+        "action": "متقولوش يعمل إيه في مشاعره؛ بدل كده حط اسم للإحساس بتاعه بجملة حيادية تبدأ بـ 'شكلك حاسس بـ...'",
+        "key_phrase": "شكلك حاسس إنك اتغدر بيك ومحدش عمل حسابك.",
+        "when": "لما تتعامل مع عميل بيزعق، مدير متنرفز، أو زميل شايط من الشغل.",
+        "why": "في علم الأعصاب، مجرد تسمية الشعور بيشغل الفص الجبهي في المخ ويهدي مركز الغضب (اللوزة الدماغية)، فالتوتر الجسدي يقل تلقائياً.",
+        "example": "العميل بيزعق: 'التسليم اتأخر يومين ومحدش معبرني!'.. ترد بهدوء: 'شكلك حاسس إننا خذلناك وإن ده زنقك قدام مديرك.'.. العميل ياخد نفس: 'بالظبط! بص، إحنا محتاجين نلحق الموقف كذا وكذا.'",
+        "mistake": "تقول له: 'اهدى يا فندم العصبية مش هتحل حاجة' أو تقاطعه بمبررات وأعذار."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A team member slams their laptop down, furious that their project scope was cut. What is the most calming response?",
+          "options": [
+            "'Calm down, it's just business, you're taking this way too personally.'",
+            "'Let me explain why management made this decision so you understand.'",
+            "'Don't worry about it, you have less work to do now anyway!'",
+            "'It seems like you're feeling frustrated because all your hard work got sidelined.'"
+          ],
+          "explanation": "Labeling their emotion ('It seems like you're feeling frustrated...') validates their internal experience, reducing amygdala reactivity without escalating defensiveness."
+        },
+        "ar": {
+          "question": "زميلك رزع اللابتوب على المكتب وهو شايط لأن الإدارة لغت نص مشروعه. إيه أهدى وأذكى رد تقوله؟",
+          "options": [
+            "'اهدى يا عم دا بيزنس، متخدش الأمور بشكل شخصي كده.'",
+            "'طب تعال أفهّمك الإدارة عملت كده ليه عشان تستوعب الموضوع.'",
+            "'كبر دماغك، كدة كدة الشغل اللي عليك قل ودي ميزة!'",
+            "'شكلك مضايق وحاسس إن تعبك ومجهودك اللي فات اترموا على الأرض.'"
+          ],
+          "explanation": "تسمية المشاعر ('شكلك مضايق وحاسس...') بتأكد له إنك سامعه وحاسس بيه، وده اللي بيهدي نوبة الغضب البيولوجية في المخ فوراً."
+        }
+      }
+    },
+    {
+      "id": "2026-12-31_sales_calendar-lock-exit",
+      "created_at": "2026-12-31T14:04:39.384712+00:00",
+      "topic": "sales",
+      "tags": [
+        "closing",
+        "follow-up",
+        "negotiation"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Lock the next step before hanging up",
+        "hook": "'Send me some info and I will think about it.' You say sure, hang up, and spend three weeks chasing their ghost.",
+        "action": "Never end a sales call without a calendar invite, while giving explicit permission to say 'no' at that future date.",
+        "key_phrase": "Let's put 10 minutes on Tuesday. If you review it and decide it’s not for you, just tell me and I won't bug you.",
+        "when": "At the conclusion of any demo, exploratory call, or proposal presentation.",
+        "why": "Granting permission to say 'no' eliminates high-pressure sales tension, while an explicit calendar slot eliminates email chasing.",
+        "example": "Prospect: 'Looks solid, email the quote.' Sales: 'Will do. People usually take 48 hours to review. Let’s hold Thursday at 2 PM for 5 minutes. If it’s a pass, a quick no is totally fine.' Prospect: 'Deal, invite accepted.'",
+        "mistake": "Saying 'Sounds great, take your time and reach out whenever you are ready!'"
+      },
+      "ar": {
+        "title": "اقفل ميعاد المتابعة قبل ما تقفل المكالمة",
+        "hook": "العميل يقولك 'ابعتلي بروفايل الشركة وهفكر'.. تقوله تمام، وتقضي الشهر اللي بعده بتطارد شبح ومحدش بيرد عليك.",
+        "action": "اوعى تقفل المكالمة من غير ما تحجز ميعاد محدد على الكالندر، واديله الإذن الصريح إنه يقولك 'مش مهتم' في الميعاد ده.",
+        "key_phrase": "خلّينا نحجز 10 دقايق يوم التلات، ولو لقيت العرض مش مناسبك قولي 'لأ' وش ومفيش أي إحراج.",
+        "when": "في آخر أي مكالمة بيع أو ديمو مع عميل محتمل.",
+        "why": "لما بتديله الأمان إنه يقدر يقول 'لأ' بيرتاح من ضغط البيع، وفي نفس الوقت حجز الميعاد بيقفل باب الهروب والتجاهل.",
+        "example": "العميل: 'تمام، ابعتلي العرض ع الإيميل وهشوف كده'.. البياع: 'هبعتهولك حالا. العادة بتاخد يومين لمراجعته، إيه رأيك نحجز الخميس الساعة 2 لمدة 5 دقايق؟ لو مش مناسبك قولي لأ ومش هزعجك تاني.'.. العميل: 'اتفقنا، ضيفني عندك.'",
+        "mistake": "تقوله 'تمام يا فندم، فكر براحتك وخلينا على اتصال وقت ما تحب!'"
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A qualified prospect ends a product demo saying: 'Email me the proposal, I need to think about this.' What is your move?",
+          "options": [
+            "Send the proposal and call them back every single morning until they answer.",
+            "Agree to email it, but schedule a 10-minute calendar check-in with explicit permission to pass.",
+            "Offer an immediate 20% discount if they commit on the spot before hanging up.",
+            "Politely thank them and wait for them to reach back out whenever they are ready."
+          ],
+          "explanation": "Booking a low-stakes calendar check-in with explicit permission to say 'no' removes avoidance behavior and secures clear closure."
+        },
+        "ar": {
+          "question": "عميل مهتم قالك في آخر المكالمة: 'ابعتلي العرض على الإيميل ومحتاج أفكر'. إيه أنسب خطوة تعملها؟",
+          "options": [
+            "تبعت العرض وتفضّل تتصل بيه كل يوم الصبح لحد ما يرد عليك.",
+            "توافق تبعته، بس تحجز ميعاد 10 دقايق على الكالندر مع حق الرفض الصريح لو العرض مش مناسب.",
+            "تعرض عليه خصم 20% حالاً لو وافق يوقع دلوقتي قبل ما يقفل السكة.",
+            "تشكره بذوق وتسيبه لحد ما هو يقرر يرجع يكلمك براحته."
+          ],
+          "explanation": "حجز ميعاد قصير مع إعطاء العميل راحة إنه يرفض ('حق الرفض') بيمنع التجاهل وبيخليك متحكم في خطوة البيع الجاية."
+        }
+      }
+    }
+  ]
+}

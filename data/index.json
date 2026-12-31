@@ -1,11 +1,86 @@
 {
-  "generated_at": "2026-12-30T14:05:20.488896+00:00",
-  "total_files": 131,
-  "total_patches": 131,
-  "total_cards": 621,
+  "generated_at": "2026-12-31T14:09:49.150269+00:00",
+  "total_files": 134,
+  "total_patches": 134,
+  "total_cards": 636,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2026-12-31_auto_03",
+      "path": "cards/2026/2026-12-31_auto_03.json",
+      "date": "2026-12-31",
+      "created_at": "2026-12-31T14:08:28.366277+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-31_business_cost-of-inaction",
+        "2026-12-31_career_three-options-rule",
+        "2026-12-31_communication_give-an-exit-door",
+        "2026-12-31_decision_making_two-way-door-test",
+        "2026-12-31_leadership_if-i-werent-here-question"
+      ],
+      "patch_number": 134,
+      "card_numbers": [
+        632,
+        633,
+        634,
+        635,
+        636
+      ],
+      "min_number": 632,
+      "max_number": 636
+    },
+    {
+      "batch_id": "2026-12-31_auto_02",
+      "path": "cards/2026/2026-12-31_auto_02.json",
+      "date": "2026-12-31",
+      "created_at": "2026-12-31T14:04:39.384712+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-31_learning_retrieval-bookmark",
+        "2026-12-31_meetings_parking-lot-redirect",
+        "2026-12-31_money_cart-cooldown",
+        "2026-12-31_psychology_affect-labeling",
+        "2026-12-31_sales_calendar-lock-exit"
+      ],
+      "patch_number": 133,
+      "card_numbers": [
+        627,
+        628,
+        629,
+        630,
+        631
+      ],
+      "min_number": 627,
+      "max_number": 631
+    },
+    {
+      "batch_id": "2026-12-31_auto_01",
+      "path": "cards/2026/2026-12-31_auto_01.json",
+      "date": "2026-12-31",
+      "created_at": "2026-12-31T13:56:56.302671+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2026-12-31_learning_feynman-technique-simplifier",
+        "2026-12-31_sales_negative-reverse-selling",
+        "2026-12-31_career_brag-document-habit",
+        "2026-12-31_communication_no-hello-rule",
+        "2026-12-31_leadership_blameless-post-mortem"
+      ],
+      "patch_number": 132,
+      "card_numbers": [
+        622,
+        623,
+        624,
+        625,
+        626
+      ],
+      "min_number": 622,
+      "max_number": 626
+    },
     {
       "batch_id": "2026-12-30_auto_03",
       "path": "cards/2026/2026-12-30_auto_03.json",

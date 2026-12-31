@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-31_auto_01",
+  "created_at": "2026-12-31T13:56:56.302671+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2026-12-31_learning_feynman-technique-simplifier",
+      "created_at": "2026-12-31T13:56:56.302671+00:00",
+      "topic": "learning",
+      "tags": [
+        "learning",
+        "comprehension",
+        "mental-models",
+        "feynman"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Spot knowledge gaps by banning industry jargon",
+        "hook": "You think you understand a complex idea until you try explaining it without using its own technical buzzwords.",
+        "action": "Write out a concept, then delete every industry buzzword and replace it with a plain physical metaphor.",
+        "key_phrase": "If I couldn't use the word [Jargon], I would describe it as...",
+        "when": "When studying a difficult topic or preparing to explain a technical project to non-experts.",
+        "why": "Jargon hides cognitive gaps; forcing plain language reveals exactly where your understanding breaks down.",
+        "example": "Instead of saying 'we use a distributed consensus algorithm', say 'we ask five separate friends for the time and take the majority answer'.",
+        "mistake": "Re-reading notes multiple times and assuming passive recognition equals actual mastery."
+      },
+      "ar": {
+        "title": "فخ المصطلحات: اشرح الفكرة من غير كلام معقد",
+        "hook": "فاكر نفسك فاهم الموضوع كويس؟ جرب تشرحه من غير ما تستخدم ولا كلمة معقدة من بتوع المجال وستفاجأ.",
+        "action": "اكتب الفكرة، وبعدين امسح أي مصطلح معقد واستبدله بتشبيه بسيط من الحياة اليومية.",
+        "key_phrase": "لو مش هينفع استخدم كلمة [المصطلح المعقد]، هقول إنها شبه...",
+        "when": "لما تكون بتذاكر حاجة صعبة أو بتجهز تشرح فكرة تقنية لحد بره المجال.",
+        "why": "المصطلحات بتستخبى وراها الفجوات اللي في فهمك؛ التبسيط بيكشفلك فوراً إيه اللي أنت مش فاهمه بجد.",
+        "example": "بدل ما تقول 'بنستخدم نظام توثيق موزّع'، قول 'بنرجع لخمسة من صحابنا نرجع معهم الوقت وناخد رأي الأغلبية'.",
+        "mistake": "إنك تقعد تقرا الملاحظات تكتير وتفتكر إن مجرد التمييز معناه إنك فاهم بجد."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You want to test if you truly understand a complex cloud architecture concept. What is the best test?",
+          "options": [
+            "Re-read the technical documentation three times.",
+            "Memorize the definitions of all the main buzzwords.",
+            "Explain it to a non-technical friend using a real-world metaphor.",
+            "Highlight the key technical terms in your notes."
+          ],
+          "explanation": "Translating technical concepts into plain metaphors forces you to process the underlying mechanics rather than relying on memorized jargon."
+        },
+        "ar": {
+          "question": "عايز تتأكد إنك فاهم مفهوم معقد في التكنولوجيا بجد. إيه أفضل اختبار تعملو؟",
+          "options": [
+            "تعيد قراءة التوثيق التقني تلات مرات.",
+            "تحفظ تعاريف المصطلحات المعقدة كلها.",
+            "تشرحه لحد بره المجال بتشبيه بسيط من الحياة اليومية.",
+            "تظلل المصطلحات التقنية المهمة في ملاحظاتك."
+          ],
+          "explanation": "تحويل المفاهيم المعقدة لبطريقة بسيطة بيجبرك تفهم الآلية الحقيقية بدل ما تعتمد على حفظ الكلمات الصعبة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-31_sales_negative-reverse-selling",
+      "created_at": "2026-12-31T13:56:56.302671+00:00",
+      "topic": "sales",
+      "tags": [
+        "sales",
+        "persuasion",
+        "negotiation",
+        "psychology"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use negative reverse selling when prospects hesitate",
+        "hook": "Tell a prospect they might not be a fit, and watch them start selling themselves to you.",
+        "action": "When a prospect hesitates, pull back by raising a mild potential objection before they do.",
+        "key_phrase": "Honestly, given your timeline, this might be overkill for you right now.",
+        "when": "When a prospect seems lukewarm or is pushing back on commitment during early discovery.",
+        "why": "Removing pressure eliminates sales reactance and triggers the psychological fear of missing out.",
+        "example": "Client: 'We aren't sure if we need this.' You: 'Fair point. Looking at your scale, a lighter tool might fit better.' Client: 'Well, we do need the advanced features...'",
+        "mistake": "Over-explaining features and pushing harder when the prospect pulls away."
+      },
+      "ar": {
+        "title": "أسلوب البيع العكسي: خليه هو اللي يقنعك",
+        "hook": "قول للعميل إنه ممكن ما يكونش مناسب للخدمة بتاعتك، وشوفه وهو بيحاول يقنعك تبيعلوا!",
+        "action": "لما تلاقي العميل متردد، اسحب نفسك سنة واطرح عيب أو عقبة محتملة قبل ما هو يقولها.",
+        "key_phrase": "بصراحة، بالجدول الزمني بتاعكم ده، الحل ده ممكن يكون زيادة عن احتياجكم حالياً.",
+        "when": "لما تلاقي العميل مش متتحمس أو بيمطل في أخذ القرار في أول المبيعات.",
+        "why": "لما بتشيل الضغط من عليه، المقاومة عنده بتقل وبيبدأ يخاف الخسارة ويتمسك بالفرصة.",
+        "example": "العميل: 'مش متأكدين محتاجين الخدمة دي.' أنت: 'عندك حق، وبصراحة حجم شغلكوا حالياً ممكن ينفعه أداة أبسط.' العميل: 'بس احنا محتاجين المميزات المتقدمة ضروري!'",
+        "mistake": "إنك تقعد تقنع وتزن أول ما تلاقيه بدأ يبعد."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A prospect says, 'I am not sure if your consulting service is worth the price.' What is the best response?",
+          "options": [
+            "List 5 major ROI metrics your past clients achieved immediately.",
+            "Say: 'That's fair. If budget is tight, it might make sense to pause this for now.'",
+            "Offer an immediate 20% discount to lock them in today.",
+            "Argue that your quality superior to any competitor in the market."
+          ],
+          "explanation": "Pulling back removes sales pressure and forces the prospect to evaluate the true value for themselves rather than becoming defensive."
+        },
+        "ar": {
+          "question": "عميل قالك: 'مش متأكد هل الاستشارة بتاعتكم تستاهل السعر ده ولا لأ.' تصرفك الصح إيه؟",
+          "options": [
+            "تسرد له 5 أرقام ومكاسب حققها عملاء سابقين فوراً.",
+            "تقول: 'حقك طبعاً. لو الميزانية مش جاهزة، ممكن يكون الأنسب نأجل الموضوع ده حالياً.'",
+            "تعرض عليه خصم 20% فوراً عشان تقفل البيعة بسرعة.",
+            "تجادل وتثبت له إن جودتكم أفضل من أي منافس تاني في السوق."
+          ],
+          "explanation": "انسحابك الذكي بيشيل الضغط وبيجبر العميل يقيّم القيمة الحقيقية بنفسه بدل ما يدخل معاك في دفاع ومجاملة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-31_career_brag-document-habit",
+      "created_at": "2026-12-31T13:56:56.302671+00:00",
+      "topic": "career",
+      "tags": [
+        "career",
+        "promotion",
+        "productivity",
+        "self-advocacy"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Keep a weekly brag document to land raises",
+        "hook": "Hoping your boss remembers your hard work at review time is a strategy for staying underpaid.",
+        "action": "Every Friday, spend 5 minutes recording metrics, problems solved, and positive feedback in one running file.",
+        "key_phrase": "Here is a quick summary of key wins and quantifiable impacts I generated this quarter.",
+        "when": "Every Friday afternoon, and prior to performance reviews or salary negotiations.",
+        "why": "Recency bias makes managers forget past wins; concrete documented impact makes promotion cases undeniable.",
+        "example": "You: 'In Q2, I resolved 14 key system flaws and cut onboarding time by 30%.' Manager: 'This makes your promotion case effortless.'",
+        "mistake": "Relying on memory or expecting managers to keep track of your achievements."
+      },
+      "ar": {
+        "title": "وثيقة الإنجازات: ما تسبش تقييمك للظروف",
+        "hook": "إنك تستنى مديرك يفتكر شغلك وجدعنتك وقت التقييم السنوي دي أسرع طريقة تفضل بيها بنفس المرتب.",
+        "action": "كل يوم جمعة، خد 5 دقائق سجّل فيها الأرقام، المشاكل اللي حلتيها، وأي إشادة جاتلك في ملف واحد.",
+        "key_phrase": "ده ملخص سريع لأهم الإنجازات والأرقام اللي حققتها الربع ده.",
+        "when": "نهاية كل أسبوع، وقبل اجتماعات التقييم أو المطالبة بزيادة المرتب.",
+        "why": "المديرين بينسوا وبيفتكروا آخر أسبوعين بس؛ الأرقام والتوثيق المكتوب بيخلوا حجتك قوية ومفيش فيها نقاش.",
+        "example": "أنت: 'في الربع التاني، حليت 14 مشكلة تقنية وقللت وقت تدريب الموظفين 30%.' المدير: 'الأرقام دي بتسهل عليا جداً ارفع طلب ترقيتك.'",
+        "mistake": "الاعتماد على الذاكرة أو إنك تفترض إن المدير متابع كل حاجة بتعملها بالتفصيل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "You are meeting your manager for your annual review and want a salary increase. What works best?",
+          "options": [
+            "Explain that inflation has increased your personal living costs.",
+            "Remind them how dedicated you are by mentioning your late-night hours.",
+            "Ask them what they remember about your performance over the year.",
+            "Present a short summary of specific metrics and delivered outcomes from the past 12 months."
+          ],
+          "explanation": "Focusing on verifiable outcomes and business impact provides concrete justification for compensation increases."
+        },
+        "ar": {
+          "question": "عندك اجتماع تقييم سنوي مع مديرك وعايز تطلب زيادة مرتب. إيه أكتر أسلوب هينجح؟",
+          "options": [
+            "تشرح له إن الغلاء وزيادة مصاريف المعيشة بقت صعبة عليك.",
+            "تفكروا بأد إيه أنت مخلص وبتقعد لساعات متأخرة في الشغل.",
+            "تسأله إيه اللي فاكره عن شغلكم وأدائكم على مدار السنة.",
+            "تعرض ملخص سريع بأرقام ونتائج محددة حققتها بالفعل خلال الـ 12 شهر اللي فاتوا."
+          ],
+          "explanation": "التركيز على النتائج الملموسة والأرقام بيوفر مبرر قوي ومحسوب لزيادة المرتب بعيداً عن العاطفة."
+        }
+      }
+    },
+    {
+      "id": "2026-12-31_communication_no-hello-rule",
+      "created_at": "2026-12-31T13:56:56.302671+00:00",
+      "topic": "communication",
+      "tags": [
+        "communication",
+        "productivity",
+        "workplace",
+        "chat-etiquette"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Drop standalone greetings in work chat apps",
+        "hook": "Sending just 'Hi' in Slack or WhatsApp creates instant micro-anxiety and wastes time.",
+        "action": "Never send a standalone greeting; pair your greeting immediately with context and your question in one message.",
+        "key_phrase": "Hi Sarah, quick question about the budget deck: who has final sign-off?",
+        "when": "Sending direct messages to colleagues, clients, or managers on chat applications.",
+        "why": "Naked greetings force recipients to wait and wonder, causing tension and asynchronous delay.",
+        "example": "Bad: 'Hi Ahmed...' (waits 10 mins). Good: 'Hi Ahmed! Quick question: do we have the final design files for the landing page?'",
+        "mistake": "Sending 'Hi' and waiting for a response before stating your purpose."
+      },
+      "ar": {
+        "title": "بلاش 'صباح الخير' وتسكت: أسلوب الرسالة الواحدة",
+        "hook": "لما تبعت لزميلك كلمة 'ازيك' وتسكت في الشات، أنت بتبعتله جرعة توتر وتضييع وقت مالهاش لازمة.",
+        "action": "أوعى تبعت سلام لوحده؛ حط التحية وجنبها طلبتك أو سؤالك المحدد في نفس الرسالة فوراً.",
+        "key_phrase": "صباح الخير يا سارة، سؤال سريع عن التقرير: مين اللي معاه الصلاحية النهائية للتدقيق؟",
+        "when": "لما تبعت رسالة لزميل أو مدير على الواتساب أو شات العمل.",
+        "why": "لما بتبعت سلام وتسكت، الشخص التاني بيقلق ويستنى، وده بيبطئ الشغل وبيعمل توتر غير مبرر.",
+        "example": "بدل: 'أهلاً يا أحمد...' (وتستنى رده)، اكتب: 'أهلاً يا أحمد! سؤال سريع: هل ملفات التصميم جاهزة نرفعها؟'",
+        "mistake": "إنك تبعت سلام وتستنى الشخص يرد قبل ما تقول أنت عايز إيه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You need urgent info from a busy team member over Slack. How should you format your message?",
+          "options": [
+            "'Hey Alex, hope you're well! Do you have the login link for the client portal?'",
+            "'Hey Alex'",
+            "'Hi Alex, are you free right now? I need to ask something.'",
+            "'Urgent call me now.'"
+          ],
+          "explanation": "Combining the greeting with the clear question allows the recipient to answer immediately without back-and-forth delays."
+        },
+        "ar": {
+          "question": "محتاج معلومة ضرورية من زميل مشغول على شات العمل. تبعتله الرسالة إزاي؟",
+          "options": [
+            "'أهلاً يا أحمد، يا رب تكون بخير! هل معاك لينك تسجيل الدخول لحساب العميل؟'",
+            "'يا أحمد'",
+            "'أهلاً يا أحمد، فاضي دلوقتي؟ محتاج أسألك على حاجة.'",
+            "'ضروري كلمني حالاً.'"
+          ],
+          "explanation": "دمج التحية مع السؤال المحدد بيسمح للشخص التاني يجاوبك فوراً أول ما يشوف الرسالة من غير مضيعة وقت."
+        }
+      }
+    },
+    {
+      "id": "2026-12-31_leadership_blameless-post-mortem",
+      "created_at": "2026-12-31T13:56:56.302671+00:00",
+      "topic": "leadership",
+      "tags": [
+        "leadership",
+        "management",
+        "culture",
+        "problem-solving"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Fix broken processes instead of blaming people",
+        "hook": "When a mistake happens, asking 'Who broke this?' guarantees your team will hide the next big error.",
+        "action": "Frame post-incident discussions around process flaws by asking what system permitted the mistake.",
+        "key_phrase": "We aren't looking at who made the mistake, but why our systems permitted it.",
+        "when": "Leading a team review right after a major project failure, bug, or operational error.",
+        "why": "Psychological safety encourages fast error reporting; fixing systems stops repeat failures permanently.",
+        "example": "Manager: 'The client got the wrong deck. Instead of who sent it, what verification step was missing?' Team: 'We lack an automated check.'",
+        "mistake": "Searching for a scapegoat to penalize instead of repairing organizational flaws."
+      },
+      "ar": {
+        "title": "تحليل الأخطاء بدون لوم: ابنِ ثقافة الأمان",
+        "hook": "لما تحصل مصيبة في الشغل وتسأل 'مين اللي عمل كده؟'، أنت بتضمن إن غلطتك الجاية هتيجي ومحدش هيقولك عليها.",
+        "action": "خلّي النقاش بعد أي مشكلة ينصب على النظام والسستم مش الأشخاص، واسأل 'إيه في السيستم بتاعنا سمح بالغلطة دي؟'",
+        "key_phrase": "احنا مش بنسأل مين اللي غلط، احنا بنشوف السستم قصر فين عشان نصلحه.",
+        "when": "لما تقود اجتماع تقييم بعد فشل مشروع أو حدوث مشكلة كبيرة في التنفيذ.",
+        "why": "الأمان النفسي بيخلي الناس تعترف بالأخطاء بسرعة، وتصليح السستم بيمنع تكرار الغلطة للأبد.",
+        "example": "المدير: 'العميل استلم التقرير الغلط. بدل ما نسأل مين بعته، إيه الخطوة اللي كانت ناقصة في مراجعتنا؟' الفريق: 'مفيش أداة مراجعة أوتوماتيكية.'",
+        "mistake": "البحث عن كبش فداء لمعاقبته بدل من تصليح الخلل الأساسي في منظومة العمل."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "A team member accidentally deleted a live production database. As a leader, what is your first step in the debrief?",
+          "options": [
+            "Ask the person why they weren't paying attention.",
+            "Issue a formal written warning to set an example for others.",
+            "Ask: 'What safety check was missing in our deployment system that allowed this deletion?'",
+            "Require all future deployments to go through your personal approval."
+          ],
+          "explanation": "Focusing on systemic safeguards prevents the error permanently and maintains psychological safety, leading to faster issue reporting."
+        },
+        "ar": {
+          "question": "موظف عندك مسح قاعدة البيانات الحية بالخطأ. كقائد، إيه أول خطوة تعملها في اجتماع التقييم؟",
+          "options": [
+            "تسأل الموظف ليه ما كانش مركز وهو شغال.",
+            "تكتب فيه خصم أو إنذار رسمي عشان يكون عبرة للباقيين.",
+            "تسأل: 'إيه أداة الحماية اللي كانت ناقصة في السيستم بتاعنا وسمحت بالمسح ده؟'",
+            "تطلب إن أي تعديل بعد كده يرجع لإذنك الشخصي الأول."
+          ],
+          "explanation": "التركيز على الثغرات في النظام بيمنع تكرار الغلطة للأبد وبيحافظ على الأمان النفسي للفريق عشان يعترفوا بالأخطاء بسرعة."
+        }
+      }
+    }
+  ]
+}
