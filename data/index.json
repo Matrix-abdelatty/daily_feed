@@ -1,11 +1,86 @@
 {
-  "generated_at": "2026-12-31T14:09:49.150269+00:00",
-  "total_files": 134,
-  "total_patches": 134,
-  "total_cards": 636,
+  "generated_at": "2027-01-01T14:54:40.496995+00:00",
+  "total_files": 137,
+  "total_patches": 137,
+  "total_cards": 651,
   "batches_per_day_target": 3,
   "batch_size_target": 5,
   "files": [
+    {
+      "batch_id": "2027-01-01_auto_03",
+      "path": "cards/2027/2027-01-01_auto_03.json",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01T14:45:32.733656+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2027-01-01_business_magic-exit-question",
+        "2027-01-01_career_weekly-5-15-report",
+        "2027-01-01_communication_if-then-pushback",
+        "2027-01-01_decision_making_10-10-10-rule",
+        "2027-01-01_leadership_bring-three-solutions"
+      ],
+      "patch_number": 137,
+      "card_numbers": [
+        647,
+        648,
+        649,
+        650,
+        651
+      ],
+      "min_number": 647,
+      "max_number": 651
+    },
+    {
+      "batch_id": "2027-01-01_auto_02",
+      "path": "cards/2027/2027-01-01_auto_02.json",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01T14:43:47.707086+00:00",
+      "source": "gemini-3.8-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2027-01-01_negotiation_accusation-audit",
+        "2027-01-01_persuasion_freedom-to-refuse",
+        "2027-01-01_pricing_scope-discount-tradeoff",
+        "2027-01-01_productivity_cliffhanger-task-restart",
+        "2027-01-01_psychology_ben-franklin-favor"
+      ],
+      "patch_number": 136,
+      "card_numbers": [
+        642,
+        643,
+        644,
+        645,
+        646
+      ],
+      "min_number": 642,
+      "max_number": 646
+    },
+    {
+      "batch_id": "2027-01-01_auto_01",
+      "path": "cards/2027/2027-01-01_auto_01.json",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01T14:34:48.693857+00:00",
+      "source": "gemini-3.5-flash",
+      "card_count": 5,
+      "card_ids": [
+        "2027-01-01_psychology_two-minute-rule",
+        "2027-01-01_business_decoy-effect-pricing",
+        "2027-01-01_career_brag-sheet-tracking",
+        "2027-01-01_leadership_ask-what-do-you-suggest",
+        "2027-01-01_learning_feynman-technique-10-year-old"
+      ],
+      "patch_number": 135,
+      "card_numbers": [
+        637,
+        638,
+        639,
+        640,
+        641
+      ],
+      "min_number": 637,
+      "max_number": 641
+    },
     {
       "batch_id": "2026-12-31_auto_03",
       "path": "cards/2026/2026-12-31_auto_03.json",

@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2027-01-01_auto_01",
+  "created_at": "2027-01-01T14:34:48.693857+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2027-01-01_psychology_two-minute-rule",
+      "created_at": "2027-01-01T14:34:48.693857+00:00",
+      "topic": "psychology",
+      "tags": [
+        "productivity",
+        "focus",
+        "habits"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 2-Minute Rule to Trick Your Brain into Starting",
+        "hook": "You've been staring at a blank document for an hour. Your brain hates starting big tasks because they feel endless.",
+        "action": "Tell yourself you will work on the task for exactly 2 minutes, then you are free to quit. Set a timer and just start the first tiny step.",
+        "key_phrase": "I'll just do this for two minutes, then I can stop.",
+        "when": "When you're procrastinating on a complex, daunting, or boring task.",
+        "why": "Unfinished tasks create mental tension. Once you break the starting friction, momentum takes over and continuing becomes easier than stopping.",
+        "example": "I don't want to write this report. Okay, deal: 2 minutes of writing just the outline titles. 10 minutes later: you're fully in the zone and writing body paragraphs.",
+        "mistake": "Waiting for motivation or trying to complete the entire project in one sitting."
+      },
+      "ar": {
+        "title": "استخدم قاعدة الدقيقتين عشان تخدع مخك ويبدأ",
+        "hook": "بقالك ساعة قاعد تبص في شاشة فاضية.. مخك بيكره يبدأ المهام الكبيرة عشان بحس إنها مش هتخلص.",
+        "action": "قول لنفسك إنك هتشتغل على المهمة دي لمدة دقيقتين بس بالظبط، وبعدها من حقك تقوم وتوقف. ظبط تايمر وابدأ أول خطوة صغيرة.",
+        "key_phrase": "أنا هعمل دي لمدة دقيقتين بس، وبعدها هقوم عادي.",
+        "when": "لما تكون بتأجل شغلانة صعبة أو ممله ومش عايز تبدأ فيها.",
+        "why": "البداية هي أصعب جزء. لما بتاخد خطوة بسيطة المقاومة الذهنية بتقل، والتكملة بتبقى أسهل بكثير من القومة.",
+        "example": "مش قادر أكتب التقرير ده.. خلاص اتفاق: دقيقتين أكتب عناوين رئيسية بس.. تعدي 10 دقايق وتلاقيك اندمجت وبكتب التقرير نفسه.",
+        "mistake": "إنك تستنى الشغف يجيلك أو تحاول تخلص المشروع كله في قعدة واحدة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You have a massive report due and keep delaying it. How should you apply the 2-Minute Rule?",
+          "options": [
+            "Force yourself to write non-stop for 2 hours.",
+            "Wait until you feel fully motivated to start.",
+            "Commit to writing for just 2 minutes with permission to quit right after.",
+            "Delegate the intro section to a teammate."
+          ],
+          "explanation": "Lowering the barrier to entry (just 2 minutes) overcomes starting friction. Most of the time, once you start, momentum keeps you going."
+        },
+        "ar": {
+          "question": "عندك تقرير كبير ومأجله بقالك فترة. إزاي تطبق قاعدة الدقيقتين صح؟",
+          "options": [
+            "تغصب نفسك تقعد تكتب ساعتين متواصلين.",
+            "تستنى لما يجيك شغف وطاقة تبدأ.",
+            "تتفق مع نفسك تشتغل دقيقتين بس ولول عايز تقوم بعدها قوم عادي.",
+            "تطلب من زميلك يكتبلك المقدمة."
+          ],
+          "explanation": "تقليل مجهود البداية (دقيقتين بس) بيكسر الحاجز النفسي، وغالباً بمجرد ما تبدأ الشغف والتركيز بييجوا لوحدهم."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01_business_decoy-effect-pricing",
+      "created_at": "2027-01-01T14:34:48.693857+00:00",
+      "topic": "business",
+      "tags": [
+        "pricing",
+        "sales",
+        "strategy"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Add a Decoy Option to Make Your Target Offer Irresistible",
+        "hook": "A client hesitated between a $50 basic plan and a $100 premium plan until a third asymmetric option changed everything.",
+        "action": "Introduce a third pricing option (the decoy) that costs almost as much as your premium offer but includes significantly less value.",
+        "key_phrase": "",
+        "when": "When structuring product tiers or proposal packages for clients.",
+        "why": "Humans struggle to evaluate value in isolation, but are highly effective at comparing relative bargains.",
+        "example": "Plan A: $50 (Basic). Plan B: $90 (Standard - Decoy). Plan C: $100 (Premium + All Add-ons). Customers compare B to C and instantly choose C.",
+        "mistake": "Offering only two extreme choices (cheap vs. expensive) without a relative reference point."
+      },
+      "ar": {
+        "title": "زود خيار 'الطعُم' عشان تبيع العرض الأساسي أسهل",
+        "hook": "عميل كان محتار بين باقة بـ 500 وباقة بـ 1000.. لحد ما باقة تالتة ظهرت وغيرت رأيه تماماً.",
+        "action": "ضيف خيار تالت (الطعُم) سعره قريب جداً من الباقة الغالية لكن مميزاته أقل بكتير عشان تبان الباقة الغالية صفقة لقطة.",
+        "key_phrase": "",
+        "when": "وأنت بتبني باقات الأسعار للمنتجات أو الخدمات بتاعتك.",
+        "why": "الناس مابتعرفش تقيّم السعر المطلق، بس شاطرة جداً في مقارنة الأسعار القريبة من بعضها وتحديد الأوفر.",
+        "example": "باقة أ: 500 جنيه (أساسية). باقة ب: 900 جنيه (متوسطة - طُعم). باقة ج: 1000 جنيه (شاملة كل حاجة). العميل هيشوف الفرق 100 جنيه بس وهيختار 'ج' فوراً.",
+        "mistake": "إنك تحط خيارين بس بعاد عن بعض (رخيص أوي وغالي أوي) من غير نقطة مقارنة ذكية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "You sell a Pro Plan for $100 and want more customers to choose it over the $40 Basic Plan. What is the best decoy?",
+          "options": [
+            "Add a Medium Plan for $90 with features almost identical to the $40 Basic Plan.",
+            "Lower the Pro Plan price from $100 to $50.",
+            "Remove the $40 Basic Plan entirely.",
+            "Add an Enterprise Plan for $500."
+          ],
+          "explanation": "The $90 offer makes the $100 Pro Plan look like an obvious bargain for just $10 more, pushing buyers to the target offer."
+        },
+        "ar": {
+          "question": "بتبيع باقة احترافية بـ 100 دولار وعايز الناس تختارها أكتر من الباقة الأساسية أبو 40 دولار. إيه أفضل 'طُعم' تضيفه؟",
+          "options": [
+            "تضيف باقة متوسطة بـ 90 دولار بمميزات قريبة جداً من الباقة أبو 40.",
+            "تنزل سعر الباقة الاحترافية لـ 50 دولار.",
+            "تلغي الباقة الأساسية تماماً.",
+            "تضيف باقة شركات بـ 500 دولار."
+          ],
+          "explanation": "عرض الـ 90 دولار بيخلي الباقة أبو 100 تبان صفقة ممتازة بفارق 10 دولار بس، فبيوجه العميل ليها مباشر."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01_career_brag-sheet-tracking",
+      "created_at": "2027-01-01T14:34:48.693857+00:00",
+      "topic": "career",
+      "tags": [
+        "promotion",
+        "performance",
+        "growth"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Keep a Weekly 'Brag Sheet' to Ace Your Performance Review",
+        "hook": "Review season arrives and you can't remember your wins from 4 months ago. Your boss remembers even less.",
+        "action": "Set a 5-minute Friday reminder to log specific wins, metrics, problem fixes, and positive feedback in a private document.",
+        "key_phrase": "Saved 4 hours weekly by automating report X.",
+        "when": "At the end of every work week.",
+        "why": "Recency bias makes managers evaluate you on the past 3 weeks. Written metric logs prove long-term value objectively.",
+        "example": "Friday 4:55 PM log: 'Resolved VIP client escalations in 10 mins, praised by Sarah in Slack, reduced report load time by 15%.'",
+        "mistake": "Relying on memory to justify a raise or promotion during annual performance reviews."
+      },
+      "ar": {
+        "title": "اعمل ملف 'إنجازات أسبوعية' عشان تاخد الترقية بسهولة",
+        "hook": "ييجي وقت التقييم السنوي وتكتشف إنك مش فاكر عملت إيه من 4 شهور.. ومديرك فاكر أقل منك كمان!",
+        "action": "اعمل تذكير كل يوم جمعة 5 دقايق تسجل في شيت خاص إنجازاتك بالأرقام، والمشاكل اللي حليتها، والكومنتات الإيجابية اللي جاتلك.",
+        "key_phrase": "وفرت 4 ساعات أسبوعياً لما عملت أوتوميشن للتقرير الفلاني.",
+        "when": "في نهاية كل أسبوع شغل.",
+        "why": "المديرين بيفتكروا آخر 3 أسابيع بس بسلوك التقييم (Recency Bias)، فالتوثيق الرقمي هو سلاحك لإثبات قيمتك طول السنة.",
+        "example": "الجمعة الساعة 5: 'حليت مشكلة العميل الفلاني في 10 دقايق، والمدير أشاد بيا في الرسائل، ونزلت وقت التحميل 15%.'",
+        "mistake": "إنك تعتمد على ذاكرتك عشان تفتكر عملت إيه طول السنة وقت التقييم أو طلب الزيادة."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "Your annual appraisal is coming up in two weeks. What is the most compelling way to ask for a salary review?",
+          "options": [
+            "Rely on your boss to remember all your hard work from early in the year.",
+            "Present a documented log of weekly metric-driven accomplishments and feedback.",
+            "Argue emotionally that you've been working late hours recently.",
+            "Compare your salary verbally to industry standards without internal proof."
+          ],
+          "explanation": "A documented log with facts and metrics eliminates recency bias and gives your manager hard proof to approve your request."
+        },
+        "ar": {
+          "question": "تقييمك السنوي كمان أسبوعين وعايز تطلب زيادة. إيه أقوى أسلوب تقنع بيه مديرك؟",
+          "options": [
+            "تعتمد إن مديرك فاكر مجهودك اللي عملته من أول السنة.",
+            "تعرض شيت موثق فيه إنجازاتك الأسبوعية بالأرقام والأدلة من أول السنة.",
+            "تتكلم بأسلوب عاطفي عن إنك بتسهر في الشغل الأيام دي.",
+            "تقول إن المرتبات بره أعلى من غير ما تقدم دليل على إنجازاتك جوه الشركة."
+          ],
+          "explanation": "الملف الموثق بالأرقام بيلغي انحياز الذاكرة وبيخلي مديرك يقدر يدافع عن قرار زيادتك قدام الإدارة العليا بقلب جامد."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01_leadership_ask-what-do-you-suggest",
+      "created_at": "2027-01-01T14:34:48.693857+00:00",
+      "topic": "leadership",
+      "tags": [
+        "management",
+        "delegation",
+        "coaching"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask 'What Do You Suggest?' Before Giving Solutions",
+        "hook": "Your team comes to you with every tiny decision, turning you into a overworked bottleneck and draining your energy.",
+        "action": "When someone brings you a problem, pause. Ask for their proposed solution before sharing any of your own ideas.",
+        "key_phrase": "Before I share my thoughts, what solution do you suggest?",
+        "when": "Whenever a team member asks you to solve an operational issue or clear a blocker.",
+        "why": "It forces them to switch from passive reporting to active problem-solving, building their decision-making muscles.",
+        "example": "Employee: 'The vendor missed the deadline!' Leader: 'What options do you suggest?' Employee: 'We can use vendor B for this batch.' Leader: 'Great, run with that.'",
+        "mistake": "Immediately providing the answer yourself, which trains your team to be dependent on you."
+      },
+      "ar": {
+        "title": "اسأل 'اقترحك إيه؟' قبل ما تدي أي حل لفريقك",
+        "hook": "التيم بتاعك بيجيلك في كل صغيرة وكبيرة، وتحولت لزحمة مواعيد وضغط رهيب ومحدش بيتصرف من نفسه.",
+        "action": "أول ما حد يجيلك بمشكلة، اقف ثانية واسأله عن الحل اللي هو شايفه الأول قبل ما تقول رأيك أو حلولك.",
+        "key_phrase": "قبل ما أقولك رأيي، انت شايف الحل الأنسب إيه؟",
+        "when": "لما حد من فريقك يجيلك بمشكلة في الشغل عايزك تحلها له.",
+        "why": "ده بينقلهم من الاتكالية والتفكير السلبي للتفكير الإيجابي والاعتماد على النفس، وبيعودهم يفكروا كقادة.",
+        "example": "موظف: 'المورد تأخر في التسليم!' المدير: 'اقترحك إيه للمشكلة دي؟' الموظف: 'نطلب الدفعة دي من المورد التاني.' المدير: 'ممتاز، نفذ ده فورا.'",
+        "mistake": "إنك تدي الحل الفوري لكل مشكلة بنفسك، فتعودهم يتكلوا عليك في كل حاجة وتفضل مضغوط."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "A team member enters your office saying, 'Client X rejected the draft. What should I do?' What is the best leader response?",
+          "options": [
+            "Tell them step-by-step exactly how to rewrite the draft.",
+            "Take the draft and rewrite it yourself to save time.",
+            "Reprimand them for not following the client guidelines.",
+            "Ask: 'What do you think was missing, and how would you fix it?'"
+          ],
+          "explanation": "Asking for their input builds ownership and critical thinking, rather than creating dependency on you for every fix."
+        },
+        "ar": {
+          "question": "حد من التيم دخلك المكتب وقال: 'العميل رفض المسودة، أعمل إيه؟' تصرفك الأنسب كقائد إيه؟",
+          "options": [
+            "تقوله بالظبط خطوة بخطوة يكتب المسودة الجديدة إزاي.",
+            "تاخد الملف منه وتكتبه بنفسك عشان تنجز وقت.",
+            "تأنبه إنه ممشيش على تعليمات العميل من الأول.",
+            "تسأله: 'شايف إيه اللي كان ناقص فيها، واقترحك إيه للتعديل؟'"
+          ],
+          "explanation": "سؤالك عن رأيهم بيخليهم يتحملوا المسئولية ويفكروا في حلول، بدل ما يعتمدوا عليك في كل تفصيلة."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01_learning_feynman-technique-10-year-old",
+      "created_at": "2027-01-01T14:34:48.693857+00:00",
+      "topic": "learning",
+      "tags": [
+        "feynman-technique",
+        "mastery",
+        "skills"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Use the 10-Year-Old Test to Master Any Complex Concept",
+        "hook": "You read a complex strategy document and think you get it, but trying to explain it out loud makes you stumble instantly.",
+        "action": "Explain the concept in writing or out loud using basic everyday words and simple analogies, as if teaching a 10-year-old.",
+        "key_phrase": "Imagine this works just like...",
+        "when": "When learning a new technical framework, tool, business model, or complex concept.",
+        "why": "Jargon masks gaps in understanding. Forcing extreme simplicity exposes what you actually know versus what you memorized.",
+        "example": "Concept: API. Explanation: 'It is like a waiter in a restaurant. You order food from the menu, the waiter takes it to the kitchen, and brings back your meal without you having to cook.'",
+        "mistake": "Passive reading and assuming comprehension just because the text sounds familiar."
+      },
+      "ar": {
+        "title": "اختبر فهمك بشرح المفهوم لطفل عنده 10 سنين",
+        "hook": "تقرأ كتاب أو تقرير معقد وتحس إنك فاهمه، بس أول ما تحاول تشرحه لحد تتلعثم وماتعرفش تقول جملتين.",
+        "action": "اشرح المفهوم بصوت عالي أو على ورقة بكلمات بسيطة جداً وبأمثلة شعبية وبدون مصطلحات معقدة كأنك بتشرح لعيّل عنده 10 سنين.",
+        "key_phrase": "تخيل الفكرة دي عاملة زي...",
+        "when": "وأنت بتتعلم موضوع جديد، تقنية معقدة، أو مهارة صعبة في الشغل.",
+        "why": "المصطلحات الصعبة بتخبي الفجوات في فهمك؛ التبسيط الشديد بيجبرك تفهم الجوهر ويكشف النقط الضعيفة فوراً.",
+        "example": "الموضوع: الـ API. الشرح: 'زي الويتر في المطعم، بتاخد منه الطلب يوديه للمطبخ ويرجعلك بالأكل، بدل ما تدخل تطبخ بنفسك.'",
+        "mistake": "القراءة السلبية وافتراض إنك فاهم لمجرد إن الكلام شكله منطقي وأنت بتقراه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "How can you truly verify if you have mastered a newly learned business concept?",
+          "options": [
+            "Re-read the textbook chapter three times without highlighting.",
+            "Explain it simply to a non-expert without using industry jargon.",
+            "Memorize the exact definitions word-for-word from the book.",
+            "Include technical terms in your meeting presentation."
+          ],
+          "explanation": "Explaining concepts simply without jargon proves deep comprehension, whereas repeating definitions often hides surface-level knowledge."
+        },
+        "ar": {
+          "question": "إزاي تتأكد بشكل قاطع إنك هضمت مفهوم جديد اتعلمته في الشغل؟",
+          "options": [
+            "تقرأ الفصل من الكتاب 3 مرات متتالية.",
+            "تشرحه بأسلوب بسيط جداً لحد مش متخصص ومن غير ما تستخدم مصطلحات مجعلصة.",
+            "تحفظ التعريفات بالحرف زي ما هي في المرجع.",
+            "تحط المصطلحات المعقدة دي في البريزنتيشن بتاعتك."
+          ],
+          "explanation": "القدرة على تبسيط المفهوم بدون مصطلحات معقدة بتثبت الفهم الفعلي، إنما حفظ التعريفات غالباً بيكتم الفجوات."
+        }
+      }
+    }
+  ]
+}

@@ -1,5 +1,365 @@
 [
   {
+    "id": "2027-01-01_leadership_bring-three-solutions",
+    "number": 651,
+    "patch_number": 137,
+    "topic": "leadership",
+    "level": "advanced",
+    "tags": [
+      "delegation",
+      "accountability",
+      "coaching"
+    ],
+    "created_at": "2027-01-01T14:45:32.733656+00:00",
+    "file": "cards/2027/2027-01-01_auto_03.json",
+    "en": {
+      "title": "Enforce the 'Bring Three Solutions' Rule",
+      "hook": "If your team walks into your office every hour asking 'What should I do?', you're a firefighter, not a leader.",
+      "key_phrase": "What are your three proposed solutions, and which one do you recommend?"
+    },
+    "ar": {
+      "title": "اطبق قاعدة 'هات 3 حلول معاك'",
+      "hook": "لو فريقك كل ساعة يدخل عليك يقولك 'نعمل إيه هنا؟'، يبقى أنت إطفائي حرايق مش قائد.",
+      "key_phrase": "إيه الـ 3 حلول اللي عندك، وشايف انهي واحد فيهم الأفضل؟"
+    }
+  },
+  {
+    "id": "2027-01-01_decision_making_10-10-10-rule",
+    "number": 650,
+    "patch_number": 137,
+    "topic": "decision_making",
+    "level": "intermediate",
+    "tags": [
+      "perspectives",
+      "clarity",
+      "frameworks"
+    ],
+    "created_at": "2027-01-01T14:45:32.733656+00:00",
+    "file": "cards/2027/2027-01-01_auto_03.json",
+    "en": {
+      "title": "Apply the 10/10/10 Rule to Overcome Emotional Hesitation",
+      "hook": "Faced with a uncomfortable decision, your brain amplifies immediate awkwardness and forgets long-term gains.",
+      "key_phrase": "How will I feel about this choice in 10 minutes, 10 months, and 10 years?"
+    },
+    "ar": {
+      "title": "طبق قاعدة 10/10/10 قبل أي قرار صعب",
+      "hook": "لما يجيلك قرار يخوف، مخك بيكبر الإحراج بتاع دلوقتي وينسى الفايدة اللي هتاخدها على المدى الطويل.",
+      "key_phrase": "هحس بإيه ناحية القرار ده بعد 10 دقائق، 10 شهور، و10 سنين؟"
+    }
+  },
+  {
+    "id": "2027-01-01_communication_if-then-pushback",
+    "number": 649,
+    "patch_number": 137,
+    "topic": "communication",
+    "level": "intermediate",
+    "tags": [
+      "pushback",
+      "boundaries",
+      "workload"
+    ],
+    "created_at": "2027-01-01T14:45:32.733656+00:00",
+    "file": "cards/2027/2027-01-01_auto_03.json",
+    "en": {
+      "title": "Use 'If-Then' to Push Back Without Saying No",
+      "hook": "Your boss drops an urgent project on your desk at 4:55 PM. Saying 'I can't' sounds unhelpful; saying 'yes' ruins your night.",
+      "key_phrase": "I can take this on right now. If I start this today, should I delay Project X to Tuesday?"
+    },
+    "ar": {
+      "title": "قول 'لأ' شيك باستخدام شرط 'لو... يبقى'",
+      "hook": "مديرك رما لك تاسك عاجل الساعة 4:55. لو قلت 'مش هقدر' تبدو كسلان، ولو قلت 'حاضر' سهرتك باظت.",
+      "key_phrase": "تمام هبدأ فيه حالاً، لو اشتغلت على ده دلوقتي، أنزل ميعاد تسليم المشروع التاني لليوم الفلاني؟"
+    }
+  },
+  {
+    "id": "2027-01-01_career_weekly-5-15-report",
+    "number": 648,
+    "patch_number": 137,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "visibility",
+      "promotions",
+      "updates"
+    ],
+    "created_at": "2027-01-01T14:45:32.733656+00:00",
+    "file": "cards/2027/2027-01-01_auto_03.json",
+    "en": {
+      "title": "Send a Weekly 5-15 Status Update to Your Boss",
+      "hook": "You are working hard, but your manager has no idea what you actually accomplished until performance review season.",
+      "key_phrase": "Here is my 5-15 update for this week: 3 wins, 2 blockers, 1 top priority for next week."
+    },
+    "ar": {
+      "title": "ابعت لمديرك تقرير الـ 5-15 كل أسبوع",
+      "hook": "أنت بتطحن نفسك في شغل، ومديرك ميعرفش حاجة عن إنجازاتك غير وقت التقييم السنوي.",
+      "key_phrase": "ده ملخص الأسبوع: 3 حاجات اتنفذت، 2 معطليني، و1 أولويتي الأسبوع الجاي."
+    }
+  },
+  {
+    "id": "2027-01-01_business_magic-exit-question",
+    "number": 647,
+    "patch_number": 137,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "churn",
+      "retention",
+      "customer-feedback"
+    ],
+    "created_at": "2027-01-01T14:45:32.733656+00:00",
+    "file": "cards/2027/2027-01-01_auto_03.json",
+    "en": {
+      "title": "Ask Departing Customers the 'Magic Exit Question'",
+      "hook": "When a customer cancels, asking 'Why are you leaving?' gets generic corporate politeness or silence.",
+      "key_phrase": "What is the single thing we could have fixed to keep your business?"
+    },
+    "ar": {
+      "title": "اسأل العميل اللي ماشي السؤال الصح",
+      "hook": "لما عميل يلغي اشتراكه، لو سألته 'مشيت ليه؟' هيديك إجابة دبلوماسية ملوش منها فايدة أو مش هيرد خالص.",
+      "key_phrase": "إيه الحاجة الواحدة اللي لو كنا صلحناها كنت هتفضل معانا؟"
+    }
+  },
+  {
+    "id": "2027-01-01_psychology_ben-franklin-favor",
+    "number": 646,
+    "patch_number": 136,
+    "topic": "psychology",
+    "level": "advanced",
+    "tags": [
+      "psychology",
+      "rapport",
+      "relationships"
+    ],
+    "created_at": "2027-01-01T14:43:47.707086+00:00",
+    "file": "cards/2027/2027-01-01_auto_02.json",
+    "en": {
+      "title": "Turn a cold colleague into an ally by asking them for a tiny favor",
+      "hook": "We assume people like us after we do them favors. Human psychology actually works in reverse.",
+      "key_phrase": "Could I borrow your perspective on this one sentence for a second?"
+    },
+    "ar": {
+      "title": "اطلب خدمة تافهة عشان تكسب زميلك اللي واخد جنب منك",
+      "hook": "المتعارف عليه إنك لو عايز حد يحبك بتروح تعمله خدمات. علم النفس بيقول إن العكس هو اللي صح تماماً.",
+      "key_phrase": "ممكن استأذنك في دقيقة تقولي رأيك السريع في النقطة دي؟"
+    }
+  },
+  {
+    "id": "2027-01-01_productivity_cliffhanger-task-restart",
+    "number": 645,
+    "patch_number": 136,
+    "topic": "productivity",
+    "level": "intermediate",
+    "tags": [
+      "productivity",
+      "focus",
+      "habits"
+    ],
+    "created_at": "2027-01-01T14:43:47.707086+00:00",
+    "file": "cards/2027/2027-01-01_auto_02.json",
+    "en": {
+      "title": "Stop your deep work session in the middle of an easy step",
+      "hook": "Starting work tomorrow hurts because facing a blank screen requires massive initial mental momentum.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "وقّف شغلك النهاردة في نص خطوة سهلة",
+      "hook": "بداية الشغل الصبح بتكون تقيلة أوي على القلب لأنك بتبدأ قدام شاشة بيضاء محتاجة مجهود خرافي عشان تسخن.",
+      "key_phrase": ""
+    }
+  },
+  {
+    "id": "2027-01-01_pricing_scope-discount-tradeoff",
+    "number": 644,
+    "patch_number": 136,
+    "topic": "pricing",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "sales",
+      "freelance"
+    ],
+    "created_at": "2027-01-01T14:43:47.707086+00:00",
+    "file": "cards/2027/2027-01-01_auto_02.json",
+    "en": {
+      "title": "Never lower your price without cutting deliverables",
+      "hook": "A client asks: 'Can you do this for 30% less?' If you say yes immediately, they know you inflated your price.",
+      "key_phrase": "We can definitely work with that budget; which features would you like to drop to reach that number?"
+    },
+    "ar": {
+      "title": "إياك تنزل السعر من غير ما تشيل قصاده شغل",
+      "hook": "العميل قالك: 'نزل لي 30% ونخلص؟' لو وافقت فوراً، هو كده اتأكد إنك كنت بتنصب عليه في السعر الأولاني.",
+      "key_phrase": "نقدر نوصل للرقم ده عادي، تحب نشيل إيه من الشغل عشان يناسب ميزانيتك؟"
+    }
+  },
+  {
+    "id": "2027-01-01_persuasion_freedom-to-refuse",
+    "number": 643,
+    "patch_number": 136,
+    "topic": "persuasion",
+    "level": "beginner",
+    "tags": [
+      "persuasion",
+      "influence",
+      "autonomy"
+    ],
+    "created_at": "2027-01-01T14:43:47.707086+00:00",
+    "file": "cards/2027/2027-01-01_auto_02.json",
+    "en": {
+      "title": "Double your request compliance by giving permission to say no",
+      "hook": "People hate feeling pushed into a corner. When they feel cornered, their default answer is always 'No'.",
+      "key_phrase": "Feel completely free to say no, but would you be open to..."
+    },
+    "ar": {
+      "title": "زود فرص موافقة اللي قدامك بإنك تديه حق الرفض الأول",
+      "hook": "البشر بيكرهوا يحسوا إنهم محشورين في زاوية. وأول ما يحسوا بالضغط، ردهم التلقائي بيكون: 'لأ'.",
+      "key_phrase": "براحتك تماماً لو مش مناسبك ترفض، بس هل ينفع..."
+    }
+  },
+  {
+    "id": "2027-01-01_negotiation_accusation-audit",
+    "number": 642,
+    "patch_number": 136,
+    "topic": "negotiation",
+    "level": "intermediate",
+    "tags": [
+      "negotiation",
+      "communication",
+      "framing"
+    ],
+    "created_at": "2027-01-01T14:43:47.707086+00:00",
+    "file": "cards/2027/2027-01-01_auto_02.json",
+    "en": {
+      "title": "Diffuse resistance by calling out their worst thoughts first",
+      "hook": "Ever walked into a tough meeting feeling like the villain before you even opened your mouth?",
+      "key_phrase": "You are probably going to think we are being unreasonable and pushy here..."
+    },
+    "ar": {
+      "title": "اعترف بأوسخ فكرة في بالهم قبل ما ينطقوها",
+      "hook": "دخلت قبل كده اجتماع وحاسس إنك الشخص الشرير في الرواية قبل ما حتى تقول صباح الخير؟",
+      "key_phrase": "غالباً هتشوف إني ببالغ ورخم، بس مضطر أطلب..."
+    }
+  },
+  {
+    "id": "2027-01-01_psychology_two-minute-rule",
+    "number": 641,
+    "patch_number": 135,
+    "topic": "psychology",
+    "level": "beginner",
+    "tags": [
+      "productivity",
+      "focus",
+      "habits"
+    ],
+    "created_at": "2027-01-01T14:34:48.693857+00:00",
+    "file": "cards/2027/2027-01-01_auto_01.json",
+    "en": {
+      "title": "Use the 2-Minute Rule to Trick Your Brain into Starting",
+      "hook": "You've been staring at a blank document for an hour. Your brain hates starting big tasks because they feel endless.",
+      "key_phrase": "I'll just do this for two minutes, then I can stop."
+    },
+    "ar": {
+      "title": "استخدم قاعدة الدقيقتين عشان تخدع مخك ويبدأ",
+      "hook": "بقالك ساعة قاعد تبص في شاشة فاضية.. مخك بيكره يبدأ المهام الكبيرة عشان بحس إنها مش هتخلص.",
+      "key_phrase": "أنا هعمل دي لمدة دقيقتين بس، وبعدها هقوم عادي."
+    }
+  },
+  {
+    "id": "2027-01-01_learning_feynman-technique-10-year-old",
+    "number": 640,
+    "patch_number": 135,
+    "topic": "learning",
+    "level": "beginner",
+    "tags": [
+      "feynman-technique",
+      "mastery",
+      "skills"
+    ],
+    "created_at": "2027-01-01T14:34:48.693857+00:00",
+    "file": "cards/2027/2027-01-01_auto_01.json",
+    "en": {
+      "title": "Use the 10-Year-Old Test to Master Any Complex Concept",
+      "hook": "You read a complex strategy document and think you get it, but trying to explain it out loud makes you stumble instantly.",
+      "key_phrase": "Imagine this works just like..."
+    },
+    "ar": {
+      "title": "اختبر فهمك بشرح المفهوم لطفل عنده 10 سنين",
+      "hook": "تقرأ كتاب أو تقرير معقد وتحس إنك فاهمه، بس أول ما تحاول تشرحه لحد تتلعثم وماتعرفش تقول جملتين.",
+      "key_phrase": "تخيل الفكرة دي عاملة زي..."
+    }
+  },
+  {
+    "id": "2027-01-01_leadership_ask-what-do-you-suggest",
+    "number": 639,
+    "patch_number": 135,
+    "topic": "leadership",
+    "level": "intermediate",
+    "tags": [
+      "management",
+      "delegation",
+      "coaching"
+    ],
+    "created_at": "2027-01-01T14:34:48.693857+00:00",
+    "file": "cards/2027/2027-01-01_auto_01.json",
+    "en": {
+      "title": "Ask 'What Do You Suggest?' Before Giving Solutions",
+      "hook": "Your team comes to you with every tiny decision, turning you into a overworked bottleneck and draining your energy.",
+      "key_phrase": "Before I share my thoughts, what solution do you suggest?"
+    },
+    "ar": {
+      "title": "اسأل 'اقترحك إيه؟' قبل ما تدي أي حل لفريقك",
+      "hook": "التيم بتاعك بيجيلك في كل صغيرة وكبيرة، وتحولت لزحمة مواعيد وضغط رهيب ومحدش بيتصرف من نفسه.",
+      "key_phrase": "قبل ما أقولك رأيي، انت شايف الحل الأنسب إيه؟"
+    }
+  },
+  {
+    "id": "2027-01-01_career_brag-sheet-tracking",
+    "number": 638,
+    "patch_number": 135,
+    "topic": "career",
+    "level": "beginner",
+    "tags": [
+      "promotion",
+      "performance",
+      "growth"
+    ],
+    "created_at": "2027-01-01T14:34:48.693857+00:00",
+    "file": "cards/2027/2027-01-01_auto_01.json",
+    "en": {
+      "title": "Keep a Weekly 'Brag Sheet' to Ace Your Performance Review",
+      "hook": "Review season arrives and you can't remember your wins from 4 months ago. Your boss remembers even less.",
+      "key_phrase": "Saved 4 hours weekly by automating report X."
+    },
+    "ar": {
+      "title": "اعمل ملف 'إنجازات أسبوعية' عشان تاخد الترقية بسهولة",
+      "hook": "ييجي وقت التقييم السنوي وتكتشف إنك مش فاكر عملت إيه من 4 شهور.. ومديرك فاكر أقل منك كمان!",
+      "key_phrase": "وفرت 4 ساعات أسبوعياً لما عملت أوتوميشن للتقرير الفلاني."
+    }
+  },
+  {
+    "id": "2027-01-01_business_decoy-effect-pricing",
+    "number": 637,
+    "patch_number": 135,
+    "topic": "business",
+    "level": "intermediate",
+    "tags": [
+      "pricing",
+      "sales",
+      "strategy"
+    ],
+    "created_at": "2027-01-01T14:34:48.693857+00:00",
+    "file": "cards/2027/2027-01-01_auto_01.json",
+    "en": {
+      "title": "Add a Decoy Option to Make Your Target Offer Irresistible",
+      "hook": "A client hesitated between a $50 basic plan and a $100 premium plan until a third asymmetric option changed everything.",
+      "key_phrase": ""
+    },
+    "ar": {
+      "title": "زود خيار 'الطعُم' عشان تبيع العرض الأساسي أسهل",
+      "hook": "عميل كان محتار بين باقة بـ 500 وباقة بـ 1000.. لحد ما باقة تالتة ظهرت وغيرت رأيه تماماً.",
+      "key_phrase": ""
+    }
+  },
+  {
     "id": "2026-12-31_leadership_if-i-werent-here-question",
     "number": 636,
     "patch_number": 134,

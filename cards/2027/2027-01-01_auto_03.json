@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2027-01-01_auto_03",
+  "created_at": "2027-01-01T14:45:32.733656+00:00",
+  "source": "gemini-3.5-flash",
+  "cards": [
+    {
+      "id": "2027-01-01_business_magic-exit-question",
+      "created_at": "2027-01-01T14:45:32.733656+00:00",
+      "topic": "business",
+      "tags": [
+        "churn",
+        "retention",
+        "customer-feedback"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Ask Departing Customers the 'Magic Exit Question'",
+        "hook": "When a customer cancels, asking 'Why are you leaving?' gets generic corporate politeness or silence.",
+        "action": "Ask them one specific question in a plain-text email instead of sending a link to a long feedback survey.",
+        "key_phrase": "What is the single thing we could have fixed to keep your business?",
+        "when": "Sending an automated cancellation confirmation email.",
+        "why": "Generic exit surveys trigger autopilot responses. Asking for a single specific fix lowers friction and reveals real product flaws.",
+        "example": "Customer cancels subscription. Email sent: 'We're sad to see you go! What single feature or fix would have kept you with us?' Customer replies: 'Your export tool crashes on large files.' Now you have actionable data.",
+        "mistake": "Sending a 10-question survey that 99% of customers ignore."
+      },
+      "ar": {
+        "title": "اسأل العميل اللي ماشي السؤال الصح",
+        "hook": "لما عميل يلغي اشتراكه، لو سألته 'مشيت ليه؟' هيديك إجابة دبلوماسية ملوش منها فايدة أو مش هيرد خالص.",
+        "action": "اسأله سؤال واحد محدد في إيميل نصي بسيط بدل ما تبعت لينك لاستبيان تقييم طويل.",
+        "key_phrase": "إيه الحاجة الواحدة اللي لو كنا صلحناها كنت هتفضل معانا؟",
+        "when": "في إيميل تأكيد إلغاء الخدمة أو الاشتراك.",
+        "why": "الاستبيانات الطويلة بتخلي الناس تطنش، لكن لما تطلب حاجة واحدة بياخد ثواني ويديك السبب الحقيقي اللي محتاج تصلحه.",
+        "example": "عميل لغى الخدمة. بيجيله إيميل: 'زعلانين إنك ماشي! إيه الحاجة الواحدة اللي لو صلحناها كنت هتكمل؟' العميل يرد: 'برنامجكم بيهنج لما بأعمل إكسپورت.' بكده عرفت المشكلة الحقيقية.",
+        "mistake": "إنك تبعت استبيان فيه 10 أسئلة محدش بيفتحه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A SaaS customer cancels their subscription. What is the best cancellation email strategy?",
+          "options": [
+            "Send a link to a 5-minute feedback survey with a gift card offer.",
+            "Ask in plain text: 'What is the single thing we could have fixed to keep you?'",
+            "Send a simple confirmation without asking any questions to avoid annoying them.",
+            "Offer an immediate 50% discount to get them to stay."
+          ],
+          "explanation": "Asking for one specific fix lowers response friction and provides raw, actionable feedback on product flaws."
+        },
+        "ar": {
+          "question": "عميل لغى اشتراك خدمتك. إيه أفضل طريقة لجمع إفادة منه في إيميل الإلغاء؟",
+          "options": [
+            "تبعت لينك لاستبيان 5 دقائق وتوعده بكوبون خصم.",
+            "تسأله في إيميل بسيط: 'إيه الحاجة الواحدة اللي لو كنا صلحناها كنت هتفضل معانا؟'",
+            "تبعت تأكيد الإلغاء من غير ما تسأل أي سؤال عشان متدايقهوش.",
+            "تعرض عليه خصم 50% فوراً عشان يفضل."
+          ],
+          "explanation": "طلب نقطة واحدة محددة بيقلل الجهد على العميل ويديك معلومات حقيقية ومباشرة تقدر تصلح بيها منتجك."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01_career_weekly-5-15-report",
+      "created_at": "2027-01-01T14:45:32.733656+00:00",
+      "topic": "career",
+      "tags": [
+        "visibility",
+        "promotions",
+        "updates"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Send a Weekly 5-15 Status Update to Your Boss",
+        "hook": "You are working hard, but your manager has no idea what you actually accomplished until performance review season.",
+        "action": "Every Friday afternoon, email your boss a bulleted update that takes 15 minutes to write and 5 minutes to read.",
+        "key_phrase": "Here is my 5-15 update for this week: 3 wins, 2 blockers, 1 top priority for next week.",
+        "when": "Every Friday before closing your laptop for the weekend.",
+        "why": "It builds high trust without micro-management and creates an undeniable paper trail of your impact for raise conversations.",
+        "example": "Friday 4 PM update: 'Hi Sarah, 5-15 update: 1) Closed Acme deal, 2) Trained 2 new hires. Blocker: Waiting on legal for Contract B. Top priority next week: Launch Campaign X.' Sarah replies: 'Great push this week!'",
+        "mistake": "Assuming your manager notices all your quiet daily hard work."
+      },
+      "ar": {
+        "title": "ابعت لمديرك تقرير الـ 5-15 كل أسبوع",
+        "hook": "أنت بتطحن نفسك في شغل، ومديرك ميعرفش حاجة عن إنجازاتك غير وقت التقييم السنوي.",
+        "action": "كل يوم خميس، ابعت إيميل لمديرك ياخد 15 دقيقة كتابة و5 دقائق قراءة: 3 إنجازات، 2 معطلينك، و1 أولويتك للأسبوع الجاي.",
+        "key_phrase": "ده ملخص الأسبوع: 3 حاجات اتنفذت، 2 معطليني، و1 أولويتي الأسبوع الجاي.",
+        "when": "كل نهاية أسبوع قبل ما تقفل جهازك.",
+        "why": "ده بيبني ثقة كبار من غير ما المدير يتدخل في تفاصيلك، وبيعمل وثيقة مسجلة بإنجازاتك لما تطلب ترقية.",
+        "example": "الخميس الساعة 4: 'صباح الخير يا ريم، ملخص الأسبوع: 1) قفلت صفقة أكمي، 2) دربت الموظفين الجداد. المعطل: موافقة الشؤون القانونية. أولوية الأسبوع الجاي: العرض التقديمي.' ريم ترد: 'عاش جداً!'",
+        "mistake": "إنك تعتمد إن مديرك متابع وشايف تعبك من نفسه."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "Why is sending a weekly '5-15' email to your boss effective for your career?",
+          "options": [
+            "It shifts your daily work responsibilities onto your manager.",
+            "It proves you work longer hours than your colleagues.",
+            "It creates visibility for your wins and documents your impact continuously.",
+            "It prevents your boss from assigning you new tasks."
+          ],
+          "explanation": "A regular concise status update builds visibility, trust, and a clear record of achievements when review time comes."
+        },
+        "ar": {
+          "question": "ليه إرسال تقرير الـ '5-15' الأسبوعي لمديرك بيساعدك في كارييرك؟",
+          "options": [
+            "عشان ينقل مسؤوليات شغلك اليومي على مديرك.",
+            "عشان يثبت إنك بتشتغل ساعات أطول من زمايلك.",
+            "عشان بيخلي إنجازاتك مرئية وبيوثق شغلك بشكل مستمر للترقية.",
+            "عشان يمنع مديرك إنه يزود عليك أي شغل جديد."
+          ],
+          "explanation": "التقرير القصير المنتظم بيبني الثقة وبيخلي شغلك ظاهر ومكتوب لما ييجي وقت الكلام في الزيادة أو الترقية."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01_communication_if-then-pushback",
+      "created_at": "2027-01-01T14:45:32.733656+00:00",
+      "topic": "communication",
+      "tags": [
+        "pushback",
+        "boundaries",
+        "workload"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Use 'If-Then' to Push Back Without Saying No",
+        "hook": "Your boss drops an urgent project on your desk at 4:55 PM. Saying 'I can't' sounds unhelpful; saying 'yes' ruins your night.",
+        "action": "Accept the request conditionally by putting the priority trade-off explicitly back on them using an If-Then statement.",
+        "key_phrase": "I can take this on right now. If I start this today, should I delay Project X to Tuesday?",
+        "when": "Asked to take on urgent new work while already at full capacity.",
+        "why": "It frames you as collaborative while forcing the requester to take ownership of setting priorities.",
+        "example": "Boss: 'Can you draft this report right now?' You: 'Happy to! If I focus on this report tonight, should I delay tomorrow's client presentation?' Boss: 'Ah, no, stick to the presentation.'",
+        "mistake": "Saying a flat 'I'm too busy' or silently accepting it and burning out."
+      },
+      "ar": {
+        "title": "قول 'لأ' شيك باستخدام شرط 'لو... يبقى'",
+        "hook": "مديرك رما لك تاسك عاجل الساعة 4:55. لو قلت 'مش هقدر' تبدو كسلان، ولو قلت 'حاضر' سهرتك باظت.",
+        "action": "اقبل الطلب بشرط واضح، وخلي التضحية بالأولويات حسابه هو مش حساب وقتك.",
+        "key_phrase": "تمام هبدأ فيه حالاً، لو اشتغلت على ده دلوقتي، أنزل ميعاد تسليم المشروع التاني لليوم الفلاني؟",
+        "when": "لما يجيلك شغل زيادة وأنت وقتك مليان على آخره.",
+        "why": "الأسلوب ده بيبينك متعاون وبيجبر الشخص التاني يحسب الأولويات بنفسه بدل ما تحمل أنت الضغط.",
+        "example": "المدير: 'ممكن تعمل التقرير ده حالا؟' أنت: 'تمام يا فندم! بس لو ركزت فيه دلوقتي، هأجل عرض العميل بتاع بكرة لليوم اللي بعده؟' المدير: 'لا خلاص، خليك في العرض أهم.'",
+        "mistake": "إنك تقول 'أنا مشغول مش فاضي' أو تبلع الشغل وتسهر محروق الدم."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "Your manager asks for a new urgent project, but you are overloaded. What is the best reply?",
+          "options": [
+            "'I can start this now. If I do, should I push back Project X to next week?'",
+            "'I'm completely swamped right now, please give this to someone else.'",
+            "'Sure, no problem at all, I'll figure out a way to get it done tonight.'",
+            "'Why does everything always become urgent at the end of the day?'"
+          ],
+          "explanation": "Using an 'If-Then' framework accepts the work constructively while placing responsibility for trade-offs on the manager."
+        },
+        "ar": {
+          "question": "مديرك طلب منك تاسك مهم جداً وفوري، وأنت وقتك مليان على آخره. إيه أفضل رد؟",
+          "options": [
+            "'تمام هبدأ فيه حالاً. بس لو ركزت فيه، نأجل مشروع X للأسبوع الجاي؟'",
+            "'أنا مضغوط جداً بصراحة، شوف حد تاني يعمل الموضوع ده.'",
+            "'تمام تحت أمرك، هصرف حالاً وأسهر أخلصه النهاردة.'",
+            "'هو ليه دايماً كل حاجة بتبقى عاجلة على آخر اليوم؟'"
+          ],
+          "explanation": "طريقة 'لو... يبقى' بتظهرك شخص إيجابي وبتحط مسؤلية ترتيب الأولويات والتضحية على المدير بدل ما تحرق نفسك."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01_decision_making_10-10-10-rule",
+      "created_at": "2027-01-01T14:45:32.733656+00:00",
+      "topic": "decision_making",
+      "tags": [
+        "perspectives",
+        "clarity",
+        "frameworks"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Apply the 10/10/10 Rule to Overcome Emotional Hesitation",
+        "hook": "Faced with a uncomfortable decision, your brain amplifies immediate awkwardness and forgets long-term gains.",
+        "action": "Before making a tough call, write down how you will feel about the choice in 10 minutes, 10 months, and 10 years.",
+        "key_phrase": "How will I feel about this choice in 10 minutes, 10 months, and 10 years?",
+        "when": "Faced with difficult conversations, career moves, or scary boundary settings.",
+        "why": "Short-term anxiety distorts judgment; evaluating extended horizons realigns your decision with true priorities.",
+        "example": "Hesitating to ask for a raise. 10 minutes: extremely nervous. 10 months: earning 20% more or hired elsewhere. 10 years: won't remember the 10 minutes of awkwardness. Decision: schedule the meeting.",
+        "mistake": "Making decisions to avoid 10 minutes of social discomfort at the cost of 10 years of growth."
+      },
+      "ar": {
+        "title": "طبق قاعدة 10/10/10 قبل أي قرار صعب",
+        "hook": "لما يجيلك قرار يخوف، مخك بيكبر الإحراج بتاع دلوقتي وينسى الفايدة اللي هتاخدها على المدى الطويل.",
+        "action": "قبل ما تاخد القرار، اكتب بالظبط هتحس بإيه ناحية الاختيار ده بعد 10 دقائق، 10 شهور، و10 سنين.",
+        "key_phrase": "هحس بإيه ناحية القرار ده بعد 10 دقائق، 10 شهور، و10 سنين؟",
+        "when": "لما تكون محتار في قرار مزعج زي إنك تطلب زيادة مرتب، تغير شغلك، أو تواجه حد.",
+        "why": "المشاعر اللحظية بتخدعك، لما تبص على المدى البعيد بتفهم الحجم الحقيقي للموقف وتبطل تخاف.",
+        "example": "محتار تطلب زيادة مرتب. بعد 10 دقائق: توتر وإحراج. بعد 10 شهور: بتأبض أكتر أو نقلت مكان أحسن. بعد 10 سنين: مش هتفتكر توتر الـ 10 دقائق أصلاً. النتيجة: ادخل واطلب الزيادة.",
+        "mistake": "إنك تاخد قرار عشان تهرب من 10 دقائق إحراج وتخسر قصادهم تقدم 10 سنين."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "How does the 10/10/10 rule help you make better decisions under stress?",
+          "options": [
+            "It forces you to take 10 minutes of rest before speaking.",
+            "It gives you 10 options to choose from to minimize financial risk.",
+            "It asks 10 colleagues for feedback to remove personal bias.",
+            "It separates short-term emotional discomfort from long-term value."
+          ],
+          "explanation": "By projecting feelings across 10 minutes, 10 months, and 10 years, you neutralize acute anxiety and focus on real outcomes."
+        },
+        "ar": {
+          "question": "إزاي قاعدة 10/10/10 بتساعدك تاخد قرارات أفضل تحت الضغط؟",
+          "options": [
+            "بتجبرك ترتاح 10 دقائق قبل ما تتكلم في الموضوع.",
+            "بتديك 10 اختيارات مختلفة عشان تقلل المخاطرة المادية.",
+            "بتخليك تسأل 10 زمايل في الشغل عشان تاخد رأيهم.",
+            "بتفصل التوتر والإحراج اللحظي عن الفايدة الحقيقية على المدى الطويل."
+          ],
+          "explanation": "لما تتخيل مشاعرك بعد 10 دقائق و10 شهور و10 سنين، الخوف والقلق اللحظي بيروحوا وبتركز على المصلحة الحقيقية."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01_leadership_bring-three-solutions",
+      "created_at": "2027-01-01T14:45:32.733656+00:00",
+      "topic": "leadership",
+      "tags": [
+        "delegation",
+        "accountability",
+        "coaching"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Enforce the 'Bring Three Solutions' Rule",
+        "hook": "If your team walks into your office every hour asking 'What should I do?', you're a firefighter, not a leader.",
+        "action": "Require team members to present three potential solutions and their own recommendation whenever they report a problem.",
+        "key_phrase": "What are your three proposed solutions, and which one do you recommend?",
+        "when": "A team member asks you to solve an operational problem for them.",
+        "why": "It transforms team members from passive problem-reporters into active critical thinkers, saving your time.",
+        "example": "Dev: 'The main server is lagging!' Leader: 'What are your 3 options?' Dev: '1) Upgrade RAM, 2) Clear cache, 3) Restart service. I recommend option 2.' Leader: 'Approved, proceed.'",
+        "mistake": "Solving every issue yourself because 'explaining takes longer than doing.'"
+      },
+      "ar": {
+        "title": "اطبق قاعدة 'هات 3 حلول معاك'",
+        "hook": "لو فريقك كل ساعة يدخل عليك يقولك 'نعمل إيه هنا؟'، يبقى أنت إطفائي حرايق مش قائد.",
+        "action": "اعمل قانون واضح: ممنوع حد يجيلك بمشكلة من غير ما يجيب معاها 3 حلول مقترحة ورأيه نختار انهي واحد.",
+        "key_phrase": "إيه الـ 3 حلول اللي عندك، وشايف انهي واحد فيهم الأفضل؟",
+        "when": "لما يجيلك موظف بيطلب منك تحلله مشكلة في الشغل.",
+        "why": "ده بيحول الموظف من شخص بيشتكي لشخص بيحل، وبيفضي مخك للقرارات الكبيرة.",
+        "example": "الموظف: 'السيستم واقع!' القائد: 'إيه الـ 3 حلول المقترحة؟' الموظف: '1) نرجع للنسخة القديمة، 2) نصلح الثغرة حالا، 3) نحول على السيرفر البديل. وأنا أرجح 3.' القائد: 'اعتمد، ابدأ فوراً.'",
+        "mistake": "إنك تحل المشكلة بنفسك كل مرة عشان بتقول 'أسرع ما أشرح'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "An employee runs to your desk with an urgent issue. What is the best leadership response?",
+          "options": [
+            "Take over their keyboard and fix the issue immediately.",
+            "Tell them to ask a senior colleague so you can stay focused.",
+            "Ask: 'What are 3 possible ways to handle this, and which do you recommend?'",
+            "Give them the step-by-step solution right away."
+          ],
+          "explanation": "Prompting employees for options and recommendations trains critical thinking and stops reverse delegation."
+        },
+        "ar": {
+          "question": "موظف جالك مكتبيك بيجري بمشكلة عاجلة في الشغل. إيه أفضل رد منك كقائد؟",
+          "options": [
+            "تقعد مكانه على الكومبيوتر وتحل المشكلة بنفسك فوراً.",
+            "تقوله يروح يسأل زميله الأقدم عشان تظبط وقتك.",
+            "تسأله: 'إيه الـ 3 حلول الممكنة للموضوع ده، وأنت بترشح أنهي واحد؟'",
+            "تديله الحل خطوة بخطوة على طول عشان تخلص."
+          ],
+          "explanation": "لما تطلب منه حلول وتوصية، أنت بتدرب عقله يفكر ويعتمد على نفسه بدل ما يرمي المشاكل عليك."
+        }
+      }
+    }
+  ]
+}

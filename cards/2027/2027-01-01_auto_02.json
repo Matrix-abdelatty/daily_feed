@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "batch_id": "2027-01-01_auto_02",
+  "created_at": "2027-01-01T14:43:47.707086+00:00",
+  "source": "gemini-3.8-flash",
+  "cards": [
+    {
+      "id": "2027-01-01_negotiation_accusation-audit",
+      "created_at": "2027-01-01T14:43:47.707086+00:00",
+      "topic": "negotiation",
+      "tags": [
+        "negotiation",
+        "communication",
+        "framing"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Diffuse resistance by calling out their worst thoughts first",
+        "hook": "Ever walked into a tough meeting feeling like the villain before you even opened your mouth?",
+        "action": "List every negative thing the other side might think about you before presenting your request. Say it out loud before they can.",
+        "key_phrase": "You are probably going to think we are being unreasonable and pushy here...",
+        "when": "When you have to deliver bad news, ask for a delay, or pitch an unpopular revision.",
+        "why": "Calling out negative perceptions triggers psychological relief and forces the counterpart to soften their defensive posture.",
+        "example": "Manager: 'You're going to think I'm disorganized for asking this late, but we need two more days to test the checkout flow properly.' Client: 'Well, at least you're telling me now. Just keep me updated.'",
+        "mistake": "Hoping they won't notice the issue, or opening with sugar-coated apologies that prolong tension."
+      },
+      "ar": {
+        "title": "اعترف بأوسخ فكرة في بالهم قبل ما ينطقوها",
+        "hook": "دخلت قبل كده اجتماع وحاسس إنك الشخص الشرير في الرواية قبل ما حتى تقول صباح الخير؟",
+        "action": "اجمع كل الكلام السلبي اللي ممكن يتقال عليك، وارميه على الترابيزة بصوت عالي قبل ما هما يلحقوا يفكروا فيه.",
+        "key_phrase": "غالباً هتشوف إني ببالغ ورخم، بس مضطر أطلب...",
+        "when": "لما تكون رايح تطلب تأجيل ميعاد، تعديل ميزانية، أو أي خبر رخم للعميل أو مديرك.",
+        "why": "لما بتسمّي المخاوف بنفسك، بتفرّغ شحنة الغضب من غير ما تديهم فرصة يهاجموك، فبيضطروا يهدوا ويكتشفوا إنك واعي بالمشكلة.",
+        "example": "الموظف: 'أنا عارف إنك هتقول عليا مهمل ومش مرتب وقتي، بس السيرفر محتاج 48 ساعة صيانة عشان مايقعش.' المدير: 'طب كويس إنك واخد بالك، اخلص منها بسرعة.'",
+        "mistake": "إنك تدفس راسك في الرملة وتتمنى ما ياخدوش بالهم، أو تبدأ بتبريرات طويلة تخنق اللي قدامك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "You must tell a client that their delivery will be delayed by three days. What is the most effective opening?",
+          "options": [
+            "Good news is 90% is done, but bad news is we have a slight tiny delay.",
+            "You are probably going to feel frustrated and think we mismanaged the timeline here.",
+            "Due to unforeseen technical difficulties completely out of our control, delivery is delayed.",
+            "Can we reschedule the deadline to Friday without discussing why right now?"
+          ],
+          "explanation": "Option 2 directly articulates their unspoken frustration upfront, draining emotional friction so both sides can focus on the solution."
+        },
+        "ar": {
+          "question": "رايح تقول لعميل إن تسليم الشغل هيتأخر ٣ أيام. إيه أنسب جملة تبدأ بيها؟",
+          "options": [
+            "الخبر الحلو إن 90% خلصان، والخبر التاني إن في تأخير بسيط خالص.",
+            "غالباً هتتضايق مني وهتحس إننا ما عرفناش ندير الوقت كويس المرة دي.",
+            "نظراً لظروف قهرية وخارجة عن إرادتنا تماماً، التسليم هيتأجل للجمعة.",
+            "ممكن نأجل ميعاد التسليم ليوم الجمعة من غير ما ندخل في تفاصيل دلوقتي؟"
+          ],
+          "explanation": "الاختيار التاني بيسمي المشاعر السلبية اللي هو حاسسها فعلاً ويفرّغ الغضب قبل ما يبدأ، وده بيخليه يسمعك بهدوء."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01_persuasion_freedom-to-refuse",
+      "created_at": "2027-01-01T14:43:47.707086+00:00",
+      "topic": "persuasion",
+      "tags": [
+        "persuasion",
+        "influence",
+        "autonomy"
+      ],
+      "level": "beginner",
+      "needs_completion": false,
+      "en": {
+        "title": "Double your request compliance by giving permission to say no",
+        "hook": "People hate feeling pushed into a corner. When they feel cornered, their default answer is always 'No'.",
+        "action": "Attach an explicit autonomy reminder to the end of your request, making it completely acceptable to decline.",
+        "key_phrase": "Feel completely free to say no, but would you be open to...",
+        "when": "When asking for a favor, an introduction, or unpaid feedback from busy professionals.",
+        "why": "Restoring perceived freedom removes psychological reactance, allowing the person to evaluate the request without feeling trapped.",
+        "example": "Sarah: 'Hey Mark, feel completely free to pass on this if your plate is full, but could you review this pitch deck for five minutes?' Mark: 'Actually, send it over now. Happy to skim it.'",
+        "mistake": "Pressure-framing the ask with phrases like 'It will only take a second!' or 'I really desperately need this!'"
+      },
+      "ar": {
+        "title": "زود فرص موافقة اللي قدامك بإنك تديه حق الرفض الأول",
+        "hook": "البشر بيكرهوا يحسوا إنهم محشورين في زاوية. وأول ما يحسوا بالضغط، ردهم التلقائي بيكون: 'لأ'.",
+        "action": "حط في آخر أي طلب جملة واضحة تديه كامل الحرية إنه يرفض من غير أي إحراج.",
+        "key_phrase": "براحتك تماماً لو مش مناسبك ترفض، بس هل ينفع...",
+        "when": "لما تطلب خدمة، ترشيح لشغل، أو رأي سريع من حد وقته مزحوم.",
+        "why": "لما بتشيل الإجبار من المعادلة، بتقلل المقاومة النفسية، فبيفكر في طلبك بمزاجه وهو حاسس إنه صاحب القرار.",
+        "example": "أحمد: 'يا هندسة، براحتك تماماً وما تحرجش نفسك لو مشغول، بس ينفع تبص خمس دقايق على البرزنتيشن دي؟' كريم: 'ابعتها يا راجل، هبص لك عليها دلوقتي.'",
+        "mistake": "محاولة حشر اللي قدامك بكلام زي 'مش هتاخد من وقتك ثانية' أو 'محتاجها ضروري جداً متكسفنيش'."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 2,
+        "en": {
+          "question": "You want an influential mentor to review your resume. Which message gets the highest acceptance rate?",
+          "options": [
+            "Please review this, it will literally take only 60 seconds of your precious day!",
+            "I saw you are free on LinkedIn, so could you review my CV by tomorrow?",
+            "Could you give feedback on my resume? Totally understand if you don't have the bandwidth and need to pass.",
+            "You are the only person who can help save my job search right now."
+          ],
+          "explanation": "Option 3 explicitly protects their autonomy, removing pressure and significantly lowering their psychological resistance to help."
+        },
+        "ar": {
+          "question": "عايز تطلب من خبير في مجالك يبص على الـ CV بتاعك. أنهي صيغة تجيب أعلى نسبة موافقة؟",
+          "options": [
+            "أرجوك بص عليه، الموضوع مش هياخد أكتر من 60 ثانية بالظبط من وقتك الثمين!",
+            "شفتك أونلاين على لينكد إن، ينفع تبص على السي في بتاعي وترد عليا بكرة؟",
+            "ممكن رأيك السريع في السي في؟ وبراحتك تماماً لو وقتك مضغوط ومش هتقدر.",
+            "حضرتك الشخص الوحيد في الدنيا اللي يقدر ينقذ مستقبلي المهني دلوقتي."
+          ],
+          "explanation": "الاختيار التالت بيدي الشخص حرية الرفض بوضوح، فبيشيل الإحراج والضغط النفسي ويخليه يساعد برغبته."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01_pricing_scope-discount-tradeoff",
+      "created_at": "2027-01-01T14:43:47.707086+00:00",
+      "topic": "pricing",
+      "tags": [
+        "pricing",
+        "sales",
+        "freelance"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Never lower your price without cutting deliverables",
+        "hook": "A client asks: 'Can you do this for 30% less?' If you say yes immediately, they know you inflated your price.",
+        "action": "Match their budget reduction with a proportional reduction in scope or speed. Never cut numbers in isolation.",
+        "key_phrase": "We can definitely work with that budget; which features would you like to drop to reach that number?",
+        "when": "When a prospect challenges your quote and pushes for a flat discount.",
+        "why": "It protects the integrity of your rates while giving the buyer total agency over what they sacrifice.",
+        "example": "Client: 'Ten grand is too steep for this app redesign. Can you do seven?' Designer: 'We can hit seven, but that means skipping user testing and delivering desktop-only designs. Should we do that?' Client: 'No, we need user testing. Let's find budget for the ten.'",
+        "mistake": "Slashing the fee instantly without changing anything, which teaches clients your prices are arbitrary."
+      },
+      "ar": {
+        "title": "إياك تنزل السعر من غير ما تشيل قصاده شغل",
+        "hook": "العميل قالك: 'نزل لي 30% ونخلص؟' لو وافقت فوراً، هو كده اتأكد إنك كنت بتنصب عليه في السعر الأولاني.",
+        "action": "أي تخفيض في الميزانية لازم يقابله فوراً تخفيض في المخرجات أو مدة التسليم. متقصش من سعرك لوحده أبداً.",
+        "key_phrase": "نقدر نوصل للرقم ده عادي، تحب نشيل إيه من الشغل عشان يناسب ميزانيتك؟",
+        "when": "لما العميل يفاصل في العرض بتاعك ويطلب خصم عشان يوافق.",
+        "why": "الحركة دي بتثبت قيمة شغلك، وبتفهمه إن كل قرش قصاده مجهود حقيقي، وتخليه هو اللي يختار هيضحي بإيه.",
+        "example": "العميل: 'عشر آلاف كتير أوي على كتابة المحتوى، خليها سبعة؟' الكاتب: 'تمام، بميزانية 7 آلاف هنشيل مقالات الـ SEO ونكتفي ببوستات السوشيال، تمام كده؟' العميل: 'لأ خلاص، المقالات مهمة جداً، خلينا على العشرة.'",
+        "mistake": "إنك توافق على الخصم فوراً بنفس كمية الشغل، فتبان إن أسعارك كانت فزلكة من البداية."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 0,
+        "en": {
+          "question": "A prospect says: 'Your $5,000 quote is out of reach. Can you do $3,500?' What is the best strategic response?",
+          "options": [
+            "We can hit $3,500 by removing the two rounds of revisions and live setup.",
+            "I can make an exception just this once and do $3,500 if you sign today.",
+            "No, our quality guarantees $5,000, take it or leave it.",
+            "Let me check with my finance manager to see if we can get approval for that."
+          ],
+          "explanation": "Option 1 defends your value by maintaining unit pricing while letting the client choose what they are willing to remove."
+        },
+        "ar": {
+          "question": "عميل قالك: 'عرض الـ 5000 جنيه ده غالي أوي، ماتخليه 3500 ونمضي؟' إيه أحسن رد تكتيكي؟",
+          "options": [
+            "ممكن نوصل لـ 3500 فعلاً لو شلنا مرحلة المراجعات الإضافية والتجهيز التقني.",
+            "عشان خاطرك بس هعمل استثناء للمرة دي بـ 3500 لو مضينا دلوقتي حالاً.",
+            "لأ طبعاً، جودة شغلنا تستاهل الـ 5000 بالظبط، ده سعرنا النهائي.",
+            "هراجع المحاسب بتاعي وأشوف لو ينفع يوافق على التخفيض ده وأرد عليك."
+          ],
+          "explanation": "الاختيار الأول بيحافظ على قيمة شغلك ويثبت إن سعرك مش عشوائي، ويربط التخفيض بتقليل حجم الشغل مباشرة."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01_productivity_cliffhanger-task-restart",
+      "created_at": "2027-01-01T14:43:47.707086+00:00",
+      "topic": "productivity",
+      "tags": [
+        "productivity",
+        "focus",
+        "habits"
+      ],
+      "level": "intermediate",
+      "needs_completion": false,
+      "en": {
+        "title": "Stop your deep work session in the middle of an easy step",
+        "hook": "Starting work tomorrow hurts because facing a blank screen requires massive initial mental momentum.",
+        "action": "End your workday midway through a simple sentence, function, or paragraph. Leave the very next action painfully obvious.",
+        "key_phrase": "",
+        "when": "At the final 10 minutes of your focused work block or right before signing off for the day.",
+        "why": "Unfinished tasks trigger the Zeigarnik effect, reducing restart friction tomorrow because your brain already knows the opening move.",
+        "example": "Instead of writing an entire report section, stop after typing: 'The third reason churn increased was that customers couldn't find the...' Tomorrow morning you sit down, finish that obvious sentence, and enter flow in 30 seconds.",
+        "mistake": "Pushing until you finish every loose end and leaving your desk with an empty canvas for tomorrow."
+      },
+      "ar": {
+        "title": "وقّف شغلك النهاردة في نص خطوة سهلة",
+        "hook": "بداية الشغل الصبح بتكون تقيلة أوي على القلب لأنك بتبدأ قدام شاشة بيضاء محتاجة مجهود خرافي عشان تسخن.",
+        "action": "انهي يومك في نص جملة سهلة أو تاسك عبيط مخلصتوش. سيب أول خطوة لبكرة واضحة وسهلة لدرجة متستناش تفكير.",
+        "key_phrase": "",
+        "when": "في آخر 10 دقايق من وقت شغلك قبل ما تقفل اللابتوب.",
+        "why": "المخ بيكره الحاجات الناقصة (تأثير زيجارنيك)، ولما ترجع الصبح تلاقي البداية سهلة وجاهزة، هتدخل في مود التركيز بدون تسويف.",
+        "example": "بدل ما تخلص تقرير المبيعات كله، وقّف واقفل اللابتوب بعد ما تكتب: 'السبب التاني لنزول المبيعات هو...' الصبح هتقعد تكمل الكلمتين وتلاقي نفسك شغال علطول.",
+        "mistake": "إنك تفضل تضغط على نفسك لحد ما تقفل كل حاجة ع الزيرو، فتصحى تاني يوم مش عارف تبدأ منين وتفتح انستجرام."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 3,
+        "en": {
+          "question": "How can you minimize morning procrastination on a complex writing project?",
+          "options": [
+            "Set an aggressive alarm and force yourself to start with a brainstorming session.",
+            "Clear your entire browser history and leave all application windows closed.",
+            "Finish the entire chapter tonight so you can pick a fresh new topic tomorrow morning.",
+            "Leave the next paragraph half-written with the remaining idea clearly in mind."
+          ],
+          "explanation": "Option 4 eliminates the daunting 'blank page' barrier by giving you an effortless, predetermined action to spark momentum immediately."
+        },
+        "ar": {
+          "question": "إزاي تقلل التسويف والكسل بتاع أول ما تصحى لو عندك مشروع كتابة أو شغل معقد؟",
+          "options": [
+            "تظبط منبه بدري أوي وتجبر نفسك تبدأ بجلسة عصف ذهني طويلة.",
+            "تقفل كل البرامج والمتصفحات وتسيب الشاشة فاضية تماماً.",
+            "تخلص الفصل كله بالليل عشان تبدأ بكرة في موضوع جديد خالص.",
+            "تسيب أول فقرة مكتوب نصها ومفتوحة على الجملة اللي محتاجة تكملة."
+          ],
+          "explanation": "الاختيار الرابع بيكسر حاجز 'الشاشة البيضاء' ويخلي بداية اليوم تافهة وسريعة، فتدخل في الشغل من غير ما تحس بالمقاومة."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01_psychology_ben-franklin-favor",
+      "created_at": "2027-01-01T14:43:47.707086+00:00",
+      "topic": "psychology",
+      "tags": [
+        "psychology",
+        "rapport",
+        "relationships"
+      ],
+      "level": "advanced",
+      "needs_completion": false,
+      "en": {
+        "title": "Turn a cold colleague into an ally by asking them for a tiny favor",
+        "hook": "We assume people like us after we do them favors. Human psychology actually works in reverse.",
+        "action": "Ask a distant or skeptical colleague for a very small, zero-stakes favor or an opinion on something they know well.",
+        "key_phrase": "Could I borrow your perspective on this one sentence for a second?",
+        "when": "When onboarding into a new team or trying to soften a standoffish coworker.",
+        "why": "Cognitive dissonance forces their brain to justify helping you: 'I helped this person, so I must consider them worthy and likeable.'",
+        "example": "Instead of trying to flatter the cold senior engineer, Alex asked: 'Hey Omar, do you have a spare USB-C cable I could borrow for an hour?' Omar lent it, and by afternoon their conversations were visibly warmer.",
+        "mistake": "Over-helping or giving unsolicited compliments to uncooperative colleagues to earn their approval."
+      },
+      "ar": {
+        "title": "اطلب خدمة تافهة عشان تكسب زميلك اللي واخد جنب منك",
+        "hook": "المتعارف عليه إنك لو عايز حد يحبك بتروح تعمله خدمات. علم النفس بيقول إن العكس هو اللي صح تماماً.",
+        "action": "اطلب من الشخص البارد أو المتردد معاك طلب صغير جداً وتافه ما يكلفوش أي مجهود، أو رأي سريع في تخصصه.",
+        "key_phrase": "ممكن استأذنك في دقيقة تقولي رأيك السريع في النقطة دي؟",
+        "when": "لما تنقل قسم جديد أو تحس إن في زميل في الشغل متحفظ تجاهك ومش طايقك.",
+        "why": "المخ بيحصله تنافر معرفي وبيبرر تصرفه لنفسه: 'طالما ساعدت الشخص ده، يبقى هو مش وحش وأنا أكيد برتاحله'.",
+        "example": "بدل ما شريف يقعد ينافق مديره التقني الرخم، سأله: 'باشمهندس، معاك قلم أزرق زيادة بس أوقع بيه الورقة دي؟' بعدها بساعات بدأ المدير هو اللي يفتح معاه كلام ويهزر.",
+        "mistake": "إنك تدلق مشاعرك وتقعد تخدم الشخص اللي كارهك وتجامله بزيادة عشان يرضى عنك."
+      },
+      "quiz": {
+        "type": "mcq",
+        "correct_index": 1,
+        "en": {
+          "question": "A senior team member has been quiet, unhelpful, and skeptical of you. How do you start building mutual warmth?",
+          "options": [
+            "Buy them coffee and leave it on their desk with a thank-you note.",
+            "Ask if they can spare two minutes to give feedback on a single paragraph you wrote.",
+            "Confront them in a 1-on-1 meeting about why they seem hostile.",
+            "Avoid speaking to them until they recognize your achievements on their own."
+          ],
+          "explanation": "Option 2 uses the Benjamin Franklin effect: helping you on a small, harmless task unconsciously reframes their perception of you into someone they support."
+        },
+        "ar": {
+          "question": "في زميل قديم في الشغل واخد منك موقف ومش طايق يتعامل معاك. إيه أذكى حركة تكسر بيها الجليد؟",
+          "options": [
+            "تجيبله قهوة وتحطها على مكتبه مع ورقة شكر على مجهوداته.",
+            "تطلب منه دقيقتين يبص على سطرين كاتبهم في إيميل وياخد رأيه كخبير.",
+            "تواجهه في ميتنج مقفول وتقوله إنت واخد مني جنب ليه يا فلان.",
+            "تتجاهله تماماً لحد ما يشوف شغلك بنفسه ويبدأ يقدرك."
+          ],
+          "explanation": "الاختيار التاني بيستغل تأثير بنجامين فرانكلين؛ لما بيعملك خدمة بسيطة، مخه تلقائياً بيقنعه إنه متقبلك وبيساعدك برغبته."
+        }
+      }
+    }
+  ]
+}
